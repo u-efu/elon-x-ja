@@ -17595,5 +17595,59 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2133700451262689688",
+    "elon_url": "https://x.com/elonmusk/status/2133700451262689688",
+    "created_at_jst": "2026-12-18T08:06:44+09:00",
+    "type": "repost",
+    "source_author": "David",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "starting a new cult called effective optimism",
+    "body_ja": "効果的楽観主義という、新しいカルトを始める。",
+    "note_ja": "",
+    "hashtags": [
+      "#楽観主義",
+      "#カルト",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2133700468841033761",
+    "elon_url": "https://x.com/elonmusk/status/2133700468841033761",
+    "created_at_jst": "2026-12-18T08:06:48+09:00",
+    "type": "reply",
+    "source_author": "David",
+    "elon_text_en": "🔥",
+    "elon_text_ja": "🔥",
+    "source_text_en": "starting a new cult called effective optimism",
+    "body_ja": "",
+    "note_ja": "※ 返信先のDavid の投稿は次のとおり。\n効果的楽観主義という、新しいカルトを始める。",
+    "hashtags": [
+      "#楽観主義",
+      "#カルト",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2133706564468887846",
+    "elon_url": "https://x.com/elonmusk/status/2133706564468887846",
+    "created_at_jst": "2026-12-18T08:31:01+09:00",
+    "type": "reply",
+    "source_author": "Mark Zuckerberg",
+    "elon_text_en": "Cute",
+    "elon_text_ja": "かわいいな。",
+    "source_text_en": "Welcome baby Leo! ❤️",
+    "body_ja": "",
+    "note_ja": "※ 返信先のMark Zuckerberg の投稿は次のとおり。\nようこそ、赤ちゃんのレオ。❤️\n\n画像は、金色のカーテンの前で、白いニットを着たマーク・ザッカーバーグが、縞の帽子をかぶり、色とりどりの模様の布に包まれた眠っている赤ちゃんを抱いている様子。",
+    "hashtags": [
+      "#マークザッカーバーグ",
+      "#赤ちゃん",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
