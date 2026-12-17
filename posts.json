@@ -17483,5 +17483,47 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2133655154817986775",
+    "elon_url": "https://x.com/elonmusk/status/2133655154817986775",
+    "created_at_jst": "2026-12-18T05:06:44+09:00",
+    "type": "reply",
+    "source_author": "John Cleese",
+    "elon_text_en": "There are 12 times more deliberate burnings of churches than mosques",
+    "elon_text_ja": "教会への故意の放火は、モスクへのものより12倍多い。",
+    "source_text_en": "How many of them are going up in flames, compared with churches ?",
+    "body_ja": "",
+    "note_ja": "※ 返信先のJohn Cleese の投稿は次のとおり。\n教会と比べて、そのうちどれだけが炎に包まれているのだろうか。\n\n引用されているBBC News UK の投稿は次のとおり。\nテロ対策警察が、モスクとイスラム学校へのメールによる脅迫を捜査している。\n\n画像は黒地に白い文字の要約で、内容は次のとおり。\nジョン・クリーズは、イギリスのモスクとイスラム学校へのメールによる脅迫をテロ対策警察が捜査しているというBBCの報道を引用し、最近の信ぴょう性のない爆破予告と警備強化のなかで、そうした施設が教会と比べてどれだけ燃えているのかと問うている。\n\n2010/11年度から2025/26年度までのイギリスの火災データでは、教会、礼拝堂、大聖堂の火災は1346件、うち故意は491件で、モスクの火災は106件、うち故意は41件だった。最近の2026年12月の火災では、歴史ある教会が2つ焼失している。\n\nクリーズの返信は、イギリスにおけるキリスト教徒とイスラム教徒の施設のあいだで、報道の注目と警備対応に格差があると感じられる点を指摘する、彼のこれまでの公の発言の流れを続けている。\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true
+  },
+  {
+    "id": "2133655231875715523",
+    "elon_url": "https://x.com/elonmusk/status/2133655231875715523",
+    "created_at_jst": "2026-12-18T05:07:03+09:00",
+    "type": "reply",
+    "source_author": "Elon Musk",
+    "elon_text_en": "",
+    "elon_text_ja": "※ 本文はなく、Grokの会話へのリンクのみの投稿。共有されている内容は、返信先の画像と同じ次の3点。\nジョン・クリーズは、イギリスのモスクとイスラム学校へのメールによる脅迫をテロ対策警察が捜査しているというBBCの報道を引用し、最近の信ぴょう性のない爆破予告と警備強化のなかで、そうした施設が教会と比べてどれだけ燃えているのかと問うている。\n\n2010/11年度から2025/26年度までのイギリスの火災データでは、教会、礼拝堂、大聖堂の火災は1346件、うち故意は491件で、モスクの火災は106件、うち故意は41件だった。最近の2026年12月の火災では、歴史ある教会が2つ焼失している。\n\nクリーズの返信は、イギリスにおけるキリスト教徒とイスラム教徒の施設のあいだで、報道の注目と警備対応に格差があると感じられる点を指摘する、彼のこれまでの公の発言の流れを続けている。",
+    "source_text_en": "There are 12 times more deliberate burnings of churches than mosques",
+    "body_ja": "",
+    "note_ja": "※ 返信先は、教会への故意の放火はモスクへのものより12倍多い、としたイーロン自身の直前の返信。数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true
+  },
+  {
+    "id": "2133655272992411816",
+    "elon_url": "https://x.com/elonmusk/status/2133655272992411816",
+    "created_at_jst": "2026-12-18T05:07:13+09:00",
+    "type": "repost",
+    "source_author": "John Cleese",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "How many of them are going up in flames, compared with churches ?",
+    "body_ja": "教会と比べて、そのうちどれだけが炎に包まれているのだろうか。",
+    "note_ja": "※ 引用されているBBC News UK の投稿は次のとおり。\nテロ対策警察が、モスクとイスラム学校へのメールによる脅迫を捜査している。",
+    "hashtags": [],
+    "sensitive": true
   }
 ]
