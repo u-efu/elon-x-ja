@@ -17298,5 +17298,41 @@
     "note_ja": "※ 返信先のConcerned Citizen の投稿は次のとおり。\nパキスタン系の強姦犯から幼い娘を救おうとした父親について、イーロン・マスクが話している。\nそしてそのせいで、イギリスの警察に逮捕された。\n\nもう一度読んでほしい。これは実際に起きたことだ。\n\n画像は、Gill Smith がリポストしたイーロン自身の投稿のスクリーンショットで、内容は次のとおり。\n集団でレイプされていた少女の父親が、彼女を救おうとしたときに、彼らはその父親を逮捕した。",
     "hashtags": [],
     "sensitive": true
+  },
+  {
+    "id": "2133488404042334493",
+    "elon_url": "https://x.com/elonmusk/status/2133488404042334493",
+    "created_at_jst": "2026-12-17T18:04:08+09:00",
+    "type": "repost",
+    "source_author": "SpaceX",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Super Heavy Booster 24 is vertical and undergoing pre-test processing inside the Gigabay in Florida. Next up, the vehicle will be transported vertically to Starship’s 39A launch pad for a series of tests, including the first propellant loading operation on the newly built pad",
+    "body_ja": "スーパーヘビーのブースター24は垂直に立てられ、フロリダのギガベイの中で試験前の処理を受けている。\n次は、機体を垂直のままスターシップの39A発射台へ運び、新しく建設された発射台での初めての推進剤充填作業を含む一連の試験を行う。",
+    "note_ja": "※ 画像は6枚で、どれも白黒。ギガベイの中で、ブースターが横倒しで吊られている様子、作業員2人がブースターを見上げる様子、垂直に立つブースター、下から見上げたエンジン部分、真上から見下ろしたブースターが写っている。",
+    "hashtags": [
+      "#SpaceX",
+      "#スターシップ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2133488543544873095",
+    "elon_url": "https://x.com/elonmusk/status/2133488543544873095",
+    "created_at_jst": "2026-12-17T18:04:41+09:00",
+    "type": "repost",
+    "source_author": "DogeDesigner",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "BREAKING: Grok Bot is now the #1 search result for “bot” on the US App Store. 🇺🇸",
+    "body_ja": "速報だ。\nGrok Botが、アメリカのApp Storeでbotの検索結果の1位になった。🇺🇸",
+    "note_ja": "※ 画像は、App Storeでbotと検索した結果の画面で、先頭にGrok Botが表示され、その下にアプリの画面が3枚並んでいる。",
+    "hashtags": [
+      "#Grok",
+      "#AppStore",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
