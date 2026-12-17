@@ -17366,5 +17366,73 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2133512080045343025",
+    "elon_url": "https://x.com/elonmusk/status/2133512080045343025",
+    "created_at_jst": "2026-12-17T19:38:13+09:00",
+    "type": "repost",
+    "source_author": "Justine Moore",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "All the smartest people I know have LLM psychosis now",
+    "body_ja": "私が知っている最も賢い人たちは、みんな今やLLM精神病になっている。",
+    "note_ja": "",
+    "hashtags": [
+      "#AI",
+      "#LLM",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2133512167748169875",
+    "elon_url": "https://x.com/elonmusk/status/2133512167748169875",
+    "created_at_jst": "2026-12-17T19:38:34+09:00",
+    "type": "repost",
+    "source_author": "Tesla Owners Silicon Valley",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "The number of use cases I have for Grok bot is insane. I can do things that previously weren’t possible and get work done while working on other things.",
+    "body_ja": "私がGrok Botに見いだしている使い道の数は、とんでもない。\n以前はできなかったことができるようになり、別の作業をしながら仕事を進められる。",
+    "note_ja": "",
+    "hashtags": [
+      "#Grok",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2133513983227568544",
+    "elon_url": "https://x.com/elonmusk/status/2133513983227568544",
+    "created_at_jst": "2026-12-17T19:45:47+09:00",
+    "type": "repost",
+    "source_author": "Peter Sellis",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "One of the red pills of personal injury law is how significant the repeat client rate is.",
+    "body_ja": "人身傷害法のレッドピルのひとつは、リピート客の割合がどれほど大きいかということだ。",
+    "note_ja": "※ 引用されているChristopher Rufo の投稿は次のとおり。\n独自報道だ。\n2020年以降、ロサンゼルス市は歩道での転倒事故の訴訟の和解に1億3600万ドルを費やした。\n複数の請求で勝訴したロサンゼルス市民もいる。\n支払い額が300万ドルに達したものもある。\nそして、補修の滞りは100年分を超えている。\n\nリンク先の記事の見出しは、ロサンゼルスの転倒訴訟産業。\n数値は確認していない。",
+    "hashtags": [
+      "#ロサンゼルス",
+      "#訴訟",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2133514325751189811",
+    "elon_url": "https://x.com/elonmusk/status/2133514325751189811",
+    "created_at_jst": "2026-12-17T19:47:08+09:00",
+    "type": "repost",
+    "source_author": "John Cleese",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Their argument, echoed by Byline Times, is that if we hush up\nrape-gang atrocities, people will not be so angry about the rape gangs",
+    "body_ja": "彼らの主張は、Byline Timesも同じことを言っているが、レイプ集団による残虐行為を黙っていれば、人々はレイプ集団にそれほど怒らなくなる、というものだ。",
+    "note_ja": "※ 引用されているspiked の投稿は次のとおり。\n一部のイギリスのイスラム教徒団体は、ミルウォーキーのモスク銃撃犯がマニフェストでRestore Britainのレイプ集団に関する報告書を引用したことを受け、Restore Britainの禁止を求めている。\n残虐行為を利用する、まったく恥ずべきやり方だ、とラキブ・エサンは述べている。",
+    "hashtags": [],
+    "sensitive": true
   }
 ]
