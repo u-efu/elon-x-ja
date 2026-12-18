@@ -17685,5 +17685,91 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2133714265894953119",
+    "elon_url": "https://x.com/elonmusk/status/2133714265894953119",
+    "created_at_jst": "2026-12-18T09:01:38+09:00",
+    "type": "repost",
+    "source_author": "Niall Ferguson",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "I was criticized in 2004 for warning that Muslim immigration and Europe’s declining birth rate would transform the Continent. Now that transformation is well underway. 1/5",
+    "body_ja": "2004年、イスラム教徒の移民とヨーロッパの出生率低下が大陸を変えるだろうと警告したことで、私は批判された。\nいま、その変化はすでにかなり進んでいる。\n1/5",
+    "note_ja": "",
+    "hashtags": [],
+    "sensitive": true
+  },
+  {
+    "id": "2133715354090144155",
+    "elon_url": "https://x.com/elonmusk/status/2133715354090144155",
+    "created_at_jst": "2026-12-18T09:05:57+09:00",
+    "type": "repost",
+    "source_author": "MIT CSAIL",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "The computing capacity of AI chips sold globally each quarter is doubling every ~9 months, according to @EpochAIResearch.",
+    "body_ja": "Epoch AIの調査によると、四半期ごとに世界で販売されるAIチップの計算能力は、およそ9か月ごとに倍増している。",
+    "note_ja": "※ 画像は積み上げ棒グラフで、見出しは次のとおり。\n世界の新しいAI計算能力は、9か月ごとに倍増している。\n設計者別に見た、四半期ごとに販売されたAIチップの計算能力。\n\n凡例は、Nvidia、Google、AMD、Amazon、Huawei、Cambricon。\n縦軸はH100換算で、2024年第1四半期から2026年第2四半期まで、合計はおよそ70万からおよそ620万へと伸びている。\n傾向は年2.5倍で、90%信頼区間は2.3倍から2.7倍。\n出典は2026年10月19日時点のAI Chip Sales hubの中央値推定。\n数値は確認していない。",
+    "hashtags": [
+      "#AI",
+      "#半導体",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2133719528102383956",
+    "elon_url": "https://x.com/elonmusk/status/2133719528102383956",
+    "created_at_jst": "2026-12-18T09:22:32+09:00",
+    "type": "quote",
+    "source_author": "Texas Twins Dad",
+    "elon_text_en": "Yes",
+    "elon_text_ja": "そうだ。",
+    "source_text_en": "Here's my #1 Grok Bot tip:\n- Treat it like a human\n\nIt's as simple as that. Stop typing. Call your bot and just talk to it.",
+    "body_ja": "",
+    "note_ja": "※ 引用されているTexas Twins Dad の投稿は次のとおり。\n私の一番のGrok Botのコツはこれだ。\n人間のように扱うこと。\n\nそれだけのことだ。\n入力するのはやめて、ボットに電話をかけて、ただ話しかけよう。",
+    "hashtags": [
+      "#Grok",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2133721152048542083",
+    "elon_url": "https://x.com/elonmusk/status/2133721152048542083",
+    "created_at_jst": "2026-12-18T09:28:59+09:00",
+    "type": "repost",
+    "source_author": "Nic Cruz Patane",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Used Tesla prices are continuing to rise, more than any other major automaker on the market.\n\nSelf-Driving is becoming a major factor in what people are willing to pay.\n\nYoY increases: \n• Cybertruck: 19.7%\n• Model 3: 19%\n• Model S: 6.8%\n• Model X: 21%\n• Model Y: 19.5%",
+    "body_ja": "テスラの中古車価格は上がり続けており、市場のほかのどの大手自動車メーカーよりも上昇幅が大きい。\n\n自動運転は、人々がいくら払うかを左右する大きな要因になりつつある。\n\n前年比の上昇は次のとおり。\nサイバートラックは19.7%。\nモデル3は19%。\nモデルSは6.8%。\nモデルXは21%。\nモデルYは19.5%。",
+    "note_ja": "※ 画像はテスラのロゴ入りの価格表で、CarGurusの価格推移によるもの。\n平均価格、30日間、90日間、前年比の順に、CarGurus指数は2万7995ドル、マイナス1.56%、マイナス3.34%、プラス1.66%。\nテスラ全体は3万3292ドル、プラス2.46%、プラス3.2%、プラス22.45%。\nサイバートラックは9万6952ドル、プラス10.58%、プラス21.6%、プラス19.68%。\nモデル3は2万7315ドル、プラス1.89%、プラス5.85%、プラス19.1%。\nモデルSは3万1413ドル、マイナス0.59%、マイナス8.27%、プラス6.75%。\nモデルXは4万2877ドル、マイナス5.13%、マイナス7.67%、プラス20.99%。\nモデルYは3万5036ドル、プラス1.21%、プラス7.24%、プラス19.57%。\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#中古車",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2133721241567572368",
+    "elon_url": "https://x.com/elonmusk/status/2133721241567572368",
+    "created_at_jst": "2026-12-18T09:29:21+09:00",
+    "type": "repost",
+    "source_author": "SpaceX",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Transporting Super Heavy Booster 24 to Launch Complex 39A (LC-39A) at NASA’s Kennedy Space Center in Florida. The booster will undergo initial checkouts today before the first propellant loading operation, which is targeted to take place on Friday",
+    "body_ja": "フロリダ州にあるNASAのケネディ宇宙センターの発射施設39Aへ、スーパーヘビーブースター24を輸送している。\nブースターは今日、初期の点検を受け、その後、金曜日に予定されている最初の推進剤充填作業に入る。",
+    "note_ja": "※ 画像は7枚。\n1枚目は、高い構造物のあいだから見下ろした、夜の銀色のブースター。\n2枚目は、夜道を運ばれるブースターと、後ろのNASAの建物。\n3枚目は、星条旗とNASAのロゴが描かれた組立棟の前に立つブースター。\n4枚目は、夜のブースターと、遠くに見える発射塔。\n5枚目は、夜の発射塔と、その横に立つブースター。\n6枚目は、水面の向こうに見える、傾いた発射塔とブースター。\n7枚目は、昼の発射塔に据えられたブースターと、SPACEXと書かれた建物。",
+    "hashtags": [
+      "#SpaceX",
+      "#スターシップ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
