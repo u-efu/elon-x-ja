@@ -17971,5 +17971,23 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2133751389801107664",
+    "elon_url": "https://x.com/elonmusk/status/2133751389801107664",
+    "created_at_jst": "2026-12-18T11:29:09+09:00",
+    "type": "reply",
+    "source_author": "Thorsten Ball",
+    "elon_text_en": "“The code reads me”",
+    "elon_text_ja": "コードが私を読む。",
+    "source_text_en": "Next year \"I don't read the code\" will no longer be controversial.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のThorsten Ball の投稿は次のとおり。\n来年には、私はコードを読まない、という言葉はもう物議を醸さなくなる。",
+    "hashtags": [
+      "#AI",
+      "#プログラミング",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
