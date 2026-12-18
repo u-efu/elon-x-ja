@@ -18268,5 +18268,23 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2133958333652476330",
+    "elon_url": "https://x.com/elonmusk/status/2133958333652476330",
+    "created_at_jst": "2026-12-19T01:11:28+09:00",
+    "type": "repost",
+    "source_author": "Sawyer Merritt",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Here’s what the new snow effects look like in @Tesla’s updated Santa Mode in FSD V15.1.3\n\nIt's awesome ❄️",
+    "body_ja": "テスラのFSD V15.1.3で更新されたサンタモードの、新しい雪の演出はこんな感じだ。\n\nこれはすごい ❄️",
+    "note_ja": "※ 約36秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
