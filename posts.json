@@ -18233,5 +18233,22 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2133807898425700759",
+    "elon_url": "https://x.com/elonmusk/status/2133807898425700759",
+    "created_at_jst": "2026-12-18T15:13:41+09:00",
+    "type": "repost",
+    "source_author": "Ashok Elluswamy",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Prompt: “Let it snow”",
+    "body_ja": "プロンプトは、雪を降らせろ。",
+    "note_ja": "※ 引用されているTesla の投稿は次のとおり。\nうまくいくまで、雪を降らせろ ❄️\n\n約8秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
