@@ -18114,5 +18114,75 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2133792828463489118",
+    "elon_url": "https://x.com/elonmusk/status/2133792828463489118",
+    "created_at_jst": "2026-12-18T14:13:48+09:00",
+    "type": "quote",
+    "source_author": "Tesla",
+    "elon_text_en": "Tesla Reality View turns any scene into a winter wonderland",
+    "elon_text_ja": "テスラのリアリティビューは、どんな場面も冬のワンダーランドに変える。",
+    "source_text_en": "Flake it till you make it ❄️",
+    "body_ja": "",
+    "note_ja": "※ 引用されているTesla の投稿は次のとおり。\nうまくいくまで、雪を降らせろ ❄️\n\n約8秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2133793022450245835",
+    "elon_url": "https://x.com/elonmusk/status/2133793022450245835",
+    "created_at_jst": "2026-12-18T14:14:35+09:00",
+    "type": "repost",
+    "source_author": "Muskonomy",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "NEWS: Apollo Partner Reed Rayman says Apollo is \"super bullish SpaceX\" after its $44 billion financing\n\nHe said SpaceX's AI business is \"effectively behaving in some ways… like a hyperscaler,\" building out a gigawatt of compute.\n\nHe noted that Elon \"has publicly said he wants to build 10 gigawatts plus in 27.\"\n\nHe called SpaceX \"an amazing company\" and praised its leadership team, saying they \"really were the architect of this deal.\"\n\nSource: Yahoo Finance Power Players",
+    "body_ja": "ニュース。\nアポロのパートナーであるリード・レイマンは、440億ドルの資金調達のあと、アポロはスペースXに非常に強気だ、と述べた。\n\n彼は、スペースXのAI事業は、ある意味で、ハイパースケーラーのように振る舞っており、1ギガワットの計算能力を構築している、と述べた。\n\n彼は、イーロンは27年に10ギガワット以上を作りたいと公に言っている、と指摘した。\n\n彼はスペースXを素晴らしい会社と呼び、その経営陣を称賛し、彼らはまさにこの取引の設計者だった、と述べた。\n\n出典は、Yahoo Finance Power Players。",
+    "note_ja": "※ 約36秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#SpaceX",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2133793074295738419",
+    "elon_url": "https://x.com/elonmusk/status/2133793074295738419",
+    "created_at_jst": "2026-12-18T14:14:47+09:00",
+    "type": "repost",
+    "source_author": "Tesla",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Flake it till you make it ❄️",
+    "body_ja": "うまくいくまで、雪を降らせろ ❄️",
+    "note_ja": "※ 約8秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2133795777302368552",
+    "elon_url": "https://x.com/elonmusk/status/2133795777302368552",
+    "created_at_jst": "2026-12-18T14:25:31+09:00",
+    "type": "repost",
+    "source_author": "Sawyer Merritt",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Tesla has added snow in Reality View with Santa Mode in FSD V15.1.3.\n\nOptimus also sits on the back of the sleigh and points in the direction you're signaling to turn, the arrows in Reality View are red and green and the sleigh has rocket thrusters.",
+    "body_ja": "テスラは、FSD V15.1.3のサンタモードで、リアリティビューに雪を追加した。\n\nオプティマスはそりの後ろに座り、曲がる合図を出している方向を指す。\nリアリティビューの矢印は赤と緑で、そりにはロケットの推進装置が付いている。",
+    "note_ja": "※ 約8秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
