@@ -17803,5 +17803,41 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2133743338071212488",
+    "elon_url": "https://x.com/elonmusk/status/2133743338071212488",
+    "created_at_jst": "2026-12-18T10:57:09+09:00",
+    "type": "post",
+    "source_author": "",
+    "elon_text_en": "Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model.\n\nGrok 1.8T, which is looped and has much improved data, finishes training next week, then moves to RL and releases in about 3 or 4 weeks as Grok 4.9. All signs suggest it will be strong. \n\nGrok 3.6T (looped) starts training on Christmas Eve. I would be surprised if it is not frontier competitive.\n\nOur C++ stack is driving the model production line well.",
+    "elon_text_ja": "",
+    "source_text_en": "",
+    "body_ja": "Grok 1.7Tは強化学習の段階にあり、来週、Grok 4.8として公開される。\nGrok 4.7からの大きな改善だが、まだ最先端のモデルではない。\n\nループ構造を持ち、データも大きく改善されたGrok 1.8Tは、来週に学習を終え、その後、強化学習に移り、およそ3〜4週間後にGrok 4.9として公開される。\nあらゆる兆候から、強力なものになりそうだ。\n\nループ構造のGrok 3.6Tは、クリスマスイブに学習を始める。\n最先端と競争できる水準でなければ、私は驚くだろう。\n\n私たちのC++の仕組みは、モデルの生産ラインをうまく動かしている。",
+    "note_ja": "※ 画像は折れ線グラフで、見出しは xGift · pre-ai-coding 32k。\n縦軸はNLL、横軸は進捗率。\n凡例は、オレンジのxGift・1p6T、白の1p7T、薄い色の1p7T final。\nオレンジの線は序盤に急に下がり、進捗のおよそ半分で下の水準に近づいている。\n白い線はそこから緩やかに下がり、最後には点線の水準に近づいている。\n薄い線は終盤にだけ短く描かれている。\n数値は確認していない。",
+    "hashtags": [
+      "#Grok",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2133743674165182500",
+    "elon_url": "https://x.com/elonmusk/status/2133743674165182500",
+    "created_at_jst": "2026-12-18T10:58:29+09:00",
+    "type": "quote",
+    "source_author": "SpaceX",
+    "elon_text_en": "Starship Super Heavy on the new launchpad at the Cape in Florida",
+    "elon_text_ja": "フロリダのケープにある新しい発射台の上の、スターシップ・スーパーヘビー。",
+    "source_text_en": "Super Heavy Booster 24 on the launch mount at pad 39A at NASA’s Kennedy Space Center in Florida",
+    "body_ja": "",
+    "note_ja": "※ 引用されているSpaceX の投稿は次のとおり。\nフロリダ州にあるNASAのケネディ宇宙センターの発射台39Aの発射マウントに据えられた、スーパーヘビーブースター24。\n\n画像は3枚。\n1枚目は、青空の下、発射マウントに立つ銀色のブースターと、右の発射塔。下にSPACEXの看板がある。\n2枚目は、手前にサイバートラックが停まり、奥にブースターと発射塔が見える。\n3枚目は、暗い空の下、発射塔の全体と、アームで支えられたブースター。",
+    "hashtags": [
+      "#SpaceX",
+      "#スターシップ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
