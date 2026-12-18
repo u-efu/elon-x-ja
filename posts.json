@@ -18837,5 +18837,41 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2134021929879413054",
+    "elon_url": "https://x.com/elonmusk/status/2134021929879413054",
+    "created_at_jst": "2026-12-19T05:24:10+09:00",
+    "type": "reply",
+    "source_author": "Jesse Peltan",
+    "elon_text_en": "Yes",
+    "elon_text_ja": "そうだ。",
+    "source_text_en": "Silicon is the stainless steel of solar cells.\n\nThe U.S. fell into the trap of thinking we needed some exotic thin film (leading to boondoggles like Solyndra), when we really needed to scale up silicon.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のJesse Peltan の投稿は次のとおり。\nシリコンは太陽電池にとってのステンレス鋼だ。\n\nアメリカは、本当はシリコンの規模を拡大する必要があったのに、ソリンドラのような無駄な計画につながるような特殊な薄膜が必要だと思い込むわなに陥った。\n\nその投稿が引用しているElon Musk の投稿は次のとおり。\nスターシップがなぜステンレス鋼でできているのか、気になっているなら。\n多くの人は普通、飛ぶものには重すぎると考えている。",
+    "hashtags": [
+      "#スターシップ",
+      "#太陽光",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2134022440145560008",
+    "elon_url": "https://x.com/elonmusk/status/2134022440145560008",
+    "created_at_jst": "2026-12-19T05:26:12+09:00",
+    "type": "quote",
+    "source_author": "Brad Gerstner",
+    "elon_text_en": "Cool",
+    "elon_text_ja": "いいね。",
+    "source_text_en": "In 48 hrs, thousands of parents made their first $50 deposit into over 10k kids 530A | Trump Accts & I matched their $50 with an AI assist from @bot!  And all this $$ is already compounding in the S&P 500. Start now! 💰🇺🇸",
+    "body_ja": "",
+    "note_ja": "※ 引用されているBrad Gerstner の投稿は次のとおり。\n48時間で、何千人もの親が、1万人以上の子どもたちの530A、トランプ口座に最初の50ドルを入金し、私はbotのAIの助けを借りてその50ドルに同額を上乗せした。\nそしてこの資金はすべて、すでにS&P 500で複利運用されている。\n今すぐ始めよう。💰🇺🇸\n\n約48秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#トランプ口座",
+      "#投資",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
