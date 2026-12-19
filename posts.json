@@ -19511,5 +19511,23 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2134108756359164069",
+    "elon_url": "https://x.com/elonmusk/status/2134108756359164069",
+    "created_at_jst": "2026-12-19T11:09:11+09:00",
+    "type": "repost",
+    "source_author": "a16z",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Only 6% of US households are paying for AI\n\nSpend per 100 households is $178 per month, up from $67 in January\n\nCharts of the Week: https://t.co/vPLlrH00cZ",
+    "body_ja": "AIにお金を払っているアメリカの世帯は、わずか6%だ。\n\n100世帯あたりの支出は月178ドルで、1月の67ドルから増えた。\n\n今週のチャート。",
+    "note_ja": "※ 画像が1枚付いている。\n数値は確認していない。",
+    "hashtags": [
+      "#AI",
+      "#a16z",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
