@@ -1,3 +1,3 @@
 :HL["/elon-x-ja/_next/static/chunks/3wph_d9z6dhkj.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"esyF29mVnYoQcdgikOXG8","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"n8p4l8MeqYbvv3UaJff-m","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

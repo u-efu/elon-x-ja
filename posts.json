@@ -20236,5 +20236,22 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2134430783687499789",
+    "elon_url": "https://x.com/elonmusk/status/2134430783687499789",
+    "created_at_jst": "2026-12-20T08:28:49+09:00",
+    "type": "post",
+    "source_author": "",
+    "elon_text_en": "Regarding Grok Bot usage limits, we are operating under the principle that either revenue must be at least break even or the user must allow Grok to train on the data. \n\nBoth losing money AND not being able to train to make Grok better is obviously unsustainable.",
+    "elon_text_ja": "",
+    "source_text_en": "",
+    "body_ja": "グロックボットの利用上限について、私たちは、収益が少なくとも損益分岐点に達しているか、ユーザーがグロックにデータでの学習を許可するかのどちらかでなければならない、という原則で運営している。\n\n損をしながら、グロックをより良くするための学習もできないというのは、明らかに持続可能ではない。",
+    "note_ja": "",
+    "hashtags": [
+      "#Grok",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
