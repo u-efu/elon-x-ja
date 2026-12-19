@@ -19947,5 +19947,36 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2134349188066644400",
+    "elon_url": "https://x.com/elonmusk/status/2134349188066644400",
+    "created_at_jst": "2026-12-20T03:04:35+09:00",
+    "type": "repost",
+    "source_author": "DogeDesigner",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "𝕏 is the only platform where you can reach presidents, CEOs, and the world’s most powerful people.",
+    "body_ja": "Xは、大統領やCEO、世界で最も力のある人たちに届く唯一のプラットフォームだ。",
+    "note_ja": "※ 画像が1枚付いている。\n画像は通知画面のスクリーンショットで、ハビエル・ミレイが投稿をリポストしたことと、ナイブ・ブケレが投稿をリポストしたことが表示されている。\nミレイの通知には、イーロン・マスクはもっと金持ちになるためにツイッターを買ったのではない、言論の自由が危うかったから買ったのだ、とある。\nブケレの通知には、スターリンクがエルサルバドル全土の携帯の圏外地域をなくす、とある。",
+    "hashtags": [
+      "#X",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2134349218907349194",
+    "elon_url": "https://x.com/elonmusk/status/2134349218907349194",
+    "created_at_jst": "2026-12-20T03:04:42+09:00",
+    "type": "repost",
+    "source_author": "End Wokeness",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "9 months ago, Alexander Kazanowski was beaten to death in Chicago\n\n0 arrests made",
+    "body_ja": "9か月前、アレクサンダー・カザノフスキーはシカゴで殴られて亡くなった。\n\n逮捕者は0人だ。",
+    "note_ja": "※ 画像が1枚付いている。\n画像は、白い上着に黒い蝶ネクタイ姿でほほえむ男性の写真と、監視カメラのような画像4枚を並べたものだ。",
+    "hashtags": [],
+    "sensitive": true
   }
 ]
