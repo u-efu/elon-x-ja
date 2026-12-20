@@ -1,4 +1,4 @@
 :HL["/elon-x-ja/_next/static/chunks/3wph_d9z6dhkj.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"kxT1SgGAn7e7ShoxLYp6M","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"lyXRq2B3cq27DAYoFa1oz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
