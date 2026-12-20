@@ -20330,5 +20330,22 @@
     "note_ja": "※ 約55秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
     "hashtags": [],
     "sensitive": true
+  },
+  {
+    "id": "2134439192419582238",
+    "elon_url": "https://x.com/elonmusk/status/2134439192419582238",
+    "created_at_jst": "2026-12-20T09:02:14+09:00",
+    "type": "repost",
+    "source_author": "DJ Seo",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Telepathy user interface.\n\nYou're in control.",
+    "body_ja": "テレパシーのユーザーインターフェースだ。\n\nあなたが操作している。",
+    "note_ja": "※ 約65秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#Neuralink",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
