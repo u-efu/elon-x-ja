@@ -21046,5 +21046,23 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2134756778826990060",
+    "elon_url": "https://x.com/elonmusk/status/2134756778826990060",
+    "created_at_jst": "2026-12-21T06:04:12+09:00",
+    "type": "post",
+    "source_author": "",
+    "elon_text_en": "Postponing Starship launch to tomorrow. \n\nSeveral issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date.",
+    "elon_text_ja": "",
+    "source_text_en": "",
+    "body_ja": "スターシップの打ち上げを明日に延期する。\n\n今日は、天候が怪しいこと、飛行経路に近すぎる船がいくつかあること、発射台の不具合など、いくつかの問題があり、日程を延ばすのが賢明だ。",
+    "note_ja": "",
+    "hashtags": [
+      "#SpaceX",
+      "#スターシップ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
