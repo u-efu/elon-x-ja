@@ -21011,5 +21011,23 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2134753812145705447",
+    "elon_url": "https://x.com/elonmusk/status/2134753812145705447",
+    "created_at_jst": "2026-12-21T05:52:25+09:00",
+    "type": "reply",
+    "source_author": "Michael Girdley",
+    "elon_text_en": "@girdley Many such cases",
+    "elon_text_ja": "そういう例は多い。",
+    "source_text_en": "I recently bought a Tesla, not because I wanted an EV, but because I wanted FSD.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のMichael Girdley の投稿は次のとおり。\n私は最近テスラを買った。\nEVが欲しかったからではなく、FSDが欲しかったからだ。",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
