@@ -20616,5 +20616,74 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2134669738123121053",
+    "elon_url": "https://x.com/elonmusk/status/2134669738123121053",
+    "created_at_jst": "2026-12-21T00:18:20+09:00",
+    "type": "quote",
+    "source_author": "Teslaconomics",
+    "elon_text_en": "Yeah",
+    "elon_text_ja": "うん。",
+    "source_text_en": "",
+    "body_ja": "",
+    "note_ja": "※ 引用されているTeslaconomics の投稿は次のとおり。\nイーロンは、利用上限について、AIに関わる誰かから聞いた中で最も正直な答えの一つを出した。\n\nそして正直なところ、それはとても理にかなっている。\n\nたとえば、テキサスで登録されているテスラのサイバーキャブが何台あるかをグロックに聞けば、数秒で答えが返ってくる。\n\nあるいは、毎朝テキサスの車両管理局を確認し、前日の数字と比べ、自分のスプレッドシートを更新し、何が変わったかの内訳を送るよう、グロックボットに頼むこともできる。\n\n私はメッセージを一つ入力しただけで、1か月後には、グロックボットはその仕事を30回こなしていた。\nさらに、そうしたルーティンを20以上、毎日、あなたが寝ているあいだにも動かしているところを想像してほしい。\nちなみに、それは珍しいことではない。\n\nわかるだろう、グロックボットはクラウドに自分のコンピューターを持っていて、インターネットを閲覧し、あなたのファイルを扱い、あなたのアプリにつながり、あなたがそこに座って世話をしなくても物事を片づける。\n\nそしてそのすべてに、実際のお金がかかる。\n\nイーロンは、その裏にある経済についてかなり率直だ。\nあなたのサブスクリプションが、グロックボットを動かす費用をまかなうだけの収益を生むか、あるいはグロックをより賢くするために、xAIがあなたのやり取りから学ぶことを許すかだ。\n\nこれは難しい話ではない。\nもしxAIがあなたにサービスを提供して損をしていて、しかも製品を改善するためにあなたの利用から何も学べないなら、現実的にどれだけ長くそれを続けられるだろう。\n\nそれは現実的ではない。\n\nxAIがあなたのやり取りを使ってグロックを学習させ、改善することを許しても構わないなら、やり方は次のとおりだ。\n\n1、デスクトップの場合\n設定、権限、下にスクロールしてデータ共有、グロックボットなどを改善する、をオンにする。\n\n2、スマートフォンの場合\n設定、データ共有、グロックボットなどを改善する、をオンにする。\n\nどこにあるかが正確にわかるように、両方のスクリーンショットを付けた。\n\nあとで感謝してくれ。\n\n引用元の投稿には画像が1枚付いている。\n画像はデスクトップの権限の設定画面で、左側の権限が緑で囲まれ、矢印が下のデータ共有を指している。\nデータ共有の中の、グロックボットなどを改善する、のスイッチはオンになっている。\n下には、製品やサービス、モデルを改善するために、あなたのデータとやり取りを保存して使うことがある、と書かれている。\n数値は確認していない。",
+    "hashtags": [
+      "#Grok",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2134671113447731499",
+    "elon_url": "https://x.com/elonmusk/status/2134671113447731499",
+    "created_at_jst": "2026-12-21T00:23:48+09:00",
+    "type": "post",
+    "source_author": "",
+    "elon_text_en": "“Training on your data” in the case of Grok @Bot actually just means being able to figure what to fix when Bot makes mistakes. \n\nIt’s like Tesla FSD:\n\nWe don’t need another million easy examples where the AI/SI gets everything right.\n\nWhat we need to improve Grok Bot are cases where it got something wrong or failed to complete a task, so that we can fix the bug.",
+    "elon_text_ja": "",
+    "source_text_en": "",
+    "body_ja": "グロックボットの場合、あなたのデータで学習する、とは実際には、ボットが間違えたときに何を直すべきかを見極められるようになる、というだけのことだ。\n\nテスラのFSDのようなものだ。\n\nAIやSIがすべてを正しくこなす、簡単な例をもう100万件必要としているわけではない。\n\nグロックボットを改善するために必要なのは、何かを間違えた場合や、作業を完了できなかった場合だ。\nそうすれば、そのバグを直せる。",
+    "note_ja": "※ 数値は確認していない。",
+    "hashtags": [
+      "#Grok",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2134671198437159063",
+    "elon_url": "https://x.com/elonmusk/status/2134671198437159063",
+    "created_at_jst": "2026-12-21T00:24:08+09:00",
+    "type": "quote",
+    "source_author": "Polymarket",
+    "elon_text_en": "True 😂",
+    "elon_text_ja": "そのとおりだ。😂",
+    "source_text_en": "JUST IN: Former “Silicon Valley” writing consultant Dick Costolo shuts down talk of a reboot, saying the tech industry has become too absurd for the show to satirize.",
+    "body_ja": "",
+    "note_ja": "※ 引用されているPolymarket の投稿は次のとおり。\n速報。\nドラマ、シリコンバレーの元脚本コンサルタントであるディック・コステロは、リブートの話を打ち切った。\nテック業界は、その番組が風刺するにはあまりにもばかげたものになった、と述べた。\n\n引用元の投稿には画像が1枚付いている。\n画像は、ドラマ、シリコンバレーの出演者5人が、室内に並んで立っている写真だ。",
+    "hashtags": [
+      "#シリコンバレー",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2134671273548763393",
+    "elon_url": "https://x.com/elonmusk/status/2134671273548763393",
+    "created_at_jst": "2026-12-21T00:24:26+09:00",
+    "type": "reply",
+    "source_author": "Ashok Elluswamy",
+    "elon_text_en": "Reality is even crazier!",
+    "elon_text_ja": "現実はもっと狂っている。",
+    "source_text_en": "Silicon Valley show was actually a documentary",
+    "body_ja": "",
+    "note_ja": "※ 返信先のAshok Elluswamy の投稿は次のとおり。\nシリコンバレーという番組は、実際にはドキュメンタリーだった。\n\n返信先の投稿の返信先であるPolymarket の投稿は次のとおり。\n速報。\nドラマ、シリコンバレーの元脚本コンサルタントであるディック・コステロは、リブートの話を打ち切った。\nテック業界は、その番組が風刺するにはあまりにもばかげたものになった、と述べた。\n\nその投稿には画像が1枚付いている。\n画像は、ドラマ、シリコンバレーの出演者5人が、室内に並んで立っている写真だ。",
+    "hashtags": [
+      "#シリコンバレー",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
