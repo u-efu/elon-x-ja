@@ -20582,5 +20582,39 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2134523494780051622",
+    "elon_url": "https://x.com/elonmusk/status/2134523494780051622",
+    "created_at_jst": "2026-12-20T14:37:13+09:00",
+    "type": "quote",
+    "source_author": "Tesla Owners Silicon Valley",
+    "elon_text_en": "Grok",
+    "elon_text_ja": "グロック。",
+    "source_text_en": "I no longer deal with horrible wait times because Grok Bot makes all my phone calls now.",
+    "body_ja": "",
+    "note_ja": "※ 引用されているTesla Owners Silicon Valley の投稿は次のとおり。\nもうひどい待ち時間に悩まされることはない。\nいまはグロックボットが、私の電話をすべてかけてくれるからだ。",
+    "hashtags": [
+      "#Grok",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2134527014333821401",
+    "elon_url": "https://x.com/elonmusk/status/2134527014333821401",
+    "created_at_jst": "2026-12-20T14:51:12+09:00",
+    "type": "quote",
+    "source_author": "X Freeze",
+    "elon_text_en": "Treat Grok @Bot like a smart person",
+    "elon_text_ja": "グロックボットを、賢い人のように扱え。",
+    "source_text_en": "Many people still don't realize how powerful Grok Bot actually is\n\nJust create a bot and name it something like “Travel Bot” and it starts proactively helping you with your travel plans\n\nIt picks up relevant context from everything it already knows about you, along with whatever you share, understands what you're trying to do and starts assisting you without you even having to ask\n\nIt even proactively does things for you, reminds you of important things at the right time and follows up on things you might have completely forgotten about\n\nAnd whenever you mention something new, it connects the dots with what it already knows and helps you with the details you might not have even thought about\n\nYou don't have to keep explaining yourself or telling it what to do every single time\n\nThis is easily one of my favorite features of Grok Bot. I've been using it so much lately and it really doesn't disappoint",
+    "body_ja": "",
+    "note_ja": "※ 引用されているX Freeze の投稿は次のとおり。\n多くの人は、グロックボットが実際どれほど強力なのか、まだわかっていない。\n\nボットを作って、トラベルボットのような名前をつけるだけで、旅行の計画を先回りして手伝ってくれるようになる。\n\nあなたについてすでに知っていることすべてと、あなたが共有したことから、関係する文脈を拾い上げ、あなたが何をしようとしているのかを理解し、頼まなくても手伝い始める。\n\nさらに、先回りしてあなたのために物事を進め、大事なことを適切なタイミングで思い出させ、あなたがすっかり忘れていたかもしれないことを追いかけてもくれる。\n\nそして、あなたが新しいことに触れるたびに、すでに知っていることと結びつけ、あなたが考えてもいなかったかもしれない細部まで手伝ってくれる。\n\n毎回、自分のことを説明し続けたり、何をすべきかを伝えたりする必要はない。\n\nこれは、グロックボットの私のお気に入りの機能の一つだと言っていい。\n最近とてもよく使っているが、本当にがっかりさせない。",
+    "hashtags": [
+      "#Grok",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
