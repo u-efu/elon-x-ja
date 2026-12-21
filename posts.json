@@ -22156,5 +22156,284 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2135126371433369876",
+    "elon_url": "https://x.com/elonmusk/status/2135126371433369876",
+    "created_at_jst": "2026-12-22T06:32:50+09:00",
+    "type": "repost",
+    "source_author": "SpaceX",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Liftoff of Starship!",
+    "body_ja": "スターシップが打ち上げられた。",
+    "note_ja": "※ 約30秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135121771154071553/vid/avc1/1280x720/nckYjYENR-7NeYE6.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135121771154071553/img/6LBq4jjkuDiIjuut.jpg",
+        "source_label": "リポスト元のSpaceXの投稿の動画",
+        "duration_ms": 30030,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135126441989697729",
+    "elon_url": "https://x.com/elonmusk/status/2135126441989697729",
+    "created_at_jst": "2026-12-22T06:33:07+09:00",
+    "type": "repost",
+    "source_author": "SpaceX",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Starship’s ascent burn is complete. Starship is now on a planned suborbital trajectory as teams check systems to confirm we are good to proceed to orbit today",
+    "body_ja": "スターシップの上昇燃焼が完了した。\nスターシップは現在、予定されたサブオービタル軌道に乗っており、チームは本日、軌道投入へ進んで問題ないかを確認するため、システムを点検している。",
+    "note_ja": "※ 約25秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135124185110269952/vid/avc1/1280x720/UrnoXpQz-umm0xGU.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135124185110269952/img/HtxPjvbSoVTNcnRd.jpg",
+        "source_label": "リポスト元のSpaceXの投稿の動画",
+        "duration_ms": 24520,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135126478669132045",
+    "elon_url": "https://x.com/elonmusk/status/2135126478669132045",
+    "created_at_jst": "2026-12-22T06:33:15+09:00",
+    "type": "repost",
+    "source_author": "SpaceX",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Hot-staging separation! Starship’s Raptor engines have ignited, and the Super Heavy is boosting back toward Starbase for a catch",
+    "body_ja": "ホットステージングによる分離だ。\nスターシップのラプターエンジンが点火し、スーパーヘビーはキャッチに向けてスターベースへ戻るためにブーストしている。",
+    "note_ja": "※ 約17秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135122500216352768/vid/avc1/1280x720/XAjb5hI3jQvC7vof.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135122500216352768/img/BeMvlbfpDDT2m6wA.jpg",
+        "source_label": "リポスト元のSpaceXの投稿の動画",
+        "duration_ms": 16740,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135126646072168483",
+    "elon_url": "https://x.com/elonmusk/status/2135126646072168483",
+    "created_at_jst": "2026-12-22T06:33:55+09:00",
+    "type": "quote",
+    "source_author": "SpaceX",
+    "elon_text_en": "K3 or bust!",
+    "elon_text_ja": "K3達成か、さもなくば終わりだ。",
+    "source_text_en": "Our Starlink production facility in Bastrop, Texas, is home to the production of @Starlink user terminals and where our future SI satellites, Starmind, will be built",
+    "body_ja": "",
+    "note_ja": "※ 引用されているSpaceX の投稿は次のとおり。\nテキサス州バストロップにある当社のスターリンク生産施設は、スターリンクのユーザー端末の生産拠点であり、将来のSI衛星であるスターマインドが製造される場所でもある。\n\n引用元の投稿には約4分28秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターリンク",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135118975721742336/vid/avc1/1280x720/jXu3i2fCrUoy4kk4.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135118975721742336/img/WVH3y-7v_cRQmEa6.jpg",
+        "source_label": "引用元のSpaceXの投稿の動画",
+        "duration_ms": 268210,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135126732151636086",
+    "elon_url": "https://x.com/elonmusk/status/2135126732151636086",
+    "created_at_jst": "2026-12-22T06:34:16+09:00",
+    "type": "repost",
+    "source_author": "Sawyer Merritt",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Just incredible",
+    "body_ja": "本当にすごい。",
+    "note_ja": "※ 約28秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135123661988208640/vid/avc1/756x720/EjUn-3Eg5w_oU7E6.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135123661988208640/img/vWe40iT5O8UGSgw7.jpg",
+        "source_label": "リポスト元のSawyer Merrittの投稿の動画",
+        "duration_ms": 27583,
+        "width": 1124,
+        "height": 1070
+      }
+    ]
+  },
+  {
+    "id": "2135127653967597922",
+    "elon_url": "https://x.com/elonmusk/status/2135127653967597922",
+    "created_at_jst": "2026-12-22T06:37:56+09:00",
+    "type": "repost",
+    "source_author": "Car Dealership Guy",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Having GrokBot make phone calls for you is the most absurd experience.\n\nJust showed my wife. She couldn’t believe what she was reading as the transcript came through in real time.\n\nHard to wrap my head around how fundamentally this will change the way we all do business.",
+    "body_ja": "GrokBotに自分の代わりに電話をかけさせるのは、最も途方もない体験だ。\n\nさっき妻に見せた。\n妻は、文字起こしがリアルタイムで届くのを読んで、信じられない様子だった。\n\nこれが私たちのビジネスのやり方をどれほど根本から変えるのか、なかなか理解が追いつかない。",
+    "note_ja": "",
+    "hashtags": [
+      "#Grok",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135127761740050755",
+    "elon_url": "https://x.com/elonmusk/status/2135127761740050755",
+    "created_at_jst": "2026-12-22T06:38:21+09:00",
+    "type": "quote",
+    "source_author": "DogeDesigner",
+    "elon_text_en": "Fourth catch today",
+    "elon_text_ja": "今日4回目のキャッチだ。",
+    "source_text_en": "SpaceX has now successfully caught the Super Heavy booster four times:\n\n• Flight 5 - October 13, 2024\n• Flight 7 - January 16, 2025\n• Flight 8 - March 6, 2025\n• Flight 16 - December 21, 2026",
+    "body_ja": "",
+    "note_ja": "※ 引用されているDogeDesigner の投稿は次のとおり。\nスペースXは現在、スーパーヘビーブースターのキャッチに4回成功している。\n\n・フライト5、2024年10月13日\n・フライト7、2025年1月16日\n・フライト8、2025年3月6日\n・フライト16、2026年12月21日\n\n引用元の投稿には約43秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135126409840316416/vid/avc1/720x720/gjS54S57_4_jo3B9.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135126409840316416/img/C9QBb-h_d6xfkdhB.jpg",
+        "source_label": "引用元のDogeDesignerの投稿の動画",
+        "duration_ms": 43248,
+        "width": 720,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2135127984743092350",
+    "elon_url": "https://x.com/elonmusk/status/2135127984743092350",
+    "created_at_jst": "2026-12-22T06:39:14+09:00",
+    "type": "repost",
+    "source_author": "SpaceX",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Go for orbit! Starship will soon perform a short burn with a single Raptor engine to enter an ~275 km orbit of Earth",
+    "body_ja": "軌道投入にゴーが出た。\nスターシップはまもなく、ラプターエンジン1基による短い燃焼を行い、地球の高度約275キロメートルの軌道に入る。",
+    "note_ja": "※ 約15秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135127581535907840/vid/avc1/1280x720/vP9umhacnvUfncZQ.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135127581535907840/img/OHH_oWb77MnQJjol.jpg",
+        "source_label": "リポスト元のSpaceXの投稿の動画",
+        "duration_ms": 14700,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135128336015757705",
+    "elon_url": "https://x.com/elonmusk/status/2135128336015757705",
+    "created_at_jst": "2026-12-22T06:40:38+09:00",
+    "type": "repost",
+    "source_author": "SpaceX",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Super Heavy has been caught by Mechazilla!",
+    "body_ja": "スーパーヘビーがメカジラにキャッチされた。",
+    "note_ja": "※ 約37秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135123462402326528/vid/avc1/1280x720/8X46ltcjIz02hD8B.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135123462402326528/img/YFjq7OPNe6S2KwnQ.jpg",
+        "source_label": "リポスト元のSpaceXの投稿の動画",
+        "duration_ms": 36850,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135128828116611551",
+    "elon_url": "https://x.com/elonmusk/status/2135128828116611551",
+    "created_at_jst": "2026-12-22T06:42:36+09:00",
+    "type": "quote",
+    "source_author": "SpaceX",
+    "elon_text_en": "Starship now in orbit",
+    "elon_text_ja": "スターシップは現在、軌道に乗っている。",
+    "source_text_en": "Starship performs its orbital insertion burn and is now orbiting Earth",
+    "body_ja": "",
+    "note_ja": "※ 引用されているSpaceX の投稿は次のとおり。\nスターシップは軌道投入燃焼を行い、現在地球を周回している。\n\n引用元の投稿には約25秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135128424544903168/vid/avc1/1280x720/36ZPG9pYDNQcL-gU.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135128424544903168/img/6qh306v0zu2tI4NN.jpg",
+        "source_label": "引用元のSpaceXの投稿の動画",
+        "duration_ms": 25470,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
   }
 ]
