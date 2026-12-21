@@ -21576,5 +21576,33 @@
         "height": 1337
       }
     ]
+  },
+  {
+    "id": "2134928790505566562",
+    "elon_url": "https://x.com/elonmusk/status/2134928790505566562",
+    "created_at_jst": "2026-12-21T17:27:43+09:00",
+    "type": "repost",
+    "source_author": "Ed Leon Klinger",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "This is just such an unbelievable moment. A youtuber asks why the Starship isn't designed differently. You can actually see the precise moment Elon realises he could radically simplify/improve the ship's thruster system. Seven months later the same youtuber interviewed him again and SpaceX had implemented the change",
+    "body_ja": "これは本当に信じられない瞬間だ。\nあるユーチューバーが、なぜスターシップは違う設計になっていないのかと尋ねる。\nイーロンが、機体のスラスターシステムを根本的に簡素化、あるいは改善できると気づく、まさにその瞬間を実際に見ることができる。\n7か月後、同じユーチューバーが再び彼にインタビューしたとき、スペースXはその変更を実装していた。",
+    "note_ja": "※ 約26秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2134696975236780032/vid/avc1/1280x720/cFzAvUBWR5BjCegE.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2134696975236780032/img/UJd2z38JgLdk_u0o.jpg",
+        "duration_ms": 25664,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
