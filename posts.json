@@ -22435,5 +22435,34 @@
         "height": 2160
       }
     ]
+  },
+  {
+    "id": "2135133225840472487",
+    "elon_url": "https://x.com/elonmusk/status/2135133225840472487",
+    "created_at_jst": "2026-12-22T07:00:04+09:00",
+    "type": "quote",
+    "source_author": "SpaceX",
+    "elon_text_en": "Each Starlink V3 satellite has >10X the bandwidth of V2",
+    "elon_text_ja": "それぞれのスターリンクV3衛星は、V2の10倍を超える帯域幅を持つ。",
+    "source_text_en": "Deployment of 24 @Starlink V3 satellites underway",
+    "body_ja": "",
+    "note_ja": "※ 引用されているSpaceX の投稿は次のとおり。\nスターリンクV3衛星24基の展開が進行中だ。\n\n引用元の投稿には約19秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターリンク",
+      "#スターシップ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135132872595980288/vid/avc1/1280x720/RgLPb2BMqrNlV2j3.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135132872595980288/img/FYMWVN-5iBEANMRz.jpg",
+        "source_label": "引用元のSpaceXの投稿の動画",
+        "duration_ms": 18650,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
   }
 ]
