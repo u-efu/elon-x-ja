@@ -21604,5 +21604,22 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2134929341800907111",
+    "elon_url": "https://x.com/elonmusk/status/2134929341800907111",
+    "created_at_jst": "2026-12-21T17:29:54+09:00",
+    "type": "quote",
+    "source_author": "sophie",
+    "elon_text_en": "😂💯",
+    "elon_text_ja": "😂💯",
+    "source_text_en": "instagram: just got married\n\nlinkedin: thrilled to announce we have sold more b2b saas\n\nX: the rank conjecture of birch and swinnerton-dyer for elliptic curves over q",
+    "body_ja": "",
+    "note_ja": "※ 引用されているsophie の投稿は次のとおり。\nインスタグラムでは、結婚したばかり。\n\nリンクトインでは、B2BのSaaSをもっと売れたことを発表できてうれしい。\n\nXでは、有理数体上の楕円曲線に関するバーチ・スウィンナートン＝ダイアーの階数予想。",
+    "hashtags": [
+      "#X",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
