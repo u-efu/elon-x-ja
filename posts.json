@@ -22847,5 +22847,136 @@
         "height": 2160
       }
     ]
+  },
+  {
+    "id": "2135210947665125883",
+    "elon_url": "https://x.com/elonmusk/status/2135210947665125883",
+    "created_at_jst": "2026-12-22T12:08:54+09:00",
+    "type": "quote",
+    "source_author": "Starlink",
+    "elon_text_en": "Increases in both Starship payload capacity and Starlink satellite bandwidth will take this to ~100Tb/flight in 2028",
+    "elon_text_ja": "スターシップのペイロード容量と、スターリンク衛星の帯域幅の両方が増えることで、2028年にはこれが1回の飛行あたり約100テラビットになる。",
+    "source_text_en": "Today’s Starlink payload will add up to 24 Terabits of capacity to the constellation",
+    "body_ja": "",
+    "note_ja": "※ 引用されているStarlink の投稿は次のとおり。\n今日のスターリンクのペイロードは、コンステレーションに最大24テラビットの容量を追加する。\n\nその投稿が引用しているSpaceX の投稿は次のとおり。\nスターリンクV3衛星24基の展開が進行中だ。\n\nその投稿には約19秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#スターリンク",
+      "#スターシップ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135132872595980288/vid/avc1/1280x720/RgLPb2BMqrNlV2j3.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135132872595980288/img/FYMWVN-5iBEANMRz.jpg",
+        "source_label": "引用元の投稿が引用しているSpaceXの投稿の動画",
+        "duration_ms": 18650,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135213896973664585",
+    "elon_url": "https://x.com/elonmusk/status/2135213896973664585",
+    "created_at_jst": "2026-12-22T12:20:38+09:00",
+    "type": "repost",
+    "source_author": "SpaceX",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Liftoff and return of Super Heavy Booster 23, the first V3 booster to launch and return for catch",
+    "body_ja": "スーパーヘビー・ブースター23の打ち上げと帰還だ。\n打ち上げられ、キャッチのために帰還した、最初のV3ブースターだ。",
+    "note_ja": "※ 画像が5枚付いている。\n1枚目は、青空の下、発射塔の横でスーパーヘビーが上昇している写真だ。\n機体は銀色で上部は黒く、下部から炎と白い煙が出て、左側に大きな灰色の煙が広がっている。\n塔のアームが機体のほうへ伸びている。\n2枚目は、発射台の設備の間から見上げた写真だ。\n青空を背景に、ブースターが白い煙をまとって上昇し、下部に炎が見える。\n手前には手すりや配管がある。\n3枚目は、塔の横でブースターが降下している写真だ。\n機体下部から炎が出て、周囲は煙と、下からの強い光に照らされている。\n空は青く、薄い雲がある。\n4枚目は、青空の中をブースターが斜めに降下している写真だ。\n下部から細い炎と煙が伸び、右下に手すり、上空に雲が見える。\n5枚目は、発射台の上から見上げた写真だ。\nブースターが降下し、下部から細い排気を出している。\n右上に太陽が強く輝き、手前に手すりや設備がある。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaGlNdbWAAA6Ayd.jpg",
+        "source_label": "リポスト元のSpaceXの投稿の画像",
+        "width": 4096,
+        "height": 2731
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaGlOK-XEAAHquk.jpg",
+        "source_label": "リポスト元のSpaceXの投稿の画像",
+        "width": 4096,
+        "height": 2731
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaGlPBkWIAAAI87.jpg",
+        "source_label": "リポスト元のSpaceXの投稿の画像",
+        "width": 4096,
+        "height": 2731
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaGlPn6XcAArgjb.jpg",
+        "source_label": "リポスト元のSpaceXの投稿の画像",
+        "width": 3914,
+        "height": 2201
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaGlQP7XkAAhI89.jpg",
+        "source_label": "リポスト元のSpaceXの投稿の画像",
+        "width": 4096,
+        "height": 2731
+      }
+    ]
+  },
+  {
+    "id": "2135214852591456723",
+    "elon_url": "https://x.com/elonmusk/status/2135214852591456723",
+    "created_at_jst": "2026-12-22T12:24:25+09:00",
+    "type": "repost",
+    "source_author": "SpaceX",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Starship performs its orbital insertion burn and is now orbiting Earth",
+    "body_ja": "スターシップは軌道投入燃焼を行い、現在地球を周回している。",
+    "note_ja": "※ 約25秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135128424544903168/vid/avc1/1280x720/36ZPG9pYDNQcL-gU.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135128424544903168/img/6qh306v0zu2tI4NN.jpg",
+        "source_label": "リポスト元のSpaceXの投稿の動画",
+        "duration_ms": 25470,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135216120252465509",
+    "elon_url": "https://x.com/elonmusk/status/2135216120252465509",
+    "created_at_jst": "2026-12-22T12:29:28+09:00",
+    "type": "repost",
+    "source_author": "will depue",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "maybe the best argument for this is Elon is basically never wrong on his repeated predictions, just early, and only early usually on the order of a handful of years. that should freak you out a bit\n\nDemis and Sam and Dario were worrying about benefit redistribution and loss of control 10 years ago, in the same breath as they were talking about AI solving hard problems in math and performing white collar work. hmm",
+    "body_ja": "これを裏づけるおそらく最良の論拠は、イーロンが繰り返し行ってきた予測について、基本的に間違ったことがほとんどないという点だ。\nただ早すぎるだけで、しかもその早さは、たいてい数年程度にすぎない。\nそれには少しぞっとするはずだ。\n\nデミス、サム、ダリオは10年前、AIが数学の難問を解き、ホワイトカラーの仕事をこなすと話していたのと同じ流れで、利益の再分配や制御の喪失を心配していた。\nふむ。",
+    "note_ja": "※ リポスト元の投稿が引用しているwill depue の投稿は次のとおり。\n覚えておいてほしい。\n5年前、AIがソフトウェアエンジニアに取って代わり、暗号を破り、リーマン予想を解くと話して、正気を失っているように聞こえた人たちは、9割正しかった。\n\n今日、彼らは暴走するエージェント、病気の治療、RSI、ミスアライメント、シンギュラリティについて話している。\n注意してほしい。",
+    "hashtags": [
+      "#AI",
+      "#シンギュラリティ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
