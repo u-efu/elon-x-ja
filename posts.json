@@ -23106,5 +23106,229 @@
         "height": 886
       }
     ]
+  },
+  {
+    "id": "2135246488980639990",
+    "elon_url": "https://x.com/elonmusk/status/2135246488980639990",
+    "created_at_jst": "2026-12-22T14:30:08+09:00",
+    "type": "reply",
+    "source_author": "Beff",
+    "elon_text_en": "@beffjezos The 1.8T looped model finishes training this week. It’s legit.\n\nThe 3.6T looped starts training end of week. Too big to serve efficiently, but it will be a great teacher / RL evaluator.",
+    "elon_text_ja": "1.8Tのループモデルは今週中に学習を終える。\nこれは本物だ。\n\n3.6Tのループモデルは週末に学習を始める。\n効率よく提供するには大きすぎるが、優れた教師モデル兼強化学習の評価役になる。",
+    "source_text_en": "As much as I like the team, can someone tell me wtf is going on at SpaceXAI?\n\nAre they going all-in on compute rather than models? Then they should just sell compute and be like Modal.\n\nThey could partner with TML give them training compute and offer to infer and post-train",
+    "body_ja": "",
+    "note_ja": "※ 返信先のBeff の投稿は次のとおり。\nチームのことは気に入っているが、SpaceXAIでいったい何が起きているのか誰か教えてくれないか。\n\nモデルではなく計算資源に全振りするつもりなのか。\nそれなら単に計算資源を売ってModalのようになればいい。\n\nTMLと提携して学習用の計算資源を提供し、推論や事後学習も引き受ければいいのに。\n\n返信先の投稿が引用しているJustin Schroeder の投稿は次のとおり。\nつまり、SpaceXAIの最高モデルであるGrok 4.7は、実質的にナノサイズの90B欧州モデルと並んでいる。\n\n存在感を示すには、とてつもない飛躍が必要になる。\n\nその投稿には画像が1枚付いている。\nArtificial AnalysisのAIモデル比較の棒グラフで、上位のClaude Fable 5.2 maxが62、GPT-6.3 Astra maxが61、Gemini 4 Neon xhighが59と並ぶ中、Grok 4.7 xhighは34、Mistral 5 Nano maxは33と表示され、隣のClaude Haiku 5.5 maxの34とともにピンクの枠で囲まれている。\n数値は確認していない。",
+    "hashtags": [
+      "#Grok",
+      "#SpaceXAI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaEpimuXoAAFaJV.jpg",
+        "source_label": "返信先の投稿が引用しているJustin Schroederの投稿の画像",
+        "width": 1709,
+        "height": 628
+      }
+    ]
+  },
+  {
+    "id": "2135246523340554318",
+    "elon_url": "https://x.com/elonmusk/status/2135246523340554318",
+    "created_at_jst": "2026-12-22T14:30:16+09:00",
+    "type": "repost",
+    "source_author": "Michael Nicolls",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Bastrop is the place for space",
+    "body_ja": "バストロップこそ宇宙の中心地だ。",
+    "note_ja": "※ リポスト元の投稿が引用しているSpaceX の投稿は次のとおり。\nテキサス州バストロップにある当社のスターリンク生産施設は、スターリンクのユーザー端末を製造する拠点であり、将来のSI衛星であるStarmindもここで製造される予定だ。\n\nその投稿には約4分28秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターリンク",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135118975721742336/vid/avc1/1280x720/jXu3i2fCrUoy4kk4.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135118975721742336/img/WVH3y-7v_cRQmEa6.jpg",
+        "source_label": "リポスト元の投稿が引用しているSpaceXの投稿の動画",
+        "duration_ms": 268210,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135246554047135756",
+    "elon_url": "https://x.com/elonmusk/status/2135246554047135756",
+    "created_at_jst": "2026-12-22T14:30:24+09:00",
+    "type": "repost",
+    "source_author": "Vlad Tenev",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok is this true",
+    "body_ja": "Grok、これは本当か。",
+    "note_ja": "※ リポスト元の投稿が引用しているRobinhood の投稿は次のとおり。\nGrok、これを正式なものにしよう。\n\nRobinhoodコネクタがGrok Botに登場した。\n数秒でエージェントを設定し、調査や取引ができる。\n\nここから接続できる。\n\nその投稿には約41秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#Grok",
+      "#Robinhood",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135020260222705665/vid/avc1/1280x720/VaNfRfk2rOYy9Vbn.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135020260222705665/img/l6uT9vNC3nploAq6.jpg",
+        "source_label": "リポスト元の投稿が引用しているRobinhoodの投稿の動画",
+        "duration_ms": 41157,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "id": "2135246762902433937",
+    "elon_url": "https://x.com/elonmusk/status/2135246762902433937",
+    "created_at_jst": "2026-12-22T14:31:13+09:00",
+    "type": "repost",
+    "source_author": "Rothmus 🏴",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Social Security runs dry by 2032. \n\nElon just gave millions of kids SpaceX stock through Trump accounts.\n\nOne is a ponzi doomed to fail, the other is not.",
+    "body_ja": "社会保障制度は2032年までに枯渇する。\n\nイーロンはトランプ口座を通じて、何百万人もの子どもたちにスペースXの株を贈った。\n\n一方は破綻する運命のポンジスキームで、もう一方はそうではない。",
+    "note_ja": "※ 画像が1枚付いている。\nあなたの子どもの未来、所有かワシントンのポンジスキームか、と題した比較グラフだ。\n上段のトランプ口座では、2026年生まれの新生児が連邦政府の初期資金1000ドル、スペースX株約308ドル、家族からの月100ドルの積み立てで1308ドルから始めると、18歳で4万6513ドル、30歳で12万6902ドルになる試算が緑の曲線で示されている。\n下段の社会保障制度では、2032年に信託基金が0ドルとなり、子どもがまだ6歳の時点で給付が78パーセントへ自動的に22パーセント削減されると赤いグラフで示されている。\n下部には、一方の道は子どもを所有者に育て、もう一方の道は子どもに請求書を押しつける、と書かれている。\n数値は確認していない。\n\nリポスト元の投稿が引用しているRothmus 🏴 の投稿は次のとおり。\nすべてを圧倒するひとつの非公開企業だ。\n\nその投稿には約30秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaGqMjrWQAAumc3.jpg",
+        "source_label": "リポスト元のRothmus 🏴の投稿の画像",
+        "width": 1080,
+        "height": 1220
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135169863672791041/vid/avc1/320x400/2wRfmF8LPZpQ0NAm.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135169863672791041/img/2lJ1gzVs_gBybjtN.jpg",
+        "source_label": "リポスト元の投稿が引用しているRothmus 🏴の投稿の動画",
+        "duration_ms": 29500,
+        "width": 320,
+        "height": 400
+      }
+    ]
+  },
+  {
+    "id": "2135246776789778925",
+    "elon_url": "https://x.com/elonmusk/status/2135246776789778925",
+    "created_at_jst": "2026-12-22T14:31:17+09:00",
+    "type": "reply",
+    "source_author": "Rothmus 🏴",
+    "elon_text_en": "@Rothmus ❤️",
+    "elon_text_ja": "❤️",
+    "source_text_en": "Social Security runs dry by 2032. \n\nElon just gave millions of kids SpaceX stock through Trump accounts.\n\nOne is a ponzi doomed to fail, the other is not.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のRothmus 🏴 の投稿は次のとおり。\n社会保障制度は2032年までに枯渇する。\n\nイーロンはトランプ口座を通じて、何百万人もの子どもたちにスペースXの株を贈った。\n\n一方は破綻する運命のポンジスキームで、もう一方はそうではない。\n\nその投稿には画像が1枚付いている。\nあなたの子どもの未来、所有かワシントンのポンジスキームか、と題した比較グラフで、上段のトランプ口座では1308ドルから始めて月100ドルを積み立てると18歳で4万6513ドル、30歳で12万6902ドルになる試算、下段の社会保障制度では2032年に信託基金が0ドルとなり給付が78パーセントへ自動的に22パーセント削減される見通しが示されている。\n数値は確認していない。\n\n返信先の投稿が引用しているRothmus 🏴 の投稿は次のとおり。\nすべてを圧倒するひとつの非公開企業だ。\n\nその投稿には約30秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaGqMjrWQAAumc3.jpg",
+        "source_label": "返信先のRothmus 🏴の投稿の画像",
+        "width": 1080,
+        "height": 1220
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135169863672791041/vid/avc1/320x400/2wRfmF8LPZpQ0NAm.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135169863672791041/img/2lJ1gzVs_gBybjtN.jpg",
+        "source_label": "返信先の投稿が引用しているRothmus 🏴の投稿の動画",
+        "duration_ms": 29500,
+        "width": 320,
+        "height": 400
+      }
+    ]
+  },
+  {
+    "id": "2135246848063689162",
+    "elon_url": "https://x.com/elonmusk/status/2135246848063689162",
+    "created_at_jst": "2026-12-22T14:31:34+09:00",
+    "type": "repost",
+    "source_author": "Brivael Le Pogam",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Usually, I say no.\n\nWhen a product asks to use my data to \"improve the service,\" I almost always decline. Not out of paranoia. Out of clarity.\n\nWe live in a world where it has become very hard to trust entrepreneurs. Many of them are driven by one thing only: making more and more money. And your data is the fuel for that machine.\n\nToday, I said yes. To Grok Bot.\n\nAnd I think the reason applies to the whole era we're entering.\n\nWe judge AI on benchmarks, features, price. That's the wrong question.\n\nWhen you give your data to a model, you're not feeding a product. You're feeding a worldview.\n\nThese models are becoming the infrastructure of thought. They will answer the questions of billions of people. Decide what's true, what's acceptable, what can be said.\n\nSo the real question isn't \"which model is best?\"\n\nThe real question is: what is the ideological foundation of the founders? And what will they do with that power the day it becomes immense?\n\nMy answer is simple.\n\nI trust Elon Musk. I don't trust Sam Altman. I don't trust Dario Amodei.\n\nThat trust can obviously be broken at any moment. But look at what Musk has done over the past 20 years. It's remarkably clean.\n\nIn 2014, Tesla had a wall of patents in its lobby. He took it down and wrote \"All Our Patent Are Belong To You.\" Tesla would not sue anyone using its technology in good faith.\n\nHe could have used patents and regulators to lock out competitors. He didn't.\n\nHe could have made peace with the globalists and played the Davos game. He didn't.\n\nHe could have bought the biggest public square on earth and turned it into 1984. He did the opposite.\n\nHe could have stayed friendly with the Democrats and fed at the ESG trough. Instead, when Tesla was kicked out of the S&P 500 ESG index in 2022 while Exxon stayed in, he called ESG what it is: a scam.\n\nEvery time, the easy path was right there. Every time, he walked away from it.\n\nThat's not a guarantee. It's a track record.\n\nThe product, you use. The vision, you fund.\n\nChoose who gets your data the way you'd choose who gets your vote.",
+    "body_ja": "普段、私はノーと言う。\n\nサービス改善のためにデータを使わせてほしいと製品に求められたとき、私はほとんどいつも断る。\n被害妄想からではない。\n明快な判断からだ。\n\n私たちは、起業家を信頼するのが非常に難しい世界に生きている。\n彼らの多くは、もっともっと金を稼ぐことだけに突き動かされている。\nそして、あなたのデータはその機械の燃料なのだ。\n\n今日、私はイエスと言った。\nGrok Botに対してだ。\n\nその理由は、これから私たちが入っていく時代全体に当てはまると思う。\n\n私たちはAIをベンチマークや機能や価格で評価する。\nそれは間違った問いだ。\n\nモデルにデータを与えるとき、あなたは製品に餌をやっているのではない。\nひとつの世界観に餌をやっているのだ。\n\nこれらのモデルは、思考のインフラになりつつある。\n何十億人もの人々の問いに答えるようになる。\n何が真実で、何が許容され、何を言ってよいのかを決めるようになる。\n\nだから本当の問いは、どのモデルが一番優れているか、ではない。\n\n本当の問いは、創業者たちの思想的基盤は何か、ということだ。\nそして、その力が途方もなく大きくなった日、彼らはその力で何をするのか、ということだ。\n\n私の答えはシンプルだ。\n\n私はイーロン・マスクを信頼している。\nサム・アルトマンは信頼していない。\nダリオ・アモデイは信頼していない。\n\nその信頼はもちろん、いつ裏切られてもおかしくない。\nだが、マスクが過去20年間にしてきたことを見てほしい。\n驚くほど潔白だ。\n\n2014年、テスラのロビーには特許の壁があった。\n彼はそれを撤去し、私たちの特許はすべてあなたのものだ、と書いた。\nテスラは誠実にその技術を使う者を訴えないとしたのだ。\n\n彼は特許や規制当局を使って競合を締め出すこともできた。\nだがそうしなかった。\n\nグローバリストと手を結び、ダボスのゲームに加わることもできた。\nだがそうしなかった。\n\n地球上最大の公共の広場を買収し、1984年の世界に変えることもできた。\n彼はその逆をした。\n\n民主党と仲良くし続け、ESGの甘い汁を吸うこともできた。\nそれなのに、2022年にエクソンが残ったままテスラがS&P 500 ESG指数から外されたとき、彼はESGを本来の姿どおり詐欺と呼んだ。\n\nいつだって、楽な道は目の前にあった。\nいつだって、彼はそこから背を向けた。\n\nそれは保証ではない。\n実績だ。\n\n製品は使うものだ。\nビジョンには資金を投じるものだ。\n\n誰に票を投じるかを選ぶように、誰に自分のデータを渡すかを選ぶべきだ。",
+    "note_ja": "※ 画像が1枚付いている。\nGrok Botの画面のスクリーンショットで、青い丸いアイコンの下に利用上限がリセットされた旨と、Grok Botの改善への協力に対する感謝、完了ボタンが表示されている。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaEWgOCW0AElVtC.png",
+        "source_label": "リポスト元のBrivael Le Pogamの投稿の画像",
+        "width": 363,
+        "height": 237
+      }
+    ]
+  },
+  {
+    "id": "2135246872851931500",
+    "elon_url": "https://x.com/elonmusk/status/2135246872851931500",
+    "created_at_jst": "2026-12-22T14:31:40+09:00",
+    "type": "reply",
+    "source_author": "Brivael Le Pogam",
+    "elon_text_en": "@brivael ❤️",
+    "elon_text_ja": "❤️",
+    "source_text_en": "Usually, I say no.\n\nWhen a product asks to use my data to \"improve the service,\" I almost always decline. Not out of paranoia. Out of clarity.\n\nWe live in a world where it has become very hard to trust entrepreneurs. Many of them are driven by one thing only: making more and more money. And your data is the fuel for that machine.\n\nToday, I said yes. To Grok Bot.\n\nAnd I think the reason applies to the whole era we're entering.\n\nWe judge AI on benchmarks, features, price. That's the wrong question.\n\nWhen you give your data to a model, you're not feeding a product. You're feeding a worldview.\n\nThese models are becoming the infrastructure of thought. They will answer the questions of billions of people. Decide what's true, what's acceptable, what can be said.\n\nSo the real question isn't \"which model is best?\"\n\nThe real question is: what is the ideological foundation of the founders? And what will they do with that power the day it becomes immense?\n\nMy answer is simple.\n\nI trust Elon Musk. I don't trust Sam Altman. I don't trust Dario Amodei.\n\nThat trust can obviously be broken at any moment. But look at what Musk has done over the past 20 years. It's remarkably clean.\n\nIn 2014, Tesla had a wall of patents in its lobby. He took it down and wrote \"All Our Patent Are Belong To You.\" Tesla would not sue anyone using its technology in good faith.\n\nHe could have used patents and regulators to lock out competitors. He didn't.\n\nHe could have made peace with the globalists and played the Davos game. He didn't.\n\nHe could have bought the biggest public square on earth and turned it into 1984. He did the opposite.\n\nHe could have stayed friendly with the Democrats and fed at the ESG trough. Instead, when Tesla was kicked out of the S&P 500 ESG index in 2022 while Exxon stayed in, he called ESG what it is: a scam.\n\nEvery time, the easy path was right there. Every time, he walked away from it.\n\nThat's not a guarantee. It's a track record.\n\nThe product, you use. The vision, you fund.\n\nChoose who gets your data the way you'd choose who gets your vote.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のBrivael Le Pogam の投稿は次のとおり。\n普段、私はノーと言う。\n\nサービス改善のためにデータを使わせてほしいと製品に求められたとき、私はほとんどいつも断る。\n被害妄想からではない。\n明快な判断からだ。\n\n私たちは、起業家を信頼するのが非常に難しい世界に生きている。\n彼らの多くは、もっともっと金を稼ぐことだけに突き動かされている。\nそして、あなたのデータはその機械の燃料なのだ。\n\n今日、私はイエスと言った。\nGrok Botに対してだ。\n\nその理由は、これから私たちが入っていく時代全体に当てはまると思う。\n\n私たちはAIをベンチマークや機能や価格で評価する。\nそれは間違った問いだ。\n\nモデルにデータを与えるとき、あなたは製品に餌をやっているのではない。\nひとつの世界観に餌をやっているのだ。\n\nこれらのモデルは、思考のインフラになりつつある。\n何十億人もの人々の問いに答えるようになる。\n何が真実で、何が許容され、何を言ってよいのかを決めるようになる。\n\nだから本当の問いは、どのモデルが一番優れているか、ではない。\n\n本当の問いは、創業者たちの思想的基盤は何か、ということだ。\nそして、その力が途方もなく大きくなった日、彼らはその力で何をするのか、ということだ。\n\n私の答えはシンプルだ。\n\n私はイーロン・マスクを信頼している。\nサム・アルトマンは信頼していない。\nダリオ・アモデイは信頼していない。\n\nその信頼はもちろん、いつ裏切られてもおかしくない。\nだが、マスクが過去20年間にしてきたことを見てほしい。\n驚くほど潔白だ。\n\n2014年、テスラのロビーには特許の壁があった。\n彼はそれを撤去し、私たちの特許はすべてあなたのものだ、と書いた。\nテスラは誠実にその技術を使う者を訴えないとしたのだ。\n\n彼は特許や規制当局を使って競合を締め出すこともできた。\nだがそうしなかった。\n\nグローバリストと手を結び、ダボスのゲームに加わることもできた。\nだがそうしなかった。\n\n地球上最大の公共の広場を買収し、1984年の世界に変えることもできた。\n彼はその逆をした。\n\n民主党と仲良くし続け、ESGの甘い汁を吸うこともできた。\nそれなのに、2022年にエクソンが残ったままテスラがS&P 500 ESG指数から外されたとき、彼はESGを本来の姿どおり詐欺と呼んだ。\n\nいつだって、楽な道は目の前にあった。\nいつだって、彼はそこから背を向けた。\n\nそれは保証ではない。\n実績だ。\n\n製品は使うものだ。\nビジョンには資金を投じるものだ。\n\n誰に票を投じるかを選ぶように、誰に自分のデータを渡すかを選ぶべきだ。\n\nその投稿には画像が1枚付いている。\nGrok Botの画面のスクリーンショットで、青い丸いアイコンの下に利用上限がリセットされた旨と、Grok Botの改善への協力に対する感謝、完了ボタンが表示されている。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaEWgOCW0AElVtC.png",
+        "source_label": "返信先のBrivael Le Pogamの投稿の画像",
+        "width": 363,
+        "height": 237
+      }
+    ]
+  },
+  {
+    "id": "2135246954464760119",
+    "elon_url": "https://x.com/elonmusk/status/2135246954464760119",
+    "created_at_jst": "2026-12-22T14:31:59+09:00",
+    "type": "repost",
+    "source_author": "Tech Greg",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Young @SpaceX engineers making critical decisions in real time.\n\nGreat behind-the-scenes footage.",
+    "body_ja": "スペースXの若いエンジニアたちが、リアルタイムで重要な判断を下している。\n\n素晴らしい舞台裏の映像だ。",
+    "note_ja": "※ 約1分54秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#SpaceX",
+      "#宇宙開発",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2134776929689489408/vid/avc1/1280x720/OdaFsg4N3AzOxI1E.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2134776929689489408/img/NtZ0uPG0gStMLnKQ.jpg",
+        "source_label": "リポスト元のTech Gregの投稿の動画",
+        "duration_ms": 114072,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
   }
 ]
