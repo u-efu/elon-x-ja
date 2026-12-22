@@ -25647,5 +25647,229 @@
         "height": 702
       }
     ]
+  },
+  {
+    "id": "2135514014935302604",
+    "elon_url": "https://x.com/elonmusk/status/2135514014935302604",
+    "created_at_jst": "2026-12-23T08:13:11+09:00",
+    "type": "quote",
+    "source_author": "SpaceX",
+    "elon_text_en": "✨To the Stars ✨",
+    "elon_text_ja": "✨To the Stars ✨",
+    "source_text_en": "Humanity now has a fully reusable rocket.\n\nStarship Flight 16 marked the first time that an orbital rocket has been recovered in its entirety, the fundamental breakthrough needed to make life multiplanetary → https://t.co/nMgQ5gtfUi https://t.co/GisEzMkHH4",
+    "body_ja": "",
+    "note_ja": "※ 引用されているSpaceX の投稿は次のとおり。\n人類は今、完全に再利用可能なロケットを手にした。\n\nスターシップのフライト16は、軌道ロケットがまるごと回収された初めての例となり、生命を複数の惑星に広げるために必要な根本的な突破口を示した。\n\n約19秒の動画と約24秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135491390318530560/vid/avc1/1280x720/cSTOdceunPdp19xa.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135491390318530560/img/8FZPyB40_UowhdYM.jpg",
+        "source_label": "引用元のSpaceXの投稿の動画",
+        "duration_ms": 19185,
+        "width": 3840,
+        "height": 2160
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135491462829576192/vid/avc1/1280x720/FpuIrNX1W-4y27VP.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135491462829576192/img/k-AuZyJcRc6H43O5.jpg",
+        "source_label": "引用元のSpaceXの投稿の動画",
+        "duration_ms": 24040,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135516620495696117",
+    "elon_url": "https://x.com/elonmusk/status/2135516620495696117",
+    "created_at_jst": "2026-12-23T08:23:32+09:00",
+    "type": "repost",
+    "source_author": "Justin Styer",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Starbase, TX, USA\n\nAs the man says… Built on Earth, by humans. https://t.co/rYjKujSY7C",
+    "body_ja": "スターベース、テキサス州、アメリカ。\n\nあの人が言うように、地球で、人間によってつくられた。",
+    "note_ja": "※ 画像が1枚付いている。\n大きな窓が並ぶ明るい室内で、大勢の人たちが拳を上げたりピースサインをしたりして歓声を上げている集合写真だ。\n手前には膝をついている人もいる。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaLNAeJXUAAxOu6.jpg",
+        "source_label": "リポスト元のJustin Styerの投稿の画像",
+        "width": 4096,
+        "height": 2304
+      }
+    ]
+  },
+  {
+    "id": "2135516928831574522",
+    "elon_url": "https://x.com/elonmusk/status/2135516928831574522",
+    "created_at_jst": "2026-12-23T08:24:46+09:00",
+    "type": "quote",
+    "source_author": "Grok Bot",
+    "elon_text_en": "Gift Grok @Bot to your friends & family. They will love it!",
+    "elon_text_ja": "Grok Botを友人や家族に贈ろう。\nきっと気に入る。",
+    "source_text_en": "We've doubled weekly limits for all Grok Bot users through January 4.\n\nEnjoy! https://t.co/z7KquqNpca",
+    "body_ja": "",
+    "note_ja": "※ 引用されているGrok Bot の投稿は次のとおり。\nすべてのGrok Botユーザーの週間上限を、1月4日まで2倍にした。\n\n楽しんでほしい。\n\nその投稿には画像が1枚付いている。\n薄い背景に、青いキャラクターと白い顔のキャラクターが重なり、右上に雪の結晶がある。\n左には黒い丸の中に2xとあり、weekly limitsと書かれている。\n右にはFor individual plans through Jan 4とある。\n数値は確認していない。",
+    "hashtags": [
+      "#Grok",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaLKs_BWAAAA-d0.jpg",
+        "source_label": "引用元のGrok Botの投稿の画像",
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135517064538226884",
+    "elon_url": "https://x.com/elonmusk/status/2135517064538226884",
+    "created_at_jst": "2026-12-23T08:25:18+09:00",
+    "type": "repost",
+    "source_author": "Trung Phan",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Elon calling the Starship chopsticks catch almost exactly 5 years ago today:\n\n\"Instead of putting landing legs on the booster and ship, we are going to catch them with a tower to save the weight of the landing legs. We're talking about catching the largest flying object ever made on a giant tower with chopstick arms. It's like Karate Kid with the fly, but much bigger. This probably won't work the first time. This is bananas stuff.”",
+    "body_ja": "イーロンが、ほぼちょうど5年前の今日、スターシップの箸キャッチについて語っている。\n\nブースターと機体に着陸脚をつける代わりに、着陸脚の重量を省くため、塔でそれらをキャッチするつもりだ。\nこれまでに作られた最大の飛行物体を、箸のようなアームを持つ巨大な塔でキャッチするという話だ。\nハエをつかむベスト・キッドのようだが、はるかに大きい。\nおそらく最初はうまくいかないだろう。\nこれはとんでもない話だ。",
+    "note_ja": "※ 約1分6秒の動画が付いているが、内容は確認していない。\n\nリポスト元の投稿が引用しているElon Musk の投稿は次のとおり。\nつかまえられるなら、つかまえろ。\n\nその投稿には約30秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135498853293985792/vid/avc1/1300x724/XVUaTi8_DUeQ_vX5.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135498853293985792/img/yCUU3-M9EPBC-uxM.jpg",
+        "source_label": "リポスト元のTrung Phanの投稿の動画",
+        "duration_ms": 65700,
+        "width": 1300,
+        "height": 724
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135461960460242945/vid/avc1/1280x720/R_qnlf1zgeFHPt86.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135461960460242945/img/nUUAyMR4035AW6qJ.jpg",
+        "source_label": "リポスト元の投稿が引用しているElon Muskの投稿の動画",
+        "duration_ms": 29790,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135517130615595143",
+    "elon_url": "https://x.com/elonmusk/status/2135517130615595143",
+    "created_at_jst": "2026-12-23T08:25:34+09:00",
+    "type": "quote",
+    "source_author": "NASA Spox",
+    "elon_text_en": "🇺🇸🇺🇸",
+    "elon_text_ja": "🇺🇸🇺🇸",
+    "source_text_en": "NASA congratulates the @SpaceX team on today’s successful Starship catch. \n\nThe development of fully and rapidly reusable launch systems has the potential to transform the scale, cadence, and economics of space exploration, and today’s accomplishment marks meaningful progress toward that future. \n\nAs one of the agency’s partners in the Artemis program, NASA looks forward to continued collaboration with SpaceX in developing its human landing system.",
+    "body_ja": "",
+    "note_ja": "※ 引用されているNASA Spox の投稿は次のとおり。\nNASAは、今日のスターシップのキャッチ成功について、スペースXのチームを祝福している。\n\n完全かつ迅速に再利用できる打ち上げシステムの開発は、宇宙探査の規模、頻度、経済性を変える可能性があり、今日の成果はその未来へ向けた意味のある前進だ。\n\nアルテミス計画における機関のパートナーの一つとして、NASAは、有人着陸システムの開発でスペースXとの協力を続けていくことを楽しみにしている。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135517347129545073",
+    "elon_url": "https://x.com/elonmusk/status/2135517347129545073",
+    "created_at_jst": "2026-12-23T08:26:26+09:00",
+    "type": "repost",
+    "source_author": "Not the Bee",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "NYPD: Illegal alien rapes, strangles woman after being released from jail 38 times since February 2025\nhttps://t.co/ZILZ9dY8Rh",
+    "body_ja": "ニューヨーク市警察によると、不法移民が、2025年2月以降に38回刑務所から釈放された後、女性をレイプし、首を絞めた。",
+    "note_ja": "※ リンク先の記事の説明には、決して起きないはずのことがまた起きた、とある。\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true
+  },
+  {
+    "id": "2135517465702699275",
+    "elon_url": "https://x.com/elonmusk/status/2135517465702699275",
+    "created_at_jst": "2026-12-23T08:26:54+09:00",
+    "type": "repost",
+    "source_author": "Aura",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "MODEL Y is the best selling car in the world and the only fully electric vehicle in the top 10, here's the ranking for 2026:\n\n1. Tesla Model Y (+12.1%)\n2. Toyota Corolla (-4.4%)\n3. Ford F-Series (-5.3%)\n4. Toyota RAV4 (-24.0%)\n5. Honda CR-V (-1.8%)\n6. Chevrolet Silverado (-5.9%)\n7. Toyota Camry (-2.5%)\n8. Hyundai Tucson (-2.9%)\n9. Kia Sportage (+2.2%)\n10. Volkswagen Tiguan (-0.1%)\n\nModel Y is the only top-5 model posting growth this year.",
+    "body_ja": "モデルYは世界で最も売れている車であり、トップ10に入る唯一の完全な電気自動車だ。\n2026年のランキングは次のとおりだ。\n\n1位、テスラ モデルY、プラス12.1パーセント。\n2位、トヨタ カローラ、マイナス4.4パーセント。\n3位、フォード Fシリーズ、マイナス5.3パーセント。\n4位、トヨタ RAV4、マイナス24.0パーセント。\n5位、ホンダ CR-V、マイナス1.8パーセント。\n6位、シボレー シルバラード、マイナス5.9パーセント。\n7位、トヨタ カムリ、マイナス2.5パーセント。\n8位、ヒュンダイ ツーソン、マイナス2.9パーセント。\n9位、キア スポルテージ、プラス2.2パーセント。\n10位、フォルクスワーゲン ティグアン、マイナス0.1パーセント。\n\nモデルYは、今年成長を記録した唯一のトップ5の車種だ。",
+    "note_ja": "※ 画像が1枚付いている。\n木々を背に、白いテスラ モデルYが土の駐車場に斜め前から写っている写真だ。\n\nリポスト元の投稿が引用しているElon Musk の投稿は次のとおり。\nモデルYは、2位と3位の車より価格が高いにもかかわらず、世界で最も売れている車だ。\n\nその投稿が引用しているSawyer Merritt の投稿は次のとおり。\nテスラのモデルYは、2026年11月に登録台数2万6129台でヨーロッパで最も売れた車となり、首位を取り戻して2026年のこれまでの累計でも最も売れている車になった。\n\nモデルYの登録台数は、EU、イギリス、ヨーロッパの自由貿易協定締結国全体で前年同月比132パーセント増だった。\n\nテスラは最近、需要に追いつこうとギガベルリン工場がモデルYを最大能力で生産していると述べた。\n\nその投稿には画像が1枚付いている。\n緑の山々を背に、濃紺のテスラ モデルYが高速道路を走っている後ろ斜めからの写真だ。\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#EV",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaLajutXIAALDW4.jpg",
+        "source_label": "リポスト元のAuraの投稿の画像",
+        "width": 1728,
+        "height": 1152
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaJyub2XAAATt2D.jpg",
+        "source_label": "引用されている投稿が引用しているSawyer Merrittの投稿の画像",
+        "width": 1200,
+        "height": 702
+      }
+    ]
+  },
+  {
+    "id": "2135517896734314707",
+    "elon_url": "https://x.com/elonmusk/status/2135517896734314707",
+    "created_at_jst": "2026-12-23T08:28:37+09:00",
+    "type": "repost",
+    "source_author": "Ark Invest Tracker",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "REUSABLE ROCKETS ARE CHANGING THE ECONOMICS OF SPACE\n\n@neiltyson explains how reusable launches and mass-produced satellites could change access to space:\n\n- The Space Shuttle never achieved the launch frequency needed to make it cost-effective\n- Reusable rocket boosters can now fly dozens of times instead of being discarded after one launch\n- Starlink has standardized satellite hardware, but cutting-edge scientific missions still need custom engineering",
+    "body_ja": "再利用可能なロケットが、宇宙の経済を変えつつある。\n\nニール・ドグラース・タイソンが、再利用可能な打ち上げと大量生産された衛星が、宇宙へのアクセスをどう変えうるかを説明している。\n\nスペースシャトルは、費用対効果を出すのに必要な打ち上げ頻度を一度も達成しなかった。\n再利用可能なロケットブースターは、1回の打ち上げで廃棄される代わりに、今では何十回も飛べる。\nスターリンクは衛星のハードウェアを標準化したが、最先端の科学ミッションには今も特注の設計が必要だ。",
+    "note_ja": "※ 約2分31秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#SpaceX",
+      "#スターリンク",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135388607032549376/vid/avc1/1280x720/D4j0cpRAdS_TjNxh.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135388607032549376/img/aBOF5HTxWb49zjqN.jpg",
+        "source_label": "リポスト元のArk Invest Trackerの投稿の動画",
+        "duration_ms": 151338,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
   }
 ]
