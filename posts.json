@@ -22708,5 +22708,41 @@
         "height": 2160
       }
     ]
+  },
+  {
+    "id": "2135162256224657719",
+    "elon_url": "https://x.com/elonmusk/status/2135162256224657719",
+    "created_at_jst": "2026-12-22T08:55:25+09:00",
+    "type": "repost",
+    "source_author": "Dr. Richard Harambe",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Shareholder Kids watching spacex launches now",
+    "body_ja": "株主になった子どもたちが、今スペースXの打ち上げを見ている。",
+    "note_ja": "※ 画像が1枚付いている。\n画像は、18世紀風の豪華な衣装を着た3人の男性が、手すりに寄りかかって前を見下ろしている映画の一場面だ。\n中央の男性は金色の上着に銀色のベスト、白い大きな襟飾りを着け、両手を手すりに置いている。\n左の男性は金髪で金色の上着、右の男性は長い黒髪で金色の模様の上着を着て、片手を上げている。\n左上にはSarcasmという文字が入っている。\n\n※ リポスト元の投稿が引用しているElon Musk の投稿は次のとおり。\nブースターをキャッチした。🚀🚀❤️❤️\n\nその投稿が引用しているSpaceX の投稿は次のとおり。\nスーパーヘビーがメカジラにキャッチされた。\n\nその投稿には約37秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#SpaceX",
+      "#トランプ口座",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaF9PUuWQAAlcJo.jpg",
+        "source_label": "リポスト元のDr. Richard Harambeの投稿の画像",
+        "width": 533,
+        "height": 342
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135123462402326528/vid/avc1/1280x720/8X46ltcjIz02hD8B.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135123462402326528/img/YFjq7OPNe6S2KwnQ.jpg",
+        "source_label": "引用されているSpaceXの投稿の動画",
+        "duration_ms": 36850,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
   }
 ]
