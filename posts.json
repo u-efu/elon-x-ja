@@ -22978,5 +22978,133 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2135231563612999969",
+    "elon_url": "https://x.com/elonmusk/status/2135231563612999969",
+    "created_at_jst": "2026-12-22T13:30:50+09:00",
+    "type": "repost",
+    "source_author": "Walter Isaacson",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Musk in 2023, with his son X holding his legs, staring at the launch tower after a meeting on how the mechazilla arms would someday catch a Starship booster.",
+    "body_ja": "2023年のマスクだ。\n息子のXが彼の脚にしがみつく中、メカジラのアームがいつかスターシップのブースターをキャッチする方法についての会議のあと、発射塔を見つめている。",
+    "note_ja": "※ 画像が1枚付いている。\nイーロンが、建物の屋外にある金属の格子状の通路に立ち、ガラスの手すりにもたれて、指で遠くを指している写真だ。\n紺のジャケットの背中には22と赤いロケットのマークがあり、足元では幼い子どもが彼の脚にしがみついている。\n手すりの向こうには砂浜と浅い海、緑地が広がり、空は曇っている。\n右端には、別の人物の脚が少し写っている。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaGieH4XEAA_vvS.jpg",
+        "source_label": "リポスト元のWalter Isaacsonの投稿の画像",
+        "width": 3024,
+        "height": 4032
+      }
+    ]
+  },
+  {
+    "id": "2135231660027236721",
+    "elon_url": "https://x.com/elonmusk/status/2135231660027236721",
+    "created_at_jst": "2026-12-22T13:31:13+09:00",
+    "type": "repost",
+    "source_author": "Michael Nicolls",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "March of the terabits!",
+    "body_ja": "テラビットの行進だ。",
+    "note_ja": "※ 画像が1枚付いている。\n宇宙空間で、長い太陽電池パネルを横に広げたスターリンク衛星が写った写真だ。\n右側には青い地球の縁と白い雲が見える。\n\nリポスト元の投稿が引用しているSpaceX の投稿は次のとおり。\nペイロードの展開が完了した。\nスターリンクV3衛星24基すべてが軌道に乗っている。\n\nその投稿には約21秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターリンク",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaHaCDZXcAADWWA.jpg",
+        "source_label": "リポスト元のMichael Nicollsの投稿の画像",
+        "width": 800,
+        "height": 450
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135140692196204544/vid/avc1/1280x720/It1VFzC2Pcagqq9S.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135140692196204544/img/UBrbyW863FNbTRVv.jpg",
+        "source_label": "リポスト元の投稿が引用しているSpaceXの投稿の動画",
+        "duration_ms": 20690,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135231874054438920",
+    "elon_url": "https://x.com/elonmusk/status/2135231874054438920",
+    "created_at_jst": "2026-12-22T13:32:04+09:00",
+    "type": "repost",
+    "source_author": "will depue",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "remember: everyone who sounded insane 5 years ago, talking about AIs replacing software engineers and breaking encryption and the Reimann Hypothesis, was 90% right\n\ntoday, they talk of rogue agents and curing disease and RSI and misalignment and the Singularity. pay attention!",
+    "body_ja": "覚えておいてほしい。\n5年前、AIがソフトウェアエンジニアに取って代わり、暗号を破り、リーマン予想を解くと話して、正気を失っているように聞こえた人たちは、9割正しかった。\n\n今日、彼らは暴走するエージェント、病気の治療、RSI、ミスアライメント、シンギュラリティについて話している。\n注意してほしい。",
+    "note_ja": "",
+    "hashtags": [
+      "#AI",
+      "#シンギュラリティ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135231884799967612",
+    "elon_url": "https://x.com/elonmusk/status/2135231884799967612",
+    "created_at_jst": "2026-12-22T13:32:06+09:00",
+    "type": "reply",
+    "source_author": "will depue",
+    "elon_text_en": "@willdepue Yes",
+    "elon_text_ja": "そうだ。",
+    "source_text_en": "remember: everyone who sounded insane 5 years ago, talking about AIs replacing software engineers and breaking encryption and the Reimann Hypothesis, was 90% right\n\ntoday, they talk of rogue agents and curing disease and RSI and misalignment and the Singularity. pay attention!",
+    "body_ja": "",
+    "note_ja": "※ 返信先のwill depue の投稿は次のとおり。\n覚えておいてほしい。\n5年前、AIがソフトウェアエンジニアに取って代わり、暗号を破り、リーマン予想を解くと話して、正気を失っているように聞こえた人たちは、9割正しかった。\n\n今日、彼らは暴走するエージェント、病気の治療、RSI、ミスアライメント、シンギュラリティについて話している。\n注意してほしい。",
+    "hashtags": [
+      "#AI",
+      "#シンギュラリティ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135232680396718080",
+    "elon_url": "https://x.com/elonmusk/status/2135232680396718080",
+    "created_at_jst": "2026-12-22T13:35:16+09:00",
+    "type": "repost",
+    "source_author": "AutisticClips",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Asmongold was blown away watching another successful SpaceX Starship launch and V3 Super Heavy booster catch",
+    "body_ja": "アスモンゴールドは、スペースXのスターシップのまたしても成功した打ち上げと、V3スーパーヘビー・ブースターのキャッチを見て、度肝を抜かれていた。",
+    "note_ja": "※ 約2分37秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135125197837541377/vid/avc1/1258x720/8H6yJ3WxoxMoJk7A.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135125197837541377/img/2Bf6YBVzbwSXKjNA.jpg",
+        "source_label": "リポスト元のAutisticClipsの投稿の動画",
+        "duration_ms": 156733,
+        "width": 1550,
+        "height": 886
+      }
+    ]
   }
 ]
