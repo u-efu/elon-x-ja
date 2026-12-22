@@ -22771,5 +22771,81 @@
         "height": 1914
       }
     ]
+  },
+  {
+    "id": "2135183669656694911",
+    "elon_url": "https://x.com/elonmusk/status/2135183669656694911",
+    "created_at_jst": "2026-12-22T10:20:31+09:00",
+    "type": "reply",
+    "source_author": "Tim Pool",
+    "elon_text_en": "@Timcast 🇺🇸",
+    "elon_text_ja": "🇺🇸",
+    "source_text_en": "I figured buying stock in a company that can catch skyscrapers and does AI would be a good idea",
+    "body_ja": "",
+    "note_ja": "※ 返信先のTim Pool の投稿は次のとおり。\n超高層ビルをキャッチでき、AIも手がける会社の株を買うのは、いい考えだろうと思った。\n\n返信先の投稿が引用しているDogeDesigner の投稿は次のとおり。\nスペースXは現在、スーパーヘビーブースターのキャッチに4回成功している。\n\n・フライト5、2024年10月13日\n・フライト7、2025年1月16日\n・フライト8、2025年3月6日\n・フライト16、2026年12月21日\n\nその投稿には約43秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135126409840316416/vid/avc1/720x720/gjS54S57_4_jo3B9.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135126409840316416/img/C9QBb-h_d6xfkdhB.jpg",
+        "source_label": "返信先の投稿が引用しているDogeDesignerの投稿の動画",
+        "duration_ms": 43248,
+        "width": 720,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2135183710659969375",
+    "elon_url": "https://x.com/elonmusk/status/2135183710659969375",
+    "created_at_jst": "2026-12-22T10:20:41+09:00",
+    "type": "repost",
+    "source_author": "John Arnold",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Huge respect to Airbnb co-founder @jgebbia, who continues to show what DOGE could have and should have been.\n\nNow America's Chief Design Officer, Joe Gebbia is today announcing another small improvement to make gov't work better: allowing those who get married to change their name online rather than going to a Soc Sec office.\n\nGebbia joined DOGE in early 2025 as an opportunity to serve his country and make government work better. His first project wasn’t slashing jobs but the decidedly unsexy work of digitizing the federal employee retirement system. He soon transferred to head the National Design Studio.\n\nSince then, he and his team have launched America .gov that serves as an AI-powered version of 311 for the federal government. They've enabled first time passport applications to be made online and built the user interfaces for TrumpRx and Trump Accounts among others.\n\nAfter the debacle of Healthcare .gov in 2013, the fed gov't has been desperate to build the technical capabilities to manage projects in-house rather than rely on outside contractors. Gebbia and his team can now do it better and cheaper. That's actual government efficiency.",
+    "body_ja": "Airbnbの共同創業者であるジョー・ジェビアに、大きな敬意を表する。\n彼は、DOGEがなり得たものであり、なるべきだったものを、示し続けている。\n\n現在はアメリカの最高デザイン責任者であるジョー・ジェビアが、今日、政府をより良く機能させるための、もうひとつの小さな改善を発表している。\n結婚した人が、社会保障事務所へ行く代わりに、オンラインで名前を変更できるようにすることだ。\n\nジェビアは2025年初め、国に仕え、政府をより良く機能させる機会としてDOGEに加わった。\n彼の最初のプロジェクトは、雇用を削減することではなく、連邦職員の退職制度をデジタル化するという、明らかに地味な仕事だった。\n彼はすぐに異動し、ナショナル・デザイン・スタジオのトップになった。\n\nそれ以来、彼とチームは、連邦政府向けのAIを活用した311のような役割を果たすAmerica.govを立ち上げた。\n初めてのパスポート申請をオンラインでできるようにし、とりわけTrumpRxやトランプ口座のユーザーインターフェースを作った。\n\n2013年のHealthcare.govの大失敗のあと、連邦政府は、外部の請負業者に頼るのではなく、プロジェクトを内部で管理する技術力を築こうと必死になってきた。\nジェビアとチームは今、それをより良く、より安くできる。\nそれこそが、本当の政府の効率化だ。",
+    "note_ja": "",
+    "hashtags": [
+      "#DOGE",
+      "#政府効率化",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135183755253830037",
+    "elon_url": "https://x.com/elonmusk/status/2135183755253830037",
+    "created_at_jst": "2026-12-22T10:20:51+09:00",
+    "type": "repost",
+    "source_author": "SpaceX",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Starship is changing how humanity launches to space. Full and rapid reusability will make space access look like air travel—thousands of vehicles moving safely through the skies. After Flight 15’s first return and tower catch, a new era is underway",
+    "body_ja": "スターシップは、人類が宇宙へ打ち上げる方法を変えつつある。\n完全かつ迅速な再利用によって、宇宙へのアクセスは航空旅行のようになる。\n何千もの機体が、空を安全に行き交うようになるのだ。\nフライト15で初めて帰還し、タワーでキャッチしたあと、新しい時代が始まっている。",
+    "note_ja": "※ 約1分25秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135116312816803840/vid/avc1/1280x720/g8rYmlyTD289R1zj.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135116312816803840/img/3tJBI7_rqdjfD5eq.jpg",
+        "source_label": "リポスト元のSpaceXの投稿の動画",
+        "duration_ms": 84640,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
   }
 ]
