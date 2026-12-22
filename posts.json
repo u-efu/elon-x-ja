@@ -25871,5 +25871,34 @@
         "height": 1080
       }
     ]
+  },
+  {
+    "id": "2135518402659680656",
+    "elon_url": "https://x.com/elonmusk/status/2135518402659680656",
+    "created_at_jst": "2026-12-23T08:30:37+09:00",
+    "type": "repost",
+    "source_author": "Tesla Owners Silicon Valley",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "\"He's a really wonderful person and an inspiration to a lot of us.\"\n\nDr. Michelle Thaller on @elonmusk https://t.co/cJQvwPPB47",
+    "body_ja": "彼は本当に素晴らしい人で、私たちの多くにとっての刺激だ。\n\nミシェル・サラー博士が、イーロン・マスクについて語っている。",
+    "note_ja": "※ 約47秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/ext_tw_video/2135414030869073920/pu/vid/avc1/720x1280/vyN-FNy9ZetCQkI7.mp4",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2135414030869073920/pu/img/9B3m7O4mTvf6I033.jpg",
+        "source_label": "リポスト元のTesla Owners Silicon Valleyの投稿の動画",
+        "duration_ms": 46733,
+        "width": 1080,
+        "height": 1920
+      }
+    ]
   }
 ]
