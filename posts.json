@@ -25426,5 +25426,199 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2135482370329600205",
+    "elon_url": "https://x.com/elonmusk/status/2135482370329600205",
+    "created_at_jst": "2026-12-23T06:07:27+09:00",
+    "type": "repost",
+    "source_author": "Steve Jurvetson",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "For the first time in human history, an orbital rocket was fully recovered.\n\nThe booster, and now the upper starship stage today, landed on the same tower that launched them yesterday.\n\nGo @ElonMusk, Go team SpaceX, go, go, go! https://t.co/jRqgHEZXwT https://t.co/uGku4k0CbI",
+    "body_ja": "人類史上初めて、軌道ロケットが完全に回収された。\n\nブースターに続き、今日はスターシップの上段も、昨日それらを打ち上げたのと同じ塔に着陸した。\n\n行け、イーロン・マスク。\n行け、スペースXのチーム。\n行け、行け、行け。",
+    "note_ja": "※ 画像が4枚付いている。\n1枚目は、青い空を背景に、発射塔のアームに機体をつかまれたスターシップが、下向きに白い噴射を出している写真だ。\n2枚目は、スターシップの機体越しに、青い海と茶色い陸地の海岸線を見下ろした写真で、機体の横にオレンジ色の光が見える。右上にはVIEWS BY STARLINKという文字がある。\n3枚目は、スターシップの機体越しに、青い海と細長い砂州、緑や茶色の陸地を見下ろした写真だ。\n4枚目は、発射塔のアームにぶら下がったスターシップを上空から見た写真で、周囲には湿地と水路、道路が広がり、遠くに大きな建物が見える。\n\nリポスト元の投稿が引用しているSpaceX の投稿は次のとおり。\nメカジラがスターシップをキャッチした。\n\nその投稿には約30秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaKx-N8bkAEGehw.jpg",
+        "source_label": "リポスト元のSteve Jurvetsonの投稿の画像",
+        "width": 792,
+        "height": 1175
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaKyA5dbIAAdezY.jpg",
+        "source_label": "リポスト元のSteve Jurvetsonの投稿の画像",
+        "width": 3085,
+        "height": 1622
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaKyBu4bcAAd81i.jpg",
+        "source_label": "リポスト元のSteve Jurvetsonの投稿の画像",
+        "width": 3456,
+        "height": 1607
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaKyCUvaIAAPca6.jpg",
+        "source_label": "リポスト元のSteve Jurvetsonの投稿の画像",
+        "width": 2534,
+        "height": 1686
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135461960460242945/vid/avc1/1280x720/R_qnlf1zgeFHPt86.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135461960460242945/img/nUUAyMR4035AW6qJ.jpg",
+        "source_label": "リポスト元の投稿が引用しているSpaceXの投稿の動画",
+        "duration_ms": 29790,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135483144447168877",
+    "elon_url": "https://x.com/elonmusk/status/2135483144447168877",
+    "created_at_jst": "2026-12-23T06:10:31+09:00",
+    "type": "repost",
+    "source_author": "bill lee",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "+1 humanity.  well done @elonmusk @spacex https://t.co/MyvB3rONfQ",
+    "body_ja": "人類にプラス1。\nよくやった、イーロン・マスク、スペースX。",
+    "note_ja": "※ リポスト元の投稿が引用しているSpaceX の投稿は次のとおり。\nメカジラがスターシップをキャッチした。\n\nその投稿には約30秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135461960460242945/vid/avc1/1280x720/R_qnlf1zgeFHPt86.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135461960460242945/img/nUUAyMR4035AW6qJ.jpg",
+        "source_label": "リポスト元の投稿が引用しているSpaceXの投稿の動画",
+        "duration_ms": 29790,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135483504854991335",
+    "elon_url": "https://x.com/elonmusk/status/2135483504854991335",
+    "created_at_jst": "2026-12-23T06:11:57+09:00",
+    "type": "repost",
+    "source_author": "Not the Bee",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "SpaceX accomplishes double catch of Starship and Super Heavy booster 🥳\nhttps://t.co/VD0hqP1eXi",
+    "body_ja": "スペースXが、スターシップとスーパーヘビーブースターのダブルキャッチを成し遂げた。🥳",
+    "note_ja": "※ リンク先の記事には、彼らはやり遂げた、とある。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135483649852105010",
+    "elon_url": "https://x.com/elonmusk/status/2135483649852105010",
+    "created_at_jst": "2026-12-23T06:12:32+09:00",
+    "type": "reply",
+    "source_author": "Tom Mueller",
+    "elon_text_en": "@lrocket ❤️",
+    "elon_text_ja": "❤️",
+    "source_text_en": "Amazing, congrats!",
+    "body_ja": "",
+    "note_ja": "※ 返信先のTom Mueller の投稿は次のとおり。\nすごい、おめでとう。\n\n返信先の投稿が引用しているKiko Dontchev の投稿は次のとおり。\nいつか年を取ったら、子どもたちに、ロケットはかつて使い捨てだったと話すだろう。\n彼らは衝撃と恐怖と信じられない思いで私を見るだろう。\nそして私たち年配の者たちは、ロケット工学の聖杯を初めて目撃した今日と、未来を生み出すためにかかった努力と苦しみを思い出すだろう。\n\n不可能を可能にするためにすべてを犠牲にしている、スペースXのスターシップ計画の猛烈に働く人たちに、たくさんの愛を。\n行くぞ。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135484088970871197",
+    "elon_url": "https://x.com/elonmusk/status/2135484088970871197",
+    "created_at_jst": "2026-12-23T06:14:16+09:00",
+    "type": "repost",
+    "source_author": "Danie Barnard",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "My Uber driver in Texas asked me the other day where my accent was from. When I said South Africa, she asked if what President Trump said about farm murders was true.\n\nI said yes and told her about the horrific stories of what happens to our children. She was absolutely shocked and said she felt guilty for believing the left-wing media. She couldn’t believe what she was hearing.",
+    "body_ja": "先日、テキサスのウーバーの運転手が、私のなまりはどこから来たのかと尋ねた。\n私が南アフリカだと言うと、トランプ大統領が農場殺人について言ったことは本当なのかと聞いてきた。\n\n私は本当だと答え、私たちの子どもたちに起きている恐ろしい話を伝えた。\n彼女は心底ショックを受け、左派メディアを信じていたことに罪悪感を覚えると言った。\n彼女は、自分が聞いていることが信じられないようだった。",
+    "note_ja": "※ リポスト元の投稿が引用しているAnthony の投稿は次のとおり。\n南アフリカのこれらの黒人たちは、白人一家を襲い、赤ちゃんを爆発するまで調理した様子を語っている。\nそして彼らは、自分たちがしたことに何の良心の呵責もない。\nそれが彼らのすることなのだ。\nこの人たちは人間ではない。\n\nその投稿には約2分46秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135389937297981440/vid/avc1/1280x716/p8Z4SCfJGPZG39k7.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135389937297981440/img/CJ6_hy9A2TuyJ0MA.jpg",
+        "source_label": "リポスト元の投稿が引用しているAnthonyの投稿の動画",
+        "duration_ms": 165700,
+        "width": 1280,
+        "height": 716
+      }
+    ]
+  },
+  {
+    "id": "2135484220055175450",
+    "elon_url": "https://x.com/elonmusk/status/2135484220055175450",
+    "created_at_jst": "2026-12-23T06:14:48+09:00",
+    "type": "repost",
+    "source_author": "DogeDesigner",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "How it started.   v/s   How it's going https://t.co/VVGTGL3gb3",
+    "body_ja": "始まりはこうだった。\nそれに対して、今はこうだ。",
+    "note_ja": "※ 約13秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135474581938786304/vid/avc1/720x720/jtUGZNv8OTy52ifH.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135474581938786304/img/27gHhNffUxnlh5Xd.jpg",
+        "source_label": "リポスト元のDogeDesignerの投稿の動画",
+        "duration_ms": 13066,
+        "width": 1080,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "id": "2135486753809310146",
+    "elon_url": "https://x.com/elonmusk/status/2135486753809310146",
+    "created_at_jst": "2026-12-23T06:24:52+09:00",
+    "type": "quote",
+    "source_author": "Eric Berger",
+    "elon_text_en": "Yes https://t.co/h5X5QJla2B",
+    "elon_text_ja": "そうだ。",
+    "source_text_en": "It is difficult to overstate the implications of SpaceX safely returning both the first and second stages of the massive Starship rocket. The space world won't change overnight. And SpaceX will prioritize its own business in the near term. But the second space age has dawned.",
+    "body_ja": "",
+    "note_ja": "※ 引用されているEric Berger の投稿は次のとおり。\nスペースXが巨大なスターシップロケットの第1段と第2段の両方を安全に帰還させたことの意味は、いくら強調しても足りない。\n宇宙の世界は一夜にして変わるわけではない。\nそしてスペースXは当面、自社の事業を優先するだろう。\nしかし、第2の宇宙時代の幕が開いた。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
