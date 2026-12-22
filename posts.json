@@ -23330,5 +23330,84 @@
         "height": 1080
       }
     ]
+  },
+  {
+    "id": "2135247217934176670",
+    "elon_url": "https://x.com/elonmusk/status/2135247217934176670",
+    "created_at_jst": "2026-12-22T14:33:02+09:00",
+    "type": "reply",
+    "source_author": "X Freeze",
+    "elon_text_en": "@XFreeze It think that’s quite likely at this point, but the rest of the communications industry will grow too, just much slower than SpaceX",
+    "elon_text_ja": "現時点ではその可能性はかなり高いと思うが、通信業界のほかの部分も成長するし、ただスペースXよりずっと遅いだけだ。",
+    "source_text_en": "SpaceX’s goal is for Starlink to become 51% of the internet\n\nStarship Flight 16 is deploying 24 next-generation Starlink V3 satellites, adding 24 terabits per second of downlink capacity in a single launch",
+    "body_ja": "",
+    "note_ja": "※ 返信先のX Freeze の投稿は次のとおり。\nスペースXの目標は、スターリンクがインターネットの51パーセントを占めるようになることだ。\n\nスターシップのフライト16では次世代のスターリンクV3衛星24基を展開しており、1回の打ち上げで毎秒24テラビットの下り通信容量を追加する。\n\nその投稿には画像が1枚付いている。\n青い地球を背景に、宇宙空間を飛ぶスターシップの機体と、その近くを離れていくスターリンク衛星が、衛星側のカメラとみられる手前の機材越しに写った写真だ。\n数値は確認していない。",
+    "hashtags": [
+      "#スターリンク",
+      "#スターシップ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaGQg_cbEAA91pR.jpg",
+        "source_label": "返信先のX Freezeの投稿の画像",
+        "width": 2324,
+        "height": 1318
+      }
+    ]
+  },
+  {
+    "id": "2135247530057220493",
+    "elon_url": "https://x.com/elonmusk/status/2135247530057220493",
+    "created_at_jst": "2026-12-22T14:34:16+09:00",
+    "type": "quote",
+    "source_author": "Tesla Owners Silicon Valley",
+    "elon_text_en": "Cool",
+    "elon_text_ja": "いいね。",
+    "source_text_en": "Every day I’m becoming more efficient and productive because of Grok @bot",
+    "body_ja": "",
+    "note_ja": "※ 引用されているTesla Owners Silicon Valley の投稿は次のとおり。\nGrok Botのおかげで、毎日どんどん効率的で生産的になっている。",
+    "hashtags": [
+      "#Grok",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135247701126103041",
+    "elon_url": "https://x.com/elonmusk/status/2135247701126103041",
+    "created_at_jst": "2026-12-22T14:34:57+09:00",
+    "type": "reply",
+    "source_author": "Nic Cruz Patane",
+    "elon_text_en": "@niccruzpatane Yeah",
+    "elon_text_ja": "うん。",
+    "source_text_en": "Holy shit. Elon says each Starship launch in 2028 will bring around 100 Tbps of connectivity online.\n\nThat’s literally the equivalent of 1,042 Starlink V2 satellites launched on Falcon 9. One Starship flight would equal 39 Falcon 9 flights.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のNic Cruz Patane の投稿は次のとおり。\nすごいな。\nイーロンによると、2028年のスターシップの打ち上げは1回あたり約100テラビット毎秒の通信容量をもたらすという。\n\nこれは文字どおり、ファルコン9で打ち上げるスターリンクV2衛星1042基分に相当する。\nスターシップ1回の飛行が、ファルコン9の39回分の飛行と同じになる。\n\nその投稿には画像が2枚付いている。\n1枚目は、青空の下で発射塔の横からスターシップが打ち上がり、下部のエンジンから炎と大きな白煙を出して上昇する写真だ。\n2枚目は、約100テラビット毎秒、2028年のスターシップ1回の打ち上げ、スターリンクV2衛星1042基、ファルコン9の39回分の打ち上げ、と書かれた図で、白地に1042基分の衛星アイコンがずらりと並んでいる。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nスターシップのペイロード容量と、スターリンク衛星の帯域幅の両方が増えることで、2028年にはこれが1回の飛行あたり約100テラビットになる。\n数値は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#スターリンク",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaHfox7XwAAwdj6.jpg",
+        "source_label": "返信先のNic Cruz Pataneの投稿の画像",
+        "width": 2120,
+        "height": 2731
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaHfox6XgAAeYrx.jpg",
+        "source_label": "返信先のNic Cruz Pataneの投稿の画像",
+        "width": 3124,
+        "height": 4096
+      }
+    ]
   }
 ]
