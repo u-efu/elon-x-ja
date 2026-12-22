@@ -25408,5 +25408,23 @@
         "height": 2160
       }
     ]
+  },
+  {
+    "id": "2135481266715685130",
+    "elon_url": "https://x.com/elonmusk/status/2135481266715685130",
+    "created_at_jst": "2026-12-23T06:03:03+09:00",
+    "type": "repost",
+    "source_author": "Scientific American",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "SpaceX just did what no one has done before: return an entire orbital rocket to Earth. Starship’s Flight 16 was a historic success, as both the booster and orbiter reached their launch tower intact. The feat could start a new spaceflight revolution.\n\nhttps://t.co/GgzQ9uQxDG",
+    "body_ja": "スペースXは、これまで誰も成し遂げたことのないことをやってのけた。\n軌道ロケット全体を地球へ戻したのだ。\nスターシップのフライト16は歴史的な成功で、ブースターと機体の両方が、無事に発射塔へ戻った。\nこの偉業は、新たな宇宙飛行の革命の始まりになるかもしれない。",
+    "note_ja": "※ リンク先の記事の説明には、これまでに作られた最大のロケットの両方の部分が火曜日に発射場へ戻った、より難しい試験はそれらを再び飛ばすことだ、とある。\n数値は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
