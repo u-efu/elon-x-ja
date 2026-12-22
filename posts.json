@@ -23991,5 +23991,48 @@
         "height": 2160
       }
     ]
+  },
+  {
+    "id": "2135414355638563304",
+    "elon_url": "https://x.com/elonmusk/status/2135414355638563304",
+    "created_at_jst": "2026-12-23T01:37:11+09:00",
+    "type": "quote",
+    "source_author": "Sawyer Merritt",
+    "elon_text_en": "Model Y is the best-selling car in the world, despite costing more than the cars in second and third place",
+    "elon_text_ja": "モデルYは、2位と3位の車より価格が高いにもかかわらず、世界で最も売れている車だ。",
+    "source_text_en": "The Tesla Model Y was the #1 best-selling car in Europe in November 2026 with 26,129 registrations, regaining the #1 spot to become the best-selling car overall in 2026 so far.\n\nModel Y registrations were up 132% YoY across the EU, UK, and European FTA countries.\n\nTesla recently said that their Giga Berlin factory is producing Model Ys at maximum capacity to try and keep up with demand.",
+    "body_ja": "",
+    "note_ja": "※ 引用されているSawyer Merritt の投稿は次のとおり。\nテスラのモデルYは、2026年11月に登録台数2万6129台でヨーロッパで最も売れた車となり、首位を取り戻して2026年のこれまでの累計でも最も売れている車になった。\n\nモデルYの登録台数は、EU、イギリス、ヨーロッパの自由貿易協定締結国全体で前年同月比132パーセント増だった。\n\nテスラは最近、需要に追いつこうとギガベルリン工場がモデルYを最大能力で生産していると述べた。\n\nその投稿には画像が1枚付いている。\n緑の山々を背に、濃紺のテスラ モデルYが高速道路を走っている後ろ斜めからの写真だ。\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#EV",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaJyub2XAAATt2D.jpg",
+        "source_label": "引用元のSawyer Merrittの投稿の画像"
+      }
+    ]
+  },
+  {
+    "id": "2135414427990257947",
+    "elon_url": "https://x.com/elonmusk/status/2135414427990257947",
+    "created_at_jst": "2026-12-23T01:37:28+09:00",
+    "type": "reply",
+    "source_author": "i like teslas",
+    "elon_text_en": "@iliketeslas ❤️",
+    "elon_text_ja": "❤️",
+    "source_text_en": "This is the nicest thing anyone has ever done for American kids and families",
+    "body_ja": "",
+    "note_ja": "※ 返信先のi like teslas の投稿は次のとおり。\nこれは、アメリカの子どもたちと家族のために誰かがしたことの中で、最も優しいことだ。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nお子さんがスペースXの株式を受け取る際に何か問題があれば、知らせてほしい。\nすぐに対応する。",
+    "hashtags": [
+      "#SpaceX",
+      "#トランプ口座",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
