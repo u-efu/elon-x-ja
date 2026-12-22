@@ -24924,5 +24924,33 @@
         "height": 2160
       }
     ]
+  },
+  {
+    "id": "2135451845967634938",
+    "elon_url": "https://x.com/elonmusk/status/2135451845967634938",
+    "created_at_jst": "2026-12-23T04:06:09+09:00",
+    "type": "quote",
+    "source_author": "Elon Musk",
+    "elon_text_en": "Neuralink Blindsight is ready for the first human implant, just awaiting FDA approval. \n\nIt is capable of restoring sight to people who are completely blind and has already been working for 5 years in monkeys.",
+    "elon_text_ja": "ニューラリンクのブラインドサイトは、最初の人間への埋め込みの準備ができており、FDAの承認を待っているだけだ。\n\nそれは完全に目の見えない人々の視力を回復させることができ、サルではすでに5年間機能している。",
+    "source_text_en": "Neuralink is many leagues ahead of any other brain interface technology. \n\nIt is designed to be invisible, flush with your skull and inductively charged, so that no one would know you had one, unless you told them.",
+    "body_ja": "",
+    "note_ja": "※ 引用されているElon Musk の投稿は次のとおり。\nニューラリンクは、ほかのどの脳インターフェース技術よりもはるかに先を行っている。\n\nそれは目に見えないように設計されており、頭蓋骨と面一で、誘導充電されるため、本人が言わない限り、誰もそれを装着しているとはわからない。\n\nその投稿が引用しているSourcery with Molly O'Shea の投稿は次のとおり。\nニューラリンクの脳インプラントは25セント硬貨ほどの大きさで、ワイヤレスで、髪の下に隠れている。\n\nアシュリー・ヴァンスは、その装置自体が大きく過小評価されていると言っている。\n\n比較対象になるのは、ユタアレイと呼ばれるもので、実際のチップは小さく、空気圧の小さなハンマーで脳に打ち込まれる。\n\nその上に載る装置は、ほとんど私のこぶしほどの大きさだ。\nそして通常は2つあるので、その装置を使えるのは病院の中だけで、12人が必要になる。\n\n一方、ニューラリンクは25セント硬貨ほどの大きさだ。\n小さなチップだ。\nワイヤレスで、バッテリーは何時間も、何時間も持つ。\n\nノーランドを見れば、その上に髪が生えているが、彼が脳インプラントを持っているとは決してわからないだろう。\n見つけるには、本当に触ってみる必要がある。\n\nその投稿には約3分2秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#Neuralink",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135395926827216896/vid/avc1/1280x720/2xU9Z6HOhGCkf4rY.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135395926827216896/img/oKyUjKOQz05iZR5z.jpg",
+        "source_label": "引用元の投稿が引用しているSourcery with Molly O'Sheaの投稿の動画",
+        "duration_ms": 182078,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
   }
 ]
