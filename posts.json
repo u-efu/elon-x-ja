@@ -25076,5 +25076,23 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2135460280796602662",
+    "elon_url": "https://x.com/elonmusk/status/2135460280796602662",
+    "created_at_jst": "2026-12-23T04:39:40+09:00",
+    "type": "repost",
+    "source_author": "zerohedge",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Watch Live: SpaceX Goes For \"Holy Grail Of Rocketry\" With Historic Starship Catch Attempt https://t.co/aPpEjOHNlj",
+    "body_ja": "ライブ配信を見よう。\nスペースXが、歴史的なスターシップのキャッチの試みで、ロケット工学の聖杯に挑む。",
+    "note_ja": "※ リンク先の記事の説明には、打ち上げ機全体を回収することはロケット工学の聖杯と考えられている、このミッションでは初めてスターシップの両方の段の回収を試みる、とある。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
