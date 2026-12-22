@@ -22744,5 +22744,32 @@
         "height": 2160
       }
     ]
+  },
+  {
+    "id": "2135164269738295721",
+    "elon_url": "https://x.com/elonmusk/status/2135164269738295721",
+    "created_at_jst": "2026-12-22T09:03:25+09:00",
+    "type": "reply",
+    "source_author": "Vlad Tenev",
+    "elon_text_en": "@vladtenev @SpaceX @TrumpAccounts Nice work getting this done!",
+    "elon_text_ja": "いい仕事だ。",
+    "source_text_en": "America is raising a generation of owners. Every child with a claimed account has just received two shares of @SpaceX through @TrumpAccounts.\n\nThank you, @elonmusk and the @SpaceX team. This is a monumental step forward—and it's just the beginning.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のVlad Tenev の投稿は次のとおり。\nアメリカは、所有者の世代を育てている。\n口座を請求済みのすべての子どもが、トランプ口座を通じてスペースXの株式を2株受け取ったところだ。\n\nイーロン・マスクとスペースXのチームに感謝する。\nこれは記念碑的な前進であり、まだ始まりにすぎない。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\n※ 本文はなく、画像のみの投稿。\n画像は、スペースXのデジタル株券と、その下のメッセージ画面だ。\n株券には、打ち上げられるスターシップの写真があり、SPCX、SPACEX、SPACE EXPLORATION TECHNOLOGIES CORP.、2 SHARES、CERTIFICATE OF STOCK と書かれている。\nその下には、SPCX、308.00ドル相当のスペースX株式2株、Elon Musk / SpaceX とあり、続いてあなたは歴史上最高の時代に生まれた、から始まるメッセージが書かれている。\nメッセージの内容は、私たちをほかの惑星へ連れて行くために造られたロケットと宇宙船、宇宙にあって世界中の人々をつなぐスターリンク衛星、科学的発見を前進させるグロックによる超知能、これらすべてがよりわくわくする未来をもたらし、あなたは今その一部を所有している、というものだ。\n数値は確認していない。",
+    "hashtags": [
+      "#SpaceX",
+      "#トランプ口座",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaE4BFsWYAAHwIC.jpg",
+        "source_label": "返信先の投稿が引用しているElon Muskの投稿の画像",
+        "width": 1206,
+        "height": 1914
+      }
+    ]
   }
 ]
