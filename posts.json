@@ -23409,5 +23409,61 @@
         "height": 4096
       }
     ]
+  },
+  {
+    "id": "2135251831257223350",
+    "elon_url": "https://x.com/elonmusk/status/2135251831257223350",
+    "created_at_jst": "2026-12-22T14:51:22+09:00",
+    "type": "quote",
+    "source_author": "Beff",
+    "elon_text_en": "Yeah",
+    "elon_text_ja": "うん。",
+    "source_text_en": "The last engineering marvel produced strictly by humans.",
+    "body_ja": "",
+    "note_ja": "※ 引用されているBeff の投稿は次のとおり。\n人間だけの手によって生み出された、最後の工学の驚異だ。\n\nその投稿には約37秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135123462402326528/vid/avc1/1280x720/8X46ltcjIz02hD8B.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135123462402326528/img/YFjq7OPNe6S2KwnQ.jpg",
+        "source_label": "引用元のBeffの投稿の動画",
+        "duration_ms": 36850,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135252921277177887",
+    "elon_url": "https://x.com/elonmusk/status/2135252921277177887",
+    "created_at_jst": "2026-12-22T14:55:42+09:00",
+    "type": "quote",
+    "source_author": "Andrew McCarthy",
+    "elon_text_en": "Made on Earth by humans",
+    "elon_text_ja": "地球で人間が作ったものだ。",
+    "source_text_en": "This was the riskiest shot of the day for me- 400mm focal length from right next to the launch pad didn't have much room for error. \n\nWow. Probably my clearest shot of the engines to date.",
+    "body_ja": "",
+    "note_ja": "※ 引用されているAndrew McCarthy の投稿は次のとおり。\n私にとって今日一番リスクの高い撮影だった。\n発射台のすぐそばから焦点距離400ミリで撮るため、失敗の余地がほとんどなかったのだ。\n\nすごいな。\nおそらくこれまでで最も鮮明にエンジンを捉えた写真だ。\n\nその投稿には画像が1枚付いている。\n青空を背景に、ロケット下部にびっしり並んだ多数の黒いエンジンノズルを下から間近に捉えた写真だ。\nノズルの周囲には白い煙が立ち込め、下方向へオレンジ色と青紫色を帯びた激しい炎が噴き出している。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaHcToVXEAEWfSp.jpg",
+        "source_label": "引用元のAndrew McCarthyの投稿の画像",
+        "width": 3276,
+        "height": 4096
+      }
+    ]
   }
 ]
