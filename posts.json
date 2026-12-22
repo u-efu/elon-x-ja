@@ -25350,5 +25350,63 @@
         "height": 2160
       }
     ]
+  },
+  {
+    "id": "2135481182855000216",
+    "elon_url": "https://x.com/elonmusk/status/2135481182855000216",
+    "created_at_jst": "2026-12-23T06:02:43+09:00",
+    "type": "repost",
+    "source_author": "Beff",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Let the records show humans achieved the gating node in the tech tree to become multiplanetary before any serious AIs existed. https://t.co/CPvb66psq4",
+    "body_ja": "記録に残しておこう。\n人類は、本格的なAIが存在する前に、複数の惑星に広がるための技術ツリーの関門となる段階を達成した。",
+    "note_ja": "※ リポスト元の投稿が引用しているSpaceX の投稿は次のとおり。\nメカジラがスターシップをキャッチした。\n\nその投稿には約30秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135461960460242945/vid/avc1/1280x720/R_qnlf1zgeFHPt86.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135461960460242945/img/nUUAyMR4035AW6qJ.jpg",
+        "source_label": "リポスト元の投稿が引用しているSpaceXの投稿の動画",
+        "duration_ms": 29790,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135481211774759382",
+    "elon_url": "https://x.com/elonmusk/status/2135481211774759382",
+    "created_at_jst": "2026-12-23T06:02:50+09:00",
+    "type": "reply",
+    "source_author": "Beff",
+    "elon_text_en": "@beffjezos Indeed",
+    "elon_text_ja": "まさにそのとおりだ。",
+    "source_text_en": "Let the records show humans achieved the gating node in the tech tree to become multiplanetary before any serious AIs existed.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のBeff の投稿は次のとおり。\n記録に残しておこう。\n人類は、本格的なAIが存在する前に、複数の惑星に広がるための技術ツリーの関門となる段階を達成した。\n\n返信先の投稿が引用しているSpaceX の投稿は次のとおり。\nメカジラがスターシップをキャッチした。\n\nその投稿には約30秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135461960460242945/vid/avc1/1280x720/R_qnlf1zgeFHPt86.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135461960460242945/img/nUUAyMR4035AW6qJ.jpg",
+        "source_label": "返信先の投稿が引用しているSpaceXの投稿の動画",
+        "duration_ms": 29790,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
   }
 ]
