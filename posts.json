@@ -24952,5 +24952,39 @@
         "height": 2160
       }
     ]
+  },
+  {
+    "id": "2135452281596264616",
+    "elon_url": "https://x.com/elonmusk/status/2135452281596264616",
+    "created_at_jst": "2026-12-23T04:07:53+09:00",
+    "type": "repost",
+    "source_author": "Nate Esparza",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Starlink Mini with a built-in battery is wild, you can literally post on 𝕏 from anywhere on earth now 🚀",
+    "body_ja": "バッテリー内蔵のスターリンクミニはすごい。\n今や地球上のどこからでも、文字どおりXに投稿できる 🚀",
+    "note_ja": "",
+    "hashtags": [
+      "#Starlink",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135452303075512483",
+    "elon_url": "https://x.com/elonmusk/status/2135452303075512483",
+    "created_at_jst": "2026-12-23T04:07:58+09:00",
+    "type": "quote",
+    "source_author": "Nate Esparza",
+    "elon_text_en": "True",
+    "elon_text_ja": "そのとおりだ。",
+    "source_text_en": "Starlink Mini with a built-in battery is wild, you can literally post on 𝕏 from anywhere on earth now 🚀",
+    "body_ja": "",
+    "note_ja": "※ 引用されているNate Esparza の投稿は次のとおり。\nバッテリー内蔵のスターリンクミニはすごい。\n今や地球上のどこからでも、文字どおりXに投稿できる 🚀",
+    "hashtags": [
+      "#Starlink",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
