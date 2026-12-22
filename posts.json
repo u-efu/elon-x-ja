@@ -23662,5 +23662,33 @@
         "height": 2208
       }
     ]
+  },
+  {
+    "id": "2135268057949843819",
+    "elon_url": "https://x.com/elonmusk/status/2135268057949843819",
+    "created_at_jst": "2026-12-22T15:55:51+09:00",
+    "type": "reply",
+    "source_author": "BlackApple",
+    "elon_text_en": "@BlackApple @willdepue 😂",
+    "elon_text_ja": "😂",
+    "source_text_en": "@willdepue @elonmusk 💯",
+    "body_ja": "",
+    "note_ja": "※ 返信先のBlackApple の投稿は次のとおり。\n💯\n画像が1枚付いている。\nSpaceXのキャップをかぶったイーロン・マスクが、ニューヨーク・タイムズ紙ベストセラー1位、ペンギンブックスと表紙に書かれた、あらゆることについて常に正しいときに謙虚でいる方法というタイトルの分厚い本を読んでいるミーム画像。\n\nさらにその返信先のwill depue の投稿は次のとおり。\nこれに対する一番説得力のある主張は、イーロンが繰り返し行う予測は基本的に一度も外れたことがなく、ただ早すぎるだけで、しかもたいてい数年早い程度にすぎないという点かもしれない。\nそれは少しぞっとする話だ。\n\nデミスとサムとダリオは10年前、AIが数学の難問を解き、ホワイトカラーの仕事をこなすようになるという話をしたのと同じ口で、利益の再分配や制御不能になるリスクを懸念していた。\nふむ。",
+    "hashtags": [
+      "#SpaceX",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaHP71YaUAAn9CI.jpg",
+        "preview_image_url": "https://pbs.twimg.com/media/HaHP71YaUAAn9CI.jpg",
+        "source_label": "BlackApple の投稿の画像",
+        "width": 864,
+        "height": 1184
+      }
+    ]
   }
 ]
