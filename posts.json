@@ -23953,5 +23953,43 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2135413992436748494",
+    "elon_url": "https://x.com/elonmusk/status/2135413992436748494",
+    "created_at_jst": "2026-12-23T01:35:44+09:00",
+    "type": "quote",
+    "source_author": "DogeDesigner",
+    "elon_text_en": "Tesla went from zero to 2M cars/year, SpaceX delivers ~90% of total Earth payload to orbit and will soon exceed 2M phased array Starlink terminals per month",
+    "elon_text_ja": "テスラはゼロから年産200万台にまで成長した。\nスペースXは地球から軌道へ運ばれる全ペイロードの約90パーセントを届けており、まもなくフェーズドアレイ方式のスターリンク端末を月200万台以上生産するようになる。",
+    "source_text_en": "🚨ASHLEE VANCE: For the last 20 years, Elon's companies are the only ones that have proven they can scale manufacturing from thousands to tens of thousands",
+    "body_ja": "",
+    "note_ja": "※ 引用されているDogeDesigner の投稿は次のとおり。\n🚨アシュリー・ヴァンスは、この20年間、製造を数千から数万へと拡大できることを証明してきたのはイーロンの企業だけだと述べた。\n\nこれがイーロン贔屓のように思われたら申し訳ない。\n控えめに言っても、彼が賛否の分かれる人物であることはわかっている。\nしかしテスラ、スペースX、さらには私たちが説明したすべての理由からニューラリンクまで、すべてのギガファクトリーを見ても、私が中国並みの規模だと考えるものづくりをして、製造業を前進させているのは彼だけだ。\n彼らは数百、数千のものを作る時代から、数万を作るところまで進まなければならない。\nそれが起こらなければならない飛躍だ。\nそしてこれまでの20年間、それができることを証明してきたのは、ある意味イーロンの企業だけだった。\n\nその投稿には約3分3秒の動画が付いているが、内容は確認していない。\n\n引用されている投稿が引用しているMolly O’Shea の投稿は次のとおり。\nアシュリー・ヴァンスは、イーロン・マスクのニューラリンクの内部で2年間を過ごした。\n\n同社は最初の患者への埋め込みから30人以上へと進み、麻痺やALSの人々が失っていた能力を取り戻す手助けをしている。\n\n最初期のオフィスはOpenAIと共有していたほどで、そこではイリヤ・サツキヴァーとグレッグ・ブロックマンが、人間の脳インプラントを作るエンジニアたちと並んで人工知能を開発していた。\n\nカーリー・クロスとプリシラ・チャンとともに行われたニューラリンクのドキュメンタリーのプレミア上映のあと、ベストセラーとなったイーロン・マスクの伝記作家でCore Memoryの創業者と対談した。\n\n話した内容は次のとおり。\nニューラリンクの内部で実際に何が起きているのか。\n脳インプラントの背後にある工学。\nイーロン・マスクと同社の関係。\nサム・アルトマン、ダリオ・アモデイ、そしてAI開発競争。\nJBストローベル、テスラ、そしてアメリカの製造業の復活。\nロボット工学における中国の優位。\nなぜシリコンバレーにはもうスティーブ・ジョブズがいないのか。\n\n2026年を締めくくる、私のお気に入りの対談の一つだ。\n全編は下にある。\n\nその投稿には約1分の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#Neuralink",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135403437260939264/vid/avc1/1280x720/tSN27uoaCq7ABrqD.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135403437260939264/img/RMtH8k2NifJyErLB.jpg",
+        "source_label": "引用元のDogeDesignerの投稿の動画",
+        "duration_ms": 183000,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135014509240881152/vid/avc1/1280x720/LrcOs136MS5G2rQ9.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135014509240881152/img/LyuLSpswgTBTsmc5.jpg",
+        "source_label": "引用元の投稿が引用しているMolly O’Sheaの投稿の動画",
+        "duration_ms": 59642,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
   }
 ]
