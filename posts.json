@@ -25620,5 +25620,32 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2135494597732376634",
+    "elon_url": "https://x.com/elonmusk/status/2135494597732376634",
+    "created_at_jst": "2026-12-23T06:56:02+09:00",
+    "type": "repost",
+    "source_author": "DHH",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Anyone who owns a Model Y knows what exactly why. This is simply a spectacular car. I just had it drive me from Malibu to the airport once again, and was thinking \"there's no other car, at any price, I'd rather be in with the family right now\". Just phenomenal. https://t.co/xEb9liwdzj",
+    "body_ja": "モデルYを持っている人なら、その理由がよくわかる。\nこれは本当に素晴らしい車だ。\nついさっきもまた、マリブから空港まで運転してもらったのだが、今この瞬間、家族と一緒に乗るなら、どんな値段の車でも、これ以外に乗りたい車はないと思っていた。\nまさに驚異的だ。",
+    "note_ja": "※ リポスト元の投稿が引用しているSawyer Merritt の投稿は次のとおり。\nテスラのモデルYは、2026年11月に登録台数2万6129台でヨーロッパで最も売れた車となり、首位を取り戻して2026年のこれまでの累計でも最も売れている車になった。\n\nモデルYの登録台数は、EU、イギリス、ヨーロッパの自由貿易協定締結国全体で前年同月比132パーセント増だった。\n\nテスラは最近、需要に追いつこうとギガベルリン工場がモデルYを最大能力で生産していると述べた。\n\nその投稿には画像が1枚付いている。\n緑の山々を背に、濃紺のテスラ モデルYが高速道路を走っている後ろ斜めからの写真だ。\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#EV",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaJyub2XAAATt2D.jpg",
+        "source_label": "リポスト元の投稿が引用しているSawyer Merrittの投稿の画像",
+        "width": 1200,
+        "height": 702
+      }
+    ]
   }
 ]
