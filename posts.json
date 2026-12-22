@@ -25094,5 +25094,52 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2135465970013499459",
+    "elon_url": "https://x.com/elonmusk/status/2135465970013499459",
+    "created_at_jst": "2026-12-23T05:02:16+09:00",
+    "type": "post",
+    "source_author": "Elon Musk",
+    "elon_text_en": "Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\n\nBoth ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets. \n\nCongratulations to the incredible SpaceX team! Best rocket engineers ever.\n\n✨ Ad Astra ✨",
+    "elon_text_ja": "",
+    "source_text_en": "",
+    "body_ja": "今日、史上初めて、軌道ロケットが機体全体として回収された。\n\nシップとブースターはどちらも良好な状態で、再び飛行する予定だ。\n再利用性は、生命を複数の惑星に広げるために必要な根本的な突破口だ。\n使い捨てロケットでは、実用上、それを実現することは不可能だからだ。\n\nすばらしいスペースXのチームに、おめでとう。\n史上最高のロケット技術者たちだ。\n\n✨ Ad Astra ✨",
+    "note_ja": "",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135468295092342931",
+    "elon_url": "https://x.com/elonmusk/status/2135468295092342931",
+    "created_at_jst": "2026-12-23T05:11:31+09:00",
+    "type": "repost",
+    "source_author": "SpaceX",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "This flight marks the first time an orbital launch vehicle was fully recovered back on the launch pad. Congratulations to the entire SpaceX team!",
+    "body_ja": "この飛行は、軌道打ち上げ機が発射台へ完全に回収された、初めての例となった。\nスペースXのチーム全員に、おめでとう。",
+    "note_ja": "※ リポスト元の投稿の返信先であるSpaceX の投稿は次のとおり。\nメカジラがスターシップをキャッチした。\n\nその投稿には約30秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135461960460242945/vid/avc1/1280x720/R_qnlf1zgeFHPt86.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135461960460242945/img/nUUAyMR4035AW6qJ.jpg",
+        "source_label": "リポスト元の投稿の返信先であるSpaceXの投稿の動画",
+        "duration_ms": 29790,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
   }
 ]
