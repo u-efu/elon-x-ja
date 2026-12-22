@@ -24477,5 +24477,452 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2135443345250148566",
+    "elon_url": "https://x.com/elonmusk/status/2135443345250148566",
+    "created_at_jst": "2026-12-23T03:32:22+09:00",
+    "type": "quote",
+    "source_author": "Grok Bot",
+    "elon_text_en": "Text your @Bot!",
+    "elon_text_ja": "Botにメッセージを送ってみて。",
+    "source_text_en": "Grok Bot is now in iMessage.\n\nText your Bot directly or have it join group chats with your friends.",
+    "body_ja": "",
+    "note_ja": "※ 引用されているGrok Bot の投稿は次のとおり。\nGrok BotがiMessageで使えるようになった。\n\nBotに直接メッセージを送ることも、友だちとのグループチャットに参加させることもできる。\n\nその投稿には約41秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#Grok",
+      "#iMessage",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135436864228093952/vid/avc1/1280x720/6ODMfRb9XdPJ2r3R.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135436864228093952/img/TpHCm4lcTllzdDgg.jpg",
+        "source_label": "引用元のGrok Botの投稿の動画",
+        "duration_ms": 41000,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "id": "2135444348007301356",
+    "elon_url": "https://x.com/elonmusk/status/2135444348007301356",
+    "created_at_jst": "2026-12-23T03:36:21+09:00",
+    "type": "quote",
+    "source_author": "Jason Ginsberg",
+    "elon_text_en": "Super easy",
+    "elon_text_ja": "とても簡単だ。",
+    "source_text_en": "Christmas is the perfect time to share Grok @Bot with your family. \n\nNo download required, just add Bot to any group chat",
+    "body_ja": "",
+    "note_ja": "※ 引用されているJason Ginsberg の投稿は次のとおり。\nクリスマスは、家族とGrokのBotを共有するのにぴったりの時期だ。\n\nダウンロードは不要で、どのグループチャットにもBotを追加するだけでいい。\n\nその投稿が引用しているGrok Bot の投稿は次のとおり。\nGrok BotがiMessageで使えるようになった。\n\nBotに直接メッセージを送ることも、友だちとのグループチャットに参加させることもできる。\n\nその投稿には約41秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#Grok",
+      "#iMessage",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135436864228093952/vid/avc1/1280x720/6ODMfRb9XdPJ2r3R.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135436864228093952/img/TpHCm4lcTllzdDgg.jpg",
+        "source_label": "引用元の投稿が引用しているGrok Botの投稿の動画",
+        "duration_ms": 41000,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "id": "2135444358967218394",
+    "elon_url": "https://x.com/elonmusk/status/2135444358967218394",
+    "created_at_jst": "2026-12-23T03:36:24+09:00",
+    "type": "repost",
+    "source_author": "Jason Ginsberg",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Christmas is the perfect time to share Grok @Bot with your family. \n\nNo download required, just add Bot to any group chat",
+    "body_ja": "クリスマスは、家族とGrokのBotを共有するのにぴったりの時期だ。\n\nダウンロードは不要で、どのグループチャットにもBotを追加するだけでいい。",
+    "note_ja": "※ リポスト元の投稿が引用しているGrok Bot の投稿は次のとおり。\nGrok BotがiMessageで使えるようになった。\n\nBotに直接メッセージを送ることも、友だちとのグループチャットに参加させることもできる。\n\nその投稿には約41秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#Grok",
+      "#iMessage",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135436864228093952/vid/avc1/1280x720/6ODMfRb9XdPJ2r3R.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135436864228093952/img/TpHCm4lcTllzdDgg.jpg",
+        "source_label": "リポスト元の投稿が引用しているGrok Botの投稿の動画",
+        "duration_ms": 41000,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "id": "2135444956068372780",
+    "elon_url": "https://x.com/elonmusk/status/2135444956068372780",
+    "created_at_jst": "2026-12-23T03:38:46+09:00",
+    "type": "repost",
+    "source_author": "Rapid Response 47",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "\"A Christmas present for our nation's youngest Americans. @SpaceX shares officially landed in your kids' @TrumpAccounts.\"\n\nClaim your child’s account at https://t.co/FCBepWXDXU",
+    "body_ja": "私たちの国の最も幼いアメリカ人へのクリスマスプレゼントだ。\nスペースXの株式が、正式にあなたたちの子どもたちのトランプ口座に届いた。\n\nお子さんの口座を請求してほしい。",
+    "note_ja": "※ 約3分33秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#SpaceX",
+      "#トランプ口座",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135384135447236608/vid/avc1/720x406/G5FY0-NglDFUpa6G.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135384135447236608/img/QO1oVmUBFLMnuzQr.jpg",
+        "source_label": "リポスト元のRapid Response 47の投稿の動画",
+        "duration_ms": 213179,
+        "width": 720,
+        "height": 406
+      }
+    ]
+  },
+  {
+    "id": "2135445067729183011",
+    "elon_url": "https://x.com/elonmusk/status/2135445067729183011",
+    "created_at_jst": "2026-12-23T03:39:13+09:00",
+    "type": "reply",
+    "source_author": "Basil the Great",
+    "elon_text_en": "@BasilTheGreat !!",
+    "elon_text_ja": "!!",
+    "source_text_en": "A little girl explains what it's like going to school in the UK\n\n\"Asian boys coming up to me saying I'm gonna rape you\"\n\nThey should not have to live like this\n\nWe need to deport millions and millions from our country\n\nMake Britain safe for girls again",
+    "body_ja": "",
+    "note_ja": "※ 返信先のBasil the Great の投稿は次のとおり。\nイギリスで学校に通うのがどんなものか、幼い女の子が説明している。\n\nアジア系の男の子たちが私のところに来て、レイプしてやると言う。\n\n彼女たちはこんな生活をしなければならないはずがない。\n\n私たちは、何百万人、何百万人もの人々をこの国から追放する必要がある。\n\n再びイギリスを女の子たちにとって安全な場所にしよう。\n\nその投稿には約1分51秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2067118058460602368/vid/avc1/718x654/d1dzLFTnwFcxDxvt.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2067118058460602368/img/W_xRwvR30vYeL24O.jpg",
+        "source_label": "返信先のBasil the Greatの投稿の動画",
+        "duration_ms": 110712,
+        "width": 718,
+        "height": 654
+      }
+    ]
+  },
+  {
+    "id": "2135445249707151700",
+    "elon_url": "https://x.com/elonmusk/status/2135445249707151700",
+    "created_at_jst": "2026-12-23T03:39:56+09:00",
+    "type": "reply",
+    "source_author": "Mike Jones",
+    "elon_text_en": "@Mooseman905 @wokeandwoofing 😂",
+    "elon_text_ja": "😂",
+    "source_text_en": "@wokeandwoofing Next thing you know he will be providing internet to denied locations and advancing science!",
+    "body_ja": "",
+    "note_ja": "※ 返信先のMike Jones の投稿は次のとおり。\n次は、彼がアクセスを拒否された場所にインターネットを提供し、科学を前進させることになるだろう。\n\n返信先の投稿の返信先であるwokeandwoofing の投稿は次のとおり。\nもし私がイーロン・マスクの富を持っていたら、アメリカのすべての子どもに無料のお金をあげるだろう。\nただし、それが実際に彼がしていることなら、私は反対のことをするだろう。\nなぜなら、彼がしているなら、それはファシスト的なことだからだ。",
+    "hashtags": [
+      "#トランプ口座",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135445711621890323",
+    "elon_url": "https://x.com/elonmusk/status/2135445711621890323",
+    "created_at_jst": "2026-12-23T03:41:46+09:00",
+    "type": "repost",
+    "source_author": "Shana Diez",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Booster has cleared the way and Ship 43 is steadily on its way back to Starbase. A little gusty but within bounds right now.\n\nStill need to finish the last ops to put the ship on its return path. All I want for Christmas is a Starship…",
+    "body_ja": "ブースターは道を開け、シップ43は着実にスターベースへ戻る途中だ。\n少し風が強いが、今のところ許容範囲内だ。\n\nまだ、船を帰還経路に乗せる最後の作業を終える必要がある。\nクリスマスに欲しいのはスターシップだけだ…",
+    "note_ja": "",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135445798074916961",
+    "elon_url": "https://x.com/elonmusk/status/2135445798074916961",
+    "created_at_jst": "2026-12-23T03:42:07+09:00",
+    "type": "reply",
+    "source_author": "Basil the Great",
+    "elon_text_en": "@BasilTheGreat So many such cases",
+    "elon_text_ja": "そういう事例はとても多い。",
+    "source_text_en": "🚨HORRIFIC FOOTAGE FROM SOUTH AFRICA\n\n3 men confess on camera that they raided a white family's farm, murdered the father, and put the baby in the oven\n\nThey say they do not feel any remorse\n\nWhy?\n\nBecause the Father refused to hand over money to them\n\nThere is a literal genocide against Whites in South Africa and the world is silent because it is White people suffering\n\nThink of the decades apartheid was discussed across the world, the boycotts, the outrage\n\nBut for this there is nothing\n\nSouth Africa will fall apart soon, everybody knows it\n\nI just hope the White people escape before it is too late",
+    "body_ja": "",
+    "note_ja": "※ 返信先のBasil the Great の投稿は次のとおり。\n🚨南アフリカからの恐ろしい映像\n\n3人の男たちがカメラの前で、白人一家の農場を襲撃し、父親を殺害し、赤ん坊をオーブンに入れたと自白している。\n\n彼らは、何の後悔も感じていないと言っている。\n\nなぜか。\n\n父親が彼らに金を渡すことを拒んだからだ。\n\n南アフリカでは白人に対する文字どおりのジェノサイドが起きており、苦しんでいるのが白人だから世界は沈黙している。\n\n何十年ものあいだ、アパルトヘイトが世界中で議論され、ボイコットや怒りがあったことを思い出してほしい。\n\nしかし、これについては何もない。\n\n南アフリカはまもなく崩壊する。\n誰もがそれを知っている。\n\n白人たちが手遅れになる前に逃げ出せることを、私はただ願っている。\n\nその投稿には約2分46秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135389937297981440/vid/avc1/1280x716/p8Z4SCfJGPZG39k7.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135389937297981440/img/CJ6_hy9A2TuyJ0MA.jpg",
+        "source_label": "返信先のBasil the Greatの投稿の動画",
+        "duration_ms": 165700,
+        "width": 1280,
+        "height": 716
+      }
+    ]
+  },
+  {
+    "id": "2135445955600056570",
+    "elon_url": "https://x.com/elonmusk/status/2135445955600056570",
+    "created_at_jst": "2026-12-23T03:42:45+09:00",
+    "type": "repost",
+    "source_author": "Nayib Bukele",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "¡Feliz Navidad!",
+    "body_ja": "メリークリスマス。",
+    "note_ja": "※ 約44秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#クリスマス",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135190364931731456/vid/avc1/720x1280/XlJrhs8bKNqP678R.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135190364931731456/img/I_lyHn3MR5bNbkbC.jpg",
+        "source_label": "リポスト元のNayib Bukeleの投稿の動画",
+        "duration_ms": 43668,
+        "width": 1080,
+        "height": 1920
+      }
+    ]
+  },
+  {
+    "id": "2135445987028353154",
+    "elon_url": "https://x.com/elonmusk/status/2135445987028353154",
+    "created_at_jst": "2026-12-23T03:42:52+09:00",
+    "type": "repost",
+    "source_author": "Andrew Milich",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Today, start texting with @bot in iMessage. Bot can join your group chats, send and receive audio messages, and send pages to help you plan or shop.",
+    "body_ja": "今日から、iMessageでBotとメッセージのやり取りを始めよう。\nBotはグループチャットに参加し、音声メッセージを送受信し、計画や買い物を助けるページを送ることができる。",
+    "note_ja": "※ リポスト元の投稿が引用しているGrok Bot の投稿は次のとおり。\nGrok BotがiMessageで使えるようになった。\n\nBotに直接メッセージを送ることも、友だちとのグループチャットに参加させることもできる。\n\nその投稿には約41秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#Grok",
+      "#iMessage",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135436864228093952/vid/avc1/1280x720/6ODMfRb9XdPJ2r3R.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135436864228093952/img/TpHCm4lcTllzdDgg.jpg",
+        "source_label": "リポスト元の投稿が引用しているGrok Botの投稿の動画",
+        "duration_ms": 41000,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "id": "2135446259984978210",
+    "elon_url": "https://x.com/elonmusk/status/2135446259984978210",
+    "created_at_jst": "2026-12-23T03:43:57+09:00",
+    "type": "repost",
+    "source_author": "Teddy Schleifer",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Some of the backstory about how Elon Musk came to make one of America's largest ever charitable gifts.",
+    "body_ja": "イーロン・マスクが、アメリカ史上最大級の慈善寄付の一つをするに至った経緯の、いくつかの裏話。",
+    "note_ja": "※ 画像が2枚付いている。\n1枚目は、記事の一部の画像だ。\nその寄付は、最終的にまとまるまでの経緯が、いかにもマスク氏らしい気まぐれなものだった。\nガーストナー氏によると、彼は2年前にマスク氏と寄付について初めて話し、ゆっくりと働きかけてきたという。\nしかし、10月のある日、ガーストナー氏がカリフォルニア州メンローパークの自分のオフィスにいて、マスク氏が自分自身のXの投稿に返信し、さりげなく株式を寄付すると約束するのを目にするまで、それがついに実現するとは知らなかった。\n\n2枚目も、記事の続きの画像だ。\nガーストナー氏によると、二人の個人的な会話の中で、マスク氏はかなり実務に踏み込み、たとえば自分の個人の株式をトランプ口座に入れ、それが請求されないままになった場合にどうなるかについて、ガーストナー氏に問いかけていたという。\nガーストナー氏は、世界一の富豪であるマスク氏にとって、最も裕福で段取りのよい親たちだけが口座を請求する、という事態にならないことが非常に重要だったと述べた。\n\nイーロンは、急いで手続きをして認証を受けた人々にだけ渡すつもりなのではないか、という懸念が少しあった、とガーストナー氏は述べた。\n\nマスク氏は要求も厳しかった。\nガーストナー氏によると、別の場面では、スペースXのトップは、ここ数週間の関心の高まりのあと、トランプ口座の登録手続きに技術的な問題が起きていることに、本当に動揺していたという。",
+    "hashtags": [
+      "#トランプ口座",
+      "#慈善寄付",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaFxE6fXIAEaRdT.jpg",
+        "source_label": "リポスト元のTeddy Schleiferの投稿の画像",
+        "width": 1154,
+        "height": 354
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaFxE6XWYAAnF9B.png",
+        "source_label": "リポスト元のTeddy Schleiferの投稿の画像",
+        "width": 1196,
+        "height": 754
+      }
+    ]
+  },
+  {
+    "id": "2135446331082826180",
+    "elon_url": "https://x.com/elonmusk/status/2135446331082826180",
+    "created_at_jst": "2026-12-23T03:44:14+09:00",
+    "type": "reply",
+    "source_author": "Bradford G Smith (Brad)",
+    "elon_text_en": "@ALScyborg @SpaceX ❤️",
+    "elon_text_ja": "❤️",
+    "source_text_en": "I got a @SpaceX share for each of my kids!!!\n\nThank you, @elonmusk!",
+    "body_ja": "",
+    "note_ja": "※ 返信先のBradford G Smith (Brad) の投稿は次のとおり。\n子どもたち一人ひとりに、スペースXの株をもらった。\n\nありがとう、イーロン・マスク。\n\nその投稿には画像が1枚付いている。\n車いすに座って笑う青いTシャツの男性のイラストで、上部にTHANK YOU ELON!とあり、ロケットの絵とSPACEX SHAREと書かれた金色のカードが3枚並んでいる。",
+    "hashtags": [
+      "#SpaceX",
+      "#トランプ口座",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaKd_ZDaEAAW2hm.jpg",
+        "source_label": "返信先のBradford G Smith (Brad)の投稿の画像",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2135446549400522759",
+    "elon_url": "https://x.com/elonmusk/status/2135446549400522759",
+    "created_at_jst": "2026-12-23T03:45:06+09:00",
+    "type": "repost",
+    "source_author": "Evgenii Matsiuk",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "The new X Calls are here. Faster, more reliable, and with a lot more features.\nEverything a call should be.",
+    "body_ja": "新しいXの通話が登場した。\nより速く、より信頼でき、機能もずっと多い。\n通話のあるべき姿のすべてだ。",
+    "note_ja": "※ 約22秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#X",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135371929850720256/vid/avc1/720x900/B1-nIkD7tNdelIk_.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135371929850720256/img/WWoxT1GUgFx2OSl_.jpg",
+        "source_label": "リポスト元のEvgenii Matsiukの投稿の動画",
+        "duration_ms": 22000,
+        "width": 1080,
+        "height": 1350
+      }
+    ]
+  },
+  {
+    "id": "2135446597085352292",
+    "elon_url": "https://x.com/elonmusk/status/2135446597085352292",
+    "created_at_jst": "2026-12-23T03:45:18+09:00",
+    "type": "repost",
+    "source_author": "SpaceX",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "After being in orbit for ~21 hours, Starship is preparing for its deorbit burn and reentry for a return to launch site catch at Starbase",
+    "body_ja": "軌道上に約21時間いたあと、スターシップは、スターベースでの発射地点への帰還キャッチに向けて、軌道離脱燃焼と再突入の準備をしている。",
+    "note_ja": "※ リポスト元の投稿が引用しているSpaceX の投稿は次のとおり。\nスターシップの16回目の飛行を見てほしい。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135447387959394533",
+    "elon_url": "https://x.com/elonmusk/status/2135447387959394533",
+    "created_at_jst": "2026-12-23T03:48:26+09:00",
+    "type": "repost",
+    "source_author": "Sourcery with Molly O'Shea",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Elon biographer @ashleevance says @elonmusk is the only one building at China-level scale:\n\n“Between Tesla, SpaceX, even Neuralink for all the reasons we outlined, all the gigafactories, he’s the only one doing stuff on what I would consider sort of Chinese scale & then pushing manufacturing forward.”\n\n“I haven’t seen anybody else that’s really put a stake in the ground where we’re on that level & we’re pushing things that way.”",
+    "body_ja": "イーロンの伝記作家であるアシュリー・ヴァンスは、イーロン・マスクが中国並みの規模で建設している唯一の人物だと言っている。\n\nテスラ、スペースX、さらには私たちが説明したあらゆる理由からニューラリンク、すべてのギガファクトリーを合わせて、彼は私が中国規模と考えるようなことをしている唯一の人物であり、さらに製造業を前進させている。\n\n私たちがそのレベルにいて、物事をその方向へ押し進めている、と本当に旗を立てた人は、ほかに誰も見たことがない。",
+    "note_ja": "※ 約49秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135047883787476998/vid/avc1/1280x720/qBjaCSCK-kvqWD_S.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135047883787476998/img/c8KckMA5stJtAydB.jpg",
+        "source_label": "リポスト元のSourcery with Molly O'Sheaの投稿の動画",
+        "duration_ms": 48724,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135449381159780374",
+    "elon_url": "https://x.com/elonmusk/status/2135449381159780374",
+    "created_at_jst": "2026-12-23T03:56:21+09:00",
+    "type": "repost",
+    "source_author": "John Cleese",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "The idea behind muticulturalism is NOT to have one culture dominating all the others",
+    "body_ja": "多文化主義の背後にある考えは、一つの文化がほかのすべての文化を支配することではない。",
+    "note_ja": "※ リポスト元の投稿が引用しているBasil the Great の投稿は次のとおり。\n誰かにメリークリスマスと言うことのほうが、誰かを殺人について称賛することよりも悪い。\n\nようこそイスラムへ ☪️\n\n文明社会とは相容れない。\n\nその投稿には約32秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2134844197354270720/vid/avc1/968x720/EZ3U2Ym_aI6kDIqh.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2134844197354270720/img/seUYzHxMn33plCpJ.jpg",
+        "source_label": "リポスト元の投稿が引用しているBasil the Greatの投稿の動画",
+        "duration_ms": 32297,
+        "width": 968,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2135450804199043284",
+    "elon_url": "https://x.com/elonmusk/status/2135450804199043284",
+    "created_at_jst": "2026-12-23T04:02:01+09:00",
+    "type": "quote",
+    "source_author": "Sourcery with Molly O'Shea",
+    "elon_text_en": "Neuralink is many leagues ahead of any other brain interface technology. \n\nIt is designed to be invisible, flush with your skull and inductively charged, so that no one would know you had one, unless you told them.",
+    "elon_text_ja": "ニューラリンクは、ほかのどの脳インターフェース技術よりもはるかに先を行っている。\n\nそれは目に見えないように設計されており、頭蓋骨と面一で、誘導充電されるため、本人が言わない限り、誰もそれを装着しているとはわからない。",
+    "source_text_en": "Neuralink’s brain implant is the size of a quarter, wireless, & hidden under your hair",
+    "body_ja": "",
+    "note_ja": "※ 引用されているSourcery with Molly O'Shea の投稿は次のとおり。\nニューラリンクの脳インプラントは25セント硬貨ほどの大きさで、ワイヤレスで、髪の下に隠れている。\n\nアシュリー・ヴァンスは、その装置自体が大きく過小評価されていると言っている。\n\n比較対象になるのは、ユタアレイと呼ばれるもので、実際のチップは小さく、空気圧の小さなハンマーで脳に打ち込まれる。\n\nその上に載る装置は、ほとんど私のこぶしほどの大きさだ。\nそして通常は2つあるので、その装置を使えるのは病院の中だけで、12人が必要になる。\n\n一方、ニューラリンクは25セント硬貨ほどの大きさだ。\n小さなチップだ。\nワイヤレスで、バッテリーは何時間も、何時間も持つ。\n\nノーランドを見れば、その上に髪が生えているが、彼が脳インプラントを持っているとは決してわからないだろう。\n見つけるには、本当に触ってみる必要がある。\n\nその投稿には約3分2秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#Neuralink",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135395926827216896/vid/avc1/1280x720/2xU9Z6HOhGCkf4rY.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135395926827216896/img/oKyUjKOQz05iZR5z.jpg",
+        "source_label": "引用元のSourcery with Molly O'Sheaの投稿の動画",
+        "duration_ms": 182078,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
   }
 ]
