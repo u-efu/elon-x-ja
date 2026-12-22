@@ -24034,5 +24034,23 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2135414445786497310",
+    "elon_url": "https://x.com/elonmusk/status/2135414445786497310",
+    "created_at_jst": "2026-12-23T01:37:32+09:00",
+    "type": "repost",
+    "source_author": "i like teslas",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "This is the nicest thing anyone has ever done for American kids and families",
+    "body_ja": "これは、アメリカの子どもたちと家族のために誰かがしたことの中で、最も優しいことだ。",
+    "note_ja": "※ リポスト元の投稿が引用しているElon Musk の投稿は次のとおり。\nお子さんがスペースXの株式を受け取る際に何か問題があれば、知らせてほしい。\nすぐに対応する。",
+    "hashtags": [
+      "#SpaceX",
+      "#トランプ口座",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
