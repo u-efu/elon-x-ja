@@ -24986,5 +24986,49 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2135452831054250171",
+    "elon_url": "https://x.com/elonmusk/status/2135452831054250171",
+    "created_at_jst": "2026-12-23T04:10:04+09:00",
+    "type": "reply",
+    "source_author": "Billboard Chris 🌎",
+    "elon_text_en": "@BillboardChris Add them to a group chat",
+    "elon_text_ja": "グループチャットに追加すればいい。",
+    "source_text_en": "Idea for Grok Bot: let our bots talk to each other. @elonmusk \n\nWhen I have a good idea that’s helpful for a friend, I should be able to tell my bot to send a task or playbook straight to their bot so it can get to work for them right away.\n\nThink about how fast allies could multiply each other's work if our AI agents could collaborate directly.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のBillboard Chris 🌎 の投稿は次のとおり。\nGrok Botへのアイデアだ。\n私たちのボット同士が話せるようにしてほしい。\nイーロン・マスク。\n\n友人の役に立つ良いアイデアがあるとき、自分のボットに、タスクや手順書を相手のボットへ直接送るよう伝えられるべきだ。\nそうすれば、相手のためにすぐに作業を始められる。\n\n私たちのAIエージェントが直接協力できれば、味方同士がどれほど速く互いの仕事を増やせるか考えてみてほしい。",
+    "hashtags": [
+      "#Grok",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135452980912828433",
+    "elon_url": "https://x.com/elonmusk/status/2135452980912828433",
+    "created_at_jst": "2026-12-23T04:10:40+09:00",
+    "type": "repost",
+    "source_author": "PsyopAnime",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Mission success",
+    "body_ja": "ミッション成功。",
+    "note_ja": "※ 約1分49秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135132666785624065/vid/avc1/1280x720/eW3LpXFOMDfcYp2x.mp4",
+        "preview_image_url": "https://pbs.twimg.com/media/HaGD-sLXwAATRx-.jpg",
+        "source_label": "リポスト元のPsyopAnimeの投稿の動画",
+        "duration_ms": 109438,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
   }
 ]
