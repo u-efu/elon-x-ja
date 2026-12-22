@@ -24340,5 +24340,142 @@
         "height": 716
       }
     ]
+  },
+  {
+    "id": "2135435113030894031",
+    "elon_url": "https://x.com/elonmusk/status/2135435113030894031",
+    "created_at_jst": "2026-12-23T02:59:40+09:00",
+    "type": "repost",
+    "source_author": "Dan",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "time to shut down the data centers",
+    "body_ja": "データセンターを止める時だ。",
+    "note_ja": "※ 約32秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#AI",
+      "#データセンター",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135107570524139521/vid/avc1/720x1160/HQRw-2kp0Db2v1tN.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135107570524139521/img/nnHxczl_XjZJ8rT_.jpg",
+        "source_label": "リポスト元のDanの投稿の動画",
+        "duration_ms": 32158,
+        "width": 720,
+        "height": 1160
+      }
+    ]
+  },
+  {
+    "id": "2135435792399155321",
+    "elon_url": "https://x.com/elonmusk/status/2135435792399155321",
+    "created_at_jst": "2026-12-23T03:02:22+09:00",
+    "type": "reply",
+    "source_author": "John Cleese",
+    "elon_text_en": "@JohnCleese 😂",
+    "elon_text_ja": "😂",
+    "source_text_en": "You'd better\n\nHe'd fall over otherwise",
+    "body_ja": "",
+    "note_ja": "※ 返信先のJohn Cleese の投稿は次のとおり。\nそうしたほうがいい。\n\nさもないと彼は倒れてしまう。\n\n返信先の投稿が引用しているLee の投稿は次のとおり。\nあなたはジョン・クリースを支持し、味方しているだろうか。\n\nその投稿には画像が1枚付いている。\n白い口ひげのジョン・クリースが、紺色のポロシャツを着て微笑んでいる写真だ。",
+    "hashtags": [
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaInH7dWUAA46FV.jpg",
+        "source_label": "返信先の投稿が引用しているLeeの投稿の画像",
+        "width": 345,
+        "height": 460
+      }
+    ]
+  },
+  {
+    "id": "2135435830412063015",
+    "elon_url": "https://x.com/elonmusk/status/2135435830412063015",
+    "created_at_jst": "2026-12-23T03:02:31+09:00",
+    "type": "repost",
+    "source_author": "Scott Manley",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "SpaceX just confirmed we're go for a tower catch:",
+    "body_ja": "スペースXは、タワーでのキャッチに向けて準備が整ったと確認したばかりだ。",
+    "note_ja": "※ 約8秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135431110024912896/vid/avc1/1280x720/SPC0JK0sLMPjAtFG.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135431110024912896/img/6DrcycT349uQm9Q2.jpg",
+        "source_label": "リポスト元のScott Manleyの投稿の動画",
+        "duration_ms": 7766,
+        "width": 2560,
+        "height": 1440
+      }
+    ]
+  },
+  {
+    "id": "2135436168946676112",
+    "elon_url": "https://x.com/elonmusk/status/2135436168946676112",
+    "created_at_jst": "2026-12-23T03:03:51+09:00",
+    "type": "quote",
+    "source_author": "SpaceX",
+    "elon_text_en": "Starship is about to reentry the atmosphere and attempt to be caught by the tower!",
+    "elon_text_ja": "スターシップは、まもなく大気圏に再突入し、タワーによるキャッチを試みる。",
+    "source_text_en": "Watch Starship Flight 16",
+    "body_ja": "",
+    "note_ja": "※ 引用されているSpaceX の投稿は次のとおり。\nスターシップの16回目の飛行を見てほしい。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135436235976143086",
+    "elon_url": "https://x.com/elonmusk/status/2135436235976143086",
+    "created_at_jst": "2026-12-23T03:04:07+09:00",
+    "type": "repost",
+    "source_author": "Elon Musk",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Starship is about to reentry the atmosphere and attempt to be caught by the tower!",
+    "body_ja": "スターシップは、まもなく大気圏に再突入し、タワーによるキャッチを試みる。",
+    "note_ja": "※ リポスト元の投稿が引用しているSpaceX の投稿は次のとおり。\nスターシップの16回目の飛行を見てほしい。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135436244632953307",
+    "elon_url": "https://x.com/elonmusk/status/2135436244632953307",
+    "created_at_jst": "2026-12-23T03:04:09+09:00",
+    "type": "repost",
+    "source_author": "SpaceX",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Watch Starship Flight 16",
+    "body_ja": "スターシップの16回目の飛行を見てほしい。",
+    "note_ja": "",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
