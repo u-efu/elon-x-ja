@@ -25030,5 +25030,51 @@
         "height": 1080
       }
     ]
+  },
+  {
+    "id": "2135458009702666748",
+    "elon_url": "https://x.com/elonmusk/status/2135458009702666748",
+    "created_at_jst": "2026-12-23T04:30:39+09:00",
+    "type": "post",
+    "source_author": "Elon Musk",
+    "elon_text_en": "Starship entering the atmosphere",
+    "elon_text_ja": "",
+    "source_text_en": "",
+    "body_ja": "スターシップが大気圏に突入している。",
+    "note_ja": "※ 約24秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135456785905459201/vid/avc1/1280x720/Jxr8BPcyKoHvvN2P.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135456785905459201/img/XHhjPHUvQyP_abUO.jpg",
+        "source_label": "イーロン・マスクの投稿の動画",
+        "duration_ms": 24370,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135458092158787834",
+    "elon_url": "https://x.com/elonmusk/status/2135458092158787834",
+    "created_at_jst": "2026-12-23T04:30:58+09:00",
+    "type": "repost",
+    "source_author": "SMB Attorney",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok Bot ordered Ramen takeout for me tonight.\n\nUnfortunately, when I showed up, they hadn’t prepared the order b/c they knew it was AI and were worried it was fake. \n\nI then spent 45 minutes demoing Grok Bot for the Japanese-American owner. \n\nIt could legitimately transform his business. \n\nYou could see his eyes light up.\n\nWe’re living through a tech revolution and it’s awesome, guys.",
+    "body_ja": "今夜、Grok Botが私のためにラーメンのテイクアウトを注文してくれた。\n\n残念ながら、私が店に着くと、AIだとわかっていて偽の注文ではないかと心配したため、注文は用意されていなかった。\n\nそのあと私は、日系アメリカ人の店主に45分間、Grok Botのデモをした。\n\nそれは本当に彼のビジネスを変える可能性がある。\n\n彼の目が輝くのがわかった。\n\n私たちは技術革命のただ中を生きていて、それはすばらしいことだ。",
+    "note_ja": "※ 数値は確認していない。",
+    "hashtags": [
+      "#Grok",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
