@@ -23465,5 +23465,202 @@
         "height": 4096
       }
     ]
+  },
+  {
+    "id": "2135254952536863081",
+    "elon_url": "https://x.com/elonmusk/status/2135254952536863081",
+    "created_at_jst": "2026-12-22T15:03:46+09:00",
+    "type": "reply",
+    "source_author": "Arthur MacWaters",
+    "elon_text_en": "@ArthurMacwaters Yes",
+    "elon_text_ja": "そうだ。",
+    "source_text_en": "this is insane \n\nas of now, the **MAJORITY** of all AI R&D work at Anthropic is done by Claude \n\ncan you feel the singularity?!",
+    "body_ja": "",
+    "note_ja": "※ 返信先のArthur MacWaters の投稿は次のとおり。\nこれは常軌を逸している。\n\n現時点で、AnthropicのAI研究開発業務の過半数がClaudeによって行われている。\n\nシンギュラリティを感じられるか。\n\nその投稿には画像が1枚付いている。\nAnthropic R&D Automation Indexと題されたグラフで、AL0からAL5までの自動化レベル別にAI研究開発業務の割合の推移が示されている。\nAL4以上の割合は2025年8月のほぼ0パーセントから右肩上がりに増え、最新時点で51パーセントに達している。\n\n返信先の投稿が引用しているAndrew Curran の投稿は次のとおり。\n待ちに待ったAL4の数値がついに出た。\n8月から倍増している。\n初めて、Anthropicで行われるAI研究開発業務の半分以上である51パーセントをClaudeが主導するようになった。\n現在Claudeは、Anthropicのメインコードベースにマージされる変更全体の96.4パーセントを書いている。\nその結果、貢献者1人あたりのコード行数は2021年から2024年のAnthropic平均の147倍に増えた。\nClaudeはモデル開発業務の58パーセントも主導している。\n\nこの完全な定義は、Claudeが主導し、大まかな依頼から作業の大半を最初から最後まで完遂し、人間は監督や軌道修正、成果物の承認を行うというものだ。\nAnthropicは、恐ろしく聞こえるという理由でClaude主導という表現をやめたがっている。\nだが私はあえて残しておく。\n恐ろしく聞こえるからだ。\n\nその投稿にも同じグラフ画像が1枚付いている。\n数値は確認していない。",
+    "hashtags": [
+      "#Claude",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaHxdUdaEAEL7ut.jpg",
+        "source_label": "返信先のArthur MacWatersの投稿の画像",
+        "width": 988,
+        "height": 555
+      }
+    ]
+  },
+  {
+    "id": "2135255206136811570",
+    "elon_url": "https://x.com/elonmusk/status/2135255206136811570",
+    "created_at_jst": "2026-12-22T15:04:46+09:00",
+    "type": "repost",
+    "source_author": "X Freeze",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "SpaceX’s Dan Huot just shared an incredible animation showing how rocket reusability completely transformed the frequency of spaceflight\n\nIn Falcon’s early days, achieving double-digit launches in a single year was considered a remarkable achievement\n\nFast forward to 2025, and SpaceX completed 165 Falcon launches in a single year, averaging one launch every 2.2 days\n\nImproved reliability has also dramatically reduced the impact of rocket launches on commercial aviation\n\n• Nearly 45% reduction in airspace closures for Falcon\n• Airspace reopening approximately 3 minutes after liftoff\n• All restricted airspace reopened within 11 minutes following Starship Flight 15’s liftoff\n\nSpaceX is now applying everything it learned from Falcon to Starship, with the ultimate goal of making spaceflight as routine as air travel",
+    "body_ja": "スペースXのダン・フオットが、ロケットの再利用によって宇宙飛行の頻度がどれほど一変したかを示す素晴らしいアニメーションを公開した。\n\nファルコンの初期には、1年に2桁の打ち上げを達成するだけでも目覚ましい成果とみなされていた。\n\n時が進んで2025年、スペースXは1年間で165回のファルコン打ち上げを完了し、平均すると2.2日に1回の打ち上げとなった。\n\n信頼性の向上によって、ロケット打ち上げが民間航空に与える影響も劇的に減った。\n\n・ファルコンに伴う空域閉鎖を約45パーセント削減\n・打ち上げから約3分後に空域を再開放\n・スターシップ・フライト15の打ち上げ後、すべての制限空域を11分以内に再開放\n\nスペースXは現在、ファルコンで学んだすべてをスターシップに応用しており、宇宙飛行を航空旅行と同じくらい日常的なものにすることを最終目標にしている。",
+    "note_ja": "※ 約1分16秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#SpaceX",
+      "#スターシップ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135119165426212864/vid/avc1/1280x720/BL9jdrkgzZmfGF2E.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135119165426212864/img/1UDhA2RAIRajTxSr.jpg",
+        "source_label": "リポスト元のX Freezeの投稿の動画",
+        "duration_ms": 76400,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2135255472685076918",
+    "elon_url": "https://x.com/elonmusk/status/2135255472685076918",
+    "created_at_jst": "2026-12-22T15:05:50+09:00",
+    "type": "repost",
+    "source_author": "Andrew McCarthy",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "I just looked at some of the photos from my remote cameras I left near the pad, and WOW! \n\nLook at the pattern of the engines burning- compensating for one of the center engines that was out.\n\nIncredibly robust design",
+    "body_ja": "発射台の近くに置いたリモートカメラの写真の一部をちょうど見たところだが、すごいな。\n\n燃焼しているエンジンのパターンを見てほしい。\n停止した中央エンジンの1基を補っている。\n\n信じられないほど頑丈な設計だ。",
+    "note_ja": "※ 画像が1枚付いている。\n青空の下、B23と書かれたスーパーヘビー・ブースターの下部を下から見上げた写真だ。\n並んだ多数の黒いエンジンノズルのうち、中央付近の数基が赤紫色やオレンジ色の炎を噴き出しており、1基が消えた状態を補うように偏った配置で燃焼している様子が鮮明に写っている。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaGjy9LWoAAMjZp.jpg",
+        "source_label": "リポスト元のAndrew McCarthyの投稿の画像",
+        "width": 1320,
+        "height": 1854
+      }
+    ]
+  },
+  {
+    "id": "2135256145409302701",
+    "elon_url": "https://x.com/elonmusk/status/2135256145409302701",
+    "created_at_jst": "2026-12-22T15:08:30+09:00",
+    "type": "repost",
+    "source_author": "Arthur MacWaters",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "day in the life during the singularity \n\n> wake up \n> openai releases insane model \n> anthropic releases insane model \n> SpaceX catches v3 booster \n> rumors another millenium problem has been solved\n> scroll x dot com with my terminally online friends \n> go to bed \n> can’t sleep \n> too excited",
+    "body_ja": "シンギュラリティのさなかの一日だ。\n\n・目を覚ます\n・OpenAIがとんでもないモデルを出す\n・Anthropicがとんでもないモデルを出す\n・スペースXがV3ブースターをキャッチする\n・また別のミレニアム懸賞問題が解かれたといううわさが流れる\n・ネット漬けの友人たちとXを眺める\n・ベッドに入る\n・眠れない\n・興奮しすぎている",
+    "note_ja": "※ リポスト元の投稿が引用しているArthur MacWaters の投稿は次のとおり。\n歴史の夜明けのほんの一瞬を除けば、船という言葉は宇宙船を意味するようになる。\nアーサー・C・クラークの言葉だ。\n\nスペースXのチームに心からのお祝いを送る。\nこれこそまさに宇宙航行文明の夜明けだ。\n\n度肝を抜かれた。\n\nその投稿には約31秒の動画が付いているが、内容は確認していない。\n\nさらにその投稿が引用しているElon Musk の投稿は次のとおり。\nスターシップ本体とブースターの両方をキャッチすることがこれほど決定的に重要なのは、完全な再利用性こそが人類が多惑星種になるために不可欠な根本的ブレークスルーだからだ。",
+    "hashtags": [
+      "#スターシップ",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135244077662969856/vid/avc1/720x1280/Uv7B20KtKSYBSMMp.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135244077662969856/img/mJbN28yDKZ5X9FVv.jpg",
+        "source_label": "リポスト元の投稿が引用しているArthur MacWatersの投稿の動画",
+        "duration_ms": 31291,
+        "width": 720,
+        "height": 1280
+      }
+    ]
+  },
+  {
+    "id": "2135256345037185403",
+    "elon_url": "https://x.com/elonmusk/status/2135256345037185403",
+    "created_at_jst": "2026-12-22T15:09:18+09:00",
+    "type": "reply",
+    "source_author": "Ano",
+    "elon_text_en": "@anomsiiwa So many amazing people at SpaceX",
+    "elon_text_ja": "スペースXには本当に素晴らしい人たちがたくさんいる。",
+    "source_text_en": "This kid drinking three white Monsters in Mission Control is the reason Starship didn't burn up coming back from space.\n\nHis name is Daniel Reed, and he works on Starship's heat shield tiles at SpaceX.\n\nJust two years ago, Daniel was finishing his mechanical engineering degree at the University of Waterloo in Canada, playing college baseball and building race cars on the school's Formula Motorsports team. He joined SpaceX right after graduation in 2024, started out working on Falcon nose cones, and moved over to Starship's heat shield team.\n\nStarship is covered in around 20,000 individual heat shield tiles. If even one important tile shakes loose during liftoff, superheated air can tear right through the ship on the way back down. Before Flight Control can give Starship permission to fly back over land, someone has to look through live camera feeds from orbit frame by frame to make sure the heat shield is still intact.\n\nDuring Flight 15's 24 hours in orbit, that job fell on Daniel.\n\nWhen a coworker walked past and asked how he had already finished all three Monsters, he barely looked up from his monitor because he couldn't afford to miss a single damaged tile. After this clip went viral on X, Daniel jumped into the replies himself, saying he was having a blast during that shift, and his team literally just got their own mini fridge at Mission Control ahead of the next flight.\n\nThe rocket catch looks effortless on the livestream because young engineers like Daniel stay locked onto their screens until the ship is safely back on the ground.\n\nGive @DanielReedj6sh a follow. These are the people actually making life multiplanetary.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のAno の投稿は次のとおり。\nミッションコントロールで白いモンスターを3本飲んでいるこの若者こそ、スターシップが宇宙から帰還するときに燃え尽きなかった理由だ。\n\n彼の名前はダニエル・リードで、スペースXでスターシップの耐熱タイルを担当している。\n\nほんの2年前、ダニエルはカナダのウォータールー大学で機械工学の学位を終えようとしており、大学野球をしながら大学のフォーミュラ・モータースポーツチームでレーシングカーを作っていた。\n2024年に卒業するとすぐスペースXに入社し、最初はファルコンのノーズコーンを担当してから、スターシップの耐熱タイルチームに移った。\n\nスターシップは約2万枚の個別の耐熱タイルで覆われている。\n打ち上げ時に重要なタイルが1枚でも外れると、帰還時に超高温の空気が機体を突き破るおそれがある。\n飛行管制がスターシップに陸上への帰還飛行を許可する前に、誰かが軌道上からのライブカメラ映像を1コマずつ確認し、耐熱シールドが無傷であることを確かめなければならない。\n\nフライト15の24時間にわたる軌道滞在の間、その任務はダニエルに委ねられた。\n\n同僚が通りかかり、どうやってもう3本ともモンスターを飲み干したのかと尋ねたとき、彼は1枚の損傷したタイルも見逃せないため、モニターからほとんど目を離さなかった。\nこの映像がXで拡散されたあと、ダニエル本人が返信欄に現れ、そのシフトは最高に楽しかったと語り、次の飛行に向けてチーム専用の小型冷蔵庫がミッションコントロールに届いたばかりだという。\n\nロケットのキャッチがライブ配信でいとも簡単そうに見えるのは、ダニエルのような若いエンジニアたちが、機体が無事に地上に戻るまで画面に張り付き続けているからだ。\n\nダニエル・リードをフォローしてほしい。\n彼らこそ、人類の多惑星化を実際に実現している人たちだ。\n\nその投稿には約12秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#SpaceX",
+      "#スターシップ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2134958527215222784/vid/avc1/1280x720/ZsF-4MmbBAHMI6L4.mp4",
+        "preview_image_url": "https://pbs.twimg.com/media/HaDlm8uagAAi2T_.jpg",
+        "source_label": "返信先のAnoの投稿の動画",
+        "duration_ms": 12213,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "id": "2135257529169158499",
+    "elon_url": "https://x.com/elonmusk/status/2135257529169158499",
+    "created_at_jst": "2026-12-22T15:14:00+09:00",
+    "type": "repost",
+    "source_author": "Rothmus 🏴",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Christmas came early. My kids each got 2 shares of $SPCX in their Trump accounts.\n\nMerry Christmas @elonmusk and @SpaceX! ✝️🎄🎅\n\nThank you for the generosity!",
+    "body_ja": "クリスマスが早くやってきた。\n子どもたちがそれぞれトランプ口座でスペースX株を2株ずつ受け取った。\n\nイーロン・マスクとスペースX、メリークリスマス。✝️🎄🎅\n\n気前の良さに感謝する。",
+    "note_ja": "※ 画像が1枚付いている。\nアプリ上のSPCX株券画面のスクリーンショットだ。\nスペースXの2株の株券画像とSPCXの文字の下に、308ドル相当のスペースX株2株と表示されている。\nその下には、子どもの名前を黒く塗りつぶしたあとに、史上最高の時代に生まれたことや、他の惑星へ向かうロケット、世界をつなぐスターリンク衛星、科学的発見を進めるGrokの超知能、そしてその未来の一部を今所有しているというメッセージと完了ボタンが載っている。\n数値は確認していない。",
+    "hashtags": [
+      "#SpaceX",
+      "#トランプ口座",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaE_KNqWYAE9O3J.jpg",
+        "source_label": "リポスト元のRothmus 🏴の投稿の画像",
+        "width": 1052,
+        "height": 2048
+      }
+    ]
+  },
+  {
+    "id": "2135258806812823955",
+    "elon_url": "https://x.com/elonmusk/status/2135258806812823955",
+    "created_at_jst": "2026-12-22T15:19:05+09:00",
+    "type": "repost",
+    "source_author": "No Safe Words",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Tesla is not a luxury brand.\n\nSterling just paid extra money so that he could shit can his Mercedes S class before the lease was over.\nIt was a profitable calculation because he knew he had to buy his time back.\n\nWhat is your time worth?",
+    "body_ja": "テスラは高級車ブランドではない。\n\nスターリングはリース期間が終わる前にメルセデスSクラスを手放すため、わざわざ追加費用を払った。\n自分の時間を取り戻す必要があるとわかっていたから、割に合う計算だったのだ。\n\nあなたの時間にはどれだけの価値があるか。",
+    "note_ja": "※ 約1分58秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#EV",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135018582170030080/vid/avc1/720x1428/g8SIB-CaWt1JFy5L.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135018582170030080/img/jCFFveSFJUjv6jh_.jpg",
+        "source_label": "リポスト元のNo Safe Wordsの投稿の動画",
+        "duration_ms": 118276,
+        "width": 1112,
+        "height": 2208
+      }
+    ]
   }
 ]
