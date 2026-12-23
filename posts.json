@@ -25900,5 +25900,86 @@
         "height": 1920
       }
     ]
+  },
+  {
+    "id": "2135548985863802978",
+    "elon_url": "https://x.com/elonmusk/status/2135548985863802978",
+    "created_at_jst": "2026-12-23T10:32:09+09:00",
+    "type": "repost",
+    "source_author": "Antonio Gracias",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "What an amazing Christmas gift to all the kids who are our new shareholders! Welcome to the family. It is now a matter of when, not if we become a multi-planetary species. I’m so grateful to the entire SpaceX team!! Thank you! https://t.co/uLdPdM9ZNw",
+    "body_ja": "私たちの新しい株主となったすべての子どもたちへの、なんて素晴らしいクリスマスプレゼントだろう。\n家族へようこそ。\n私たちが複数の惑星に住む種になるのは、もはやするかどうかではなく、いつするかの問題だ。\nスペースXのチーム全体に、とても感謝している。\nありがとう。",
+    "note_ja": "※ リポスト元の投稿が引用しているElon Musk の投稿は次のとおり。\nつかまえられるなら、つかまえろ。\n\nその投稿には約30秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135461960460242945/vid/avc1/1280x720/R_qnlf1zgeFHPt86.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135461960460242945/img/nUUAyMR4035AW6qJ.jpg",
+        "source_label": "リポスト元の投稿が引用しているElon Muskの投稿の動画",
+        "duration_ms": 29790,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135549095003795556",
+    "elon_url": "https://x.com/elonmusk/status/2135549095003795556",
+    "created_at_jst": "2026-12-23T10:32:35+09:00",
+    "type": "repost",
+    "source_author": "Mauro Prina",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "proud to unlock an new way for humans in the solar system and in the universe https://t.co/zKtZstH3Hn",
+    "body_ja": "太陽系と宇宙で、人間のための新しい道を切り開けたことを誇りに思う。",
+    "note_ja": "※ リポスト元の投稿が引用しているElon Musk の投稿は次のとおり。\n今日、史上初めて、軌道ロケットが機体全体として回収された。\n\nシップとブースターはどちらも良好な状態で、再び飛行する予定だ。\n再利用性は、生命を複数の惑星に広げるために必要な根本的な突破口だ。\n使い捨てロケットでは、実用上、それを実現することは不可能だからだ。\n\nすばらしいスペースXのチームに、おめでとう。\n史上最高のロケット技術者たちだ。\n\n✨ Ad Astra ✨",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135549533555662937",
+    "elon_url": "https://x.com/elonmusk/status/2135549533555662937",
+    "created_at_jst": "2026-12-23T10:34:20+09:00",
+    "type": "quote",
+    "source_author": "Samuel Marks",
+    "elon_text_en": "2027 will be super weird",
+    "elon_text_ja": "2027年は、とても奇妙な年になるだろう。",
+    "source_text_en": "Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It’s been a few months since I’ve seen one of my coworkers reading or writing code. Instead Anthropic employees work by chatting with an agent that goes on to autonomously write code, run experiments, and launch jobs to Anthropic’s clusters, interacting with other agents or humans as needed to gather information and get unblocked. There are more inter-agent messages sent each day than there are daily comments on Reddit.\n\nWhen you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.\n\nAs you might imagine, this is … pretty crazy. Our agents—who almost exclusively interact with other agents and rarely get direct communication from humans—invent their own jargon and bureaucracy. Sometimes an agent tells me that I’m not allowed to do something because of a rule that another agent invented with no clear purpose I can understand. Looking at the logs of inter-agent communications is extremely disorienting, as you need to parse pages of dense technical material and made-up jargon, all written in heavy Claudish.\n\nPutting all of this together, it’s not surprising that when METR tried to investigate the most concerning behaviors that occur during Anthropic’s internal use of Claude… they found it very difficult to understand what’s going on. Anthropic does too! This is why we are working hard to improve our monitoring of internal agent traffic for misaligned behaviors.",
+    "body_ja": "",
+    "note_ja": "※ 引用されているSamuel Marks の投稿は次のとおり。\nAnthropic内部の仕事の大半は、相互作用する膨大な数のマルチエージェントシステムによって行われている。\n同僚がコードを読んだり書いたりしているのを見たのは、もう数か月前になる。\nその代わりに、Anthropicの社員はエージェントとチャットすることで仕事をしている。\nそのエージェントは、自律的にコードを書き、実験を行い、Anthropicのクラスターにジョブを投入し、情報を集めたり行き詰まりを解消したりするために、必要に応じて他のエージェントや人間とやり取りする。\n毎日送られるエージェント同士のメッセージは、Redditの1日のコメント数よりも多い。\n\nAnthropicを思い浮かべるときは、数千人の人間からなる会社が、それより10倍大きく、人間よりもかなり速く働くAIエージェントの影の会社をなんとか制御しようとしている姿を思い浮かべるべきだ。\n\n想像できるとおり、これはかなり異常だ。\n私たちのエージェントは、ほぼもっぱら他のエージェントとやり取りし、人間から直接連絡を受けることはまれで、独自の専門用語と官僚的な手続きを作り出している。\nときどきエージェントは、別のエージェントが作った、私が理解できる明確な目的のない規則を理由に、何かをしてはいけないと私に言う。\nエージェント同士のやり取りのログを見るのは、とても見当がつかなくなる。\n密度の高い技術的な内容と、作り出された専門用語が何ページにもわたって並び、そのすべてが濃いクロード語で書かれているからだ。\n\nこれらを合わせると、METRが、Anthropicの内部でのClaudeの利用中に起きる最も懸念される行動を調査しようとしたとき、何が起きているのかを理解するのが非常に難しいと感じたのも不思議ではない。\nAnthropicもそうだ。\nだから私たちは、整合していない行動がないか、内部のエージェント通信の監視を改善するために懸命に取り組んでいる。\n\nその投稿には画像が1枚付いている。\nMETRの図で、Anthropicが相互接続されたエージェントの集合を大規模に委任していることを示している。\n円はMETRが調査で使った1007のエージェント集合の一つを表し、灰色の線はエージェント集合のメッセージボード上のメッセージ、緑の線はMETRの研究者とのやり取りを示す。\n上部にAjeya Cotra、Josh Engels、Ryan Greenblatt、Lev McKinneyの名前があり、多数の青い円や紫、黄、赤の点と線が密集している。\n\n引用されている投稿の返信先であるSamuel Marks の投稿は次のとおり。\n本題に入る前に、METRの整合性に関する最終的な主観的結論に私が同意しないと言うとき、それはどういう意味だろうか。\nなぜそうなるのか。\nMETRが悪い仕事をしたと思っているのか。\n\nいや、METRが事実の誤りを犯した、あるいはそれ以外に悪い仕事をしたと思うから、最終的な結論に反対しているわけではない。\n彼らは素晴らしい仕事をしたと思っている。\nそして、彼らが間違っていることを示す説得力のある証拠があるわけでもない。\nむしろ、AIはとても新しい技術で、AIの整合性は科学として未成熟なので、合理的な専門家同士が現場の事実については一致しながら、解釈や最終的な結論については意見が分かれることがある。\n私は最近、このことについてここに書いた。\n\nこれらの意見の相違の重大さを考えると、正面から向き合うことが重要で、単に意見の相違を認め合うだけで済ませるべきではない。\n私たちはMETRと協力して、Anthropicが整合性評価の科学を前進させるために実施できる実験を特定している。\nはっきり言えば、一部の意見の相違は実験で決着をつけるのが難しいかもしれないし、必要な科学がAI開発の急速な変化に追いつけないかもしれない。\nこれが、AI開発のペースを抑えることが重要だと私が考える理由の一つだ。\nしかし、意見が分かれる領域を実証的に調べることが、正しい第一歩だと思う。\n\n返信先の投稿が引用しているSamuel Marks の投稿は次のとおり。\nまず、リスク評価を条件にAI開発を進めるためには、リスクをどう評価するかを知る必要がある。\n\n一部の安全性が重要な産業では、セーフティケースと呼ばれる構造化された議論によってリスクを評価する。\nたとえば、CERNの大型ハドロン衝突型加速器のセーフティケースは、主張、疑問、反論を、CERNの専門家が検証した509ノードのグラフに整理したものだった。\nここにその一部がある。\n\n多くの人は、AIのリスク評価もこのように行われると想像している。\nそうではない。\nAIは科学的基盤が未成熟なとても新しい技術なので、最先端のAIによるリスクを確信を持って評価する方法を、誰も知らない。\n異なる専門家が同じ事実を見て、まったく異なる結論を出すことがある。\n\nリスク評価がより成熟すれば、AI開発の条件として機能できるようになるかもしれない。\nしかし、それには時間がかかる。\nそれまでの間は、別のことをする必要がある。\n\nその投稿には画像が1枚付いている。\n大型ハドロン衝突型加速器のビーム損失監視について、主張、疑問、反論を箱や楕円でつないだフロー図の一部だ。\n下のほうにはOKと書かれた緑の丸が2つある。\n数値は確認していない。",
+    "hashtags": [
+      "#Claude",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaLWG_0a8AAGCW9.jpg",
+        "source_label": "引用元のSamuel Marksの投稿の画像",
+        "width": 871,
+        "height": 1200
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZxIzhbaIAAjWTn.jpg",
+        "source_label": "返信先の投稿が引用しているSamuel Marksの投稿の画像",
+        "width": 1338,
+        "height": 1546
+      }
+    ]
   }
 ]
