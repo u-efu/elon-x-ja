@@ -28058,5 +28058,34 @@
         "height": 1080
       }
     ]
+  },
+  {
+    "id": "2135873835257995269",
+    "elon_url": "https://x.com/elonmusk/status/2135873835257995269",
+    "created_at_jst": "2026-12-24T08:02:59+09:00",
+    "type": "repost",
+    "source_author": "Neuralink",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "We’re excited to share that the first participant of the LINK Pivotal Study has received their Neuralink implant. \nWe look forward to working with more participants with ALS to explore how telepathic computer control can help restore independence in their daily lives.",
+    "body_ja": "LINKピボタル試験の最初の参加者が、ニューラリンクのインプラントを受けたことを、うれしくお知らせする。\nALSのより多くの参加者と協力し、テレパシーによるコンピューター操作が、日常生活での自立を取り戻すのにどう役立つかを探っていくことを楽しみにしている。",
+    "note_ja": "※ リポスト元の投稿が引用しているNeuralink の投稿は次のとおり。\n米国で初めての、埋め込み型ブレイン・コンピューター・インターフェースのピボタル試験であるLINKを開始するための、FDAの承認を受けた。\nこれは、これまでにニューラリンクを使った30人以上の参加者との取り組みを土台にしている。\n\nALSの人は、対象になる可能性がある。\n詳しくはこちら。\n\nその投稿には約40秒の動画が付いているが、内容は確認していない。\nリンク先の記事の説明には、ニューラリンクの参加者が心で機器を操作している様子を紹介する、とある。\n数値は確認していない。",
+    "hashtags": [
+      "#Neuralink",
+      "#ALS",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2125690361817214976/vid/avc1/1280x720/S0oC4LXIDlkL_s1u.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125690361817214976/img/hEUPROS-0gMSg35v.jpg",
+        "source_label": "引用されているNeuralinkの投稿の動画",
+        "duration_ms": 40373,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
   }
 ]
