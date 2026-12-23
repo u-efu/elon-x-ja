@@ -28029,5 +28029,34 @@
         "height": 2048
       }
     ]
+  },
+  {
+    "id": "2135826489371431223",
+    "elon_url": "https://x.com/elonmusk/status/2135826489371431223",
+    "created_at_jst": "2026-12-24T04:54:51+09:00",
+    "type": "repost",
+    "source_author": "jay plemons",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Joe Rogan celebrates SpaceX catching both the booster and Starship: “This is the thing that no one’s been able to achieve before Elon.”\n\nRogan: “So now they caught both the one that catches the people and the booster. So now they can catch both things… it’s all completely reusable. This is the holy grail of rocket propulsion space travel.\n\nNo one was able to achieve this catching the boosters, and no one was ever able to achieve the ability to catch the Starship. Look how it catches this Starship like we’re in a movie.\n\nAnd people are still talking sh*t. They were saying, ‘Oh, you’re such a f***tard. His rockets keep blowing up.’\n\nThey blow up so that eventually you can get to this, you knuckleheads.\n\nHe’s achieved a historic double catch. Starship returned to the launch site in Texas and was successfully caught by the launch tower’s giant mechanical chopsticks.\n\nWow. Wild world we’re living in, fellas.  Wild.”",
+    "body_ja": "ジョー・ローガンが、スペースXがブースターとスターシップの両方をキャッチしたことをたたえている。\nこれは、イーロン以前には誰も成し遂げられなかったことだ。\n\nローガンはこう話している。\nこれで、人を乗せる機体とブースターの両方をキャッチした。\nこれで、両方をキャッチできるようになった。\nすべて完全に再利用できる。\nこれは、ロケット推進による宇宙旅行の聖杯だ。\n\nブースターのキャッチは、誰にもできなかった。\nスターシップをキャッチする能力も、誰も成し遂げたことがなかった。\nまるで映画の中にいるように、このスターシップをキャッチしている様子を見てほしい。\n\nそれでも、悪口を言っている人たちがいる。\nああ、おまえは本当にばかだ、あいつのロケットは爆発ばかりしている、と言っていた。\n\n爆発するのは、最終的にここまでたどり着くためなんだ、このばか者たち。\n\n彼は歴史的なダブルキャッチを成し遂げた。\nスターシップはテキサスの発射場に戻り、発射塔の巨大な機械の箸によって無事にキャッチされた。\n\nすごいな。\n私たちはとんでもない世界に生きているんだ、みんな。\nとんでもない。",
+    "note_ja": "※ 約1分12秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#SpaceX",
+      "#スターシップ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135812325190041600/vid/avc1/1280x720/PUhw4y-tOiNgB4RM.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135812325190041600/img/zLzZ1FCrkHQozEGu.jpg",
+        "source_label": "リポスト元のjay plemonsの投稿の動画",
+        "duration_ms": 72138,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
   }
 ]
