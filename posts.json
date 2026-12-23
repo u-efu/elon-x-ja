@@ -27457,5 +27457,87 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2135794243004502515",
+    "elon_url": "https://x.com/elonmusk/status/2135794243004502515",
+    "created_at_jst": "2026-12-24T02:46:43+09:00",
+    "type": "quote",
+    "source_author": "SpaceX",
+    "elon_text_en": "Made by humans before digital super intelligence",
+    "elon_text_ja": "デジタル超知能より前に、人間によって作られたものだ。",
+    "source_text_en": "Starship 43 landing burn and catch on Flight 16",
+    "body_ja": "",
+    "note_ja": "※ 引用されているSpaceX の投稿は次のとおり。\nフライト16でのスターシップ43の着陸燃焼とキャッチだ。\n\n引用されている投稿には約1分5秒の動画と約27秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135778443207835648/vid/avc1/1280x720/PJnyVAn2bwLJT_ex.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135778443207835648/img/jjiKAyISJUkFA62H.jpg",
+        "source_label": "引用されているSpaceXの投稿の動画",
+        "duration_ms": 65440,
+        "width": 3840,
+        "height": 2160
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135778482311340032/vid/avc1/1280x720/0LIzaGg9zGa1vQu-.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135778482311340032/img/JhcHgwC1peI9Z-hH.jpg",
+        "source_label": "引用されているSpaceXの投稿の動画",
+        "duration_ms": 27193,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135794938126463051",
+    "elon_url": "https://x.com/elonmusk/status/2135794938126463051",
+    "created_at_jst": "2026-12-24T02:49:29+09:00",
+    "type": "repost",
+    "source_author": "Marques Brownlee",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Got my Cybercab VIN for “delivery” next week",
+    "body_ja": "来週のいわゆる納車に向けて、サイバーキャブの車両識別番号を受け取った。",
+    "note_ja": "※ 画像が1枚付いている。\n画像は、手が金色のヘアトリマーを持っている写真だ。\n刃にはGOLDFXとあり、背景には水色の椅子と灰色のカーペットがあり、赤い靴先が見える。",
+    "hashtags": [
+      "#サイバーキャブ",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaPYKt5WoAAD5wq.jpg",
+        "source_label": "リポスト元のMarques Brownleeの投稿の画像",
+        "width": 1536,
+        "height": 2048
+      }
+    ]
+  },
+  {
+    "id": "2135795523479302383",
+    "elon_url": "https://x.com/elonmusk/status/2135795523479302383",
+    "created_at_jst": "2026-12-24T02:51:48+09:00",
+    "type": "reply",
+    "source_author": "Riley Brown",
+    "elon_text_en": "It will be",
+    "elon_text_ja": "そうなるだろう。",
+    "source_text_en": "I really want grok 5 to be an amazing model.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のRiley Brown の投稿は次のとおり。\nグロック5がすばらしいモデルになってほしいと、本当に思っている。",
+    "hashtags": [
+      "#Grok",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
