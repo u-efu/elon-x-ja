@@ -27381,5 +27381,34 @@
         "height": 2160
       }
     ]
+  },
+  {
+    "id": "2135784277367533998",
+    "elon_url": "https://x.com/elonmusk/status/2135784277367533998",
+    "created_at_jst": "2026-12-24T02:07:07+09:00",
+    "type": "quote",
+    "source_author": "Matt Holm",
+    "elon_text_en": "First Cybercab delivery to an external customer",
+    "elon_text_ja": "外部顧客への最初のサイバーキャブの納車だ。",
+    "source_text_en": "Arrived!",
+    "body_ja": "",
+    "note_ja": "※ 引用されているMatt Holm の投稿は次のとおり。\n到着した。\n\n引用されている投稿には約52秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#サイバーキャブ",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135781798172925952/vid/avc1/720x1280/RCyzaAUGxmmi7DYx.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135781798172925952/img/tpVTVLHaevOV-toy.jpg",
+        "source_label": "引用されているMatt Holmの投稿の動画",
+        "duration_ms": 51623,
+        "width": 1080,
+        "height": 1920
+      }
+    ]
   }
 ]
