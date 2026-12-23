@@ -26010,5 +26010,155 @@
         "height": 1080
       }
     ]
+  },
+  {
+    "id": "2135550635559010609",
+    "elon_url": "https://x.com/elonmusk/status/2135550635559010609",
+    "created_at_jst": "2026-12-23T10:38:42+09:00",
+    "type": "repost",
+    "source_author": "Prof. Steve Keen",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "SpaceX caught Starship with chopsticks on its very first try.\n\nSome people called it a $60 million waste because the booster was lost.\n\nThat is nonsense, and here is what they are missing.\n\nFull analysis link in the first comment.\n\n#Starship #SpaceX https://t.co/XHnxk6jHzI",
+    "body_ja": "スペースXは、まさに最初の挑戦で、箸によってスターシップをキャッチした。\n\nブースターが失われたため、6000万ドルの無駄だと言う人もいた。\n\nそれはばかげた話で、彼らが見落としている点は次のとおりだ。\n\n詳しい分析へのリンクは、最初のコメントにある。",
+    "note_ja": "※ 約1分5秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135465658309578752/vid/avc1/576x1024/qTtyIu4mAlJqYDl5.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135465658309578752/img/u4x3haqhne2Ap_dO.jpg",
+        "source_label": "リポスト元のProf. Steve Keenの投稿の動画",
+        "duration_ms": 64766,
+        "width": 576,
+        "height": 1024
+      }
+    ]
+  },
+  {
+    "id": "2135553239646871853",
+    "elon_url": "https://x.com/elonmusk/status/2135553239646871853",
+    "created_at_jst": "2026-12-23T10:49:03+09:00",
+    "type": "repost",
+    "source_author": "Jared Isaacman",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Don’t Stop Believin’ 🎶 https://t.co/g5oL15Vjqk",
+    "body_ja": "信じることをやめないで 🎶",
+    "note_ja": "※ リポスト元の投稿が引用しているJared Isaacman の投稿は次のとおり。\n今は信じるか。\n\nその投稿には画像が1枚付いている。\n赤茶けた大地に、銀色のスターシップが縦に立ち、基部から白い光と煙が広がっている想像図だ。\n奥にはもう1機のスターシップと、光る格子状のドームや白い建物が並ぶ基地があり、遠くに山並みが見える。\n手前には道と、小さな車両、人の姿がある。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GZxUqVYWsA8Bd2R.jpg",
+        "source_label": "リポスト元の投稿が引用しているJared Isaacmanの投稿の画像",
+        "width": 1800,
+        "height": 900
+      }
+    ]
+  },
+  {
+    "id": "2135553420010332665",
+    "elon_url": "https://x.com/elonmusk/status/2135553420010332665",
+    "created_at_jst": "2026-12-23T10:49:46+09:00",
+    "type": "repost",
+    "source_author": "Tom Mueller",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "The real space age started today https://t.co/XK3q3uUQTL",
+    "body_ja": "本当の宇宙時代は、今日始まった。",
+    "note_ja": "※ リポスト元の投稿が引用しているElon Musk の投稿は次のとおり。\n今日、史上初めて、軌道ロケットが機体全体として回収された。\n\nシップとブースターはどちらも良好な状態で、再び飛行する予定だ。\n再利用性は、生命を複数の惑星に広げるために必要な根本的な突破口だ。\n使い捨てロケットでは、実用上、それを実現することは不可能だからだ。\n\nすばらしいスペースXのチームに、おめでとう。\n史上最高のロケット技術者たちだ。\n\n✨ Ad Astra ✨",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135553435785380025",
+    "elon_url": "https://x.com/elonmusk/status/2135553435785380025",
+    "created_at_jst": "2026-12-23T10:49:50+09:00",
+    "type": "reply",
+    "source_author": "Tom Mueller",
+    "elon_text_en": "@lrocket 🚀",
+    "elon_text_ja": "🚀",
+    "source_text_en": "The real space age started today https://t.co/XK3q3uUQTL",
+    "body_ja": "",
+    "note_ja": "※ 返信先のTom Mueller の投稿は次のとおり。\n本当の宇宙時代は、今日始まった。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\n今日、史上初めて、軌道ロケットが機体全体として回収された。\n\nシップとブースターはどちらも良好な状態で、再び飛行する予定だ。\n再利用性は、生命を複数の惑星に広げるために必要な根本的な突破口だ。\n使い捨てロケットでは、実用上、それを実現することは不可能だからだ。\n\nすばらしいスペースXのチームに、おめでとう。\n史上最高のロケット技術者たちだ。\n\n✨ Ad Astra ✨",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135553934643392729",
+    "elon_url": "https://x.com/elonmusk/status/2135553934643392729",
+    "created_at_jst": "2026-12-23T10:51:49+09:00",
+    "type": "repost",
+    "source_author": "Sourcery with Molly O'Shea",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Starcloud CEO @PhilipJohnston expects SpaceX to have a \"near monopoly on launch\" for the next 5–10 years:\n\n\"Starship is way ahead of any other program.\"\n\n\"The manufacturing that they're ramping up is insane, like building 3 Starships per day potentially with their gigafactories.\" https://t.co/2uNPkuEwpo",
+    "body_ja": "スタークラウドのCEOであるPhilip Johnstonは、今後5年から10年、スペースXが打ち上げでほぼ独占に近い状態になると予想している。\n\nスターシップは、ほかのどの計画よりもはるかに先を行っている。\n\n彼らが立ち上げている製造は非常識で、ギガファクトリーによって、1日にスターシップを3機作る可能性すらある。",
+    "note_ja": "※ 約1分17秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2065471360152047620/vid/avc1/1280x720/MI7PsIf2wEARyowi.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2065471360152047620/img/aYDqh9iu9-TSgkzn.jpg",
+        "source_label": "リポスト元のSourcery with Molly O'Sheaの投稿の動画",
+        "duration_ms": 76672,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "id": "2135554859747446812",
+    "elon_url": "https://x.com/elonmusk/status/2135554859747446812",
+    "created_at_jst": "2026-12-23T10:55:29+09:00",
+    "type": "repost",
+    "source_author": "沈鹏",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "刷到Shopify CEO @tobi 分享了他最近常用的prompt，哈哈，怎么不算“许愿式编程”的成功案例呢：\n\n“Hi，我一个特别厉害的工程师朋友看了我们这摊东西，说运行速度能提升10倍，我怎么都找不到。你能帮忙吗？”\n\n结果AI的回复是：“抱歉，10倍做不到，只提升了6倍”😄\n\n还有@poteto 说，给AI提需求就得有点异想天开，直接让它快100 倍、删一半代码同时保留所有功能。\n\n请教下，大家有没有试过类似这样的prompt？效果怎么样？我准备也试一下～欢迎分享你珍藏的提示词，回头我整理一下分享给大家。",
+    "body_ja": "タイムラインで、ShopifyのCEOであるtobiが、最近よく使っているプロンプトを共有しているのを見かけた。\nはは、どうしてこれを願いを叶えるプログラミングの成功例と言えないだろう。\n\nやあ、とても優秀なエンジニアの友人が私たちのこの一式を見て、動作速度を10倍にできると言った。\n私はどうしても見つけられない。\n手伝ってもらえないか。\n\nその結果、AIの返事はこうだった。\n申し訳ないが、10倍はできない。\n6倍しか速くならなかった 😄\n\nさらにpotetoは、AIに要件を出すときは少し突拍子もないくらいでいい、直接100倍速くして、すべての機能を残したままコードを半分削除するよう頼め、と言っている。\n\n教えてほしい。\nみなさんは、このようなプロンプトを試したことがあるだろうか。\n効果はどうだっただろうか。\n私も試してみるつもりだ。\n自慢のプロンプトをぜひ共有してほしい。\nあとでまとめてみなさんに共有する。",
+    "note_ja": "※ 約47秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#AI",
+      "#Shopify",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135330066997608449/vid/avc1/1280x720/QTRTNxDbAdVMsvAp.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135330066997608449/img/ZHWL_b8H-jjiFAAe.jpg",
+        "source_label": "リポスト元の沈鹏の投稿の動画",
+        "duration_ms": 46755,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
   }
 ]
