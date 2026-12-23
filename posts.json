@@ -27184,5 +27184,32 @@
         "height": 1152
       }
     ]
+  },
+  {
+    "id": "2135766137745137863",
+    "elon_url": "https://x.com/elonmusk/status/2135766137745137863",
+    "created_at_jst": "2026-12-24T00:55:02+09:00",
+    "type": "quote",
+    "source_author": "Fermat's Library",
+    "elon_text_en": "True https://t.co/F33JzpINLM",
+    "elon_text_ja": "そのとおりだ。",
+    "source_text_en": "Yesterday, for the first time in human history, SpaceX recovered an orbital rocket in its entirety.\n\nFull reusability opens a new era of space exploration by dramatically reducing the cost of reaching orbit.\n\nBut how cheap can it get? Here's the theoretical minimum cost per kg and how close Starship could get to it. https://t.co/4rsx7Z4XuY",
+    "body_ja": "",
+    "note_ja": "※ 引用されているFermat's Library の投稿は次のとおり。\n昨日、人類史上初めて、スペースXは軌道ロケットをまるごと回収した。\n\n完全な再利用は、軌道に到達するコストを劇的に下げることで、宇宙探査の新しい時代を開く。\n\nしかし、どれほど安くなりうるのか。\nここでは、1キログラムあたりの理論上の最低コストと、スターシップがそれにどれだけ近づきうるかを示す。\n\n引用されている投稿には画像が1枚付いている。\n画像は、手書き風の解説図で、上部の水色の枠に、WHAT'S THE \"THEORETICAL\" MINIMUM COST TO LAUNCH A KILOGRAM INTO SPACE、つまり1キログラムを宇宙へ打ち上げる理論上の最低コストはいくらか、と書かれている。\nその下に、地球から1キログラムを脱出させるのに必要なエネルギーは、とあり、枠の中にE_esc = G×1×M_E÷R_E = 6×10⁷ Jという式が書かれている。\n続いて、1キロワット時は3.6×10⁶ Jの電気で0.18ドルかかり、1ガロンのガソリンは1×10⁸ Jで3.4ドル、つまり1キログラムあたり1.2ドルかかる、とある。\nそのため、6×10⁷ Jは電気なら3.0ドル、ガソリンなら2.0ドルかかることになる、と書かれている。\nさらに、スターシップは完全な再利用によって、長期的には地球低軌道まで1キログラムあたり20ドル未満を目指している、とあり、左下にBY @FERMATSLIBRARYとある。\n右側には、Visual CapitalistのThe Cost of Space Flightという図があり、1960年以降の世界各国の宇宙打ち上げの1キログラムあたりのコストを示している。\n縦軸は対数目盛りで100ドルから51,200ドルまで、横軸は1960年から2030年までで、今日、宇宙船を打ち上げるコストは10年前の10分の1だ、と書かれている。\n図には、①ソユーズ、②サターンV、③スペースシャトル、④長征3B、⑤デルタIVヘビー、⑥アンガラ、⑦ファルコン1、⑧ファルコン9、⑨ファルコンヘビー、⑩スターシップの推定が記されている。\n下部には各ロケットのイラストと、中国、アメリカ、ロシアの国旗が並び、価格はインフレ調整済み、出典は戦略国際問題研究所、と書かれている。\n数値は確認していない。",
+    "hashtags": [
+      "#SpaceX",
+      "#スターシップ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaODUieWYAAAPap.jpg",
+        "source_label": "引用元のFermat's Libraryの投稿の画像",
+        "width": 1538,
+        "height": 2182
+      }
+    ]
   }
 ]
