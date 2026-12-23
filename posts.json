@@ -27273,5 +27273,113 @@
         "height": 1005
       }
     ]
+  },
+  {
+    "id": "2135776917307744552",
+    "elon_url": "https://x.com/elonmusk/status/2135776917307744552",
+    "created_at_jst": "2026-12-24T01:37:52+09:00",
+    "type": "repost",
+    "source_author": "Sawyer Merritt",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "SpaceX has just released a statement clarifying its involvement and support for Ukraine, and to address misinformation about Starlink and Starshield in Ukraine. \n\nFull statement: \"To begin, no corporation in the world has done more to support Ukraine than SpaceX. Starlink commercial broadband service has been essential in Ukraine since Russia’s invasion in February 2022. Within days of the Russian attack, SpaceX donated and deployed thousands of kits and waived fees or subsidized service in Ukraine.\n\nSpaceX then kept service running, donated more terminals, and with private partners and European allies, supplied tens of thousands more terminals for humanitarian relief and critical communications. That network provided service despite Russian jamming and attacks on Starlink infrastructure – a critical defense capability from the start of the war. Starlink in Ukraine has carried emergency calls, medical care, education, family contact, and basic services through long blackouts and in liberated and frontline areas where fiber and cell towers were gone. Average terminal uptime has stayed above 99 percent in a region where no other terrestrial or satellite system can provide continuous service.\n\nThen, in early 2026, at its own expense, SpaceX built for the Ukrainian government a process to whitelist commercial terminals so they can’t be used by bad actors. This process works to prevent Russian forces from using commercially obtained terminals, including on drones, while maintaining maximum connectivity for commercial and other peaceful use by Ukraine. Through November 2026, Ukraine had listed more than 350,000 terminals. Ukraine maintains the list, which has no effect outside Ukraine, does not control speed limits, and does not apply to lines contracted with the Department of War and related entities.\n\nSTARSHIELD\nSpaceX owns and operates Starlink for commercial, peaceful use, and prohibits military use of that service. Government-owned Starshield satellites are the backbone of the Space Data Network (SDN), built for U.S. Government uses, including military use. The U.S. Government owns SDN and controls how it is operated.\n\nBecause SDN is still being built, in discrete, limited cases, SpaceX allowed the U.S. Government onto the Starlink network for carefully defined non-civilian uses, each bought under its own contract. SpaceX called that Starshield Roaming. To cease the need for Starshield Roaming, and to support the U.S. military, SpaceX has, at the Department of War’s request, launched SDN satellites faster than first requested, at a record pace for SpaceX, and accelerated its production of SDN terminals. These SDN launches have displaced SpaceX’s own Starlink launches and other work. SpaceX expects SDN to be fully capable in Ukraine in the coming weeks.\n\nUntil the SDN system is fully capable, the Air Force Commercial Satellite Communications Office (CSCO) contracted with SpaceX for about 3,500 Starshield Roaming lines for Ukraine. This is called the Ukraine Group Service Plan. By contract, the Air Force manages these lines. The lines are expressly limited to land and sea uses; our contract states explicitly that service “is not available for use on aircraft.” CSCO did not request drone or other aviation use, and SpaceX did not agree to provide it. Drone warfare on those lines – or military use of civilian terminals obtained outside the contract – does not conform to the terms of the contract.\n\nIn mid-October 2026, SpaceX learned the lines on the Ukraine Group Service Plan could be being used for drone warfare. Again, neither Ukraine nor the U.S. Government had procured any aviation use, and SpaceX had never agreed to provide it. To prevent misuse, SpaceX changed the speed of all Starlink-based communications in Ukraine, setting the default at 80 mph, Ukraine’s highest road speed limit, while making minor adjustments to civilian lines already limited to 35 mph. SpaceX is not aware of any disruption to the land or maritime use that our contract covers. The Air Force, too, has confirmed to SpaceX and lawmakers that these changes were consistent with the contract. These changes also did not affect – and could not have affected – the separate U.S. Government-controlled SDN.\n\nFollowing these changes, SpaceX discovered that unauthorized drone use on the lines had been extensive. Much of that use ran through commercial Starlink “minis” bought at retail stores and not through CSCO-authorized military terminals, which also does not conform to the terms of the contract. SpaceX has never agreed to support that activity, but quickly and voluntarily lifted the 80-mph limit on UGSP lines there, beyond the contract, to protect Ukrainian civilians. The limit remains in Russian-controlled Ukraine to prevent offensive drone operations on the Starlink network.\n\nSpaceX has fully briefed members of Congress in both chambers and relevant Committees on a bipartisan basis on this matter.\"",
+    "body_ja": "スペースXは、ウクライナへの関与と支援について明確にし、ウクライナにおけるスターリンクとスターシールドについての誤情報に対処するための声明を、先ほど発表した。\n\n声明の全文は次のとおりだ。\nまず、世界のどの企業も、スペースXほどウクライナを支援してきたところはない。\nスターリンクの商用ブロードバンドサービスは、2022年2月のロシアによる侵攻以来、ウクライナで不可欠なものとなってきた。\nロシアの攻撃から数日のうちに、スペースXは数千のキットを寄付して配備し、ウクライナでの料金を免除するか、サービスを補助した。\n\nその後、スペースXはサービスを維持し、さらに端末を寄付し、民間のパートナーやヨーロッパの同盟国とともに、人道支援と重要な通信のために、さらに数万台の端末を供給した。\nそのネットワークは、ロシアによる妨害や、スターリンクのインフラへの攻撃にもかかわらず、サービスを提供した。\nこれは戦争の当初から、重要な防衛能力だった。\nウクライナのスターリンクは、長い停電の間や、光ファイバーや携帯電話の基地局がなくなった解放地域や前線地域で、緊急通報、医療、教育、家族との連絡、基本的なサービスを支えてきた。\n端末の平均稼働率は、ほかのどの地上システムや衛星システムも継続的なサービスを提供できない地域で、99パーセントを上回ったままだ。\n\nその後、2026年初め、スペースXは自費で、ウクライナ政府のために、悪意のある行為者が使えないように商用端末を許可リストに載せる仕組みを構築した。\nこの仕組みは、ロシア軍が、ドローンでの使用を含め、商業的に入手した端末を使うことを防ぐ一方で、ウクライナによる商用およびその他の平和的な利用のための接続を最大限に維持するよう機能している。\n2026年11月までに、ウクライナは35万台を超える端末をリストに載せていた。\nこのリストはウクライナが管理しており、ウクライナ国外には影響せず、速度制限を制御するものではなく、戦争省および関連機関と契約した回線には適用されない。\n\nスターシールド\nスペースXは、商用で平和的な利用のためにスターリンクを所有し運用しており、そのサービスの軍事利用を禁じている。\n政府が所有するスターシールド衛星は、宇宙データネットワーク、略してSDNの基幹であり、軍事利用を含むアメリカ政府の用途のために構築された。\nアメリカ政府がSDNを所有し、その運用方法を管理している。\n\nSDNはまだ構築中であるため、個別の限られた事例において、スペースXは、慎重に定義された非民間の用途のために、アメリカ政府がスターリンクのネットワークを利用することを認めた。\nそれぞれが独自の契約のもとで購入されたものだ。\nスペースXはこれをスターシールド・ローミングと呼んだ。\nスターシールド・ローミングの必要をなくし、アメリカ軍を支援するため、スペースXは戦争省の要請により、当初要請されたよりも速く、スペースXにとって記録的なペースでSDN衛星を打ち上げ、SDN端末の生産を加速した。\nこれらのSDNの打ち上げは、スペースX自身のスターリンクの打ち上げや、ほかの作業を後回しにした。\nスペースXは、今後数週間のうちに、SDNがウクライナで完全に機能するようになると見込んでいる。\n\nSDNシステムが完全に機能するようになるまで、空軍商業衛星通信室、略してCSCOは、ウクライナ向けに約3500のスターシールド・ローミング回線をスペースXと契約した。\nこれはウクライナ・グループ・サービス・プランと呼ばれる。\n契約により、空軍がこれらの回線を管理している。\nこれらの回線は、陸上および海上での利用に明示的に限定されている。\n私たちの契約には、サービスは航空機での使用には利用できない、と明記されている。\nCSCOはドローンやその他の航空での利用を要請しておらず、スペースXもそれを提供することに同意しなかった。\nそれらの回線でのドローン戦や、契約外で入手した民間端末の軍事利用は、契約の条件に適合しない。\n\n2026年10月中旬、スペースXは、ウクライナ・グループ・サービス・プランの回線がドローン戦に使われている可能性があることを知った。\n繰り返しになるが、ウクライナもアメリカ政府も航空での利用を調達しておらず、スペースXはそれを提供することに同意したことは一度もなかった。\n悪用を防ぐため、スペースXはウクライナにおけるすべてのスターリンクによる通信の速度を変更し、ウクライナの最高道路制限速度である時速80マイルを既定値とする一方で、すでに時速35マイルに制限されていた民間回線には小さな調整を行った。\nスペースXは、契約が対象とする陸上または海上での利用に、何らかの支障が生じたとは認識していない。\n空軍も、これらの変更が契約に沿ったものだったと、スペースXと議員たちに確認している。\nこれらの変更は、アメリカ政府が管理する別個のSDNにも影響を与えず、与えうるものでもなかった。\n\nこれらの変更の後、スペースXは、回線での無許可のドローン利用が広範囲に及んでいたことを発見した。\nその利用の多くは、CSCOが承認した軍用端末ではなく、小売店で購入された商用のスターリンクのミニと呼ばれる端末を通じて行われており、これも契約の条件に適合しない。\nスペースXはその活動を支援することに同意したことはないが、ウクライナの民間人を守るため、契約の範囲を超えて、現地のUGSP回線の時速80マイルの制限を、迅速かつ自主的に解除した。\nスターリンクのネットワーク上での攻撃的なドローン作戦を防ぐため、ロシアが支配するウクライナでは、その制限が維持されている。\n\nスペースXは、この件について、超党派で、上下両院の議員および関係する委員会に十分に説明してきた。",
+    "note_ja": "※ 画像が1枚付いている。\n画像は、黒い背景に白い文字で書かれたスペースXの声明のスクリーンショットだ。\n左上にDECEMBER 23, 2026、その下に大きな見出しでSTARSHIELD AND STARLINK IN UKRAINE、つまりウクライナにおけるスターシールドとスターリンク、とある。\n本文は、スペースXのウクライナへの関与と支援について明確にし、ウクライナにおけるスターリンクとスターシールドについての誤情報に直接対処することが重要だ、という書き出しから始まり、まず、世界のどの企業も、スペースXほどウクライナを支援してきたところはない、と続く。\nそのあと、2022年2月のロシアの侵攻以来のスターリンクの役割や、数千のキットの寄付、端末の平均稼働率が99パーセントを上回っていることなどが書かれている。\n画像の下端は、2026年初めにウクライナ政府のために商用端末の許可リストの仕組みを構築した、という段落の途中、戦争省および関連機関と契約した回線には適用されない、という文で終わっている。\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaPFdgaXoAESvGl.jpg",
+        "source_label": "リポスト元のSawyer Merrittの投稿の画像",
+        "width": 1996,
+        "height": 1234
+      }
+    ]
+  },
+  {
+    "id": "2135777174116589917",
+    "elon_url": "https://x.com/elonmusk/status/2135777174116589917",
+    "created_at_jst": "2026-12-24T01:38:53+09:00",
+    "type": "quote",
+    "source_author": "SpaceX",
+    "elon_text_en": "Catching Super Heavy https://t.co/pQ4aUhCe99",
+    "elon_text_ja": "スーパーヘビーをキャッチする。",
+    "source_text_en": "Catching the Super Heavy booster on Starship Flight 16 https://t.co/jPns9oACWV",
+    "body_ja": "",
+    "note_ja": "※ 引用されているSpaceX の投稿は次のとおり。\nスターシップのフライト16で、スーパーヘビーブースターをキャッチする様子だ。\n\n引用されている投稿には約45秒の動画、約25秒の動画、約32秒の動画、約45秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135772839949025280/vid/avc1/1280x720/9A47EpdIHxT_yNhL.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135772839949025280/img/8tjaL4HdCehP0WLS.jpg",
+        "source_label": "引用元のSpaceXの投稿の動画",
+        "duration_ms": 45128,
+        "width": 3840,
+        "height": 2160
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135772839953235969/vid/avc1/1280x720/aGbZozhxZ7tM0YPV.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135772839953235969/img/pztAL6k2uBLO6lbk.jpg",
+        "source_label": "引用元のSpaceXの投稿の動画",
+        "duration_ms": 24574,
+        "width": 3840,
+        "height": 2160
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135773041816641536/vid/avc1/1280x720/-khl9QKdLb7ZPmwQ.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135773041816641536/img/FSAcbQ5dYzBlRyH7.jpg",
+        "source_label": "引用元のSpaceXの投稿の動画",
+        "duration_ms": 32382,
+        "width": 3840,
+        "height": 2160
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135773041854484480/vid/avc1/1280x720/YNi4Sa6hkQ4I4nJ4.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135773041854484480/img/a9cem4htXXBkjcOk.jpg",
+        "source_label": "引用元のSpaceXの投稿の動画",
+        "duration_ms": 44836,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135779173285454338",
+    "elon_url": "https://x.com/elonmusk/status/2135779173285454338",
+    "created_at_jst": "2026-12-24T01:46:50+09:00",
+    "type": "repost",
+    "source_author": "Andrew D. Huberman, Ph.D.",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Amazing. For decades at the various vision &amp; regeneration conferences people would debate if molecular or engineered devices would be first to restore sight to the blind. It is awesome that @neuralink is poised to make restoration of visual perception in humans, a reality. https://t.co/kVrQ5Qh939",
+    "body_ja": "すばらしい。\n何十年もの間、さまざまな視覚と再生の会議で、人々は、分子的な手法と工学的な装置のどちらが先に、目の見えない人の視力を回復させるのかを議論していた。\nニューラリンクが、人間における視覚の認識の回復を現実のものにしようとしているのは、すばらしいことだ。",
+    "note_ja": "※ リポスト元の投稿が引用しているElon Musk の投稿は次のとおり。\nニューラリンクのブラインドサイトは、最初の人間への埋め込みの準備ができており、FDAの承認を待っているだけだ。\n\nそれは完全に目の見えない人々の視力を回復させることができ、サルではすでに5年間機能している。\n\nその投稿が引用しているElon Musk の投稿は次のとおり。\nニューラリンクは、ほかのどの脳インターフェース技術よりもはるかに先を行っている。\n\nそれは目に見えないように設計されており、頭蓋骨と面一で、誘導充電されるため、本人が言わない限り、誰もそれを装着しているとはわからない。\n\nその投稿が引用しているSourcery with Molly O'Shea の投稿は次のとおり。\nニューラリンクの脳インプラントは25セント硬貨ほどの大きさで、ワイヤレスで、髪の下に隠れている。\n\nアシュリー・ヴァンスは、その装置自体が大きく過小評価されていると言っている。\n\n比較対象になるのは、ユタアレイと呼ばれるもので、実際のチップは小さく、空気圧の小さなハンマーで脳に打ち込まれる。\n\nその上に載る装置は、ほとんど私のこぶしほどの大きさだ。\nそして通常は2つあるので、その装置を使えるのは病院の中だけで、12人が必要になる。\n\n一方、ニューラリンクは25セント硬貨ほどの大きさだ。\n小さなチップだ。\nワイヤレスで、バッテリーは何時間も、何時間も持つ。\n\nノーランドを見れば、その上に髪が生えているが、彼が脳インプラントを持っているとは決してわからないだろう。\n見つけるには、本当に触ってみる必要がある。\n\nその投稿には約3分2秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#Neuralink",
+      "#ブラインドサイト",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135395926827216896/vid/avc1/1280x720/2xU9Z6HOhGCkf4rY.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135395926827216896/img/oKyUjKOQz05iZR5z.jpg",
+        "source_label": "リポスト元の投稿が引用している投稿が引用している投稿が引用しているSourcery with Molly O'Sheaの投稿の動画",
+        "duration_ms": 182078,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
   }
 ]
