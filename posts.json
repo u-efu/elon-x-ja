@@ -26345,5 +26345,23 @@
         "height": 414
       }
     ]
+  },
+  {
+    "id": "2135564478880125399",
+    "elon_url": "https://x.com/elonmusk/status/2135564478880125399",
+    "created_at_jst": "2026-12-23T11:33:43+09:00",
+    "type": "repost",
+    "source_author": "Ars Technica",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas https://t.co/vdv3NS6uP5",
+    "body_ja": "スペースXは、南テキサスの干潟で、ロケット工学の聖杯を手にした。",
+    "note_ja": "※ リンク先の記事の説明には、ロケット工学の聖杯は宝石で飾られた金色ではなく、銀色と黒だった、とある。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
