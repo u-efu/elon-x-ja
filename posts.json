@@ -28002,5 +28002,32 @@
         "height": 2997
       }
     ]
+  },
+  {
+    "id": "2135807600482742397",
+    "elon_url": "https://x.com/elonmusk/status/2135807600482742397",
+    "created_at_jst": "2026-12-24T03:39:47+09:00",
+    "type": "quote",
+    "source_author": "Brad Gerstner",
+    "elon_text_en": "Be sure to claim accounts for your kids!",
+    "elon_text_ja": "子どもたちの分の口座を、必ず申請してほしい。",
+    "source_text_en": "A record 2.3 M accounts claimed in the last 48 hours! Parents & kids are loving seeing their shares of @SpaceX!  Every state. Every rural street & city block.  EVERY child a shareholder in the upside of America forevermore.  When America wins - we all will win together.  🇺🇸❤️🚀",
+    "body_ja": "",
+    "note_ja": "※ 引用されているBrad Gerstner の投稿は次のとおり。\n過去48時間で、記録的な230万の口座が申請された。\n親たちと子どもたちは、自分たちのスペースXの持ち分を見るのを喜んでいる。\nすべての州だ。\nすべての田舎の通りと、街の区画だ。\nすべての子どもが、これからもずっと、アメリカの成長の株主になる。\nアメリカが勝てば、私たちはみな一緒に勝つ。🇺🇸❤️🚀\n\n引用されている投稿には画像が1枚付いている。\n画像は、App Storeの無料アプリランキングのスクリーンショットだ。\n1位はTrump Accountで、Openと表示されている。\n2位はMuse from Meta、3位はfrenzy、4位はTikTok Pro - Events、5位はChatGPTだ。\n上部には10:21、Top Down...、All Appsとある。\n数値は確認していない。",
+    "hashtags": [
+      "#SpaceX",
+      "#トランプ口座",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaPnoLia0AAMh9G.jpg",
+        "source_label": "引用されているBrad Gerstnerの投稿の画像",
+        "width": 946,
+        "height": 2048
+      }
+    ]
   }
 ]
