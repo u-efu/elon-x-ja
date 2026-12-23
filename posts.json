@@ -26363,5 +26363,125 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2135565993967546422",
+    "elon_url": "https://x.com/elonmusk/status/2135565993967546422",
+    "created_at_jst": "2026-12-23T11:39:44+09:00",
+    "type": "repost",
+    "source_author": "Chloe",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Musk makes American History: Reusable spaceships, 20 billion to American kids through SpaceX shares, Blindsight for the blind. 👏🏼 https://t.co/C89FMgLWm9",
+    "body_ja": "マスクがアメリカの歴史を作る。\n再利用可能な宇宙船、スペースXの株式を通じてアメリカの子どもたちへ200億、目の見えない人のためのブラインドサイト。 👏🏼",
+    "note_ja": "※ 約2分18秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#SpaceX",
+      "#Neuralink",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135551728141434881/vid/avc1/720x1280/WKe578Jyzv8Mz7Bu.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135551728141434881/img/DJRR4dbDvzfOkV8m.jpg",
+        "source_label": "リポスト元のChloeの投稿の動画",
+        "duration_ms": 138366,
+        "width": 1080,
+        "height": 1920
+      }
+    ]
+  },
+  {
+    "id": "2135566317336121761",
+    "elon_url": "https://x.com/elonmusk/status/2135566317336121761",
+    "created_at_jst": "2026-12-23T11:41:01+09:00",
+    "type": "reply",
+    "source_author": "Richard Cooper",
+    "elon_text_en": "@Rich_Cooper 😂",
+    "elon_text_ja": "😂",
+    "source_text_en": "Women only come to this place when it's too late for them and they are old. \n\nUsually 40+ when they hit the wall the second time and are forced to accept the truth.\n\nShe's on target. https://t.co/T8DpZXtBbT",
+    "body_ja": "",
+    "note_ja": "※ 返信先のRichard Cooper の投稿は次のとおり。\n女性がこの場所に来るのは、彼女たちにとってもう手遅れで、年を取ってからだけだ。\n\nたいてい40歳以上で、二度目に壁にぶつかったときに、真実を受け入れざるを得なくなる。\n\n彼女の言うことは的を射ている。\n\n返信先の投稿には約2分49秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135482739260321793/vid/avc1/546x954/UIV6Up5SHSB47CH2.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135482739260321793/img/442Bn8MFjgCRAyJc.jpg",
+        "source_label": "返信先のRichard Cooperの投稿の動画",
+        "duration_ms": 169135,
+        "width": 546,
+        "height": 954
+      }
+    ]
+  },
+  {
+    "id": "2135566530284798383",
+    "elon_url": "https://x.com/elonmusk/status/2135566530284798383",
+    "created_at_jst": "2026-12-23T11:41:52+09:00",
+    "type": "reply",
+    "source_author": "Demis Hassabis",
+    "elon_text_en": "@demishassabis Thanks",
+    "elon_text_ja": "ありがとう。",
+    "source_text_en": "@elonmusk Amazing accomplishment @elonmusk !",
+    "body_ja": "",
+    "note_ja": "※ 返信先のDemis Hassabis の投稿は次のとおり。\nすごい偉業だ、イーロン・マスク。\n\n返信先の投稿の返信先であるElon Musk の投稿は次のとおり。\n✨To the Stars ✨\n\nその投稿が引用しているSpaceX の投稿は次のとおり。\n人類は今、完全に再利用可能なロケットを手にした。\n\nスターシップのフライト16は、軌道ロケットがまるごと回収された初めての例となり、生命を複数の惑星に広げるために必要な根本的な突破口を示した。\n\nその投稿には約19秒の動画と約24秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135491390318530560/vid/avc1/1280x720/cSTOdceunPdp19xa.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135491390318530560/img/8FZPyB40_UowhdYM.jpg",
+        "source_label": "返信先の投稿の返信先が引用しているSpaceXの投稿の動画",
+        "duration_ms": 19185,
+        "width": 3840,
+        "height": 2160
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135491462829576192/vid/avc1/1280x720/FpuIrNX1W-4y27VP.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135491462829576192/img/k-AuZyJcRc6H43O5.jpg",
+        "source_label": "返信先の投稿の返信先が引用しているSpaceXの投稿の動画",
+        "duration_ms": 24040,
+        "width": 3840,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "id": "2135567734645862561",
+    "elon_url": "https://x.com/elonmusk/status/2135567734645862561",
+    "created_at_jst": "2026-12-23T11:46:39+09:00",
+    "type": "reply",
+    "source_author": "X Freeze",
+    "elon_text_en": "@XFreeze Human output bandwidth a extremely low",
+    "elon_text_ja": "人間の出力帯域幅は、極めて低い。",
+    "source_text_en": "We shouldn’t impose human limitations on superintelligence\n\nThat would be like building a highway and limiting every car to the speed of a horse https://t.co/yxsrsGvM60",
+    "body_ja": "",
+    "note_ja": "※ 返信先のX Freeze の投稿は次のとおり。\n超知能に、人間の限界を押しつけるべきではない。\n\nそれは、高速道路を造って、すべての車を馬の速さに制限するようなものだ。\n\n返信先の投稿が引用しているsunny madra の投稿は次のとおり。\n単一のマウスとカーソルという概念は、人間の限界によって課された制約を表している。\n\nその投稿には約13秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135017568599724032/vid/avc1/576x1024/d6cYGtoXsvAJztiG.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135017568599724032/img/xlgoo36ehiadvBsH.jpg",
+        "source_label": "返信先の投稿が引用しているsunny madraの投稿の動画",
+        "duration_ms": 13350,
+        "width": 576,
+        "height": 1024
+      }
+    ]
   }
 ]
