@@ -25981,5 +25981,34 @@
         "height": 1546
       }
     ]
+  },
+  {
+    "id": "2135549794382676299",
+    "elon_url": "https://x.com/elonmusk/status/2135549794382676299",
+    "created_at_jst": "2026-12-23T10:35:22+09:00",
+    "type": "repost",
+    "source_author": "CBS Evening News with Tony Dokoupil",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Wrapping up a successful test flight, a SpaceX Starship rocket dropped out of orbit Tuesday and plunged back to Earth before flipping upright and descending to be captured by huge mechanical arms on the same launch gantry that helped send the ship aloft Monday. https://t.co/YJyVP3s1k2",
+    "body_ja": "成功した試験飛行を締めくくるにあたり、スペースXのスターシップロケットは火曜日に軌道を離れ、地球へ急降下した。\nその後、機体を垂直に立て直し、月曜日に機体を打ち上げたのと同じ発射塔にある巨大な機械アームにつかまえられるよう降下した。",
+    "note_ja": "※ 約1分58秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135530975127859200/vid/avc1/1280x720/ld_Gw1Vg-mY6B7rK.mp4",
+        "preview_image_url": "https://pbs.twimg.com/media/HaLuKnrXEAA7SdZ.jpg",
+        "source_label": "リポスト元のCBS Evening News with Tony Dokoupilの投稿の動画",
+        "duration_ms": 118000,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
   }
 ]
