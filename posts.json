@@ -28809,5 +28809,30 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2136118328234274901",
+    "elon_url": "https://x.com/elonmusk/status/2136118328234274901",
+    "created_at_jst": "2026-12-25T00:14:31+09:00",
+    "type": "repost",
+    "source_author": "jay plemons",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Joe Rogan mocks new LA mayor Nithya Raman for appointing an all-woman leadership team over homelessness and housing: “Girl power and white power are the same thing.”\n\nMatt: “You’re in the hot seat, you better knock it out of the park.”\n\nRogan: “Spoiler alert: they’re not gonna.”\n\nRogan: “Listen, if those were all the best of the best, and the reason why they chose them was because they’re the best of the best, well, then great, I’m wrong. But I have a feeling that their gender might have had something to do with the fact that they got hired.”\n\nRogan: “I think girl power and white power live in the same stupid  neighborhood. These are things that you had nothing to do with. You were born a girl, you were born white, and you’re really into it.”\n\nLos Angeles voters are about to get exactly what they asked for. May they be happy with their choice.",
+    "body_ja": "ジョー・ローガンは、ロサンゼルスの新しい市長ニティヤ・ラマンが、ホームレスと住宅を担当する指導部を全員女性で任命したことをあざけり、ガールパワーとホワイトパワーは同じものだ、と言っている。\n\nマットは、あなたは厳しい立場にいる、絶対に大成功させなければならない、と言っている。\n\nローガンは、ネタバレを言うと、彼女たちはできない、と言っている。\n\nローガンは、聞いてくれ、もし彼女たちが全員、最高の中の最高で、選ばれた理由が最高の中の最高だからなら、それはすばらしい、私が間違っている、しかし、採用されたことには、性別が何か関係していたのではないかという気がする、と言っている。\n\nローガンは、ガールパワーとホワイトパワーは、同じばかげた近所に住んでいると思う、これらは自分が何も関与していないことだ、あなたは女の子として生まれ、白人として生まれ、それに夢中になっている、と言っている。\n\nロサンゼルスの有権者は、自分たちが求めたものをまさに受け取ろうとしている。\nその選択に満足できるとよい。",
+    "note_ja": "※ 約2分11秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135441926061215744/vid/avc1/1280x720/5xN1uGrj9IxBjljz.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135441926061215744/img/ayygk7xgo8wrFnKg.jpg",
+        "source_label": "リポスト元のjay plemonsの投稿の動画",
+        "duration_ms": 130897,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
