@@ -29200,5 +29200,34 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2136151660930154911",
+    "elon_url": "https://x.com/elonmusk/status/2136151660930154911",
+    "created_at_jst": "2026-12-25T02:26:58+09:00",
+    "type": "repost",
+    "source_author": "Brad Gerstner",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "$1 MILLION Christmas Match!\n\nPut your FIRST DEPOSIT of $50 in your kid's Trump Acct stocking & our family will match $50 for the first 20,000 kids! 🎄🎁🤍\n\nJust post a picture of your Deposit & kid’s QR code. Donations begin Christmas morning! Only first-time matches. Optional - share a fun family Christmas photo & our kids will pick one for a surprise gift! ❤️🇺🇸",
+    "body_ja": "100万ドルのクリスマス・マッチ。\n\nお子さんのトランプ口座のストッキングに、最初の入金として50ドルを入れてほしい。\n私たちの家族が、先着2万人のお子さんに50ドルを上乗せする。 🎄🎁🤍\n\n入金の写真と、お子さんのQRコードを投稿するだけでいい。\n寄付はクリスマスの朝に始まる。\n初回のマッチのみだ。\n任意で、楽しい家族のクリスマス写真を共有してほしい。\n私たちの子どもたちがその中から1枚を選び、サプライズの贈り物をする。 ❤️🇺🇸",
+    "note_ja": "※ 約30秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#トランプ口座",
+      "#クリスマス",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136147300301111296/vid/avc1/720x900/tlrpkV_4nuhmsH4f.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136147300301111296/img/POAvCW212qOEsLeH.jpg",
+        "source_label": "リポスト元のBrad Gerstnerの投稿の動画",
+        "duration_ms": 30101,
+        "width": 720,
+        "height": 900
+      }
+    ]
   }
 ]
