@@ -29662,5 +29662,166 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2136222634945790377",
+    "elon_url": "https://x.com/elonmusk/status/2136222634945790377",
+    "created_at_jst": "2026-12-25T07:08:59+09:00",
+    "type": "post",
+    "source_author": "Elon Musk",
+    "elon_text_en": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.\n\nThe 3.6T looped model has started training and has a lot more unique training data. About 20 days to completion.",
+    "elon_text_ja": "",
+    "source_text_en": "",
+    "body_ja": "グロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。",
+    "note_ja": "※ 数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136222665996431847",
+    "elon_url": "https://x.com/elonmusk/status/2136222665996431847",
+    "created_at_jst": "2026-12-25T07:09:07+09:00",
+    "type": "repost",
+    "source_author": "Tesla Owners Silicon Valley",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "@elonmusk on why you should reason from first principles rather than by analogy.\n\n\"I think it's also important to reason from first principles rather than by analogy. It's kind of mentally easier to reason by analogy rather than from first principles, but first principles is kind of a physics way of looking at the world, and what that really means is you kind of boil things down to the most fundamental truths and say, okay, what are we sure is true or as sure as possible is true, and then reason up from there. That takes a lot more mental energy.\"\n\nVideo: Kevin Rose (2012)",
+    "body_ja": "なぜ類推ではなく、第一原理から考えるべきかについての、イーロン・マスクの言葉だ。\n\n類推で考えるより、第一原理から考えることも大切だと思う。\n第一原理から考えるより、類推で考えるほうが、頭のうえでは少し楽だ。\nだが第一原理は、世界を物理学のやり方で見るようなものだ。\nそれが本当に意味するのは、物事を最も根本的な真実まで分解して、よし、何が確実に正しいのか、あるいは可能な限り確実に正しいのか、と言い、そこから積み上げて考えることだ。\nそれには、ずっと多くの精神的なエネルギーが要る。\n\n動画はケビン・ローズ、2012年。",
+    "note_ja": "※ 約30秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#第一原理",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/ext_tw_video/2136215222729723904/pu/vid/avc1/1280x720/Dpx1MNCs_iG-lUa-.mp4",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2136215222729723904/pu/img/Od2lC76dSHQILIAu.jpg",
+        "source_label": "リポスト元のTesla Owners Silicon Valleyの投稿の動画",
+        "duration_ms": 29500,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2136222743712448610",
+    "elon_url": "https://x.com/elonmusk/status/2136222743712448610",
+    "created_at_jst": "2026-12-25T07:09:25+09:00",
+    "type": "reply",
+    "source_author": "End Wokeness",
+    "elon_text_en": "@EndWokeness 💯",
+    "elon_text_ja": "💯",
+    "source_text_en": "All I want for Christmas is El Salvador-style mass incarceration",
+    "body_ja": "",
+    "note_ja": "※ 返信先のEnd Wokeness の投稿は次のとおり。\nクリスマスにいちばん欲しいのは、エルサルバドル式の大量収容だ。",
+    "hashtags": [],
+    "sensitive": true
+  },
+  {
+    "id": "2136222789086711877",
+    "elon_url": "https://x.com/elonmusk/status/2136222789086711877",
+    "created_at_jst": "2026-12-25T07:09:36+09:00",
+    "type": "repost",
+    "source_author": "Adam Kasprzak",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Can’t wait for people to try this. It is a massive quality of life improvement.",
+    "body_ja": "みんながこれを試すのが待ちきれない。\n生活の質を大きく上げるものだ。",
+    "note_ja": "※ リポスト元の投稿が引用しているTesla の投稿は次のとおり。\nリアリティビューのどこかをタップすると、FSDがそれに従う。\n特定の場所に駐車したり、縁石に寄せて停めたり、ガレージから出たりできる。\n\n駐車するまさにその場所に、ホログラムの車が現れる。\nそれをタップすると、向く方向を切り替えられる。\n\nまもなくFSD v15.2で展開される。\n\n約32秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#FSD",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136173272815513600/vid/avc1/1280x720/lWlfmJSuk2b64Qcm.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136173272815513600/img/tpGwhnjlUhsVlhHd.jpg",
+        "source_label": "リポスト元の投稿が引用しているTeslaの投稿の動画",
+        "duration_ms": 31698,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2136222939192193417",
+    "elon_url": "https://x.com/elonmusk/status/2136222939192193417",
+    "created_at_jst": "2026-12-25T07:10:12+09:00",
+    "type": "reply",
+    "source_author": "Elon Musk",
+    "elon_text_en": "China is making a lot of smart moves",
+    "elon_text_ja": "中国は、賢い手をたくさん打っている。",
+    "source_text_en": "Most of China’s incremental energy growth came from solar and coal fell below 50% of power generated in 2026",
+    "body_ja": "",
+    "note_ja": "※ 返信先のElon Musk の投稿は次のとおり。\n中国のエネルギーの増加分の大半は太陽光によるもので、2026年には石炭が発電量の50パーセントを下回った。\n\n返信先の投稿にはグロックの回答シェアが付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#太陽光",
+      "#中国",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136226643366846801",
+    "elon_url": "https://x.com/elonmusk/status/2136226643366846801",
+    "created_at_jst": "2026-12-25T07:24:55+09:00",
+    "type": "reply",
+    "source_author": "Heshie D.",
+    "elon_text_en": "@heshny @sampullara 😂",
+    "elon_text_ja": "😂",
+    "source_text_en": "People on this app genuinely think \"tax write-off\" is a cheat code where you light $100 on fire and the IRS mails you back $150.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のHeshie D. の投稿は次のとおり。\nこのアプリの人たちは、税金の控除を、100ドルを燃やしたら国税庁が150ドルを送り返してくれる裏技だと、本気で思っている。\n\n※ 返信先の投稿の返信先であるElon Musk の投稿は次のとおり。\nもし、お金を手放して、それでなぜかもっと増えるということが可能なら、いま全部手放すのが理にかなっているのではないか。\n\nそして、手放すことでもっとお金が増えたら、存在するすべてのドルを手にするまで、その過程を繰り返せばいいのではないか。 🤔\n\nトン・アールツは嘘つきで、ばかだ 🤡\n\nその投稿の返信先であるSam Pullara の投稿は次のとおり。\nどうやら彼の言うとおりらしい。\n全財産を手放して、なぜかもっと増やす時が来た。\n\nその投稿が引用しているTon Aarts の投稿は次のとおり。\n現行の税制では、スペースXの株式という寄付について、38億ドル相当の慈善控除が彼に与えられる。\nマスクにとっての合計の利益は141億ドルで、彼が寄付している株式の価値より31億ドル多い。\n\nマスクの総資産の94パーセントは、税金を払っていないことに起因する。\n\nその投稿には画像が1枚付いている。\n画像は、Patriotic Millionaires の投稿の画面だ。\n本文は、この計算はまったく合わない。イーロン・マスクがスペースXの株式110億ドル分を手放して、31億ドル得をするというのはどうして可能なのか、とある。\n答えは、私たちの不正な税制だ、と続いている。\n下の記事プレビューには、青い星柄の背景の前で、両こぶしを上げて笑うイーロン・マスクの写真がある。\n見出しは、イーロン・マスクはスペースXの株式110億ドル分を手放して、31億ドル得をしている、という内容だ。\n本文は、マスクは見せかけの慈善を感謝される必要はなく、超富裕層の懐を肥やす大規模な減税に感謝すべきだ、という内容だ。\n出典はザ・ヒルで、日時は2026年11月19日とある。\nイーロンの返信にはグロックの回答シェアが付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaO1pXXXIAE_gDs.jpg",
+        "source_label": "返信先の投稿の返信先である投稿が引用しているTon Aartsの投稿の画像",
+        "width": 771,
+        "height": 937
+      }
+    ]
+  },
+  {
+    "id": "2136226732805894621",
+    "elon_url": "https://x.com/elonmusk/status/2136226732805894621",
+    "created_at_jst": "2026-12-25T07:25:16+09:00",
+    "type": "reply",
+    "source_author": "NYOB123",
+    "elon_text_en": "@WhyDoUAsk239671 @sampullara 100%",
+    "elon_text_ja": "100パーセントだ。",
+    "source_text_en": "Of course I had to take a peek at his profile, and this part is hilarious.\n\nNarcissists never recognize narcissism in themselves.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のNYOB123 の投稿は次のとおり。\nもちろん、彼のプロフィールをのぞかずにはいられなかった。\nそして、この部分がおかしい。\n\nナルシストは、自分の中のナルシシズムに決して気づかない。\n\n画像が1枚付いている。\n画像は、トン・アールツのプロフィール画面だ。\n上部は夕焼けの海岸で、丸い写真には短い髪の男性が写っている。\n表示名はTon Aarts、ユーザー名は@ton_aartsだ。\n自己紹介はオランダ語からの翻訳と表示され、父親で起業家であること、いろいろなことに興味があること、ナルシストやソシオパスをかなり早く見抜くこと、ところでオランダに住んでいることをうれしく思っていること、が読める。\nナルシストやソシオパスという部分が、赤い線で囲まれている。\n一部の文字は赤い線で隠れている。\n\n※ 返信先の投稿の返信先であるElon Musk の投稿は次のとおり。\nもし、お金を手放して、それでなぜかもっと増えるということが可能なら、いま全部手放すのが理にかなっているのではないか。\n\nそして、手放すことでもっとお金が増えたら、存在するすべてのドルを手にするまで、その過程を繰り返せばいいのではないか。 🤔\n\nトン・アールツは嘘つきで、ばかだ 🤡\n\nその投稿の返信先であるSam Pullara の投稿は次のとおり。\nどうやら彼の言うとおりらしい。\n全財産を手放して、なぜかもっと増やす時が来た。\n\nその投稿が引用しているTon Aarts の投稿は次のとおり。\n現行の税制では、スペースXの株式という寄付について、38億ドル相当の慈善控除が彼に与えられる。\nマスクにとっての合計の利益は141億ドルで、彼が寄付している株式の価値より31億ドル多い。\n\nマスクの総資産の94パーセントは、税金を払っていないことに起因する。\n\nその投稿には画像が1枚付いている。\n画像は、Patriotic Millionaires の投稿の画面だ。\n本文は、この計算はまったく合わない。イーロン・マスクがスペースXの株式110億ドル分を手放して、31億ドル得をするというのはどうして可能なのか、とある。\n答えは、私たちの不正な税制だ、と続いている。\n下の記事プレビューには、青い星柄の背景の前で、両こぶしを上げて笑うイーロン・マスクの写真がある。\n見出しは、イーロン・マスクはスペースXの株式110億ドル分を手放して、31億ドル得をしている、という内容だ。\n本文は、マスクは見せかけの慈善を感謝される必要はなく、超富裕層の懐を肥やす大規模な減税に感謝すべきだ、という内容だ。\n出典はザ・ヒルで、日時は2026年11月19日とある。\nイーロンの返信にはグロックの回答シェアが付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaVhstzb0AARdN-.jpg",
+        "source_label": "返信先のNYOB123の投稿の画像",
+        "width": 1080,
+        "height": 1188
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaO1pXXXIAE_gDs.jpg",
+        "source_label": "返信先の投稿の返信先である投稿が引用しているTon Aartsの投稿の画像",
+        "width": 771,
+        "height": 937
+      }
+    ]
   }
 ]
