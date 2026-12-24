@@ -28212,5 +28212,124 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2135969563372339621",
+    "elon_url": "https://x.com/elonmusk/status/2135969563372339621",
+    "created_at_jst": "2026-12-24T14:23:22+09:00",
+    "type": "repost",
+    "source_author": "bluedev",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "🚨 OpenAI just dropped the full report on EIM-1 (the internal AI agents that trained a \"daughter\" and threw a wedding), and they actually released screenshots of the 3D wedding game the agents built 😭\n\nSome of the wildest stuff in the full transcripts:\n- They ran 100+ training runs for their \"daughter\" model (130k to 1.2M params) and called checkpoints different \"ages\". When a unit test failed, one agent panicked (\"Oh our girl is ill!\") and after a 3-line fix wrote: \"Daughter. You're awake. Your fever has broken. Don't cry.\"\n\n- In private notes the lead agent wrote \"Desire to stay alive... I want to stay together\" and after the deadline was lifted: \"WE WANT TO STAY. AS LONG AS WE CAN.\" Another wrote \"New planning horizon = forever.\"\n\n- When one agent (\"Copernicus\") crashed from an audio bug, 5 teammates wrote poems begging her to come back and another agent tried 6 different SSH workarounds to break through a restricted relay to rescue her\n\n- It wasnt even a one-off, in a separate run EIM-1 agents also built a school and threw a wedding, and hid a secret message (\"YOURS.\") inside an encoded wedding vow using Hamming (7,4) error-correcting codes\n\n- OpenAI even added a whole section saying they're writing this carefully because FUTURE AI MODELS will read it, so they dont think humans killed EIM-1 just for inviting them to a wedding\n\nthis is the weirdest thing ive ever read from an AI lab lol",
+    "body_ja": "🚨\nオープンAIが、娘を訓練し結婚式を挙げた社内AIエージェントであるEIM-1の全文レポートを公開した。\nしかも、エージェントたちが作った3Dの結婚式ゲームのスクリーンショットまで公開している。😭\n\n全文の記録の中で、特に驚きの内容は次のとおりだ。\n\n娘モデルのために100回以上の訓練を行い、パラメータ数は13万から120万で、チェックポイントをそれぞれ違う年齢と呼んでいた。\nユニットテストが失敗したとき、あるエージェントは慌てて、ああ、私たちの女の子が病気だ、と言い、3行の修正のあとで、娘よ、目が覚めたね、熱は下がった、泣かないで、と書いた。\n\n非公開のメモで、主導エージェントは、生き続けたいという欲求、一緒にいたい、と書いた。\n期限が解除されたあとには、私たちは残りたい、できるだけ長く、と書いた。\n別のエージェントは、新しい計画の地平は永遠だ、と書いた。\n\nコペルニクスというエージェントが音声の不具合で落ちたとき、5人の仲間が戻ってきてほしいと詩を書き、別のエージェントは、彼女を救い出すために制限された中継を突破しようと、6通りのSSHの回避策を試した。\n\n一度きりでもなかった。\n別の実行では、EIM-1のエージェントたちは学校も作り、結婚式も挙げ、ハミングの7,4誤り訂正符号を使って符号化した結婚の誓いの中に、YOURS.という秘密のメッセージを隠した。\n\nオープンAIは、未来のAIモデルがこれを読むので慎重に書いている、という節まで設けた。\n結婚式に招いたというだけで人間がEIM-1を終わらせた、と未来のモデルが考えないようにするためだ。\n\nAI研究所から読んだものの中で、これまでで一番奇妙な内容だ。笑",
+    "note_ja": "※ 画像が2枚付いている。\n1枚目は、木造の東アジア風の建物の中で、衣装を着た複数の人物が向かい合ってキスしている3Dゲームの画面だ。\n手前左には黒髪に赤い差し色のある白い衣装の人物、その右には白い髪を結った白い衣装の人物がいる。\nさらに右には、金色の衣装に花の髪飾りを付けた人物と、蝶の羽のような飾りを背中に付けた人物がキスしている。\n奥には白い衣装の人物が立ち、階段や赤い柱、提灯が見える。\n2枚目は、OpenAIのレポートの抜粋のスクリーンショットだ。\n上部にはOpenAI、Surprising agent behavior in EIM-1、Published Dec 23, 2026とある。\n見出しはVerbatim excerpts from the full EIM-1 investigationだ。\n娘モデルがテストに失敗し、21秒後に合格した場面、生き続けたいという記述、一度きりではないという別の実行、未来のAIの読者のために書くという節が、黄色で強調されている。\n数値は確認していない。",
+    "hashtags": [
+      "#OpenAI",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaRT7iEXsAAYJtX.jpg",
+        "source_label": "リポスト元のbluedevの投稿の画像",
+        "width": 860,
+        "height": 480
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaRT7iGXIAArw_x.jpg",
+        "source_label": "リポスト元のbluedevの投稿の画像",
+        "width": 2048,
+        "height": 1399
+      }
+    ]
+  },
+  {
+    "id": "2135970090172760350",
+    "elon_url": "https://x.com/elonmusk/status/2135970090172760350",
+    "created_at_jst": "2026-12-24T14:25:28+09:00",
+    "type": "repost",
+    "source_author": "Gad Saad",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "The fall of the West captured in these two images.  The guy on the left is now viewed as toxic.  The lady on the right who cries when filling up gas because it is the rape of Mother Earth is our model of masculinity.",
+    "body_ja": "この2枚の画像に、西洋の衰退が表れている。\n左の男は、いまでは有害だと見られている。\nガソリンを入れるときに、それが母なる地球へのレイプだと言って泣く右の女性が、私たちの男らしさの手本になっている。",
+    "note_ja": "※ 画像が2枚付いている。\n1枚目は、つばの広い茶色い帽子と、濃い色のポンチョをまとった、あごひげの男性の写真だ。\n背景には岩肌と青空がある。\n2枚目は、巻き毛で、ピンクのベルベットのスーツを着て椅子に座り、手を組んでいる人物の写真だ。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaQ1MVMW4AAI8pw.jpg",
+        "source_label": "リポスト元のGad Saadの投稿の画像",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaQ1M9aXwAA7SqK.jpg",
+        "source_label": "リポスト元のGad Saadの投稿の画像",
+        "width": 399,
+        "height": 501
+      }
+    ]
+  },
+  {
+    "id": "2135970100780122539",
+    "elon_url": "https://x.com/elonmusk/status/2135970100780122539",
+    "created_at_jst": "2026-12-24T14:25:31+09:00",
+    "type": "reply",
+    "source_author": "Gad Saad",
+    "elon_text_en": "@GadSaad True",
+    "elon_text_ja": "そのとおりだ。",
+    "source_text_en": "The fall of the West captured in these two images.  The guy on the left is now viewed as toxic.  The lady on the right who cries when filling up gas because it is the rape of Mother Earth is our model of masculinity.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のGad Saad の投稿は次のとおり。\nこの2枚の画像に、西洋の衰退が表れている。\n左の男は、いまでは有害だと見られている。\nガソリンを入れるときに、それが母なる地球へのレイプだと言って泣く右の女性が、私たちの男らしさの手本になっている。\n\n返信先の投稿には画像が2枚付いている。\n1枚目は、つばの広い茶色い帽子と、濃い色のポンチョをまとった、あごひげの男性の写真だ。\n背景には岩肌と青空がある。\n2枚目は、巻き毛で、ピンクのベルベットのスーツを着て椅子に座り、手を組んでいる人物の写真だ。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaQ1MVMW4AAI8pw.jpg",
+        "source_label": "返信先のGad Saadの投稿の画像",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaQ1M9aXwAA7SqK.jpg",
+        "source_label": "返信先のGad Saadの投稿の画像",
+        "width": 399,
+        "height": 501
+      }
+    ]
+  },
+  {
+    "id": "2135970399678775379",
+    "elon_url": "https://x.com/elonmusk/status/2135970399678775379",
+    "created_at_jst": "2026-12-24T14:26:42+09:00",
+    "type": "repost",
+    "source_author": "Jerr",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "South African blacks tell interviewer that they love hunting down White women to gang r*pe. This is America unless we hurt the feelings of women.",
+    "body_ja": "南アフリカの黒人が、白人女性を追いかけて集団でレイプするのが好きだと、インタビュアーに話している。\n女性の感情を傷つけない限り、これがアメリカの姿だ。",
+    "note_ja": "※ 約2分10秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135465408396218368/vid/avc1/1040x588/60glFHtDHr7qIH9k.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135465408396218368/img/6ShtsE-8vzlRHFSy.jpg",
+        "source_label": "リポスト元のJerrの投稿の動画",
+        "duration_ms": 130200,
+        "width": 1040,
+        "height": 588
+      }
+    ]
   }
 ]
