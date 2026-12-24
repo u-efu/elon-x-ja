@@ -29229,5 +29229,48 @@
         "height": 900
       }
     ]
+  },
+  {
+    "id": "2136155040029266340",
+    "elon_url": "https://x.com/elonmusk/status/2136155040029266340",
+    "created_at_jst": "2026-12-25T02:40:24+09:00",
+    "type": "repost",
+    "source_author": "Gail Alfar",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Elon has three daughters 🎀\nAzure, Exa (Y), and Arcadia. This is Arcadia (born 2024). She’s named after Arcadia Planitia, a region on Mars that Elon has pointed to as a strong candidate for a future settlement",
+    "body_ja": "イーロンには3人の娘がいる 🎀\nアジュール、エクサことY、そしてアーケイディアだ。\nこちらはアーケイディアで、2024年生まれだ。\n名前は、イーロンが将来の居住地の有力候補として挙げてきた火星の地域、アルカディア平原にちなんでいる。",
+    "note_ja": "※ 約23秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#アーケイディア",
+      "#スペースX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135771667443920896/vid/avc1/720x1280/QCVlmS2hpwz57mjW.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135771667443920896/img/3200YvU-6G_2ffB8.jpg",
+        "source_label": "リポスト元のGail Alfarの投稿の動画",
+        "duration_ms": 22971,
+        "width": 720,
+        "height": 1280
+      }
+    ]
+  },
+  {
+    "id": "2136157058399695006",
+    "elon_url": "https://x.com/elonmusk/status/2136157058399695006",
+    "created_at_jst": "2026-12-25T02:48:25+09:00",
+    "type": "reply",
+    "source_author": "Rep. Jimmy Panetta",
+    "elon_text_en": "First of all, you are a traitor to the United States, by the simple definition of someone who puts the interests of another country above their own. An investigation should be made into who pays you. That won’t be pretty.\n\nSecond, civilian systems are not meant for offensive military actions. Those have always been the Starlink terms of service and always will be. The terms were deliberately violated. I don’t respect those who break their word.\n\nThird, Starshield is a separate system, where the kill decision is in the hands of the Pentagon, as it should be. Congressional delays in funding slowed down bringing Starshield online. You have only yourself to blame for that, traitor.",
+    "elon_text_ja": "まず第一に、あなたはアメリカ合衆国への裏切り者だ。\n他国の利益を自国の利益より優先する者、という単純な定義による。\n誰があなたに金を払っているのか、調査すべきだ。\nそれは見苦しいものになるだろう。\n\n第二に、民間のシステムは攻撃的な軍事行動のためのものではない。\nそれはこれまでずっとスターリンクの利用規約であり、これからもずっとそうだ。\nその規約は意図的に破られた。\n約束を破る者を、私は尊敬しない。\n\n第三に、スターシールドは別のシステムで、攻撃の可否の判断はペンタゴンの手にある。\nそうあるべきだ。\n議会による資金の遅れが、スターシールドの稼働を遅らせた。\nそのことについては、自分自身を責めるしかない、裏切り者よ。",
+    "source_text_en": "Despite Elon Musk’s attempts to shirk responsibility, SpaceX now admits it restricted Starlink service in Ukraine. This reckless decision undermined Ukraine’s defenses and put innocent lives at risk while Russia attacked civilians. I joined my colleagues in a letter demanding an investigation, and Congress must now compel testimony, examine any White House involvement, and hold those responsible accountable. We must stand with Ukraine as it defends its people and its democracy from Putin’s aggression.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のRep. Jimmy Panetta の投稿は次のとおり。\nイーロン・マスクが責任を逃れようとしているにもかかわらず、スペースXはいま、ウクライナでのスターリンクのサービスを制限したと認めている。\nこの無謀な決定は、ロシアが民間人を攻撃する中で、ウクライナの防衛を弱め、罪のない人々の命を危険にさらした。\n私は同僚とともに、調査を求める書簡に加わった。\n議会はいま、証言を強制し、ホワイトハウスの関与を調べ、責任ある者に責任を取らせなければならない。\nウクライナがプーチンの侵略から国民と民主主義を守る中で、私たちはウクライナとともに立つべきだ。\n\nリンク先の記事の説明には、スペースXがウクライナのスターリンクの速度を制限し、防衛を妨げたと認めた、とある。\nスペースXは、10月中旬にウクライナのスターリンクがドローン戦に使われうると知り、契約条件に合わないとして速度を制限した、と説明している。",
+    "hashtags": [],
+    "sensitive": true
   }
 ]
