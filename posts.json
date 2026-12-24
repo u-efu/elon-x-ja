@@ -28087,5 +28087,34 @@
         "height": 1080
       }
     ]
+  },
+  {
+    "id": "2135933759795122352",
+    "elon_url": "https://x.com/elonmusk/status/2135933759795122352",
+    "created_at_jst": "2026-12-24T12:01:06+09:00",
+    "type": "quote",
+    "source_author": "Raoul Pal",
+    "elon_text_en": "Grok @Bot rocks",
+    "elon_text_ja": "グロックボットは最高だ。",
+    "source_text_en": "I think 2027 will be the year this all really takes off.\n\nSelf-driving taxis are already rolling out everywhere, and personal agents are going to be next. Ive been using my Grok bot for pretty much everything... it even did my Christmas shopping this year. Orders, shipping, wrapping, the lot.\n\nI think by the end of next year that will be completely normal.\n\nIve said it for a long time... the demand for intelligence is infinite. Nobody is going to vote to be dumber than the next person, so people will take as much AI as they can possibly get.",
+    "body_ja": "",
+    "note_ja": "※ 引用されているRaoul Pal の投稿は次のとおり。\n2027年が、これらすべてが本当に離陸する年になると思う。\n\n自動運転タクシーはすでに各地で広がり始めていて、次はパーソナルエージェントになるだろう。\n自分はグロックボットを、ほとんどあらゆることに使ってきた。\n今年はクリスマスの買い物までしてくれた。\n注文、配送、包装、すべてだ。\n\n来年の終わりまでには、それが完全に普通になると思う。\n\n長いあいだ言ってきたことだが、知性への需要は無限だ。\n隣の人より頭が悪くなることに賛成する人はいないので、人々は手に入れられるだけAIを手に入れるだろう。\n\n引用されている投稿には約50秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#Grok",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/ext_tw_video/2135799492418895872/pu/vid/avc1/1280x720/XfYN3VtIPFkTQuI8.mp4?tag=12",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2135799492418895872/pu/img/9BL4QK2KIOXmKeJV.jpg",
+        "source_label": "引用されているRaoul Palの投稿の動画",
+        "duration_ms": 49949,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
   }
 ]
