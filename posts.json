@@ -28176,5 +28176,41 @@
         "height": 4096
       }
     ]
+  },
+  {
+    "id": "2135952261230796872",
+    "elon_url": "https://x.com/elonmusk/status/2135952261230796872",
+    "created_at_jst": "2026-12-24T13:14:37+09:00",
+    "type": "repost",
+    "source_author": "Robert Scoble",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Just talked with a Chinese AI team building simulators for Chinese robot companies. \n\nWill get the video up by the weekend.\n\n“Who do you think is ahead in Western world?”\n\n“Tesla.”\n\n“Why?”\n\n“They are building their robot in the middle of a real factory.”\n\nThen explained why that is important.",
+    "body_ja": "中国のロボット企業向けにシミュレーターを作っている、中国のAIチームと話したばかりだ。\n\n動画は週末までに上げる。\n\n西側では、誰が先行していると思うか。\n\nテスラだ。\n\nなぜか。\n\n彼らは、実際の工場の真ん中でロボットを作っている。\n\nそれから、それがなぜ重要なのかを説明してくれた。",
+    "note_ja": "",
+    "hashtags": [
+      "#テスラ",
+      "#ロボット",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2135952279220191528",
+    "elon_url": "https://x.com/elonmusk/status/2135952279220191528",
+    "created_at_jst": "2026-12-24T13:14:42+09:00",
+    "type": "reply",
+    "source_author": "Robert Scoble",
+    "elon_text_en": "@Scobleizer 🎯",
+    "elon_text_ja": "🎯",
+    "source_text_en": "Just talked with a Chinese AI team building simulators for Chinese robot companies. \n\nWill get the video up by the weekend.\n\n“Who do you think is ahead in Western world?”\n\n“Tesla.”\n\n“Why?”\n\n“They are building their robot in the middle of a real factory.”\n\nThen explained why that is important.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のRobert Scoble の投稿は次のとおり。\n中国のロボット企業向けにシミュレーターを作っている、中国のAIチームと話したばかりだ。\n\n動画は週末までに上げる。\n\n西側では、誰が先行していると思うか。\n\nテスラだ。\n\nなぜか。\n\n彼らは、実際の工場の真ん中でロボットを作っている。\n\nそれから、それがなぜ重要なのかを説明してくれた。",
+    "hashtags": [
+      "#テスラ",
+      "#ロボット",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
