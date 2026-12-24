@@ -29082,5 +29082,82 @@
         "height": 1200
       }
     ]
+  },
+  {
+    "id": "2136138076024140104",
+    "elon_url": "https://x.com/elonmusk/status/2136138076024140104",
+    "created_at_jst": "2026-12-25T01:32:59+09:00",
+    "type": "quote",
+    "source_author": "X Freeze",
+    "elon_text_en": "200 Miles per gallon equivalent might be possible for Cybercab",
+    "elon_text_ja": "サイバーキャブなら、ガソリン換算で1ガロンあたり200マイルも可能かもしれない。",
+    "source_text_en": "Tesla Cybercab is officially the most energy-efficient EV in America",
+    "body_ja": "",
+    "note_ja": "※ 引用されているX Freeze の投稿は次のとおり。\nテスラのサイバーキャブは、正式にアメリカで最もエネルギー効率の高いEVになった 🇺🇸\n\nEPAの複合評価176 MPGeという驚異的な数値で、サイバーキャブは同じ電力量で、ルーシッド・エア・ピュアより20パーセント以上遠くまで走る。\n\nEPA複合効率評価\nテスラ サイバーキャブは176 MPGe\nルーシッド・エア・ピュアは146 MPGe\nテスラ モデル3 / Y 後輪駆動は137 MPGe\nトヨタ bZは131 MPGe\nスバル アンチャーテッドは129 MPGe\n\nサイバーキャブの電力消費は100マイルあたりわずか19キロワット時で、EPA評価の航続距離は279マイルだ。\n\nさらにすごいのは、車両全体を自律走行させる車載コンピューターに電力を供給しながら、テスラがこれを達成したことだ。\n\n節約した電力はすべて、1マイルあたりの運用コストの低下につながる。\n数百万回の自動運転の乗車に掛け合わせれば、なおさらだ。\n\nサイバーキャブの背後にあるエンジニアリングは、本当に過小評価されている。\n\nその投稿には画像が1枚付いている。\n画像は、アメリカで最も効率のよいEVの比較図だ。\n上部にMost efficient EVs in America、EPA combined MPGeとある。\nその下には、テスラの建物の前を走る金色のサイバーキャブの写真がある。\n側面にはCYBERCABと書かれ、屋根には赤い機器が付いている。\nテスラ サイバーキャブは176、ルーシッド・エア・ピュアは146、テスラ モデル3 / Y 後輪駆動は137、トヨタ bZは131、スバル アンチャーテッドは129と示されている。\n数値は確認していない。",
+    "hashtags": [
+      "#サイバーキャブ",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaSFs1Wb0AAq7Dg.jpg",
+        "source_label": "引用されているX Freezeの投稿の画像",
+        "width": 1600,
+        "height": 2000
+      }
+    ]
+  },
+  {
+    "id": "2136138107795960042",
+    "elon_url": "https://x.com/elonmusk/status/2136138107795960042",
+    "created_at_jst": "2026-12-25T01:33:07+09:00",
+    "type": "repost",
+    "source_author": "End Wokeness",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Clint Eastwood was one of the last ones in Hollywood willing to reject wokeness and denounced the PC culture for 50 years\n\nRIP to an American legend",
+    "body_ja": "クリント・イーストウッドは、ウォークネスを拒む意志があったハリウッド最後の一人の一人で、50年間、ポリティカル・コレクトネスの文化を非難してきた。\n\nアメリカの伝説に、安らかに眠れ。",
+    "note_ja": "※ 約32秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135575247315247104/vid/avc1/1252x720/7hQ9MisYDEIn9d2a.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135575247315247104/img/K3vkLlq7ZAY9O3H_.jpg",
+        "source_label": "リポスト元のEnd Wokenessの投稿の動画",
+        "duration_ms": 31583,
+        "width": 1252,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2136138127928664251",
+    "elon_url": "https://x.com/elonmusk/status/2136138127928664251",
+    "created_at_jst": "2026-12-25T01:33:11+09:00",
+    "type": "reply",
+    "source_author": "End Wokeness",
+    "elon_text_en": "@EndWokeness Great man",
+    "elon_text_ja": "偉大な人だ。",
+    "source_text_en": "Clint Eastwood was one of the last ones in Hollywood willing to reject wokeness and denounced the PC culture for 50 years\n\nRIP to an American legend",
+    "body_ja": "",
+    "note_ja": "※ 返信先のEnd Wokeness の投稿は次のとおり。\nクリント・イーストウッドは、ウォークネスを拒む意志があったハリウッド最後の一人の一人で、50年間、ポリティカル・コレクトネスの文化を非難してきた。\n\nアメリカの伝説に、安らかに眠れ。\n\n約32秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135575247315247104/vid/avc1/1252x720/7hQ9MisYDEIn9d2a.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135575247315247104/img/K3vkLlq7ZAY9O3H_.jpg",
+        "source_label": "返信先のEnd Wokenessの投稿の動画",
+        "duration_ms": 31583,
+        "width": 1252,
+        "height": 720
+      }
+    ]
   }
 ]
