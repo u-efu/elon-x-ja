@@ -28331,5 +28331,34 @@
         "height": 588
       }
     ]
+  },
+  {
+    "id": "2135979076766818639",
+    "elon_url": "https://x.com/elonmusk/status/2135979076766818639",
+    "created_at_jst": "2026-12-24T15:01:11+09:00",
+    "type": "repost",
+    "source_author": "KanekoaTheGreat",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "SpaceX launched Falcon 9 165 times in 2025.\n\nHow many brand-new boosters? 8.\n\nHow many brand-new upper stages? 165.\n\nNow watch Elon Musk and the SpaceX team celebrate when they catch Starship.\n\nThis is why engineers have spent 60 years chasing the holy grail of rocketry.\n\nI’m excited to share a 20-minute documentary I made about SpaceX with you guys!\n\nPlease give it a watch and subscribe to my YouTube channel!\n\nhttps://t.co/B86oO4cphA",
+    "body_ja": "スペースXは2025年にファルコン9を165回打ち上げた。\n\nそのうち、まったく新しいブースターは何基か。\n8基だ。\n\nまったく新しい上段は何基か。\n165基だ。\n\nさあ、スターシップをキャッチしたときに、イーロン・マスクとスペースXのチームが喜ぶ様子を見てほしい。\n\nこれこそ、技術者たちが60年ものあいだロケット工学の聖杯を追い求めてきた理由だ。\n\n私が作ったスペースXについての20分のドキュメンタリーを、みんなに共有できるのがうれしい。\n\nぜひ見て、私のYouTubeチャンネルを登録してほしい。",
+    "note_ja": "※ 約1分19秒の動画が付いているが、内容は確認していない。\nリンク先は、KanekoaのYouTubeチャンネルで公開された約20分のドキュメンタリーで、タイトルはHow Elon Musk Went From 3 Failed Rockets to Catching Starshipだ。リンク先の動画の内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#SpaceX",
+      "#スターシップ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135868285451436032/vid/avc1/720x1280/dbNX_V36MARL9psL.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135868285451436032/img/MnQkLuvwhLIfWWZK.jpg",
+        "source_label": "リポスト元のKanekoaTheGreatの投稿の動画",
+        "duration_ms": 78711,
+        "width": 720,
+        "height": 1280
+      }
+    ]
   }
 ]
