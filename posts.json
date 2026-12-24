@@ -29608,5 +29608,59 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2136216629285683400",
+    "elon_url": "https://x.com/elonmusk/status/2136216629285683400",
+    "created_at_jst": "2026-12-25T06:45:08+09:00",
+    "type": "post",
+    "source_author": "Elon Musk",
+    "elon_text_en": "Most of China’s incremental energy growth came from solar and coal fell below 50% of power generated in 2026\n\nhttps://t.co/mgzFM2GbwP",
+    "elon_text_ja": "",
+    "source_text_en": "",
+    "body_ja": "中国のエネルギーの増加分の大半は太陽光によるもので、2026年には石炭が発電量の50パーセントを下回った。",
+    "note_ja": "※ イーロンの投稿にはグロックの回答シェアが付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#太陽光",
+      "#中国",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136216675552739705",
+    "elon_url": "https://x.com/elonmusk/status/2136216675552739705",
+    "created_at_jst": "2026-12-25T06:45:19+09:00",
+    "type": "reply",
+    "source_author": "Shawn Yeager",
+    "elon_text_en": "@shawnyeager @SpaceX ❤️",
+    "elon_text_ja": "❤️",
+    "source_text_en": "My wife and I explained to our five year old over lunch today that he’s now a @SpaceX shareholder. We walked him through what it all means and how it came to be. \n\nHe thought for a minute, then began to cry. He thinks rockets are the greatest thing in the world. \n\nCheers, @elonmusk.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のShawn Yeager の投稿は次のとおり。\n妻と私は、今日の昼食のときに5歳の息子へ、息子はもうスペースXの株主だと説明した。\nそれがどういうことなのか、そしてどうしてそうなったのかを、順を追って話した。\n\n息子は少し考えてから、泣き始めた。\n息子は、ロケットが世界でいちばんすばらしいものだと思っている。\n\n乾杯、イーロン。",
+    "hashtags": [
+      "#SpaceX",
+      "#トランプ口座",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136216683446759668",
+    "elon_url": "https://x.com/elonmusk/status/2136216683446759668",
+    "created_at_jst": "2026-12-25T06:45:20+09:00",
+    "type": "repost",
+    "source_author": "Shawn Yeager",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "My wife and I explained to our five year old over lunch today that he’s now a @SpaceX shareholder. We walked him through what it all means and how it came to be. \n\nHe thought for a minute, then began to cry. He thinks rockets are the greatest thing in the world. \n\nCheers, @elonmusk.",
+    "body_ja": "妻と私は、今日の昼食のときに5歳の息子へ、息子はもうスペースXの株主だと説明した。\nそれがどういうことなのか、そしてどうしてそうなったのかを、順を追って話した。\n\n息子は少し考えてから、泣き始めた。\n息子は、ロケットが世界でいちばんすばらしいものだと思っている。\n\n乾杯、イーロン。",
+    "note_ja": "",
+    "hashtags": [
+      "#SpaceX",
+      "#トランプ口座",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
