@@ -29355,5 +29355,34 @@
         "height": 2048
       }
     ]
+  },
+  {
+    "id": "2136207078473781292",
+    "elon_url": "https://x.com/elonmusk/status/2136207078473781292",
+    "created_at_jst": "2026-12-25T06:07:10+09:00",
+    "type": "quote",
+    "source_author": "Tesla",
+    "elon_text_en": "Just tap where you want you car to go!",
+    "elon_text_ja": "車に行ってほしい場所をタップするだけだ。",
+    "source_text_en": "Tap anywhere in Reality View & FSD will follow: park in a specific spot, pull over at the curb or get out of a garage\n\nA holographic car appears right where you'll park – tap it to flip which way you face\n\nRolling out shortly with FSD v15.2",
+    "body_ja": "",
+    "note_ja": "※ 引用されているTesla の投稿は次のとおり。\nリアリティビューのどこかをタップすると、FSDがそれに従う。\n特定の場所に駐車したり、縁石に寄せて停めたり、ガレージから出たりできる。\n\n駐車するまさにその場所に、ホログラムの車が現れる。\nそれをタップすると、向く方向を切り替えられる。\n\nまもなくFSD v15.2で展開される。\n\n約32秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#FSD",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136173272815513600/vid/avc1/1280x720/lWlfmJSuk2b64Qcm.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136173272815513600/img/tpGwhnjlUhsVlhHd.jpg",
+        "source_label": "引用されているTeslaの投稿の動画",
+        "duration_ms": 31698,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
