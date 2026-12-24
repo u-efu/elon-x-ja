@@ -29028,5 +29028,32 @@
         "height": 540
       }
     ]
+  },
+  {
+    "id": "2136137127520043098",
+    "elon_url": "https://x.com/elonmusk/status/2136137127520043098",
+    "created_at_jst": "2026-12-25T01:29:13+09:00",
+    "type": "quote",
+    "source_author": "X Freeze",
+    "elon_text_en": "Twice as many people die every year in Japan as are born. \n\nJapan is dying, as are many other countries.",
+    "elon_text_ja": "日本では毎年、生まれる人の2倍の人が亡くなっている。\n\n日本は死につつある。ほかの多くの国も同じだ。",
+    "source_text_en": "Japan’s death rate is now more than TWICE its birth rate",
+    "body_ja": "",
+    "note_ja": "※ 引用されているX Freeze の投稿は次のとおり。\n日本の死亡率は、いまや出生率の2倍を超えている 🇯🇵\n\nイーロン・マスクは何年も、日本の人口危機について警告してきた。\n\n2022年5月、イーロンはこう警告した。\n出生率が死亡率を上回るように何かが変わらない限り、日本はいずれ存在しなくなる。\n\n4年後、日本の最新の公式統計が、この危機の規模を明らかにしている。\n\n1月から10月までの出生数は次のとおり。\n2016年は84万8233人\n2021年は70万3698人\n2025年は58万8274人\n2026年は58万3728人\n\nこれはわずか10年で26万4505人少ない出生で、31.2パーセントの減少だ。\n\n2026年の最初の10カ月だけで、\n出生は58万3728人\n死亡は127万6640人\n自然減は69万2912人\n\n日本では出生100人あたり219人の死亡が記録され、自然減は10年でほぼ3倍になった。\n\nその投稿には画像が1枚付いている。\n画像は、2026年1月から10月までの日本の死亡と出生を比べた図だ。\n上部に日本の国旗とJAPAN、JANUARY – OCTOBER 2026とある。\n見出しは、日本の死亡率は出生率の2倍を超えた、という内容だ。\n死亡は127万6640人で赤い棒、出生は58万3728人で灰色の棒で示されている。\n下には、死亡が出生より69万2912人多い、とある。\n出典は、厚生労働省の人口動態統計の速報、と書かれている。\n数値は確認していない。",
+    "hashtags": [
+      "#日本",
+      "#人口",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaUFzJkaYAIx4aa.jpg",
+        "source_label": "引用されているX Freezeの投稿の画像",
+        "width": 1080,
+        "height": 1066
+      }
+    ]
   }
 ]
