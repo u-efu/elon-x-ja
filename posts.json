@@ -30918,5 +30918,61 @@
         "height": 1256
       }
     ]
+  },
+  {
+    "id": "2136495513822232642",
+    "elon_url": "https://x.com/elonmusk/status/2136495513822232642",
+    "created_at_jst": "2026-12-26T01:13:19+09:00",
+    "type": "repost",
+    "source_author": "X Freeze",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "When Elon Musk was asked what he would wish for if he could have anything for Christmas, his answer was beautiful ❤️\n\n“I’d wish for a bright future for humanity, and one where we are out there among the stars in spaceships and exploring the universe”\n\nOf all the things he could have wished for, he wished for a brighter future for all of humanity\n\nMay that dream become a reality\n\nMerry Christmas! 🎄❤️",
+    "body_ja": "イーロン・マスクが、クリスマスに何でも手に入るなら何を願うかと尋ねられたとき、その答えは美しかった ❤️\n\n人類にとって明るい未来、そして私たちが星々のあいだにいて、宇宙船に乗って宇宙を探査している未来を願う。\n\n彼が願えたはずのあらゆるもののなかで、彼は全人類にとってより明るい未来を願った。\n\nその夢が現実になりますように。\n\nメリークリスマス。🎄❤️",
+    "note_ja": "※ 約29秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#クリスマス",
+      "#宇宙",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2127793398665113600/vid/avc1/1280x720/1b6WZeOOhyYzfRhl.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127793398665113600/img/g-L4L1TmAuNWa0z1.jpg",
+        "source_label": "リポスト元のX Freezeの投稿の動画",
+        "duration_ms": 29005,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2136496895295881605",
+    "elon_url": "https://x.com/elonmusk/status/2136496895295881605",
+    "created_at_jst": "2026-12-26T01:18:48+09:00",
+    "type": "repost",
+    "source_author": "X Freeze",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "For the first time in history, solar has overtaken coal as China's largest source of installed electricity generation capacity 🇨🇳\n\nThe historic crossover happened in July 2026\n\n• Solar — 1,286 GW\n• Coal — 1,285 GW\n\nJust four months later, China's installed solar capacity reached 1,340 GW, up 15.7% year over year\n\nChina now has more than 2 TERAWATTS of combined solar and wind capacity\n\n• Solar — 1,340 GW\n• Wind — 720 GW\n\nThe world's largest consumer of coal is also leading the world's solar revolution",
+    "body_ja": "史上初めて、太陽光が石炭を抜き、中国で設置済みの発電設備容量が最も大きい電源になった 🇨🇳\n\nこの歴史的な逆転は、2026年7月に起きた。\n\n太陽光は1286ギガワット。\n石炭は1285ギガワット。\n\nそのわずか4か月後、中国の設置済み太陽光容量は1340ギガワットに達し、前年比で15.7パーセント増えた。\n\n中国はいま、太陽光と風力を合わせて2テラワット超の設備容量を持っている。\n\n太陽光は1340ギガワット。\n風力は720ギガワット。\n\n世界最大の石炭消費国が、世界の太陽光革命もリードしている。",
+    "note_ja": "※ 画像が1枚付いている。\n画像は、中国の設置済み発電容量を示すグラフだ。\n上部には、CHINA / INSTALLED POWER CAPACITY と、2016 – JUL 2026 とある。\n見出しは、中国で太陽光が石炭をどう上回ったか、だ。\nその下には、太陽光は2026年7月に初めて石炭を上回り、その差はわずか1ギガワットだった、とある。\n黄色の線が太陽光、濃い青の線が石炭で、単位はギガワットだ。\n石炭は2016年の946から、2019年の1041、2022年の1120、2024年の1190を経て、2026年7月には1285ギガワットになっている。\n太陽光は2016年の77から、2019年の204、2022年の392、2024年の886を経て、2026年7月には1286ギガワットになっている。\n下部には、中国電力企業連合会と国家能源局、2025年までの年末の概数と、その後の2026年7月、とある。\n\nリポスト元の投稿が引用しているElon Musk の投稿は次のとおり。\n中国のエネルギーの増加分の大半は太陽光によるもので、2026年には石炭が発電量の50パーセントを下回った。\n\n引用されている投稿にはグロックの回答シェアが付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#太陽光",
+      "#中国",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaXcM5HakAAL5R7.jpg",
+        "source_label": "リポスト元のX Freezeの投稿の画像",
+        "width": 1080,
+        "height": 841
+      }
+    ]
   }
 ]
