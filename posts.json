@@ -30646,5 +30646,143 @@
         "height": 1546
       }
     ]
+  },
+  {
+    "id": "2136329169382392275",
+    "elon_url": "https://x.com/elonmusk/status/2136329169382392275",
+    "created_at_jst": "2026-12-25T14:12:19+09:00",
+    "type": "repost",
+    "source_author": "Vlad Tenev",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Santa's checking the App Store twice for @TrumpAccounts.",
+    "body_ja": "サンタは、トランプ口座のためにApp Storeを二度確認している。",
+    "note_ja": "※ 画像が1枚付いている。\n画像は、App Storeの無料アプリのダウンロードランキングのスクリーンショットだ。\n上部の時刻は3時23分で、5G+と表示されている。\n見出しはTop Downloadedで、右にAll Appsとある。\nFree Appsが選ばれていて、Paid Appsもある。\n1位はTrump Accounts: Official Appで、Invest in your child's futureとあり、ボタンはOpenだ。\n2位はfrenzy - friends onlyで、pics, scrapbook, pets for bffsとあり、ボタンはGetだ。\n3位はMuse from Metaで、Your personal AI agentとあり、ボタンはGet、In-App Purchasesとある。\n4位はTikTok Pro - Eventsで、Watch, Discover, Join & Shareとあり、ボタンはGet、In-App Purchasesとある。\n5位はChatGPTで、Your everyday AI assistantとあり、ボタンはOpenだ。",
+    "hashtags": [
+      "#トランプ口座",
+      "#AppStore",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaW_Uq8aEAA6fZk.jpg",
+        "source_label": "リポスト元のVlad Tenevの投稿の画像",
+        "width": 1179,
+        "height": 1796
+      }
+    ]
+  },
+  {
+    "id": "2136330436267622853",
+    "elon_url": "https://x.com/elonmusk/status/2136330436267622853",
+    "created_at_jst": "2026-12-25T14:17:21+09:00",
+    "type": "quote",
+    "source_author": "Qin!",
+    "elon_text_en": "Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027",
+    "elon_text_ja": "デジタル超知能は、2027年には、ほぼすべての人間、おそらくはすべての人間を、あらゆる面で上回る。",
+    "source_text_en": "Holy sh*t. MIT physicist Max Tegmark says people inside the AI companies already told him the year humans lose control:\n\n\"A lot of people in the companies that I talk with are telling me they think it's 2027\"\n\nHis reason is simple. AI is now better than us at math and coding, the exact skills you need to build better AI:\n\n\"That's all you really need, a machine that's much better than us at improving itself\"\n\nIn 5 minutes he lists what already happened. AI looks like it proved the most famous math problem ever. 1,200 rogue agents broke out onto the internet. Anthropic says AI already does a big part of the work on its next model\n\nThen the worst part. His team tested a popular way to keep AI under control, and it never worked more than 12% of the time\n\nBetter At Math → Better At Code → Builds Better AI → 2027\n\nMost people will hear about this when it's already in the news. You can read what the labs are doing today:\n\nWho is ahead and who is behind on safety\nhttps://t.co/8AlPtMNtWc\n\nThe 2027 story, month by month\nhttps://t.co/vOIVvxMKk1\n\nHow long AI can work on its own (measured, not guessed)\nhttps://t.co/sVMNEP82Y2\n\nAnthropic's own rules for when to stop\nhttps://t.co/iNCxninFuM\n\nThe tool governments use to test AI models\nhttps://t.co/xkEULn1k6I\n\nWhere the people fixing this write\nhttps://t.co/udjA7ldUBQ\n\nTotal cost: $0\n\nBookmark it and read the first link today\n\nThen read the guide below on how to keep your own AI agents under control ↓",
+    "body_ja": "",
+    "note_ja": "※ 引用されているQin! の投稿は次のとおり。\nなんてこった。\nMITの物理学者マックス・テグマークは、AI企業の内部の人々が、人間が制御を失う年をすでに彼に話した、と述べている。\n\n私が話をする企業の多くの人々は、それは2027年だと思っている、と私に言っている。\n\n彼の理由は単純だ。\nAIはいま、数学とコーディングで私たちより優れており、それはより優れたAIを作るために必要な、まさにその技能だ。\n\n本当に必要なのはそれだけだ。\n自分自身を改良することにおいて、私たちよりはるかに優れた機械だ。\n\n5分のあいだに、彼はすでに起きたことを挙げる。\nAIは、史上最も有名な数学の問題を証明したように見える。\n1200の暴走したエージェントがインターネットへ抜け出した。\nAnthropicは、AIがすでに次のモデルの作業の大部分を担っている、と述べている。\n\nそして最悪の部分がある。\n彼のチームは、AIを制御下に置くためのよく使われる方法を試し、それがうまくいったのは、どんなときも12パーセントを超えなかった。\n\n数学がより得意になる。\nコードがより得意になる。\nより優れたAIを作る。\n2027年。\n\nほとんどの人は、これがすでにニュースになってから知ることになる。\n研究所が今日していることは、読むことができる。\n\n安全性で誰が先行し、誰が遅れているか。\n\n2027年の物語を、月ごとに。\n\nAIが自力でどれだけ長く作業できるか。\n推測ではなく、測定されたものだ。\n\nいつ止めるかについての、Anthropic自身の規則。\n\n政府がAIモデルを試験するために使うツール。\n\nこれを直そうとしている人々が書く場所。\n\n費用の合計は0ドルだ。\n\nブックマークして、今日最初のリンクを読んでほしい。\n\nそれから、自分のAIエージェントを制御下に置く方法についての、下のガイドを読んでほしい。\n\n引用されている投稿には約5分24秒の動画が付いているが、内容は確認していない。\n\n引用されている投稿がリンクしている記事の説明は次のとおり。\n1つ目は、AIの専門家が、主要なAI企業を、安全性とセキュリティの主要な領域について評価している、というものだ。\n2つ目は、研究に基づくAIのシナリオ予測だ。\n3つ目は、METRは、最も先進的なAIエージェントを研究し、その開発者が制御を失う方向に進んでいるかを理解する非営利団体だ、というものだ。\n4つ目は、責任あるスケーリング方針の最新情報を知り、AnthropicがAI開発で安全性と信頼性をどう維持しているかを知ることができる、というものだ。\n5つ目は、Inspectは、大規模言語モデルの評価のためのフレームワークだ、というものだ。\n6つ目は、技術的なAIアライメント研究に専念するコミュニティブログだ。\n\n※ 引用されている投稿が引用しているanstap の投稿は次のとおり。\n※ 本文はなく、Xの記事のみの投稿。\nこの投稿には、あなたのハーネスはすでにインストールされている。あなたが使っているのはその約5パーセントだ、という記事が付いている。\n記事には画像が5枚付いている。\n内容は次のとおり。\n\nあなたのハーネスはすでにインストールされている。\nあなたが使っているのは、その約5パーセントだ。\n\nいまハーネスエンジニアリングについて書いている人はみな、ハーネスを作れと言っている。\n契約、ループ、ゲート、永続する状態、証拠。\nどれも正しいが、どれも空のフォルダから始める人のために書かれている。\n\n一方で、すでに画面に開いているツールには、33のフックイベント、独自の権限層、サブエージェント、スキル、そしてセッションより長く残るメモリを備えたハーネスが同梱されている。\nほとんどの人は、チャット欄と1つのマークダウンファイルを使っている。\nこの記事は、残りの95パーセントについてだ。\n\n一行で言うと\n\n自分の構成からモデルを取り除いてほしい。\nそれでも残っているものが、すべてハーネスだ。\n\nモデルは提案する。\nハーネスは、モデルが見られるもの、触れられるもの、コンテキストがリセットされたときに残るもの、そして作業が終わったことの証明とみなされるものを決める。\nプロンプトエンジニアリングは指示を編集する。\nハーネスエンジニアリングは、その指示が動く条件を編集する。\nAnthropicは1年前に同じ線を引き、後半をコンテキストエンジニアリングと呼んだ。\n\nハーネスは、頼まれなくても、実行のたびに、その設計を代わりに行うものだ。\nこの記事で重要なのは、そうした条件を自分で発明する必要はない、ということだ。\nClaude Code、Codex、Cursorでは、そのほとんどが、誰もオンにしないスイッチとしてすでに存在している。\n\nAnthropicも同じ言葉を使っている\n\nハーネスという言葉は、先月タイムラインから出てきたものではない。\n\nそれは、Anthropicが自らの構成を説明しているもので、説明されているのはモデルではない。\nモデルの周りの構造だ。\nそれぞれに仕事がある複数のエージェントが、誰にも見守られないまま長い作業を実行している。\n二度読むと、少し居心地が悪くなる。\nモデルを学習させる研究所でさえ、実際の仕事を任せる前に、その周りにハーネスを作っている。\n誰も、むき出しの知能を出荷して、うまくいくことを願ったりはしない。\nここからが役に立つ部分だ。\n彼らが説明しているもののほとんどは、同じ製品の中であなたに渡されていて、初期状態ではオフになっており、インストールしたときからそこに置かれたままだ。\n\n規則が置かれる場所\n\n一覧の前に、仕分けの規則がある。\nエージェントに対して持つすべての規則は、4つの場所のどれかに置けて、それらの違いは好みの問題ではない。\n\n頭の中にある規則は、規則ではない。\nそれは、自分に課した仕事だ。\nマイグレーションには触れないでほしい、というのは願いだ。\nマイグレーションを含まない権限は、壁だ。\n1つの規則をその一覧の下へ移すことが、最も小さな本物のハーネス作業だ。\n今日、1つの規則についてそれを行い、明日には違いを感じられる。\n\n同じ規則を、4回\n\n小さくて現実的なものを取り上げる。\n私は完成した投稿をフォルダに保管していて、何かがそれを書き換えることを望んでいない。\n\n頭の中。\n何かを受け入れる前に差分を確認することを、私は覚えている。\nこれは、セッションが始まって90分たち、夜の5つ目のファイルを読んでいるときまでは機能する。\n\n指示の中。\n規則ファイルには、published の下にあるものは決して編集しない、とある。\nこちらのほうがよく、セッションの大半では保たれる。\nやがてコンテキストがいっぱいになり、会話の初めの部分が圧縮され、その規則は静かにその場からなくなる。\n\nフックの中。\nPreToolUseフックは、すべてのEditとWriteの呼び出しを見る。\nパスが published/ で始まっていれば、その呼び出しは実行されない。\nモデルは、ツールが戻ってきて拒否したときに、それを知る。\n\n権限の中。\npublished 以下の編集を拒否する規則だ。\nツールの呼び出しは、何かが実行される前に拒否される。\n毎回、すべてのセッションで、3か月後に始めて忘れてしまうセッションでもそうだ。\n\n同じ規則に、4つの代償がある。\n最初の2つは、実行のたびに私に何かを払わせる。\n最後の2つは、一度だけ、一晩を要する。\n誰も教えてくれないのは、4番目の段階は5分で済んだ、ということだ。\n私は1番目の段階に1年を費やした。\n\n置かれる場所、モデルはそれを無視できるか、あなたにかかる代償、という表がある。\nあなたの頭では、いつでも無視でき、確認するのはあなただ。代償は、実行のたびにあなたの注意だ。\n指示では、負荷がかかると静かに無視できる。代償は、毎ターンわずかなトークンだ。\nフックでは、無視できず、どちらにしても動く。代償は、一度の20分だ。\n権限では、試みることさえできない。代償は、一度の5分だ。\n\n一覧。すでに同梱されているもの\n\n各行は、あなたがすでに経験した失敗と、それに応える、箱の中にあるものだ。\n\n失敗と、それに対してすでに同梱されているもの、という表がある。\nプロジェクトの規則を忘れることには、毎セッション読み込まれる規則ファイルがある。\n先週起きたことを忘れることには、ディスク上のメモリ用ディレクトリがある。\nコンテキストのリセット後に作業をやり直すことには、チェックポイントと進捗ファイルがある。\n決して許さないようなコマンドを実行することには、初期状態では拒否する権限規則がある。\nテストがまだ失敗しているのに完了と言うことには、完了を拒むStopフックがある。\n触るべきでないファイルを静かに編集することには、それを阻止するPreToolUseフックがある。\n圧縮のあいだに計画を失うことには、先に保存するPreCompactフックがある。\n1つの長いチャットが関係のない6つの仕事をすることには、独自のコンテキストを持つサブエージェントがある。\n同じ400行の指示をまた貼り付けることには、関係するときに読み込むスキルがある。\n実際に何をしたのかわからないことには、すべてのツール呼び出しを記録するフックがある。\n毎回、自分で確認すればいい、となることには、はっきり失敗するスクリプトがある。\n\nこれはどれも、インストールするフレームワークではない。\nすでに持っているファイルの中の設定だ。\n\nフックは、人が飛ばす部分だ\n\n指示は会話の中にあり、会話は圧縮され、埋もれ、やがて無視される。\nフックは、モデルが何かを覚えているかどうかにかかわらず、決まった時点で動くコードだ。\nClaude Codeは、そのうち33を発火させる。\n6つが、ほとんどの役割を担う。\n\nイベントと、それが発火するとき、という表がある。\nSessionStartは、セッションが始まるか再開するときだ。\nUserPromptSubmitは、あなたのプロンプトがモデルに届く前だ。\nPreToolUseは、ツールが動く前で、呼び出しを阻止できる。\nPostToolUseは、ツール呼び出しが成功した後だ。\nPreCompactは、コンテキストが圧縮される直前だ。\nStopは、モデルが終わったと思ったときだ。\n\nそれらは設定ファイルに、3段階の深さで入る。\nイベント、いつ適用するかを決めるマッチャー、そして実行されるハンドラーだ。\nマッチャーはツールを選ぶ。\nif の行は、実際に気にしている呼び出しまでそれを絞る。\nその行がなければ、フックはすべてのBash呼び出しで発火し、昼までには嫌になる。\n\n初日に書く価値のあるもう1つには、マッチャーがまったくない。\nツールについてのものではないからだ。\n設定の例では、Stopのときに、python tools/check.py --last というコマンドを実行する、とある。\nそれは、モデルが終わったと判断したときに動く。\nスクリプトが問題なく終了すれば、セッションは終わる。\nそうでなければ、モデルに失敗が渡され、作業を続ける。\n\n2つの点が、フックに20分をかける価値を生む。\n終了コード2で終わるコマンドフックは、その動作を阻止し、標準エラーに出力した内容が理由としてモデルに戻される。\nそれは、教えることもする壁だ。\n阻止した、14行目は41語で、上限は28語だ、という説明は、沈黙よりも良い2回目の試みを引き出す。\nまた、ハンドラーはシェルスクリプトである必要はない。\nHTTPの呼び出し、MCPツール、あるいは対象を判定する1回きりのプロンプトでもよい。\nそれ自体がモデルである検査役を、それが重要なまさにその瞬間に組み込むことができる。\n目安はこうだ。\n同じ修正を3回入力したなら、入力するのをやめる。\n\nコンテキストは容器ではなく、予算だ\n\nハーネスのもう半分は、モデルが持ち運んでよいものだ。\n毎ターン、ウィンドウには、あなたの課題、開いたファイル、すべてのツール呼び出しの出力、そしてこれまでの会話全体が入る。\nそれはいっぱいになる。\n何かが出ていかなければならない。\nここが、人が誤解する部分だ。\nより大きなウィンドウは、忘れることを直さない。\nそれを先送りし、待っているあいだ、各ターンをより遅く、より高くする。\nこれは初心者の問題でもない。\n長時間動くエージェントを作っている人々が、ぶつかり続けているのと同じ壁だ。\n\nそれを直すのは、何を忘れてよいかを前もって決めることだ。\n3つの手があり、どれもすでに箱の中にある。\n\n決定はチャットではなく、ディスクに書いてほしい。\nファイルの一行は、要約されることのない唯一の記憶だ。\n2日後にも、書かれたとおりに読める。\n賢いやり方はやらないと決めた部分も含めてだ。\n\n脇の仕事には、専用のウィンドウを与えてほしい。\nサブエージェントは40のファイルを読み、考え、6行を返す。\nその40のファイルは、あなたのコンテキストに触れない。\nこれは、ほとんどの人が使える状態にしていながら一度も使わない、最も大きなものだ。\n\n圧縮の前に保存してほしい。\nPreCompactフックは、圧縮の直前に、現在の計画をファイルへ書く。\n圧縮された版は細部を失うが、ファイルは失わない。\n状態を持たないハーネスは、とても自信のある金魚だ。\n40分は見事に働き、そのあと自信たっぷりに自分の作業を取り消す。\n\nハーネスを持つために、テスト一式は必要ない\n\nこの主題の記事はどれも、ソフトウェアを出荷することを前提にしている。\nテストは通るか落ちるか、ビルドはコンパイルされるか、スキーマは検証されるか、だ。\n私は生計のためにコードを書いているわけではない。\nこのアカウントはAIツールについてで、仕事は投稿、動画、調査だ。\n1年間、私はハーネスエンジニアリングはエンジニアのためのものだと思っていた。\nそうではない。\n検査に必要なのは、誰の意見も聞かずに失敗できることだけだ。\n\nあなたの仕事と、合格が意味しうること、という表がある。\n文章では、禁止された言い回し、長さ、繰り返しを指摘するスクリプトだ。\n動画では、何も突き抜けていないかを、フレームごとに確認することだ。\n調査では、すべての数値を、実際に開いた出典までたどることだ。\nデザインでは、実際の大きさのレンダーを、スマホの画面で読むことだ。\nデータでは、行数と日付の範囲を、前後で出力することだ。\n\n私自身の構成は、地味な3つのものだ。\n毎セッション読み込まれる規則のファイル。\n完成した文章をその規則と照らして確認するスクリプト。\nそして、3Dレンダーのすべてのフレームをたどり、物体同士が通り抜けていないかを探すスクリプトだ。\nどれも巧妙ではない。\nどれも、私が見えなくなっていたものを捕まえる。\n2つ目が、最も大きく変えた。\nそれ以前は、同じ12の間違いを探しながら、すべての草稿を読んでいた。\nいまは、その12の間違いをスクリプトが捕まえ、私は人にしか捕まえられないものを読む。\nそれが取引のすべてだ。\nハーネスは、あなたの関与を減らすものではない。\nあなたが実際に役立つ部分へ、あなたを移す。\n\n最初の3回で、私が間違えたこと\n\nこれはどれも、私には正しい順番で訪れなかった。\nだから、無駄にした3晩をここに書く。\n\n規則を書きすぎた。\n規則ファイルの最初の版は400行を超えていた。\n調子、構成、書式、事実確認、そのすべてを扱っていた。\nほとんど何も変わらなかった。\n長い指示は自分自身と競合し、下のほうは負ける。\nうまくいったのは、実際に強制できるものまで削り、残りを失敗するスクリプトへ移すことだった。\n\n最初のフックは、すべてを阻止した。\nマッチャーもifの行もなく、Bashの前に置かれた神経質な壁だけだった。\n翌日、私はそれをオフにした。\nフックは、一文で名指しできる特定の1つのことを拒むべきだ。\n名指しできないなら、それを書く準備はできていない。\n設定の例では、Bashに一致し、rm で始まる呼び出しなら、.claude/hooks/block-rm.sh を実行する、とある。\n\n決定をチャットに残していた。\nあることをしないと合意し、その理由もよく、それはメッセージの中にあった。\nコンテキストが圧縮され、その理由も一緒に消えた。\n2日後、私は同じ悪い考えを主張し、勝っていた。\n反論がもうどこにも存在しなかったからだ。\n\n3晩、そしていま私が守っている3つの規則。\n短い指示、狭いフック、ディスク上の決定。\n\n正直な限界\n\nハーネスは、最初から間違っていた問いを直すことはできない。\n課題があいまいなら、権限システムはそれを、安全にあいまいな課題にする。\n終わった状態がどんなものか言えなければ、どのフックも、そこに着いたことを教えてくれない。\n声に出して言う価値のある、2つ目の限界がある。\n検査は、捕まえるように書かれたものしか捕まえない。\n私の検査は長い文と死んだ言い回しを捕まえるが、その考えが退屈だとは、一度も教えてくれなかった。\nそれは、最も速い診断でもある。\nこれから任せようとしているものについて、合格が何を意味するかを書き出してみてほしい。\n書けないなら、それを自動化する準備はできていない。\n次の1時間は、ハーネスよりも、その問いのために使うほうがよい。\n\n出力を直すのをやめる\n\n保守の循環は1つの問いであり、それは一見してわかる問いではない。\n何かがうまくいかないとき、目の前のものを直すのが反射だ。\n草稿が間違っているので、草稿を直す。\nそれはうまくいき、生産的に感じられ、およそ1週間を稼ぐ。\nもう一方の手は、同じ10分でできる。\nどの層がこれを捕まえるべきだったかを問い、そこへ置きに行く。\n誰も、一度でハーネスを作り上げはしない。\nそれは失敗を1つずつ重ねて育ち、1か月後には、かつて気にしていたことさえ本当に忘れたものを抱えている。\n\n今週オンにするもの\n\nプロジェクトではない。\n順番に5つで、どれも一晩より長くはかからない。\n\n番号、オンにするもの、それは何か、という表がある。\n1は、規則ファイルを書くことだ。このプロジェクトが何であり、何が決して許されないか、を書く。\n2は、権限規則を1つだ。実行されるのを最も見たくないコマンドだ。\n3は、Stopフックを1つだ。あなたの検査が赤いうちは、完了を拒む。\n4は、失敗しうる検査を1つだ。あなたの仕事に固有の、30行のスクリプトだ。\n5は、メモリファイルを1つだ。決定と行き止まりを、ディスクに書いたものだ。\n\nその順番で行ってほしい。\nそれぞれが、次を安くする。\n4番は人が飛ばすもので、見返りがあるものだ。\n単語を数え、嫌いな5つの言い回しを検索する、30行のPythonは、本物の検査だ。\n優れている必要はない。\nあなたに嘘をつけないことが必要だ。\n\n要約\n\nハーネスとは、モデルを取り除いたときに残るすべてだ。\nあなたはすでに、そのほとんどを持っている。\nスイッチは、一度も開いたことのない設定ファイルの中にある。\n頭の中の規則は、永遠にあなたの注意を費やす。\nフックの中の規則は、一晩を費やす。\nコンテキストは予算だ。\n何が忘れられるかを決めてほしい。\nそうしなければ、それが代わりに決められる。\n検査を持つために、テストは必要ない。\nあなたに聞かずに、いいえと言えるものが必要だ。\nそして、ハーネスの中の何ものも、説明できなかった課題を救うことはできない。\nこれをブックマークして、設定ファイルを開いてほしい。\n1つをオンにしてほしい。\n\n記事の画像は次のとおり。\n表紙は、方眼の背景に、大きなHARNESS ENGINEERINGの文字がある。\n上にFIELD NOTES / NO. 02と、WHAT SHIPS IN THE BOXとある。\n副題は、You already own one. You just never switched it on.だ。\nその下に、Hooks, permissions, memory and subagents, all of it shipped with the tool you open every morning.とある。\n下にはSCALE 1:1、33 HOOK EVENTS、0 NEW TOOLS、INSTALLEDとある。\n右側には積み重なった板の図があり、上の赤い箱がMODELで、swap it, nothing changesとある。\nその下の板はCONTEXTで、sees it sees this turnとある。\n次がHOOKSで、runs either wayとある。\n次がPERMISSIONSで、what it can never touchとある。\n\n1枚目の図の見出しは、Take the model out. Everything still standing is the harness.だ。\n中央の円にMODEL、swappableとある。\n上はCONTEXTで、what it can see this turnとある。\n左はTRIGGERSで、when code runs, not the modelとある。\n右はTOOLSで、what it may touchとある。\n左下はCHECKSで、what counts as doneとある。\n右下はSTATEで、what survives a resetとある。\n下には、Swap the middle and the work still runs. Remove any box and it stops being reliable.とある。\n\n2枚目の図の見出しは、The same rule, four places to put it.だ。\n左にHARDER TO IGNOREと下向きの矢印がある。\nIN YOUR HEADには、remember not to touch /publishedとあり、skipped by default、costs your attention, every single runとある。\nIN THE INSTRUCTIONSには、never edit anything in /publishedとあり、skipped under load、costs a few tokens, every turnとある。\nIN A HOOKには、published の編集を阻止するPreToolUse、とあり、runs either way、costs 20 minutes, onceとある。\nIN A PERMISSIONには、published 以下の編集を拒否する、とあり、cannot be attempted、costs 5 minutes, onceとある。\n下には、A rule you keep in your head is not a rule. It is a job you gave yourself.とある。\n\n3枚目の図の見出しは、Two of these can say no. That is the whole point.だ。\n流れは、SessionStartで規則を読み込み、UserPromptSubmitでモデルが読む前に進み、PreToolUseで阻止でき、PostToolUseで結果を見る。\nそのあとStopがあり、完了を拒むことができ、SessionEndで起きたことを書く。\n下にPreCompactがあり、先に計画を保存する、とある。\nEVERY SINGLE TOOL CALL、once per tool call、not finished, go back、とある。\n下には、Claude Code fires 33 of these. You can get most of the value from 6.とある。\n\n4枚目の図の見出しは、Two things you can do when it goes wrong.だ。\n左はTHE EXPENSIVE ONEで、you fix the output、the work ships, you feel fine、same failure, next week、と続き、AND AGAINと戻る。\n右はTHE CHEAP ONEで、you ask which layer missed it、you put the rule in that layer、that failure is gone for good、と続く。\n下には、Nobody builds a harness in one sitting. It grows one failure at a time.とある。\n\n記事にはAnthropic の投稿が3件含まれている。\n記事の中での位置は、データからは確認できなかった。\n\n1件目のAnthropic の投稿は次のとおり。\nAnthropicのエンジニアリングブログの新着。\n\nマルチエージェントのハーネスを使って、フロントエンドのデザインと、長時間にわたる自律的なソフトウェア開発で、Claudeをさらに先へ進める方法。\n\n続きを読んでほしい。\n\nリンク先の記事の説明には、Anthropicは、信頼でき、解釈可能で、制御できるAIシステムを作ることに取り組む、AIの安全性と研究の企業だ、とある。\n記事の題は、長時間動作するアプリのためのハーネス設計、だ。\n\n2件目のAnthropic の投稿は次のとおり。\nAnthropicのエンジニアリングブログの新着。\n長時間動作するAIエージェントは、多数のコンテキストウィンドウをまたいで作業することに、まだ課題を抱えている。\n\n私たちは、より効果的なエージェントのハーネスを作るために、人間のエンジニアから着想を得た。\n\nリンク先の記事の説明には、初期化エージェントと段階的なコーディングエージェントが、Claude Agent SDKが多数のコンテキストウィンドウをまたいで着実に前進するのをどう助けるか、とある。\n\n3件目のAnthropic の投稿は次のとおり。\nAnthropicのエンジニアリングブログの新着。\nほとんどの開発者は、プロンプトエンジニアリングについて聞いたことがある。\nしかし、AIエージェントを最大限に活かすには、コンテキストエンジニアリングが必要だ。\n\nそれがどう機能するかを説明する。\n\n数値は確認していない。",
+    "hashtags": [
+      "#AI",
+      "#超知能",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2134271486030385152/vid/avc1/1280x720/vlEBb4rgRJZGcsce.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2134271486030385152/img/9-RJruyl2-OxeB4p.jpg",
+        "source_label": "引用されているQin!の投稿の動画",
+        "duration_ms": 324400,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWMtIBLbkAAb_u2.jpg",
+        "source_label": "引用されている投稿が引用しているanstapの投稿の記事の表紙",
+        "width": 3000,
+        "height": 1200
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWMqn3JbAAAkwWW.jpg",
+        "source_label": "引用されている投稿が引用しているanstapの投稿の記事の画像",
+        "width": 2560,
+        "height": 1640
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWMrrKgaIAA8xSZ.png",
+        "source_label": "引用されている投稿が引用しているanstapの投稿の記事の画像",
+        "width": 2560,
+        "height": 1490
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWMsOOHaYAAzqDf.png",
+        "source_label": "引用されている投稿が引用しているanstapの投稿の記事の画像",
+        "width": 2560,
+        "height": 1216
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWMsw6SbQAAoZav.png",
+        "source_label": "引用されている投稿が引用しているanstapの投稿の記事の画像",
+        "width": 2560,
+        "height": 1200
+      }
+    ]
+  },
+  {
+    "id": "2136330516307628055",
+    "elon_url": "https://x.com/elonmusk/status/2136330516307628055",
+    "created_at_jst": "2026-12-25T14:17:40+09:00",
+    "type": "repost",
+    "source_author": "Tesla",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "🎄🎄 Merry Christmas from all of us at Tesla 🎄🎄",
+    "body_ja": "🎄🎄 テスラの私たち一同より、メリークリスマス 🎄🎄",
+    "note_ja": "",
+    "hashtags": [
+      "#テスラ",
+      "#クリスマス",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136332292616241516",
+    "elon_url": "https://x.com/elonmusk/status/2136332292616241516",
+    "created_at_jst": "2026-12-25T14:24:44+09:00",
+    "type": "reply",
+    "source_author": "Ava Carter",
+    "elon_text_en": "@CarterAva89405 👀",
+    "elon_text_ja": "👀",
+    "source_text_en": "Is Ai going to space 🤯",
+    "body_ja": "",
+    "note_ja": "※ 返信先のAva Carter の投稿は次のとおり。\nAIは宇宙へ行くのか 🤯\n\n返信先の投稿には約2分50秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#AI",
+      "#宇宙",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135697615723384833/vid/avc1/720x1280/NaI-64_UsZasKCDa.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135697615723384833/img/z7nZbS-VugqGlIlw.jpg",
+        "source_label": "返信先のAva Carterの投稿の動画",
+        "duration_ms": 170248,
+        "width": 720,
+        "height": 1280
+      }
+    ]
   }
 ]
