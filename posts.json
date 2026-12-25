@@ -31913,5 +31913,113 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2136568413132845433",
+    "elon_url": "https://x.com/elonmusk/status/2136568413132845433",
+    "created_at_jst": "2026-12-26T06:02:59+09:00",
+    "type": "reply",
+    "source_author": "Whole Mars Catalog",
+    "elon_text_en": "@wholemars Yes",
+    "elon_text_ja": "そうだ。",
+    "source_text_en": "Elon is absolutely fucking locked in on this",
+    "body_ja": "",
+    "note_ja": "※ 返信先のWhole Mars Catalog の投稿は次のとおり。\nイーロンは、これに完全に没頭している。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nGPUラックの平均電力使用率は50パーセントを大きく上回り、エヌビディアのMaxP定格の約90パーセントでピークになる。\n私は、損失曲線の進み具合とともに、電力の変動を自分のコンピューターでリアルタイムに見ている。\n\n学習には、非常に大きな電力の変動がある。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\n最初からループしている。\n\nその投稿の返信先であるJunyuan Shang の投稿は次のとおり。\n1回の処理あたりの有効パラメータは約100Bで、kが2なら実効は約200Bだと推測する。\nFP8でのMFUは15パーセント未満だ。\nそれでも、22万基のGPUというのはすごい。\n\n@elonmusk 初日からkが2なのか、それとも学習の途中でkが1から2になるのか。👀\n\nその投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136569344268161506",
+    "elon_url": "https://x.com/elonmusk/status/2136569344268161506",
+    "created_at_jst": "2026-12-26T06:06:41+09:00",
+    "type": "reply",
+    "source_author": "Bill Perkins (Guy)",
+    "elon_text_en": "@bp22 Our ladder experiments do not yet show confidence about our k>2 code yet. \n\nK>2 will be solved by the time this run finishes. Other improvements are in work too. \n\nWe are also acquiring a massive number of new, unique training tokens.",
+    "elon_text_ja": "私たちの段階的な実験では、kが2より大きい場合のコードについて、まだ確信は得られていない。\n\nこの学習が終わるころには、kが2より大きい場合は解決しているだろう。\nほかの改善にも取り組んでいる。\n\n私たちはまた、新しく独自の学習トークンを大量に集めている。",
+    "source_text_en": "@elonmusk Why 2 versus any other loop number? What are the tradeoffs you have decided to make?",
+    "body_ja": "",
+    "note_ja": "※ 返信先のBill Perkins Guy の投稿は次のとおり。\nなぜ、ほかのループ回数ではなく2なのか。\n決めたトレードオフは何なのか。\n\n返信先の投稿の返信先であるElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136573034790088772",
+    "elon_url": "https://x.com/elonmusk/status/2136573034790088772",
+    "created_at_jst": "2026-12-26T06:21:21+09:00",
+    "type": "reply",
+    "source_author": "Elon Musk",
+    "elon_text_en": "@genericname2134 (Important to note that the lowest precision FLOP here is BF16, which requires far more power than 8 or 4 bit)",
+    "elon_text_ja": "ここで重要なのは、ここでの最も低い精度のFLOPがBF16であり、8ビットや4ビットよりもはるかに多くの電力を必要とするということだ。",
+    "source_text_en": "@genericname2134 ~2.5e26",
+    "body_ja": "",
+    "note_ja": "※ 返信先のElon Musk の投稿は次のとおり。\n約2.5e26だ。\n\n返信先の投稿の返信先であるJason Li の投稿は次のとおり。\nおおよそ1から2かける10の26乗のFLOPsだ。\n有効なパラメータが3から5パーセントで、層の半分がループしていると仮定し、係数は約1.5倍としている。\n\n約130Tトークンでの話だ。\nMAI-Base-2の約5から9倍だ。\n\n22万基のGB300で20日間なら、BF16のMFUは約13から22パーセントだ。\nMAI-Base-2は21パーセントだ。\n\nその投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136573486986662172",
+    "elon_url": "https://x.com/elonmusk/status/2136573486986662172",
+    "created_at_jst": "2026-12-26T06:23:09+09:00",
+    "type": "repost",
+    "source_author": "The Big Picture",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "One thing people don’t realize is just how much mass SpaceX has put into orbit.\n\nIn just ~15 years, SpaceX has put more tonnage to orbit than the rest of the U.S. and Europe put together in their entire history. \n\nToday, SpaceX accounts for 28% of all mass ever sent to orbit by humans. \n\nAnd this is with just Falcon. Wait til Starship becomes fully operational. Everything else will very quickly round to zero as SpaceX will account for >99.9% of all mass to orbit.",
+    "body_ja": "人々が気づいていないことのひとつは、スペースXが軌道へ運んだ質量がどれほど大きいかだ。\n\nわずか約15年で、スペースXは、アメリカとヨーロッパの残りが全歴史で運んだよりも多くのトン数を軌道へ運んだ。\n\n今日、スペースXは、人類がこれまでに軌道へ送ったすべての質量の28パーセントを占めている。\n\nしかも、これはファルコンだけでの話だ。\nスターシップが完全に運用されるようになるまで待ってほしい。\nスペースXが軌道へ運ぶすべての質量の99.9パーセント超を占めるようになり、それ以外はすぐにゼロに丸められるだろう。",
+    "note_ja": "※ 画像が1枚付いている。\n見出しは、スペースXは、これまでに軌道へ運ばれたすべてのペイロードの28パーセントを打ち上げ、アメリカとヨーロッパの残りを合わせたよりも多い、だ。\n28パーセントは赤で書かれている。\n右上に The Big Picture と @Big_Picture_89 がある。\n帯の見出しは、1957年以降に軌道へ打ち上げられたすべてのペイロードを、打ち上げた主体別に示したもの、だ。\nその下に、軌道への累積ペイロード、メートルトン、とあり、スプートニク以降に軌道へ入れられたすべての衛星、カプセル、探査機を年ごとに足したもの、とある。\nグラフの上には、合計3万3678トン、2020年以降に打ち上げられた分が3分の1を超える、とある。\n右側の内訳は、スペースXが9275トンで史上合計の28パーセント、中国が2252トン、世界のその他が930トン、ヨーロッパが1584トン、アメリカのその他が6422トンで1957年以降のほかのすべてのアメリカのロケット、ロシアとソ連が1万3215トン、だ。\nグラフには、2008年にスペースXが初めて軌道に到達した、という注記がある。\n横軸は1960年から2026年、縦軸は0から3万トンまでだ。\n出典は、Flight Atlasの打ち上げ記録、flightatlas.org、2026年12月25日時点、質量はJonathan McDowellのGCATによる、とある。\n注記には、ペイロードとは、ロケット自身の段を除いて打ち上げが軌道へ入れたすべてであり、スペースシャトルのオービターとスターシップの機体は数えない、打ち上げはロケットを作った国に帰属し、ウクライナ製のロケットは1991年までソ連として数える、とある。\n\nリポスト元の投稿が引用しているElon Musk の投稿は次のとおり。\n重要なのは、軌道へ運ぶトン数だ。\n\nその投稿の返信先であるWorld of Statistics の投稿は次のとおり。\n年間の軌道ロケット打ち上げ回数について、スペースXと地球上のすべての国を比べたものだ。\n1957年から2026年まで。🚀\n\n42年間、1982年のソビエト連邦の108回が、史上最高記録だった。\n\nスペースXは2024年にそれを破り、137回となり、2025年には170回に達し、地球上のすべての軌道打ち上げの半分以上を占め、2026年も再び先頭に立っている。\n中国の96回に対して140回だ。\n\nその投稿には約37秒の動画が付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スペースX",
+      "#スターシップ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaZ5CKwWAAAT1xC.jpg",
+        "source_label": "リポスト元のThe Big Pictureの投稿の画像",
+        "width": 2048,
+        "height": 1582
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136472414871572480/vid/avc1/720x900/0SWMxGiEEV3R3LJz.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136472414871572480/img/XkmXKCuAbFAykkF5.jpg",
+        "source_label": "World of Statisticsの投稿の動画",
+        "duration_ms": 37000,
+        "width": 720,
+        "height": 900
+      }
+    ]
+  },
+  {
+    "id": "2136573696277975253",
+    "elon_url": "https://x.com/elonmusk/status/2136573696277975253",
+    "created_at_jst": "2026-12-26T06:23:59+09:00",
+    "type": "quote",
+    "source_author": "Christoffer Bjelke",
+    "elon_text_en": "True :)",
+    "elon_text_ja": "そのとおりだ。:)",
+    "source_text_en": "The reason he is posting this is to attract talent\n\nThere is probably nowhere else you can work on this type of setup",
+    "body_ja": "",
+    "note_ja": "※ 引用されているChristoffer Bjelke の投稿は次のとおり。\n彼がこれを投稿している理由は、人材を引きつけるためだ。\n\nこの種の環境で働ける場所は、ほかにはおそらくない。\n\n引用されている投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#人材",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
