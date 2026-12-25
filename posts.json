@@ -31594,5 +31594,70 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2136546995233853631",
+    "elon_url": "https://x.com/elonmusk/status/2136546995233853631",
+    "created_at_jst": "2026-12-26T04:37:53+09:00",
+    "type": "reply",
+    "source_author": "Ying Sheng",
+    "elon_text_en": "@ying11231 True",
+    "elon_text_ja": "そのとおりだ。",
+    "source_text_en": "“From the very beginning, he already knew exactly what he ultimately wanted. But he said, ‘I have no money, and no one is going to invest in this thing for me.’ So he said he needed to figure out how to make his first fortune.”",
+    "body_ja": "",
+    "note_ja": "※ 返信先のYing Sheng の投稿は次のとおり。\n最初から、彼は最終的に何をしたいのかを正確に知っていた。\nしかし彼は、自分にはお金がなく、誰もこのことに投資してくれない、と言った。\nだから、最初の財産をどう築くかを考えなければならない、と言った。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nロビンと私は、友人であり、物理学の同級生でもあった。\n二人とも同じ大学院を選んでいたので、ペンシルベニア大学からスタンフォードまで、一緒に車で旅をした。\n\n彼は学業を続け、私は退学して、ほかの多くの人たちと同じように、インターネットの会社を始めた。\n\nその投稿が引用しているRay の投稿は次のとおり。\nこのインタビューで、イーロン・マスクの大学時代の友人で、テスラの元幹部でもあるロビン・レンが、イーロンが2002年にスペースXを設立してロケットに目を向ける前に、1995年にインターネットのスタートアップであるZip2を創業した理由を説明している。\n\n彼の論理はとても明確だった。\n最初から、彼は最終的に何をしたいのかを正確に知っていた。\n彼が最終的に望んでいたのは、ロケットを作り、火星へ行くことだった。\nしかし彼は、自分にはお金がなく、誰もこのことに投資してくれない、と言った。\nだから、最初の財産をどう築くかを考えなければならない、と言った。\n\n1995年、彼は私にこう言った。\nロビン、もう待てない。\nインターネットという新しいものがあるからだ。\nいまカリフォルニアでは、インターネットが注目の的になり、新しいゴールドラッシュになる。\nだから私はそこへ駆けつけ、インターネットでお金を稼ぎ、お金を稼いだあとで戻ってきて、ロケットを作る。\n\nその投稿には約25秒の動画が付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#ロビンレン",
+      "#スペースX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/720x1256/ca8e6_XzcyHmFaLJ.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg",
+        "source_label": "引用されているRayの投稿の動画",
+        "duration_ms": 24765,
+        "width": 720,
+        "height": 1256
+      }
+    ]
+  },
+  {
+    "id": "2136549641315594365",
+    "elon_url": "https://x.com/elonmusk/status/2136549641315594365",
+    "created_at_jst": "2026-12-26T04:48:24+09:00",
+    "type": "reply",
+    "source_author": "Jason Li",
+    "elon_text_en": "@genericname2134 ~2.5e26",
+    "elon_text_ja": "約2.5e26だ。",
+    "source_text_en": "Roughly 1–2 × 10²⁶ FLOPs (assuming 3–5% active params + half the layers looped, ~1.5× factor).\n\nOn ~130T tokens. ~5–9× MAI-Base-2.\n\n~13–22% BF16 MFU on 220k GB300s × 20 days (vs MAI-Base-2’s 21%).",
+    "body_ja": "",
+    "note_ja": "※ 返信先のJason Li の投稿は次のとおり。\nおおよそ1から2かける10の26乗のFLOPsだ。\n有効なパラメータが3から5パーセントで、層の半分がループしていると仮定し、係数は約1.5倍としている。\n\n約130Tトークンでの話だ。\nMAI-Base-2の約5から9倍だ。\n\n22万基のGB300で20日間なら、BF16のMFUは約13から22パーセントだ。\nMAI-Base-2は21パーセントだ。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136553813024854368",
+    "elon_url": "https://x.com/elonmusk/status/2136553813024854368",
+    "created_at_jst": "2026-12-26T05:04:58+09:00",
+    "type": "reply",
+    "source_author": "Elon Musk",
+    "elon_text_en": "Lot of room for improvement here. This is with the smallest unit being BF16.\n\nAn optimally quantized run going down to NVFP4 where possible would be much faster, especially for improving NVLink and Ethernet throughput, which are major limiting factors (we have plenty of excess compute).\n\nThere is also the practical grind of fixing/removing straggler GPUs, which becomes very hard with large runs.\n\nSpecial acknowledgement to the Starlink software team. Their expertise in optimizing large network communication between satellites was invaluable to solve flappy links and reduce packet overhead. This run would not be possible without using Starlink software for the training networking layer. Very big deal.",
+    "elon_text_ja": "ここには、改善の余地が大いに残っている。\nこれは、最小単位がBF16の場合だ。\n\n可能なところまでNVFP4に下げる、最適に量子化した学習なら、はるかに速くなるだろう。\n特に、大きな制約要因であるNVLinkとイーサネットのスループットを改善するうえでそうだ。\n余剰の計算資源は十分にある。\n\nほかにも、遅れるGPUを直したり外したりする、実務上の地道な作業がある。\n大規模な学習では、それがとても難しくなる。\n\nスターリンクのソフトウェアチームには、特別に感謝したい。\n衛星間の大規模なネットワーク通信を最適化してきた彼らの専門知識は、不安定なリンクを解決し、パケットのオーバーヘッドを減らすうえで、かけがえのないものだった。\n学習のネットワーク層にスターリンクのソフトウェアを使わなければ、この学習は不可能だっただろう。\nとても大きなことだ。",
+    "source_text_en": "@genericname2134 ~2.5e26",
+    "body_ja": "",
+    "note_ja": "※ 返信先のElon Musk の投稿は次のとおり。\n約2.5e26だ。\n\n返信先の投稿の返信先であるJason Li の投稿は次のとおり。\nおおよそ1から2かける10の26乗のFLOPsだ。\n有効なパラメータが3から5パーセントで、層の半分がループしていると仮定し、係数は約1.5倍としている。\n\n約130Tトークンでの話だ。\nMAI-Base-2の約5から9倍だ。\n\n22万基のGB300で20日間なら、BF16のMFUは約13から22パーセントだ。\nMAI-Base-2は21パーセントだ。\n\nその投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#スターリンク",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
