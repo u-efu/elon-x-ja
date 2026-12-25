@@ -31226,5 +31226,77 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2136518713360687164",
+    "elon_url": "https://x.com/elonmusk/status/2136518713360687164",
+    "created_at_jst": "2026-12-26T02:45:30+09:00",
+    "type": "repost",
+    "source_author": "Jeffrey A Tucker",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "So far as I can tell, @jk_rowling is hated among elites for one reason only: she has publicly stated that there are two distinct sexes and they are not biologically interchangeable via makeup, surgery, and pharmaceuticals. That is how absurd elite opinion has become. Unfathomable.",
+    "body_ja": "私が知る限り、エリートたちのあいだで@jk_rowling が嫌われている理由は、ただひとつだ。\n彼女が、性別は二つあり、化粧や手術や医薬品によって生物学的に入れ替えられるものではない、と公に述べたことだけだ。\nエリートの意見は、それほどまでにばかげたものになっている。\n理解しがたい。",
+    "note_ja": "",
+    "hashtags": [],
+    "sensitive": true
+  },
+  {
+    "id": "2136519047244341643",
+    "elon_url": "https://x.com/elonmusk/status/2136519047244341643",
+    "created_at_jst": "2026-12-26T02:46:50+09:00",
+    "type": "quote",
+    "source_author": "Massimo",
+    "elon_text_en": "🥰",
+    "elon_text_ja": "🥰",
+    "source_text_en": "Christmas at the Matsue Vogel Park, Shimane, Japan\n\n[📹 matsuevogelpark]",
+    "body_ja": "",
+    "note_ja": "※ 引用されているMassimo の投稿は次のとおり。\n日本の島根県にある、松江フォーゲルパークのクリスマスだ。\n\n動画のクレジットは、matsuevogelparkだ。\n\n引用されている投稿には約12秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#クリスマス",
+      "#島根",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2128784611672981504/vid/avc1/1280x720/NX2z3bhb-mDI1c2m.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128784611672981504/img/p4IIdeeM8eghcbYU.jpg",
+        "source_label": "引用されているMassimoの投稿の動画",
+        "duration_ms": 12266,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2136521092684546372",
+    "elon_url": "https://x.com/elonmusk/status/2136521092684546372",
+    "created_at_jst": "2026-12-26T02:54:57+09:00",
+    "type": "repost",
+    "source_author": "SMX 🇺🇸",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Elon Musk explains why SpaceX needed to build Starship.\n\nWhile Falcon 9’s booster can fly repeatedly, its $10 million upper stage is still lost on every flight. Starship, on the other hand, is designed to be fully and rapidly reusable.",
+    "body_ja": "イーロン・マスクが、スペースXがスターシップを作る必要があった理由を説明している。\n\nファルコン9のブースターは何度も飛べるが、1000万ドルの上段は、毎回の飛行で失われたままになる。\n一方、スターシップは、完全かつ迅速に再利用できるように設計されている。",
+    "note_ja": "※ 約1分55秒の動画が付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#SpaceX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136229772703174656/vid/avc1/1280x720/km7ggAcwe-0b9hP9.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136229772703174656/img/-K40maFeHoxW-5fK.jpg",
+        "source_label": "リポスト元のSMX 🇺🇸の投稿の動画",
+        "duration_ms": 115333,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
