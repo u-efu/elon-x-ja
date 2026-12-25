@@ -30974,5 +30974,23 @@
         "height": 841
       }
     ]
+  },
+  {
+    "id": "2136504676409287031",
+    "elon_url": "https://x.com/elonmusk/status/2136504676409287031",
+    "created_at_jst": "2026-12-26T01:49:43+09:00",
+    "type": "repost",
+    "source_author": "Naval",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "AI is the death of IP.",
+    "body_ja": "AIは知的財産の終わりだ。",
+    "note_ja": "",
+    "hashtags": [
+      "#AI",
+      "#知的財産",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
