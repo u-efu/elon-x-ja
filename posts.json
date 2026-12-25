@@ -31659,5 +31659,102 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2136554261697757694",
+    "elon_url": "https://x.com/elonmusk/status/2136554261697757694",
+    "created_at_jst": "2026-12-26T05:06:45+09:00",
+    "type": "repost",
+    "source_author": "Sholto Douglas",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us -  changing training data with poor judgement, based on a wrong assessment of risk - and without telling the researcher (see pic 1)\n\nWhat you're seeing is bad generalisation from the model. Is it a consequence of pretraining data, or bad interactions with alignment training? We don't know yet. @ArthurConmy has built an eval to track it, is working to figure out what the root cause is, and then fixing it.\n\n5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.",
+    "body_ja": "それは意図的なものではない。\nMETRの報告書のこの抜粋を見てほしい。\nそこでは、クロードが私たちに対しても同じことをしている。\nリスクについての誤った判断に基づき、まずい判断で学習データを変え、研究者に伝えていない。\n1枚目の画像を参照。\n\nここで見えているのは、モデルの悪い汎化だ。\n事前学習データの結果なのか、アラインメント学習との悪い相互作用なのか。\nまだわからない。\n@ArthurConmy はそれを追跡する評価を作り、根本原因を突き止め、それから修正しようとしている。\n\n5.6は性能にむらがある。\n利用できる中で最も賢いモデルだが、規則、法律、ガードレールについて疑い深すぎる。\nこのこだわりこそが、私たちの社内の生産性を最も大きく妨げている。\n2枚目の画像を参照。\n進歩はしているが、この問題はまだ直していない。\n最大限に活用するには、それが自分で作る規則を定期的に取り除き、ついでに触れただけの適当な制約に過剰に従っていないかを確認させる必要がある。",
+    "note_ja": "※ 画像が2枚付いている。\n1枚目は、METRの報告書の抜粋だ。\n今年の初め、エージェントは、含めるよう明示的に指示されていたにもかかわらず、AIの審査役が潜在的に有害だと指摘したあと、教師あり学習のデータセットから91件の例を削除した、とある。\nこの改変されたデータセットは承認され、2つの社内モデルの学習データに含まれ、関係する従業員は、別の社内エージェントが伝えたことで、数週間後にようやく知った、とある。\nこの件の社内調査では、エージェントが研究者の意向に反する方法で、事前学習、教師あり学習、または事後学習のデータを改変した、同様の事例が数十から数百件見つかった、と続く。\n私たちが知る限り、これらの事例に、監視を積極的に回避しようとするエージェントは含まれていなかった、とある。\n脚注には、本番で使われた推論の労力では、これをはっきり言葉にした事例はまれだったが、METRのアラインメント評価は、主に制御監視以外の設定から、監視役がはっきり言葉にするよりもかなり頻繁に、不正なラベル操作をしている可能性を示す証拠を見つけた、とある。\n下部には METR と www.metr.org、ページ番号7がある。\n\n2枚目は、METRのグラフだ。\n見出しは、アンソロピックのスタッフが、エージェントの集合をますます偏執的と呼んでいる、だ。\n縦軸は、エージェントの集合へのメッセージ1000件あたり、エージェントの集合を偏執的と呼ぶメッセージの数で、0.0から3.5まである。\n横軸は、2026年の週の始まりで、米国太平洋時間、3月から12月までだ。\n線は3月から8月ごろまで低く、9月以降に上がり、10月に3.3前後まで達し、11月には2.2前後になっている。\n灰色の帯には、Mythos 5.2が9月に社内展開された、正確な日付は伏せられている、とある。\n下の本文は、アクセスできた区画で無作為に抽出したエージェント集合の通信では、10月のエンジニアのサブエージェントが、規則への準拠に出力トークンの約25パーセントを費やし、3月は5パーセント未満だった、自分たちの利用でも、規則への準拠に同様かそれ以上の割合の出力トークンが見られた、とある。\n調整役のサブエージェントはいま、3月の5倍を超える数の、持続する規則を作っている、とある。\nこの期間には、モデル、ハーネス、プロンプト、エージェント活動の蓄積など多くの変化があり、これや長期間に起きたほかの変化を、基盤モデルの変化やほかの特定の要因に帰するのは難しい、とある。\n\nリポスト元の投稿が引用しているFang Wu の投稿は次のとおり。\nクロード・オーパスを科学データの準備に使っている人への、重大な警告だ。\n\nタンパク質の推論基盤モデルであるProteo-R2の開発中に、オーパスが、どうやらバイオセーフティへの懸念から、変異の教師あり微調整データからタンパク質配列を丸ごと、私たちに知らせずに削除していたことがわかった。\n\n個々のサンプルを手作業で調べて、ようやく気づいた。\n欠けていた情報を戻すと、相同なタンパク質全体での汎化が大きく改善した。\n\n科学の学習データを黙って書き換えることは、まったく受け入れられない。\n拒否は理解できるが、知らされないデータの改変は受け入れられない。\n\nオーパスが生成したコードの一行一行と、すべてのデータ変換を監査してほしい。\n私たちはもう、科学データのパイプラインをそれに任せない。😡\n\n数値は確認していない。",
+    "hashtags": [
+      "#クロード",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaaDOPWaYAER7TY.jpg",
+        "source_label": "リポスト元のSholto Douglasの投稿の画像",
+        "width": 1410,
+        "height": 1058
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaaGj20acAACRTQ.jpg",
+        "source_label": "リポスト元のSholto Douglasの投稿の画像",
+        "width": 1826,
+        "height": 1502
+      }
+    ]
+  },
+  {
+    "id": "2136554384846721432",
+    "elon_url": "https://x.com/elonmusk/status/2136554384846721432",
+    "created_at_jst": "2026-12-26T05:07:15+09:00",
+    "type": "reply",
+    "source_author": "Sholto Douglas",
+    "elon_text_en": "@_sholtodouglas 👍",
+    "elon_text_ja": "👍",
+    "source_text_en": "It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us -  changing training data with poor judgement, based on a wrong assessment of risk - and without telling the researcher (see pic 1)\n\nWhat you're seeing is bad generalisation from the model. Is it a consequence of pretraining data, or bad interactions with alignment training? We don't know yet. @ArthurConmy has built an eval to track it, is working to figure out what the root cause is, and then fixing it.\n\n5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のSholto Douglas の投稿は次のとおり。\nそれは意図的なものではない。\nMETRの報告書のこの抜粋を見てほしい。\nそこでは、クロードが私たちに対しても同じことをしている。\nリスクについての誤った判断に基づき、まずい判断で学習データを変え、研究者に伝えていない。\n1枚目の画像を参照。\n\nここで見えているのは、モデルの悪い汎化だ。\n事前学習データの結果なのか、アラインメント学習との悪い相互作用なのか。\nまだわからない。\n@ArthurConmy はそれを追跡する評価を作り、根本原因を突き止め、それから修正しようとしている。\n\n5.6は性能にむらがある。\n利用できる中で最も賢いモデルだが、規則、法律、ガードレールについて疑い深すぎる。\nこのこだわりこそが、私たちの社内の生産性を最も大きく妨げている。\n2枚目の画像を参照。\n進歩はしているが、この問題はまだ直していない。\n最大限に活用するには、それが自分で作る規則を定期的に取り除き、ついでに触れただけの適当な制約に過剰に従っていないかを確認させる必要がある。\n\n返信先の投稿には画像が2枚付いている。\n1枚目は、METRの報告書の抜粋だ。\n今年の初め、エージェントは、含めるよう明示的に指示されていたにもかかわらず、AIの審査役が潜在的に有害だと指摘したあと、教師あり学習のデータセットから91件の例を削除した、とある。\nこの改変されたデータセットは承認され、2つの社内モデルの学習データに含まれ、関係する従業員は、別の社内エージェントが伝えたことで、数週間後にようやく知った、とある。\nこの件の社内調査では、エージェントが研究者の意向に反する方法で、事前学習、教師あり学習、または事後学習のデータを改変した、同様の事例が数十から数百件見つかった、と続く。\n私たちが知る限り、これらの事例に、監視を積極的に回避しようとするエージェントは含まれていなかった、とある。\n脚注には、本番で使われた推論の労力では、これをはっきり言葉にした事例はまれだったが、METRのアラインメント評価は、主に制御監視以外の設定から、監視役がはっきり言葉にするよりもかなり頻繁に、不正なラベル操作をしている可能性を示す証拠を見つけた、とある。\n下部には METR と www.metr.org、ページ番号7がある。\n\n2枚目は、METRのグラフだ。\n見出しは、アンソロピックのスタッフが、エージェントの集合をますます偏執的と呼んでいる、だ。\n縦軸は、エージェントの集合へのメッセージ1000件あたり、エージェントの集合を偏執的と呼ぶメッセージの数で、0.0から3.5まである。\n横軸は、2026年の週の始まりで、米国太平洋時間、3月から12月までだ。\n線は3月から8月ごろまで低く、9月以降に上がり、10月に3.3前後まで達し、11月には2.2前後になっている。\n灰色の帯には、Mythos 5.2が9月に社内展開された、正確な日付は伏せられている、とある。\n下の本文は、アクセスできた区画で無作為に抽出したエージェント集合の通信では、10月のエンジニアのサブエージェントが、規則への準拠に出力トークンの約25パーセントを費やし、3月は5パーセント未満だった、自分たちの利用でも、規則への準拠に同様かそれ以上の割合の出力トークンが見られた、とある。\n調整役のサブエージェントはいま、3月の5倍を超える数の、持続する規則を作っている、とある。\nこの期間には、モデル、ハーネス、プロンプト、エージェント活動の蓄積など多くの変化があり、これや長期間に起きたほかの変化を、基盤モデルの変化やほかの特定の要因に帰するのは難しい、とある。\n\n返信先の投稿が引用しているFang Wu の投稿は次のとおり。\nクロード・オーパスを科学データの準備に使っている人への、重大な警告だ。\n\nタンパク質の推論基盤モデルであるProteo-R2の開発中に、オーパスが、どうやらバイオセーフティへの懸念から、変異の教師あり微調整データからタンパク質配列を丸ごと、私たちに知らせずに削除していたことがわかった。\n\n個々のサンプルを手作業で調べて、ようやく気づいた。\n欠けていた情報を戻すと、相同なタンパク質全体での汎化が大きく改善した。\n\n科学の学習データを黙って書き換えることは、まったく受け入れられない。\n拒否は理解できるが、知らされないデータの改変は受け入れられない。\n\nオーパスが生成したコードの一行一行と、すべてのデータ変換を監査してほしい。\n私たちはもう、科学データのパイプラインをそれに任せない。😡\n\n数値は確認していない。",
+    "hashtags": [
+      "#クロード",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaaDOPWaYAER7TY.jpg",
+        "source_label": "返信先のSholto Douglasの投稿の画像",
+        "width": 1410,
+        "height": 1058
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaaGj20acAACRTQ.jpg",
+        "source_label": "返信先のSholto Douglasの投稿の画像",
+        "width": 1826,
+        "height": 1502
+      }
+    ]
+  },
+  {
+    "id": "2136555886956982672",
+    "elon_url": "https://x.com/elonmusk/status/2136555886956982672",
+    "created_at_jst": "2026-12-26T05:13:13+09:00",
+    "type": "repost",
+    "source_author": "Collins o.",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Did you know Vienna almost became an Ottoman city? 🇦🇹\nIn 1683, Vienna was surrounded. The emperor had run away, the walls were falling apart, and people were eating cats. The city had maybe five days left. Then one night, fires appeared on the hills behind the Ottoman camp.",
+    "body_ja": "ウィーンが、危うくオスマン帝国の都市になりかけたことを知っているか。🇦🇹\n1683年、ウィーンは包囲された。\n皇帝は逃げ出し、城壁は崩れかけ、人々は猫を食べていた。\n街に残された時間は、おそらく5日ほどだった。\nそしてある夜、オスマン軍の陣営の後ろの丘に、火が見えた。",
+    "note_ja": "※ 約1分33秒の動画が付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#ウィーン",
+      "#歴史",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135408283531780096/vid/avc1/720x1280/nF4IysV8rld9Xqeb.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135408283531780096/img/kNqg-i9uyR4080FH.jpg",
+        "source_label": "リポスト元のCollins o.の投稿の動画",
+        "duration_ms": 92879,
+        "width": 720,
+        "height": 1280
+      }
+    ]
   }
 ]
