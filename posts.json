@@ -30807,5 +30807,59 @@
         "height": 1024
       }
     ]
+  },
+  {
+    "id": "2136479778613903643",
+    "elon_url": "https://x.com/elonmusk/status/2136479778613903643",
+    "created_at_jst": "2026-12-26T00:10:47+09:00",
+    "type": "reply",
+    "source_author": "Andrew Gordon Wilson",
+    "elon_text_en": "@andrewgwils Yes, and the value of looping is non-linear with model size. Massive CE wins to be had. \n\nBtw, the C should really refer to calendar, not compute, as regards training. The iteration interval is what matters.",
+    "elon_text_ja": "そうだ。\nそれに、ループの価値は、モデルの大きさに対して非線形だ。\n計算効率で、大きな向上が見込める。\n\nところで、学習に関して言えば、Cは計算ではなく、暦を指すべきだ。\n重要なのは、反復の間隔だ。",
+    "source_text_en": "@elonmusk If you grow the number of loops during training you’ll see compute efficiency gains that compound with scale.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のAndrew Gordon Wilson の投稿は次のとおり。\n学習中にループの回数を増やせば、規模が大きくなるほど積み重なる計算効率の向上が見られるだろう。\n\n返信先の投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136480267996967103",
+    "elon_url": "https://x.com/elonmusk/status/2136480267996967103",
+    "created_at_jst": "2026-12-26T00:12:44+09:00",
+    "type": "repost",
+    "source_author": "Tim Cook",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "From our Apple family to yours, Merry Christmas!",
+    "body_ja": "アップルの私たち一同より、あなたたちへ、メリークリスマス。",
+    "note_ja": "",
+    "hashtags": [
+      "#クリスマス",
+      "#メリークリスマス",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136480770621358562",
+    "elon_url": "https://x.com/elonmusk/status/2136480770621358562",
+    "created_at_jst": "2026-12-26T00:14:44+09:00",
+    "type": "post",
+    "source_author": "",
+    "elon_text_en": "⛄️🎁 🎄Merry Christmas!!! 🎄🎁⛄️",
+    "elon_text_ja": "⛄️🎁 🎄メリークリスマス。🎄🎁⛄️",
+    "source_text_en": "",
+    "body_ja": "⛄️🎁 🎄メリークリスマス。🎄🎁⛄️",
+    "note_ja": "",
+    "hashtags": [
+      "#クリスマス",
+      "#メリークリスマス",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
