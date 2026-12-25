@@ -31537,5 +31537,62 @@
         "height": 1043
       }
     ]
+  },
+  {
+    "id": "2136533761332269116",
+    "elon_url": "https://x.com/elonmusk/status/2136533761332269116",
+    "created_at_jst": "2026-12-26T03:45:18+09:00",
+    "type": "repost",
+    "source_author": "SMX 🇺🇸",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "While in college, Elon Musk and his roommate Adeo Ressi rented a 10-bedroom house.\n\nWhy would two college students rent a house with 10 bedrooms?\n\nAdeo was disappointed with the social life in their university dorm, so he persuaded Elon to move off campus. They found a vacant fraternity house available at a relatively low rent and turned it into a nightclub on weekends, charging $5 per person.\n\nElon, who was funding his own college education, explained that he could make enough money in a single night to cover an entire month’s rent.\n\nThe funniest part? Elon’s mom, Maye Musk, even worked as the cashier once, collecting money at the door and keeping it in a shoebox. 😂",
+    "body_ja": "大学時代、イーロン・マスクとルームメイトのアデオ・レッシは、寝室が10ある家を借りた。\n\nなぜ大学生2人が、寝室が10もある家を借りたのか。\n\nアデオは大学の寮の社交生活に失望し、イーロンを説得してキャンパスの外へ引っ越した。\n2人は、比較的安い家賃で借りられる空きのフラタニティの家を見つけ、週末にはそれをナイトクラブに変え、1人あたり5ドルを取った。\n\n自分で大学の学費をまかなっていたイーロンは、一晩で1か月分の家賃をまかなえるだけの金を稼げたと説明している。\n\nいちばん面白いのは、イーロンの母親のメイ・マスクが、一度は会計係まで務め、入口でお金を集めて靴箱に入れていたことだ。😂",
+    "note_ja": "※ 画像が1枚付いている。\n画像は、展示室でロケットの模型のそばに立つ2人の男性の写真だ。\n左は青いシャツに眼鏡をかけ、黒い肩掛けかばんを下げた男性で、右は黒いジャケットの男性だ。\n中央の模型には arianespace と書かれ、周囲のガラスケースには各国の旗や衛星の模型が並んでいる。\n代替テキストでは、左がアデオ・レッシ、右がイーロン・マスクで、大学時代のあと、2000年代初めの写真だ、とされている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#大学時代",
+      "#ナイトクラブ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaZ0DFOaYAAARcs.jpg",
+        "alt_text": "Adeo Ressi (left) and Elon Musk (right) in the early 2000s, after their college years.",
+        "source_label": "リポスト元のSMX 🇺🇸の投稿の画像",
+        "width": 1200,
+        "height": 675
+      }
+    ]
+  },
+  {
+    "id": "2136536496119349347",
+    "elon_url": "https://x.com/elonmusk/status/2136536496119349347",
+    "created_at_jst": "2026-12-26T03:56:10+09:00",
+    "type": "repost",
+    "source_author": "Snap Stars",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Did American really landed on the moon in 1969",
+    "body_ja": "アメリカは本当に1969年に月に着陸したのか。",
+    "note_ja": "※ 約6分40秒の動画が付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#月面着陸",
+      "#アポロ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136373042590707712/vid/avc1/1280x720/h3iOz6EhzUBmGrwV.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136373042590707712/img/Oxn6bhUXF9MeisE3.jpg",
+        "source_label": "リポスト元のSnap Starsの投稿の動画",
+        "duration_ms": 399613,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
