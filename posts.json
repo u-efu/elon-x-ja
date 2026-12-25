@@ -30200,5 +30200,48 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2136259318911729987",
+    "elon_url": "https://x.com/elonmusk/status/2136259318911729987",
+    "created_at_jst": "2026-12-25T09:34:46+09:00",
+    "type": "reply",
+    "source_author": "Sir Doge of the Coin ⚔️",
+    "elon_text_en": "@dogeofficialceo 😂",
+    "elon_text_ja": "😂",
+    "source_text_en": "Only took my woke cousin five minutes to call me racist this year. Didn’t even let me finish the joke.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のSir Doge of the Coin ⚔️ の投稿は次のとおり。\n今年、僕を人種差別主義者だと呼ぶのに、ウォークのいとこは5分しかかからなかった。\n冗談を最後まで言わせてもくれなかった。\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true
+  },
+  {
+    "id": "2136259534305866187",
+    "elon_url": "https://x.com/elonmusk/status/2136259534305866187",
+    "created_at_jst": "2026-12-25T09:35:37+09:00",
+    "type": "repost",
+    "source_author": "Shawn",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Women love the safety and security of riding in a driverless Tesla Robotaxi",
+    "body_ja": "女性は、運転手がいないテスラのロボタクシーに乗る安全性と安心感を好む。",
+    "note_ja": "※ 約1分19秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#ロボタクシー",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136138424457580544/vid/avc1/720x1382/RnglYJ8kM5PUCZlr.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136138424457580544/img/yArALlqb9-oIVfNR.jpg",
+        "source_label": "リポスト元のShawnの投稿の動画",
+        "duration_ms": 79373,
+        "width": 720,
+        "height": 1382
+      }
+    ]
   }
 ]
