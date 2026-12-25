@@ -30861,5 +30861,62 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2136486906045030598",
+    "elon_url": "https://x.com/elonmusk/status/2136486906045030598",
+    "created_at_jst": "2026-12-26T00:39:07+09:00",
+    "type": "post",
+    "source_author": "",
+    "elon_text_en": "https://t.co/jyHxt7lExS",
+    "elon_text_ja": "",
+    "source_text_en": "",
+    "body_ja": "※ 本文はなく、動画のみの投稿。\n約30秒の動画が付いているが、内容は確認していない。",
+    "note_ja": "",
+    "hashtags": [
+      "#SpaceX",
+      "#スターシップ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136471739798528000/vid/avc1/720x1280/u9new2fvggvg4kn9.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136471739798528000/img/pTS1ipWD-5hzPVMb.jpg",
+        "duration_ms": 30000,
+        "width": 720,
+        "height": 1280
+      }
+    ]
+  },
+  {
+    "id": "2136487893002559619",
+    "elon_url": "https://x.com/elonmusk/status/2136487893002559619",
+    "created_at_jst": "2026-12-26T00:43:02+09:00",
+    "type": "quote",
+    "source_author": "Ray",
+    "elon_text_en": "Robin and I, who were friends & physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school. \n\nHe continued his studies and I dropped out to start an Internet company (like so many others have done).",
+    "elon_text_ja": "ロビンと私は、友人であり、物理学の同級生でもあった。\n二人とも同じ大学院を選んでいたので、ペンシルベニア大学からスタンフォードまで、一緒に車で旅をした。\n\n彼は学業を続け、私は退学して、ほかの多くの人たちと同じように、インターネットの会社を始めた。",
+    "source_text_en": "In this interview, Robin Ren, Elon Musk’s college friend and former Tesla executive, explains why Elon founded his internet startup, Zip2, in 1995 before turning his attention to rockets with the founding of SpaceX in 2002.\n\n“His logic was very clear. From the very beginning, he already knew exactly what he ultimately wanted. He ultimately wanted to build rockets and go to Mars. But he said, ‘I have no money, and no one is going to invest in this thing for me.’ So he said he needed to figure out how to make his first fortune. \n\nIn 1995 he told me, ‘Robin, I can’t wait any longer, because there’s this new thing called the internet. Right now in California, the internet is going to be a hot spot — it’s going to become a new gold rush. So I’m going to run over there, make some money on the internet, and after I’ve made money, I’ll come back and build rockets.’”",
+    "body_ja": "",
+    "note_ja": "※ 引用されているRay の投稿は次のとおり。\nこのインタビューで、イーロン・マスクの大学時代の友人で、テスラの元幹部でもあるロビン・レンが、イーロンが2002年にスペースXを設立してロケットに目を向ける前に、1995年にインターネットのスタートアップであるZip2を創業した理由を説明している。\n\n彼の論理はとても明確だった。\n最初から、彼は最終的に何をしたいのかを正確に知っていた。\n彼が最終的に望んでいたのは、ロケットを作り、火星へ行くことだった。\nしかし彼は、自分にはお金がなく、誰もこのことに投資してくれない、と言った。\nだから、最初の財産をどう築くかを考えなければならない、と言った。\n\n1995年、彼は私にこう言った。\nロビン、もう待てない。\nインターネットという新しいものがあるからだ。\nいまカリフォルニアでは、インターネットが注目の的になり、新しいゴールドラッシュになる。\nだから私はそこへ駆けつけ、インターネットでお金を稼ぎ、お金を稼いだあとで戻ってきて、ロケットを作る。\n\n引用されている投稿には約25秒の動画が付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#SpaceX",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/720x1256/ca8e6_XzcyHmFaLJ.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg",
+        "source_label": "引用されているRayの投稿の動画",
+        "duration_ms": 24765,
+        "width": 720,
+        "height": 1256
+      }
+    ]
   }
 ]
