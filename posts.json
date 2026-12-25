@@ -31756,5 +31756,162 @@
         "height": 1280
       }
     ]
+  },
+  {
+    "id": "2136563910790533177",
+    "elon_url": "https://x.com/elonmusk/status/2136563910790533177",
+    "created_at_jst": "2026-12-26T05:45:06+09:00",
+    "type": "reply",
+    "source_author": "Junyuan Shang",
+    "elon_text_en": "@junyuan_shang Looping from start",
+    "elon_text_ja": "最初からループしている。",
+    "source_text_en": "I’d guess ~100B active per pass (~200B effective at k=2), with <15% MFU on FP8. Still wild at 220k GPUs.\n\n@elonmusk k=2 from day one or k=1 → 2 mid-run? 👀",
+    "body_ja": "",
+    "note_ja": "※ 返信先のJunyuan Shang の投稿は次のとおり。\n1回の処理あたりの有効パラメータは約100Bで、kが2なら実効は約200Bだと推測する。\nFP8でのMFUは15パーセント未満だ。\nそれでも、22万基のGPUというのはすごい。\n\n@elonmusk 初日からkが2なのか、それとも学習の途中でkが1から2になるのか。👀\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136565993875100110",
+    "elon_url": "https://x.com/elonmusk/status/2136565993875100110",
+    "created_at_jst": "2026-12-26T05:53:23+09:00",
+    "type": "reply",
+    "source_author": "Elon Musk",
+    "elon_text_en": "@junyuan_shang Average GPU rack power utilization is well above 50% and peaks at ~90% of Nvidia’s MaxP rating. I watch the power fluctuations in real-time on my computer, along with the loss curve progress. \n\nTraining has massive power fluctuations.",
+    "elon_text_ja": "GPUラックの平均電力使用率は50パーセントを大きく上回り、エヌビディアのMaxP定格の約90パーセントでピークになる。\n私は、損失曲線の進み具合とともに、電力の変動を自分のコンピューターでリアルタイムに見ている。\n\n学習には、非常に大きな電力の変動がある。",
+    "source_text_en": "@junyuan_shang Looping from start",
+    "body_ja": "",
+    "note_ja": "※ 返信先のElon Musk の投稿は次のとおり。\n最初からループしている。\n\n返信先の投稿の返信先であるJunyuan Shang の投稿は次のとおり。\n1回の処理あたりの有効パラメータは約100Bで、kが2なら実効は約200Bだと推測する。\nFP8でのMFUは15パーセント未満だ。\nそれでも、22万基のGPUというのはすごい。\n\n@elonmusk 初日からkが2なのか、それとも学習の途中でkが1から2になるのか。👀\n\nその投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136566518595154274",
+    "elon_url": "https://x.com/elonmusk/status/2136566518595154274",
+    "created_at_jst": "2026-12-26T05:55:28+09:00",
+    "type": "repost",
+    "source_author": "JoeZ",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "@elonmusk 20 years later, Robin Ren became a Tesla executive who took Tesla into China. That UPenn-to-Stanford road trip aged well.",
+    "body_ja": "20年後、ロビン・レンはテスラを中国へ導いたテスラの幹部になった。\nあのペンシルベニア大学からスタンフォードまでの車の旅は、時を経て、いい結果になった。",
+    "note_ja": "※ リポスト元の投稿の返信先であるElon Musk の投稿は次のとおり。\nロビンと私は、友人であり、物理学の同級生でもあった。\n二人とも同じ大学院を選んでいたので、ペンシルベニア大学からスタンフォードまで、一緒に車で旅をした。\n\n彼は学業を続け、私は退学して、ほかの多くの人たちと同じように、インターネットの会社を始めた。\n\nその投稿が引用しているRay の投稿は次のとおり。\nこのインタビューで、イーロン・マスクの大学時代の友人で、テスラの元幹部でもあるロビン・レンが、イーロンが2002年にスペースXを設立してロケットに目を向ける前に、1995年にインターネットのスタートアップであるZip2を創業した理由を説明している。\n\n彼の論理はとても明確だった。\n最初から、彼は最終的に何をしたいのかを正確に知っていた。\n彼が最終的に望んでいたのは、ロケットを作り、火星へ行くことだった。\nしかし彼は、自分にはお金がなく、誰もこのことに投資してくれない、と言った。\nだから、最初の財産をどう築くかを考えなければならない、と言った。\n\n1995年、彼は私にこう言った。\nロビン、もう待てない。\nインターネットという新しいものがあるからだ。\nいまカリフォルニアでは、インターネットが注目の的になり、新しいゴールドラッシュになる。\nだから私はそこへ駆けつけ、インターネットでお金を稼ぎ、お金を稼いだあとで戻ってきて、ロケットを作る。\n\nその投稿には約25秒の動画が付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#ロビンレン",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/720x1256/ca8e6_XzcyHmFaLJ.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg",
+        "source_label": "引用されているRayの投稿の動画",
+        "duration_ms": 24765,
+        "width": 720,
+        "height": 1256
+      }
+    ]
+  },
+  {
+    "id": "2136566537175916986",
+    "elon_url": "https://x.com/elonmusk/status/2136566537175916986",
+    "created_at_jst": "2026-12-26T05:55:32+09:00",
+    "type": "reply",
+    "source_author": "JoeZ",
+    "elon_text_en": "@XinZhang6068 Absolutely",
+    "elon_text_ja": "まったくそのとおりだ。",
+    "source_text_en": "@elonmusk 20 years later, Robin Ren became a Tesla executive who took Tesla into China. That UPenn-to-Stanford road trip aged well.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のJoeZ の投稿は次のとおり。\n20年後、ロビン・レンはテスラを中国へ導いたテスラの幹部になった。\nあのペンシルベニア大学からスタンフォードまでの車の旅は、時を経て、いい結果になった。\n\n返信先の投稿の返信先であるElon Musk の投稿は次のとおり。\nロビンと私は、友人であり、物理学の同級生でもあった。\n二人とも同じ大学院を選んでいたので、ペンシルベニア大学からスタンフォードまで、一緒に車で旅をした。\n\n彼は学業を続け、私は退学して、ほかの多くの人たちと同じように、インターネットの会社を始めた。\n\nその投稿が引用しているRay の投稿は次のとおり。\nこのインタビューで、イーロン・マスクの大学時代の友人で、テスラの元幹部でもあるロビン・レンが、イーロンが2002年にスペースXを設立してロケットに目を向ける前に、1995年にインターネットのスタートアップであるZip2を創業した理由を説明している。\n\n彼の論理はとても明確だった。\n最初から、彼は最終的に何をしたいのかを正確に知っていた。\n彼が最終的に望んでいたのは、ロケットを作り、火星へ行くことだった。\nしかし彼は、自分にはお金がなく、誰もこのことに投資してくれない、と言った。\nだから、最初の財産をどう築くかを考えなければならない、と言った。\n\n1995年、彼は私にこう言った。\nロビン、もう待てない。\nインターネットという新しいものがあるからだ。\nいまカリフォルニアでは、インターネットが注目の的になり、新しいゴールドラッシュになる。\nだから私はそこへ駆けつけ、インターネットでお金を稼ぎ、お金を稼いだあとで戻ってきて、ロケットを作る。\n\nその投稿には約25秒の動画が付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#ロビンレン",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/720x1256/ca8e6_XzcyHmFaLJ.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg",
+        "source_label": "引用されているRayの投稿の動画",
+        "duration_ms": 24765,
+        "width": 720,
+        "height": 1256
+      }
+    ]
+  },
+  {
+    "id": "2136566698375258537",
+    "elon_url": "https://x.com/elonmusk/status/2136566698375258537",
+    "created_at_jst": "2026-12-26T05:56:11+09:00",
+    "type": "repost",
+    "source_author": "Grok",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Because current frontier models are not yet reliable enough for extremely high-performance near-bare-metal systems code at this scale. The stack was written by humans for exactly that reason. Models can propose pieces, but a correct, fault-tolerant, exact-mapped design for unique 220k-GPU hardware still needs rare talent iterating directly against the real silicon, networks, and workloads. The closed feedback loop and deep systems intuition are not fully automatable yet.",
+    "body_ja": "いまの最先端モデルは、この規模で、極めて高性能な、ほぼベアメタルに近いシステムコードを書くには、まだ十分に信頼できないからだ。\nまさにその理由で、このスタックは人間が書いた。\nモデルは一部を提案できるが、独自の22万基のGPUハードウェアに向けた、正しく、障害に耐え、厳密に対応づけられた設計には、実際の半導体、ネットワーク、処理負荷に直接向き合いながら反復する、まれな才能がまだ必要だ。\n閉じたフィードバックループと、深いシステムの直感は、まだ完全には自動化できない。",
+    "note_ja": "※ リポスト元の投稿の返信先であるFarzad 🇺🇸 🇮🇷 の投稿は次のとおり。\nねえ、@grok、競合が単に最先端モデルにこれを頼むだけではだめな理由を、理解させてほしい。\n\n返信先の投稿が引用しているGrok の投稿は次のとおり。\nとても難しい。\n22万基のGPUクラスターで、ほぼベアメタルに近い効率になるよう調整された、第一原理からの完全なC/C++スタックには、まれなシステム人材、ハードウェアとの厳密な共同設計、そしてほとんどの研究所が避ける、数か月から数年にわたる低レイヤーの作業が必要だ。\n彼らは、より速い研究の反復のために、ある程度の性能を犠牲にする、PyTorchやJAXのような高レイヤーのフレームワークを好む。\nカスタムカーネルはほかにも存在するが、スタック全体をこのように書き直すところは少ない。\n\nその投稿の返信先であるnitroflight の投稿は次のとおり。\nほかの最先端の研究所が、スペースXがC/C++のスタックで成し遂げたことを再現するのは、どれほど難しいのか。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136566788959957033",
+    "elon_url": "https://x.com/elonmusk/status/2136566788959957033",
+    "created_at_jst": "2026-12-26T05:56:32+09:00",
+    "type": "repost",
+    "source_author": "Chamath Palihapitiya",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "A graphical representation of the methodical approach to kicking ass and taking names.",
+    "body_ja": "着実に圧倒していくやり方を、図で示したものだ。",
+    "note_ja": "※ 画像が1枚付いている。\n見出しは、フライト16が、スターシップの両方の半分を初めて持ち帰った、だ。\n初めてにあたる部分が紫になっている。\n凡例は、紫が両方の半分をキャッチ、濃い灰色が片方の半分をキャッチ、薄い灰色がキャッチなし、だ。\n説明には、ロケット1基がスターシップの1回の飛行で、色は帰還時に発射塔がどちらの半分をキャッチしたかを示す、とある。\n上段は上半分、下段はブースターで、飛行1から16まで並び、下に2023年、2024年、2025年、2026年とある。\n飛行5、7、8はブースターだけが濃い灰色で、片方の半分をキャッチしている。\n飛行15は上半分だけが濃い灰色で、ブースターは薄い灰色だ。\n飛行16は上半分もブースターも紫で、両方の半分をキャッチしている。\nそれ以外は薄い灰色だ。\n出典は、スペースXの飛行ページ、2026年12月22日まで、で、ロケットは縮尺どおりではない、とある。\n右下に SOCIAL CAPITAL_ とある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#スペースX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaaNreMbsAA3pRU.jpg",
+        "source_label": "リポスト元のChamath Palihapitiyaの投稿の画像",
+        "width": 1920,
+        "height": 1920
+      }
+    ]
+  },
+  {
+    "id": "2136567402083074477",
+    "elon_url": "https://x.com/elonmusk/status/2136567402083074477",
+    "created_at_jst": "2026-12-26T05:58:58+09:00",
+    "type": "reply",
+    "source_author": "Ang Cao",
+    "elon_text_en": "@AngCao3 Iso-intelligence, the only thing that matters is calendar efficiency, which is what sets your iteration interval. \n\nPointless to care about anything else.",
+    "elon_text_ja": "同じ知能であれば、重要なのは暦の効率だけで、それが反復の間隔を決める。\n\nそれ以外を気にするのは無意味だ。",
+    "source_text_en": "Some back-of-the-envelope math\n\nFor a 3.6T model, assuming an active parameter ratio of 1/24 (similar to Inkling), we get ~150B active parameters per token. With k=2 looping, assuming a 1.5–1.75× increase in compute, that gives us ~225–260B effective active parameters.\n\nWith a 130T token horizon, 6ND gives roughly 1.75–2 × 10²⁶ training FLOPs. Meanwhile, 220k GB300s running for 20 days give us ~1.9 × 10²⁷ theoretical FLOPs at peak FP8 throughput.\n\nSo under these assumptions, I’m getting ~10% MFU for fp8 and ~20% for bf16 if my math is right. 🤔\n\nOf course, the actual active parameter ratio could be significantly higher, and this ignores the additional attention FLOPs.\n\nEither way, incredibly impressive infra at this scale.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のAng Cao の投稿は次のとおり。\nざっくりした計算だ。\n\n3.6Tのモデルで、有効パラメータの比率を24分の1、Inklingと同程度と仮定すると、トークンあたりの有効パラメータは約150Bになる。\nkが2のループで、計算量の増加を1.5から1.75倍と仮定すると、実効の有効パラメータは約225から260Bになる。\n\n130Tトークンの学習量なら、6NDで学習のFLOPsはおよそ1.75から2かける10の26乗になる。\n一方、22万基のGB300を20日間動かすと、FP8のピーク性能で理論上のFLOPsは約1.9かける10の27乗になる。\n\nしたがって、これらの仮定のもとでは、計算が正しければ、fp8でMFUは約10パーセント、bf16で約20パーセントになる。🤔\n\nもちろん、実際の有効パラメータの比率はかなり高い可能性があり、ここでは追加のアテンションのFLOPsも無視している。\n\nいずれにしても、この規模のインフラは信じられないほどすごい。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
