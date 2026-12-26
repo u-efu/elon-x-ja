@@ -32412,5 +32412,23 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2136622744225657059",
+    "elon_url": "https://x.com/elonmusk/status/2136622744225657059",
+    "created_at_jst": "2026-12-26T09:38:53+09:00",
+    "type": "reply",
+    "source_author": "Junyuan Shang",
+    "elon_text_en": "The 1.8T, currently in RL, will hopefully be around those numbers. \n\nThe 3.6T, in addition to being double size, has a significantly improved data distribution. 60+ here will be tough, but not impossible.\n\nOur focus has been on training (includes base training, supplemental training & SFT), so still much work ahead to get RL stack as good as training. \n\nWe just call the two phases training and reinforcement. It’s cleaner.",
+    "elon_text_ja": "いま強化学習の段階にある1.8Tは、そのあたりの数値になることを期待している。\n\n3.6Tは、規模が2倍であることに加えて、データの分布が大幅に改善している。\nここで60以上は難しいが、不可能ではない。\n\n私たちの焦点は学習にあり、基礎学習、追加学習、SFTを含む。\nそのため、強化学習の仕組みを学習と同じくらい良くするには、まだ多くの作業が残っている。\n\n私たちは、この2つの段階を、単に学習と強化学習と呼んでいる。\nそのほうがすっきりしている。",
+    "source_text_en": "@EquityDad My guess is around 49. Could hit 55 if RL goes really well. 👀",
+    "body_ja": "",
+    "note_ja": "※ 返信先のJunyuan Shang の投稿は次のとおり。\n私の予想は49前後だ。\n強化学習が本当にうまくいけば、55に届くかもしれない。👀\n\n返信先の投稿の返信先であるEquityDad の投稿は次のとおり。\nこの規模のモデルは、AA Intelligence Indexでどのくらいのスコアになると予想する。\n\nその投稿の返信先であるJunyuan Shang の投稿は次のとおり。\nイーロンは、本当に学習を理解している。\nそう、今回はプレを外した。😂\n\n暦の時間についての指摘は、胸に響く。\n\n最先端のモデルを作るには、創業者がこれほど現場に入り込む必要があると、ますます確信している。\n\nその投稿が引用しているElon Musk の投稿は次のとおり。\nそうだ。\nそれに、ループの価値は、モデルの大きさに対して非線形だ。\n計算効率で、大きな向上が見込める。\n\nところで、学習に関して言えば、Cは計算ではなく、暦を指すべきだ。\n重要なのは、反復の間隔だ。\n\nその投稿の返信先であるAndrew Gordon Wilson の投稿は次のとおり。\n学習中にループの回数を増やせば、規模が大きくなるほど積み重なる計算効率の向上が見られるだろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
