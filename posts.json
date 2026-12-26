@@ -32772,5 +32772,57 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2136671501071864005",
+    "elon_url": "https://x.com/elonmusk/status/2136671501071864005",
+    "created_at_jst": "2026-12-26T12:52:37+09:00",
+    "type": "repost",
+    "source_author": "Zack",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "FSD v15.2 tap to park at a supercharger! You can now pick exactly which spot you want to park in https://t.co/eOPDVFTPdm",
+    "body_ja": "FSD v15.2で、スーパーチャージャーでのタップ駐車ができる。\n駐車したい場所を、いまは正確に選べる。",
+    "note_ja": "※ 約32秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136663893972066304/vid/avc1/1280x720/3_6904gyLKOUlCMR.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136663893972066304/img/yTf1m5aF-_7efyGj.jpg",
+        "source_label": "リポスト元のZackの投稿の動画",
+        "duration_ms": 32440,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2136671928308142537",
+    "elon_url": "https://x.com/elonmusk/status/2136671928308142537",
+    "created_at_jst": "2026-12-26T12:54:19+09:00",
+    "type": "reply",
+    "source_author": "Wilfred Reilly",
+    "elon_text_en": "😂💯",
+    "elon_text_ja": "😂💯",
+    "source_text_en": "Always funny. https://t.co/6hTVOAjmBB",
+    "body_ja": "",
+    "note_ja": "※ 返信先のWilfred Reilly の投稿は次のとおり。\nいつも笑える。\n\n返信先の投稿が引用しているMark J. Perry の投稿は次のとおり。\n2025年から2026年の連邦最高裁判所の会期に、口頭弁論で話された言葉の割合による、最高裁判事の順位だ。\n\n注目すべき点は次のとおりだ。\n\n1. ケタンジ・ブラウン・ジャクソンは21.6パーセントで、いちばん話す量が少ない3人の判事、エイミー・コニー・バレット、ジョン・ロバーツ、クラレンス・トーマスの合計19.4パーセントよりも多く話している。\n\n2. 口頭弁論で話された言葉のほぼ半分、48.2パーセントは、いちばん話す量が多い上位3人の判事、KBJ、ソトマイヨール、ケイガンだけによるものだ。\n\n3. 性別で見ると、女性判事4人が話された言葉の58パーセントを占め、男性判事5人は42パーセントだった。\n\nその投稿には画像が1枚付いている。\n表の見出しは、口頭弁論で話された言葉の割合、連邦最高裁判所2025年から2026年の会期、だ。\nケタンジ・ブラウン・ジャクソン 21.6パーセント\nソニア・ソトマイヨール 14.2パーセント\nエレナ・ケイガン 12.4パーセント\nニール・ゴーサッチ 11.3パーセント\nブレット・カバノー 11.2パーセント\nサミュエル・アリト 9.9パーセント\nエイミー・コニー・バレット 9.7パーセント\nジョン・ロバーツ 6.7パーセント\nクラレンス・トーマス 2.9パーセント\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaZmKj0W0AAvK-Z.png",
+        "source_label": "引用されているMark J. Perryの投稿の画像",
+        "width": 546,
+        "height": 477
+      }
+    ]
   }
 ]
