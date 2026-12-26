@@ -33277,5 +33277,34 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2136768397257978193",
+    "elon_url": "https://x.com/elonmusk/status/2136768397257978193",
+    "created_at_jst": "2026-12-26T19:17:39+09:00",
+    "type": "repost",
+    "source_author": "Sawyer Merritt",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Here's my first 18-minute drive on @Tesla FSD V15.2 tonight. I go over some new features, including parking spot selection, new Grok FSD navigation control, and more.\n\nV15.2 is a big upgrade. For the first time ever, your Tesla can now self-drive and navigate through voice only. You don't have to touch anything.",
+    "body_ja": "今夜の、テスラのFSD V15.2での、初めての18分間の運転だ。\n駐車スペースの選択、新しいグロックによるFSDのナビゲーション操作など、いくつかの新機能を紹介する。\n\nV15.2は大きなアップグレードだ。\n史上初めて、テスラは音声だけで自動運転し、ナビゲートできるようになった。\n何も触る必要はない。",
+    "note_ja": "※ 約18分6秒の動画が付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136757323402022912/vid/avc1/1280x720/UOBHOQ1gmKJ4WFp2.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136757323402022912/img/kbaH-Ea3dE3ZFgp0.jpg",
+        "source_label": "リポスト元のSawyer Merrittの投稿の動画",
+        "duration_ms": 1086016,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
