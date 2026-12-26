@@ -32565,5 +32565,194 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2136661160862916633",
+    "elon_url": "https://x.com/elonmusk/status/2136661160862916633",
+    "created_at_jst": "2026-12-26T12:11:32+09:00",
+    "type": "repost",
+    "source_author": "Kai Patragnoni",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "I love our cpp trainer",
+    "body_ja": "私たちのC++トレーナーが大好きだ。",
+    "note_ja": "※ リポスト元の投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136661244069486822",
+    "elon_url": "https://x.com/elonmusk/status/2136661244069486822",
+    "created_at_jst": "2026-12-26T12:11:52+09:00",
+    "type": "repost",
+    "source_author": "X Freeze",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Today Elon Musk revealed a ton of details about how SpaceX trains Grok, from the 220,000-GPU cluster to the Starlink software keeping it running",
+    "body_ja": "今日、イーロン・マスクは、22万基のGPUクラスターから、それを動かし続けるスターリンクのソフトウェアまで、スペースXがグロックをどう学習させているかについて、多くの詳細を明かした。\n\n今日の早い時間にイーロンが共有した内容を、誰にでもわかるように整理したものが次のとおりだ。\n\nイーロン・マスクは、スペースXが3.6兆パラメータのグロックモデルを、22万基のGPUで約20日かけて学習していると説明した。\n本当の限界は計算能力ではなく、チップ同士をつなぐネットワークだ。\n\n1. ことの始まり\n\n12月25日、イーロンは、3.6Tのループ型モデルの学習が始まり、完成まで約20日だと共有した。\n\n続いて仕様を示した。\n約130兆トークンの学習計画、22万基のNVIDIA GB300 GPU、新しいC/C++ソフトウェアスタックだ。\nトークンとは、モデルが学習する小さなテキストの単位だ。\n扱いにくい古いJAXスタックは、約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があり、6か月以上かかっていただろう。\n\n2. 約2.5e26という返信\n\nある研究者は、この学習を1から2かける10の26乗のFLOPsと推定した。\nイーロンは、約2.5e26と返信した。\n推定より高い数値だが、理由は説明しなかった。\n\nFLOPとは、掛け算や足し算のような、ひとつの基本的な計算だ。\n2.5e26は、2.5かける10の26乗で、この学習の背後にある計算の総量だ。\n\n3. ループ型とは何か\n\nループ型モデルは、一部の層を再利用し、データを複数回通す。\n\nk=2は、2回通すことを意味する。\nイーロンが述べたように、kは1、2、またはそれ以上に設定でき、答えひとつあたりの労力を多くしたり少なくしたりできる。\n\n12月22日、イーロンは、3.6Tは効率よく提供するには大きすぎるが、優れた教師、つまり強化学習の評価役になると指摘した。\nRLは強化学習で、モデルが自分の答えへのフィードバックを通じて改善する仕組みだ。\n\n4. BF16とNVFP4、数値の大きさ\n\nこの学習は、最小単位としてBF16を使っている。\n\nBF16は16ビットの数値形式で、学習では一般的で安定した選択だ。\nNVFP4はエヌビディアの4ビット形式で、16個の小さな値ごとにひとつのスケーリング係数を共有し、精度を保つ。\n\n大まかな配送伝票が、詳しい伝票の4分の1のスペースで済むように、ビット数が少ないほど、保存して移動するデータは少なくなる。\n可能なところでNVFP4を使う、最適に量子化された学習は、ずっと速くなるだろう。\nそれは将来の改良であり、今回は使われていない。\n\n5. なぜネットワークがボトルネックなのか\n\n22万基のGPUは、毎ステップで結果を共有しなければならない。\n\nNVLinkは、ラック内のGPU同士をつなぐ、エヌビディアの超高速リンクだ。\nイーサネットは、データセンター内のラック同士をつなぐ。\n\nNVLinkとイーサネットは、余剰の計算資源は十分にあるにもかかわらず、大きな制約要因だ。\n速い料理人が、遅い配送トラックを待っているようなものだ。\n\nGB300のラック内では、エヌビディアはGPU1基あたりのNVLink帯域を約1.8 TB/sとしている。\n一方、ネットワーク経由で各GPUから出る帯域は約800 Gb/s、つまり0.1 TB/sだ。\nラックの外へ出る通信は、ずっと遅い。\n数値が小さければメッセージも小さくなる。\nだからイーロンは、NVFP4をネットワーク速度に直接結びつけた。\n\n6. 遅れるGPU\n\n学習は同期している。\nクラスターは、すべてのGPUが終わったときにだけ、次のステップへ進む。\n\nストラグラーとは、みんなを待たせる、遅いGPUのことだ。\n22万基のGPUでは、遅いものを見つけて直したり外したりすることが、イーロンの言葉では、とても難しくなる。\n\n7. 意外な点、スターリンクのソフトウェア\n\nイーロンは、スターリンクのソフトウェアチームに特別な謝意を示した。\n衛星間でデータを移動させてきた経験が、不安定なリンクを解決し、パケットのオーバーヘッドを減らすのに役立った。\n\n不安定なリンクとは、切断と復旧を繰り返す接続のことだ。\nパケットのオーバーヘッドとは、本体のデータに付けるラベルや配送情報のために使われる、余分なデータのことだ。\n\nイーロンが強調したように、この学習は、学習用ネットワーク層にスターリンクのソフトウェアを使わなければ、不可能だっただろう。\n\n8. なぜ重要なのか\n\n見出しになるのは20日だ。\nより深い点は、限界がどこにあるかだ。\nチップ間でデータを移動させること、すべてのGPUを健全に保つこと、そして不安定なリンクにも耐えるネットワークソフトウェアを書くことだ。\n\nイーロン自身がこうまとめている。\nここには、改善の余地が大いに残っている。",
+    "note_ja": "※ 画像が1枚付いている。\n上部中央にスペースXのロゴがあり、その下にイーロン・マスクの投稿などのスクリーンショットが左右に並んでいる。\n\n左上は、グロック4.8に1.8Tのループ型モデルを採用したという投稿だ。\n左の中ほどは、22万基のGB300で3.6Tのループ型モデルの学習に約20日しかかからない、という投稿だ。\n左下は、SourcecoderL の、ループ型モデルに推論のペナルティはないのか、という問いと、イーロンの返信だ。\nその返信は、そうだ。ただし、ループの回数を1、2、あるいは好きなだけ設定できるので、労力の段階を簡単に設定でき、それらの間で結果を大きく分けられる、という内容だ。\n\n右上は、ここには改善の余地が大いに残っている、という投稿で、最小単位がBF16であること、NVFP4、遅れるGPU、スターリンクのソフトウェアチームへの感謝が書かれている。\n右の中ほどは、約2.5e26だ、という投稿だ。\n右下は、1.8Tのループ型モデルは今週中に学習を終え、3.6Tのループ型は週末に学習を始める、という投稿だ。\n3.6Tは効率よく提供するには大きすぎるが、優れた教師、つまり強化学習の評価役になる、とある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#スペースX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HabbZ_AbgAAcHYG.jpg",
+        "source_label": "リポスト元のX Freezeの投稿の画像",
+        "width": 2048,
+        "height": 1753
+      }
+    ]
+  },
+  {
+    "id": "2136662443610849656",
+    "elon_url": "https://x.com/elonmusk/status/2136662443610849656",
+    "created_at_jst": "2026-12-26T12:16:38+09:00",
+    "type": "repost",
+    "source_author": "Sawyer Merritt",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Tesla FSD V15.2 is now starting to roll out. Downloading now on my Model Y.\n\nThis version lets you tap on the screen and tell FSD where to park, where to pull over, or exit a garage. You can also choose whether your car backs into a parking spot or pulls in forward.",
+    "body_ja": "テスラのFSD V15.2が、いま展開され始めている。\n自分のモデルYで、いまダウンロードしている。\n\nこのバージョンでは、画面をタップして、どこに駐車するか、どこに寄せるか、あるいはガレージから出るかをFSDに伝えられる。\n駐車スペースにバックで入るか、前向きに入るかも選べる。",
+    "note_ja": "※ 画像が2枚付いている。\n1枚目は、ソフトウェア更新の画面だ。\n2026.44.25.15を69パーセントまでダウンロード中、と表示されている。\nその下に、FSD、監視付き、v15.2、とあり、夜間の街を走る車内画面の写真がある。\n本文は、v15がエンドツーエンドの運転ネットワークのあらゆる部分をアップグレードする、と始まる。\n含まれるものとして、FSD、ロボタクシー、オプティマスで共有される視覚エンコーダーの改良があり、数百万本のインターネット動画で学習し、汎化とデータ効率を高め、重大な介入率を25倍改善した、とある。\nテスラのリアリティビューを導入し、明示的なモデル信号をすべて、より少ない計算量の単一のエンドツーエンド表示に置き換えた、とある。\nフリートの経路の好みのデータに基づくエンドツーエンドの学習モデルにより、ナビゲーションを改善した、とある。\n個人の駐車履歴を使って駐車位置の選択を改善し、目的地で地図が複数の駐車候補を表示するようになった、とある。\n帽子やサングラスを着けていても視覚による注意監視が使えるようにし、高速のドライバープロファイルでは厳しさを下げて、ドライバー監視を改善した、とある。\n道路標識、小さな動物、道路上の破片、チェーンの検出を改善した、とある。\nくぼみや路面の細部の検出、深い水たまりの回避を改善した、とある。\n最後の行は、各ドライバープロファイル、学校、の速度対応の改善、というところで画面の下端で切れている。\n\n2枚目は、タップ・トゥ・ゴーの説明だ。\n車内画面には駐車場のリアリティビューが映り、駐車とキャンセル選択の表示がある。\n本文は、リアリティビューのどこかをタップすると、監視付きFSDが従い、特定の駐車スペースに停まる、好みの路肩に寄せる、またはガレージから出る、とある。\n駐車しようとすると、ホログラムの車が正確な駐車位置と向きを示し、ホログラムの車をタップすると向きが反転する、とある。\n速度制限が時速25マイル、つまり時速40キロ以下の道路で、時速15マイル、つまり時速25キロ未満のときに使える、とある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Habf9tYXkAA2PPY.jpg",
+        "source_label": "リポスト元のSawyer Merrittの投稿の画像",
+        "width": 1320,
+        "height": 2305
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Habf-J0WUAE2X9J.jpg",
+        "source_label": "リポスト元のSawyer Merrittの投稿の画像",
+        "width": 1320,
+        "height": 1619
+      }
+    ]
+  },
+  {
+    "id": "2136663131917287453",
+    "elon_url": "https://x.com/elonmusk/status/2136663131917287453",
+    "created_at_jst": "2026-12-26T12:19:22+09:00",
+    "type": "repost",
+    "source_author": "Robin Ren",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Happy holidays Elon!  I just landed at SFO and saw your wonderful reminiscences. Those were fun times when two college grads drove, no FSD, across America and talked about everything, from electric cars, space travel, energy storage, nano-fabrication, to world languages. We visited many interesting places along the way, including the St. Louis arch, and the newly completed Denver International Airport with its non-working luggage handling system.",
+    "body_ja": "イーロン、よい休暇を。\nちょうどサンフランシスコ国際空港に着いて、あなたのすばらしい思い出話を見た。\n二人の大学卒業生が、FSDなしでアメリカを横断し、電気自動車、宇宙旅行、エネルギー貯蔵、ナノ加工、世界の言語まで、あらゆることを語り合った、楽しい時代だった。\n道中、多くの興味深い場所を訪れた。\nセントルイスのアーチや、荷物処理システムが動かなかった、完成したばかりのデンバー国際空港もそのひとつだ。",
+    "note_ja": "※ リポスト元の投稿が引用しているElon Musk の投稿は次のとおり。\nロビンと私は、友人であり、物理学の同級生でもあった。\n二人とも同じ大学院を選んでいたので、ペンシルベニア大学からスタンフォードまで、一緒に車で旅をした。\n\n彼は学業を続け、私は退学して、ほかの多くの人たちと同じように、インターネットの会社を始めた。\n\nその投稿が引用しているRay の投稿は次のとおり。\nこのインタビューで、イーロン・マスクの大学時代の友人で、テスラの元幹部でもあるロビン・レンが、イーロンが2002年にスペースXを設立してロケットに目を向ける前に、1995年にインターネットのスタートアップであるZip2を創業した理由を説明している。\n\n彼の論理はとても明確だった。\n最初から、彼は最終的に何をしたいのかを正確に知っていた。\n彼が最終的に望んでいたのは、ロケットを作り、火星へ行くことだった。\nしかし彼は、自分にはお金がなく、誰もこのことに投資してくれない、と言った。\nだから、最初の財産をどう築くかを考えなければならない、と言った。\n\n1995年、彼は私にこう言った。\nロビン、もう待てない。\nインターネットという新しいものがあるからだ。\nいまカリフォルニアでは、インターネットが注目の的になり、新しいゴールドラッシュになる。\nだから私はそこへ駆けつけ、インターネットでお金を稼ぎ、お金を稼いだあとで戻ってきて、ロケットを作る。\n\nその投稿には約25秒の動画が付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#スペースX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/720x1256/ca8e6_XzcyHmFaLJ.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg",
+        "source_label": "引用されているRayの投稿の動画",
+        "duration_ms": 24765,
+        "width": 720,
+        "height": 1256
+      }
+    ]
+  },
+  {
+    "id": "2136663147843039522",
+    "elon_url": "https://x.com/elonmusk/status/2136663147843039522",
+    "created_at_jst": "2026-12-26T12:19:26+09:00",
+    "type": "reply",
+    "source_author": "Robin Ren",
+    "elon_text_en": "❤️",
+    "elon_text_ja": "❤️",
+    "source_text_en": "Happy holidays Elon!  I just landed at SFO and saw your wonderful reminiscences. Those were fun times when two college grads drove, no FSD, across America and talked about everything, from electric cars, space travel, energy storage, nano-fabrication, to world languages. We visited many interesting places along the way, including the St. Louis arch, and the newly completed Denver International Airport with its non-working luggage handling system.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のRobin Ren の投稿は次のとおり。\nイーロン、よい休暇を。\nちょうどサンフランシスコ国際空港に着いて、あなたのすばらしい思い出話を見た。\n二人の大学卒業生が、FSDなしでアメリカを横断し、電気自動車、宇宙旅行、エネルギー貯蔵、ナノ加工、世界の言語まで、あらゆることを語り合った、楽しい時代だった。\n道中、多くの興味深い場所を訪れた。\nセントルイスのアーチや、荷物処理システムが動かなかった、完成したばかりのデンバー国際空港もそのひとつだ。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nロビンと私は、友人であり、物理学の同級生でもあった。\n二人とも同じ大学院を選んでいたので、ペンシルベニア大学からスタンフォードまで、一緒に車で旅をした。\n\n彼は学業を続け、私は退学して、ほかの多くの人たちと同じように、インターネットの会社を始めた。\n\nその投稿が引用しているRay の投稿は次のとおり。\nこのインタビューで、イーロン・マスクの大学時代の友人で、テスラの元幹部でもあるロビン・レンが、イーロンが2002年にスペースXを設立してロケットに目を向ける前に、1995年にインターネットのスタートアップであるZip2を創業した理由を説明している。\n\n彼の論理はとても明確だった。\n最初から、彼は最終的に何をしたいのかを正確に知っていた。\n彼が最終的に望んでいたのは、ロケットを作り、火星へ行くことだった。\nしかし彼は、自分にはお金がなく、誰もこのことに投資してくれない、と言った。\nだから、最初の財産をどう築くかを考えなければならない、と言った。\n\n1995年、彼は私にこう言った。\nロビン、もう待てない。\nインターネットという新しいものがあるからだ。\nいまカリフォルニアでは、インターネットが注目の的になり、新しいゴールドラッシュになる。\nだから私はそこへ駆けつけ、インターネットでお金を稼ぎ、お金を稼いだあとで戻ってきて、ロケットを作る。\n\nその投稿には約25秒の動画が付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#スペースX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/720x1256/ca8e6_XzcyHmFaLJ.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg",
+        "source_label": "引用されているRayの投稿の動画",
+        "duration_ms": 24765,
+        "width": 720,
+        "height": 1256
+      }
+    ]
+  },
+  {
+    "id": "2136663871939350914",
+    "elon_url": "https://x.com/elonmusk/status/2136663871939350914",
+    "created_at_jst": "2026-12-26T12:22:19+09:00",
+    "type": "repost",
+    "source_author": "Adam Lowisz X Meetup 🇺🇸🇵🇱🇪🇺🇬🇧🇺🇦",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "True 🤣",
+    "body_ja": "そのとおりだ 🤣",
+    "note_ja": "※ 画像が1枚付いている。\n映画の一場面で、青白い肌の人物が、今夜おまえは死ぬ、ハリー・ポッター、と言っている。\nその下では、眼鏡をかけたハリー・ポッターが横たわり、そうは思わない、まだ映画があと4本ある、と返している。\n\nリポスト元の投稿が引用しているElon Musk の投稿は次のとおり。\n😂\n\nその投稿の返信先であるAutism Capital 🧩 の投稿は次のとおり。\nよくもJ.K. ローリングを支持したものだ。\n\nその投稿の返信先であるJ.K. Rowling の投稿は次のとおり。\nメリークリスマス。\n家族と一緒に、HBOのハリー・ポッターを観た。\n私はもう観ていたが、家族はまだだった。\n4人が10点満点中10点、1人が12点をつけた。❤️⚡️🎄\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HabIVR-XEAAAg3h.jpg",
+        "source_label": "リポスト元のAdam Lowisz X Meetup 🇺🇸🇵🇱🇪🇺🇬🇧🇺🇦の投稿の画像",
+        "width": 225,
+        "height": 225
+      }
+    ]
+  },
+  {
+    "id": "2136664870364037503",
+    "elon_url": "https://x.com/elonmusk/status/2136664870364037503",
+    "created_at_jst": "2026-12-26T12:26:17+09:00",
+    "type": "repost",
+    "source_author": "TESLARATI",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "🚨 Tesla Full Self-Driving v15.2 Tap to Go feature:\n\n-Use Reality View and Tap a Spot\n-Wait for Spot to be Confirmed\n-Tap Hologram to change orientation\n\nAwesome job @TeslaSI!!",
+    "body_ja": "🚨 テスラの完全自動運転v15.2のタップ・トゥ・ゴー機能だ。\n\nリアリティビューを使い、場所をタップする。\n場所が確認されるのを待つ。\nホログラムをタップして向きを変える。\n\nすばらしい仕事だ、@TeslaSI。",
+    "note_ja": "※ 約44秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136657213854814208/vid/avc1/720x1280/dB9MxelQmnfYjvRe.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136657213854814208/img/LOuzxeLi-DHL39vZ.jpg",
+        "source_label": "リポスト元のTESLARATIの投稿の動画",
+        "duration_ms": 43766,
+        "width": 720,
+        "height": 1280
+      }
+    ]
   }
 ]
