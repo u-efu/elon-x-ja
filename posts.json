@@ -33456,5 +33456,34 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2136872354425024760",
+    "elon_url": "https://x.com/elonmusk/status/2136872354425024760",
+    "created_at_jst": "2026-12-27T02:10:45+09:00",
+    "type": "quote",
+    "source_author": "Nic Cruz Patane",
+    "elon_text_en": "Try the latest Tesla self-driving software!",
+    "elon_text_ja": "最新のテスラの自動運転ソフトウェアを試してほしい。",
+    "source_text_en": "Tesla FSD V15.2 is an absolute game changer.\n\nYou can now control Self-Driving with just your voice through Grok. You can tell it to speed up, slow down, take a turn, adjust your destination settings, and more.\n\nThis is the start of something magical.",
+    "body_ja": "",
+    "note_ja": "※ 引用されているNic Cruz Patane の投稿は次のとおり。\nテスラのFSD V15.2は、まさに状況を一変させるものだ。\n\nいまや、グロックを通じて、声だけで自動運転を操作できる。\n加速する、減速する、曲がる、目的地の設定を調整する、などと指示できる。\n\nこれは、魔法のような何かの始まりだ。\n\nその投稿には約2分4秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136849973257924608/vid/avc1/1278x720/dmM3iUBrJL9fXfpT.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136849973257924608/img/4fbu1VDrbfWOEwPR.jpg",
+        "source_label": "引用されているNic Cruz Pataneの投稿の動画",
+        "duration_ms": 123650,
+        "width": 1278,
+        "height": 720
+      }
+    ]
   }
 ]
