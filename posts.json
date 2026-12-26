@@ -33539,5 +33539,34 @@
         "height": 1536
       }
     ]
+  },
+  {
+    "id": "2136899214068043887",
+    "elon_url": "https://x.com/elonmusk/status/2136899214068043887",
+    "created_at_jst": "2026-12-27T03:57:28+09:00",
+    "type": "repost",
+    "source_author": "Sawyer Merritt",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Tesla FSD V15.2 eliminates many of the few remaining reasons people would disengage FSD, including choosing a specific parking spot, whether to back in or pull in forward, where and how to park in their garage, etc.\n\nAlso, look how quickly the car reacts to my input when flipping the parking orientation below.\n\nThis release is going to be a game changer for a lot of people. The driving overall on V15.2 has also been very smooth. No complaints so far.",
+    "body_ja": "テスラのFSD V15.2は、特定の駐車スペースを選ぶこと、バックで入るか前向きに入るか、ガレージのどこにどう停めるかなど、人々がFSDを解除する、残り少ない理由の多くをなくしている。\n\nそれに、下の動画で駐車の向きを切り替えたとき、車が私の入力にどれだけ素早く反応するかを見てほしい。\n\nこのリリースは、多くの人にとって状況を一変させるものになるだろう。\nV15.2の運転全体も、とても滑らかだった。\nこれまでのところ、不満はない。",
+    "note_ja": "※ 約21秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136887482448752640/vid/avc1/1280x720/Zsu0Au6luuD3flUG.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136887482448752640/img/p8qIgKkuQAzaVs07.jpg",
+        "source_label": "リポスト元のSawyer Merrittの投稿の動画",
+        "duration_ms": 20688,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
