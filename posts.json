@@ -32754,5 +32754,23 @@
         "height": 1280
       }
     ]
+  },
+  {
+    "id": "2136666298096767311",
+    "elon_url": "https://x.com/elonmusk/status/2136666298096767311",
+    "created_at_jst": "2026-12-26T12:31:57+09:00",
+    "type": "repost",
+    "source_author": "Emerald Apple",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "This explains why Grok 4.8 is taking forever to come out, and 4.7 is so old now.\n\nThey have been spending time making a custom stack that can scale to an insane number of GPUs, which can allow Grok to catch up and leap ahead of the other AI competitors. But compared to things like PyTorch or JAX, which are much slower... a custom stack probably isn't as flexible. \n\nThe problem is that when changing the model's architecture, you have to rewrite a lot of the low-level C++ kernels to make it work, but then what you gain is maximum efficiency that leaves PyTorch in the dust.\n\nSo, they are betting on this specific model architecture because if a new model design breakthrough happens, they'll have to rewrite the stack to keep up.  \n\nBut... this also means that SpaceX has rare top-level talent because there really aren't that many people who can do this, while having a team that can keep up with the eventual bugs and crashes that will happen even from thermal throttling or cores inexplicably underperforming in that many GPUs. \n\nThe reason why other architectures like PyTorch, or JAX can't scale to so many GPUs is because of these straggler cores causing hiccups, thermal, logic, bit flips etc... At 20k or so, it can be tolerable, but at over 200k it becomes a massive problem... and routing all that data through a supercluster just isn't efficient with PyTorch.\n\nSo potentially, SpaceX can train a new massive model every month as they scale with even more GPUs. \n\nAnother thing I also wonder is if they are building this stack specifically for the data centers in space? Because things like JAX or PyTorch definitely won't work with these optical satellite links and compute synchronization lag.",
+    "body_ja": "これが、グロック4.8の公開がなかなか進まず、4.7がいまではとても古くなっている理由を説明している。\n\n彼らは、とんでもない数のGPUまで拡張できる独自のスタックを作ることに時間を使ってきた。\nそれによって、グロックはほかのAIの競合に追いつき、追い越せる。\nしかし、ずっと遅いPyTorchやJAXなどと比べると、独自のスタックはおそらくそれほど柔軟ではない。\n\n問題は、モデルの構造を変えるとき、それを動かすために低レベルのC++カーネルを大量に書き直さなければならないことだ。\nただし、その代わりに得られるのは、PyTorchを大きく引き離す最大の効率だ。\n\nだから彼らは、この特定のモデル構造に賭けている。\n新しいモデル設計の突破口が生まれれば、追いつくためにスタックを書き直さなければならないからだ。\n\nしかしこれは、スペースXにまれな最高水準の人材がいることも意味する。\nこれをできる人は本当に多くないうえ、それほど多くのGPUでは、熱による性能低下や、理由のわからないコアの性能不足からさえ起きる、いずれ生じるバグやクラッシュに対応できるチームも必要だからだ。\n\nPyTorchやJAXのようなほかの仕組みが、それほど多くのGPUまで拡張できない理由は、こうした遅れるコアが、つまずき、熱、論理、ビット反転などを起こすからだ。\n2万基ほどなら許容できるが、20万基を超えると大きな問題になる。\nそして、そのすべてのデータをスーパーコンピューターのクラスターに通すことは、PyTorchでは効率的ではない。\n\nそのため、さらに多くのGPUへ拡張すれば、スペースXは毎月、新しい巨大モデルを学習できる可能性がある。\n\nもうひとつ気になるのは、彼らがこのスタックを、宇宙のデータセンターのために特別に作っているのかどうかだ。\nJAXやPyTorchのようなものは、こうした光の衛星リンクと、計算の同期の遅れでは、確実に動かないからだ。",
+    "note_ja": "※ リポスト元の投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
