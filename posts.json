@@ -32246,5 +32246,171 @@
         "height": 1280
       }
     ]
+  },
+  {
+    "id": "2136617988115841259",
+    "elon_url": "https://x.com/elonmusk/status/2136617988115841259",
+    "created_at_jst": "2026-12-26T09:19:59+09:00",
+    "type": "repost",
+    "source_author": "The Big Picture",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Here is rockets by tonnage since the start of rocketry. Falcon’s rise was truly ascendant.",
+    "body_ja": "ロケット開発の始まりから、トン数で見たロケットの推移だ。\nファルコンの上昇は、まさに目覚ましいものだった。",
+    "note_ja": "※ 約21秒の動画が付いているが、内容は確認していない。\n\nリポスト元の投稿が引用しているElon Musk の投稿は次のとおり。\n重要なのは、軌道へ運ぶトン数だ。\n\nその投稿の返信先であるWorld of Statistics の投稿は次のとおり。\n年間の軌道ロケット打ち上げ回数について、スペースXと地球上のすべての国を比べたものだ。\n1957年から2026年まで。🚀\n\n42年間、1982年のソビエト連邦の108回が、史上最高記録だった。\n\nスペースXは2024年にそれを破り、137回となり、2025年には170回に達し、地球上のすべての軌道打ち上げの半分以上を占め、2026年も再び先頭に立っている。\n中国の96回に対して140回だ。\n\nその投稿には約37秒の動画が付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スペースX",
+      "#ファルコン",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136563280399245312/vid/avc1/720x900/zZLqCecUzVhN7oF5.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136563280399245312/img/BWtqB2r6ewa_abJi.jpg",
+        "source_label": "リポスト元のThe Big Pictureの投稿の動画",
+        "duration_ms": 21400,
+        "width": 720,
+        "height": 900
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136472414871572480/vid/avc1/720x900/0SWMxGiEEV3R3LJz.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136472414871572480/img/XkmXKCuAbFAykkF5.jpg",
+        "source_label": "World of Statisticsの投稿の動画",
+        "duration_ms": 37000,
+        "width": 720,
+        "height": 900
+      }
+    ]
+  },
+  {
+    "id": "2136618129723654397",
+    "elon_url": "https://x.com/elonmusk/status/2136618129723654397",
+    "created_at_jst": "2026-12-26T09:20:33+09:00",
+    "type": "reply",
+    "source_author": "The Big Picture",
+    "elon_text_en": "@Big_Picture_89 Starship will be absurdly off-scale",
+    "elon_text_ja": "スターシップは、とんでもなく規格外になる。",
+    "source_text_en": "Here is rockets by tonnage since the start of rocketry. Falcon’s rise was truly ascendant.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のThe Big Picture の投稿は次のとおり。\nロケット開発の始まりから、トン数で見たロケットの推移だ。\nファルコンの上昇は、まさに目覚ましいものだった。\n\n返信先の投稿には約21秒の動画が付いているが、内容は確認していない。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\n重要なのは、軌道へ運ぶトン数だ。\n\nその投稿の返信先であるWorld of Statistics の投稿は次のとおり。\n年間の軌道ロケット打ち上げ回数について、スペースXと地球上のすべての国を比べたものだ。\n1957年から2026年まで。🚀\n\n42年間、1982年のソビエト連邦の108回が、史上最高記録だった。\n\nスペースXは2024年にそれを破り、137回となり、2025年には170回に達し、地球上のすべての軌道打ち上げの半分以上を占め、2026年も再び先頭に立っている。\n中国の96回に対して140回だ。\n\nその投稿には約37秒の動画が付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#スペースX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136563280399245312/vid/avc1/720x900/zZLqCecUzVhN7oF5.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136563280399245312/img/BWtqB2r6ewa_abJi.jpg",
+        "source_label": "返信先のThe Big Pictureの投稿の動画",
+        "duration_ms": 21400,
+        "width": 720,
+        "height": 900
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136472414871572480/vid/avc1/720x900/0SWMxGiEEV3R3LJz.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136472414871572480/img/XkmXKCuAbFAykkF5.jpg",
+        "source_label": "World of Statisticsの投稿の動画",
+        "duration_ms": 37000,
+        "width": 720,
+        "height": 900
+      }
+    ]
+  },
+  {
+    "id": "2136618679265804741",
+    "elon_url": "https://x.com/elonmusk/status/2136618679265804741",
+    "created_at_jst": "2026-12-26T09:22:44+09:00",
+    "type": "quote",
+    "source_author": "Jack Raines",
+    "elon_text_en": "Give Grok @Bot your hardest problems and think of your Bots like you just hired super smart, dedicated employees, not chatbots",
+    "elon_text_ja": "グロックボットに、いちばん難しい問題を任せよう。\nそして、ボットはチャットボットではなく、とても賢く、献身的な従業員を雇ったばかりだと思って接しよう。",
+    "source_text_en": "FWIW: I just had GrokBot log into my Amex cards and auto-enroll in all of the temporary rewards offered by different retailers, + send me a list of highest-value rewards I should cash in one each month.\n\nSuper useful.",
+    "body_ja": "",
+    "note_ja": "※ 引用されているJack Raines の投稿は次のとおり。\n参考までに、私はいま、グロックボットに自分のアメックスのカードへログインさせ、さまざまな小売業者が提供する期間限定の特典に自動で登録させた。\nさらに、毎月ひとつずつ使うべき、最も価値の高い特典の一覧も送らせた。\n\nとても役に立つ。\n\nその投稿が引用しているFrank Chaparro の投稿は次のとおり。\nアメックス、チェース、シティの間で激しくなる特典競争と、AIエージェントがプレミアムクレジットカードの経済性をどう損ないうるかについての、ウォール・ストリート・ジャーナルの興味深い記事だ。\n\nアメックスの四半期の特典と給付の費用は、1年前の77億ドルから89億ドルに増えた。\n\n2025年の年次報告書でアメックスは、メンバーシップ・リワードのポイントの想定利用率がわずか25ベーシスポイント上がるだけで、特典費用が2億2900万ドル増えると開示した。\n\nいま、何百万人もの消費者が、ポイントを最大化し、期限切れになるクレジットを使い、カード特典を最適化するために、AIエージェントを使うところを想像してほしい。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロックボット",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136619853720994249",
+    "elon_url": "https://x.com/elonmusk/status/2136619853720994249",
+    "created_at_jst": "2026-12-26T09:27:24+09:00",
+    "type": "reply",
+    "source_author": "Zephyr",
+    "elon_text_en": "@zephyr_z9 CE, where C means calendar, improvement in training time has improved by ~50X since June, albeit from a weak base. \n\nWe are also achieving loss (negative log likelihood) numbers that we could achieve with any amount of compute before.",
+    "elon_text_ja": "CEは、Cが暦を意味するが、学習時間は6月以降、約50倍改善している。\nもっとも、出発点は低かった。\n\nまた私たちは、以前ならどれほどの計算資源を使っても達成できた損失、つまり負の対数尤度の数値を、達成している。",
+    "source_text_en": "They have improved a lot in just 2 months",
+    "body_ja": "",
+    "note_ja": "※ 返信先のZephyr の投稿は次のとおり。\n彼らは、わずか2か月で大きく改善した。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nスペースXのチームは、学習を重ねるごとに、学習用計算の電力使用を大きく改善してきた。\n\nその投稿には画像が1枚付いている。\n見出しは、学習モデル別のMinihard電源シェルフのAC入力電力、136 kWのMaxP定格に対する割合、完全な学習、p50、2分、だ。\n赤い破線は、100パーセントのMaxP定格、136 kW、を示す。\n左の縦軸はMaxP定格に対する割合で0パーセントから100パーセント、右の縦軸は0 kWから136 kWだ。\n横軸は10月26日、11月2日、11月9日、11月16日、11月23日、11月30日、12月7日、12月14日、12月21日と並ぶ。\n凡例の値は、学習が稼働していた間のラックのAC入力電力の中央値で、定格の50パーセントを超えるサンプルによる、とある。\n灰色は、これらのモデルの学習以外の、Minihardの期間だ。\n凡例は、1p6T papers+ が91 kWで定格の67パーセント、10月26日から11月2日、灰色。\n1p6T supp が86 kWで63パーセント、11月2日から11月8日、茶色。\nBundle007 が79 kWで58パーセント、11月20日から11月24日、水色。\n1p7 xCookie が100 kWで74パーセント、11月25日から12月6日、青。\nxGift 1p8T が117 kWで86パーセント、12月12日から12月22日、緑。\nxMas 3p6T が124 kWで91パーセント、12月24日から12月25日、赤。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スペースX",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HabEH3-XoAENTD0.jpg",
+        "source_label": "返信先の投稿が引用しているElon Muskの投稿の画像",
+        "width": 2048,
+        "height": 632
+      }
+    ]
+  },
+  {
+    "id": "2136620270450323678",
+    "elon_url": "https://x.com/elonmusk/status/2136620270450323678",
+    "created_at_jst": "2026-12-26T09:29:03+09:00",
+    "type": "repost",
+    "source_author": "NASA Administrator Jared Isaacman",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Merry Christmas 🎄",
+    "body_ja": "メリークリスマス。🎄",
+    "note_ja": "※ 画像が1枚付いている。\n暗い宇宙を背景に、緑に輝く星雲がクリスマスツリーのような形で写っている。\n青や白、赤みのある星が周囲に散らばり、木の中央付近にはひときわ明るい星がある。",
+    "hashtags": [
+      "#NASA",
+      "#クリスマス",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaZCEWdXwAACs7A.jpg",
+        "source_label": "リポスト元のNASA Administrator Jared Isaacmanの投稿の画像",
+        "width": 1040,
+        "height": 1279
+      }
+    ]
+  },
+  {
+    "id": "2136620424402509860",
+    "elon_url": "https://x.com/elonmusk/status/2136620424402509860",
+    "created_at_jst": "2026-12-26T09:29:40+09:00",
+    "type": "reply",
+    "source_author": "Junyuan Shang",
+    "elon_text_en": "@junyuan_shang ❤️",
+    "elon_text_ja": "❤️",
+    "source_text_en": "Elon really gets training. (Yes, I dropped the “pre” this time 😂)\n\nThe point about calendar time hits home.\n\nI’m increasingly convinced that building a frontier model requires the founder to be this hands-on.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のJunyuan Shang の投稿は次のとおり。\nイーロンは、本当に学習を理解している。\nそう、今回はプレを外した。😂\n\n暦の時間についての指摘は、胸に響く。\n\n最先端のモデルを作るには、創業者がこれほど現場に入り込む必要があると、ますます確信している。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nそうだ。\nそれに、ループの価値は、モデルの大きさに対して非線形だ。\n計算効率で、大きな向上が見込める。\n\nところで、学習に関して言えば、Cは計算ではなく、暦を指すべきだ。\n重要なのは、反復の間隔だ。\n\nその投稿の返信先であるAndrew Gordon Wilson の投稿は次のとおり。\n学習中にループの回数を増やせば、規模が大きくなるほど積み重なる計算効率の向上が見られるだろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
