@@ -32430,5 +32430,140 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2136653194910367925",
+    "elon_url": "https://x.com/elonmusk/status/2136653194910367925",
+    "created_at_jst": "2026-12-26T11:39:53+09:00",
+    "type": "reply",
+    "source_author": "Nicolas Bustamante",
+    "elon_text_en": "Bullseye",
+    "elon_text_ja": "図星だ。",
+    "source_text_en": "Just did the math on Elon’s new training run: 220k GB300s running for 20 days = 105.6 million GPU-hours.\n\nAt SemiAnalysis’ estimated cost of owning the hardware ($2.31/GPU-hour), that’s ~$244M for a single run. At Oracle’s list price ($18/hour), ~$1.9B, even though obviously you can’t rent 220k interconnected GPUs like that.\n\nThere is also the opportunity cost of not selling these GPUs for inference. \n\nSpaceX disclosed a $920M/month deal with Google for access to ~110k Nvidia GPUs and supporting infrastructure. At that rate, a comparable 220k GPU allocation would be worth ~$1.2B in gross rental revenue over those same 20 days.\n\nThe cost of training the next model isn’t just the cost of compute but what you could have made with that compute while training it. So you have to believe really hard that you can reach the frontier to sell inference on your newly trained model.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のNicolas Bustamante の投稿は次のとおり。\nイーロンの新しい学習について計算してみた。\n22万基のGB300を20日間動かすと、1億560万GPU時間になる。\n\nセミアナリシスが推定するハードウェアの保有コスト、GPU1時間あたり2.31ドルで計算すると、1回の学習で約2億4400万ドルになる。\nオラクルの表示価格、1時間あたり18ドルなら約19億ドルだが、もちろん、相互接続された22万基のGPUをそのように借りることはできない。\n\nこれらのGPUを推論用に売らないことによる機会費用もある。\n\nスペースXは、約11万基のエヌビディアGPUと関連インフラを利用するため、グーグルと月額9億2000万ドルの契約を結んだことを明らかにした。\nその料金で計算すると、同じ20日間で、同程度の22万基のGPU割り当ては、総レンタル収入として約12億ドルの価値になる。\n\n次のモデルの学習コストは、計算資源のコストだけではなく、学習している間にその計算資源で稼げたはずの額でもある。\nだから、新しく学習したモデルで推論を売るために、最先端に到達できると、本当に強く信じる必要がある。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136653342780834017",
+    "elon_url": "https://x.com/elonmusk/status/2136653342780834017",
+    "created_at_jst": "2026-12-26T11:40:28+09:00",
+    "type": "repost",
+    "source_author": "Elon Musk",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "The team vibe and execution has become excellent and you are one of the key reasons why. Much appreciated!\n\nTalent density of the core training team is great. We are locked in.",
+    "body_ja": "チームの雰囲気と実行力はすばらしいものになり、あなたはその重要な理由のひとりだ。\n本当に感謝している。\n\n中核の学習チームの人材密度はすばらしい。\n私たちは本気で取り組んでいる。",
+    "note_ja": "※ リポスト元の投稿の返信先であるMaciej Mikuła の投稿は次のとおり。\n信頼してくれてありがとう。\n私たちはまだ始めたばかりだ。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136653730183364963",
+    "elon_url": "https://x.com/elonmusk/status/2136653730183364963",
+    "created_at_jst": "2026-12-26T11:42:01+09:00",
+    "type": "reply",
+    "source_author": "Aakash Aanegola",
+    "elon_text_en": "🚀🚀",
+    "elon_text_ja": "🚀🚀",
+    "source_text_en": "Can confirm, we are indeed locked in 🫡",
+    "body_ja": "",
+    "note_ja": "※ 返信先のAakash Aanegola の投稿は次のとおり。\n確認できる。\n私たちは本当に本気で取り組んでいる。🫡\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nチームの雰囲気と実行力はすばらしいものになり、あなたはその重要な理由のひとりだ。\n本当に感謝している。\n\n中核の学習チームの人材密度はすばらしい。\n私たちは本気で取り組んでいる。\n\nその投稿の返信先であるMaciej Mikuła の投稿は次のとおり。\n信頼してくれてありがとう。\n私たちはまだ始めたばかりだ。\n\nその投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136657562309464071",
+    "elon_url": "https://x.com/elonmusk/status/2136657562309464071",
+    "created_at_jst": "2026-12-26T11:57:14+09:00",
+    "type": "repost",
+    "source_author": "Whole Mars Catalog",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Start self-driving with Grok now rolling out in Tesla Self-Driving 15.2!!! This is too cool.",
+    "body_ja": "グロックで自動運転を開始する機能が、テスラの自動運転15.2でいま展開され始めている。\nこれはすごくかっこいい。",
+    "note_ja": "※ 画像が1枚付いている。\n暗い画面の上部に、白いグロックのロゴが描かれた灰色の角丸のカードがある。\nその下には、グロックで自動運転を開始、という見出しと、緑の新着の表示がある。\n本文には、グロックに自動運転の開始を頼むか、速度プロファイルを調整するよう頼める、とある。\nグロックはナビゲーションの経路も変更でき、ページミル出口を使う、またはメインストリートを進む、と伝えたり、経由地を追加したり、目的地を更新したりできる、とある。\n下部には、時計のアイコンとともに2026.44.25.15と表示されている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#グロック",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HabevfIbMAEcI2B.jpg",
+        "source_label": "リポスト元のWhole Mars Catalogの投稿の画像",
+        "width": 1206,
+        "height": 1547
+      }
+    ]
+  },
+  {
+    "id": "2136657657834446916",
+    "elon_url": "https://x.com/elonmusk/status/2136657657834446916",
+    "created_at_jst": "2026-12-26T11:57:37+09:00",
+    "type": "reply",
+    "source_author": "Whole Mars Catalog",
+    "elon_text_en": "True",
+    "elon_text_ja": "そのとおりだ。",
+    "source_text_en": "It’s way easier. You just plug in your car while you sleep, and wake up with a full tank every morning. \n\nImagine how much time you’re wasting making 2 - 4 extra stops per month. I haven’t done that for 8 years. You should try it, it’s really nice.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のWhole Mars Catalog の投稿は次のとおり。\nずっと簡単だ。\n寝ている間に車を充電するだけで、毎朝、満充電の状態で目を覚ます。\n\n月に2回から4回、余分に立ち寄ることで、どれだけ時間を無駄にしているか想像してほしい。\n私は8年間、そんなことはしていない。\nぜひ試してほしい。\n本当に快適だ。\n\n返信先の投稿が引用しているSteve の投稿は次のとおり。\nモデルYは大好きだが、FSD付きのトヨタのほうがいい。\n何時間も車を充電するのはつらい。\n月に2回ガソリンを入れるより簡単ではない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136657821517181167",
+    "elon_url": "https://x.com/elonmusk/status/2136657821517181167",
+    "created_at_jst": "2026-12-26T11:58:16+09:00",
+    "type": "repost",
+    "source_author": "Vardhan Agnihotri",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "the thing i appreciate most about elon is that unlike other CEOs, he remains an engineer at heart\n\nive witnessed many times in meetings how he expresses his interest to learn the core details of every issue, leaving no stone unturned",
+    "body_ja": "私がイーロンについていちばん評価しているのは、ほかのCEOと違って、心の底ではエンジニアであり続けていることだ。\n\n会議で何度も、あらゆる問題の核心となる細部を知ろうとする姿勢を見せ、どんなことも見落とさないのを、私は目にしてきた。",
+    "note_ja": "※ リポスト元の投稿が引用しているElon Musk の投稿は次のとおり。\nGPUラックの平均電力使用率は50パーセントを大きく上回り、エヌビディアのMaxP定格の約90パーセントでピークになる。\n私は、損失曲線の進み具合とともに、電力の変動を自分のコンピューターでリアルタイムに見ている。\n\n学習には、非常に大きな電力の変動がある。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\n最初からループしている。\n\nその投稿の返信先であるJunyuan Shang の投稿は次のとおり。\n1回の処理あたりの有効パラメータは約100Bで、kが2なら実効は約200Bだと推測する。\nFP8でのMFUは15パーセント未満だ。\nそれでも、22万基のGPUというのはすごい。\n\n@elonmusk 初日からkが2なのか、それとも学習の途中でkが1から2になるのか。👀\n\nその投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136657894452122062",
+    "elon_url": "https://x.com/elonmusk/status/2136657894452122062",
+    "created_at_jst": "2026-12-26T11:58:33+09:00",
+    "type": "reply",
+    "source_author": "Vardhan Agnihotri",
+    "elon_text_en": "I love learning new technology",
+    "elon_text_ja": "私は新しい技術を学ぶのが好きだ。",
+    "source_text_en": "the thing i appreciate most about elon is that unlike other CEOs, he remains an engineer at heart\n\nive witnessed many times in meetings how he expresses his interest to learn the core details of every issue, leaving no stone unturned",
+    "body_ja": "",
+    "note_ja": "※ 返信先のVardhan Agnihotri の投稿は次のとおり。\n私がイーロンについていちばん評価しているのは、ほかのCEOと違って、心の底ではエンジニアであり続けていることだ。\n\n会議で何度も、あらゆる問題の核心となる細部を知ろうとする姿勢を見せ、どんなことも見落とさないのを、私は目にしてきた。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nGPUラックの平均電力使用率は50パーセントを大きく上回り、エヌビディアのMaxP定格の約90パーセントでピークになる。\n私は、損失曲線の進み具合とともに、電力の変動を自分のコンピューターでリアルタイムに見ている。\n\n学習には、非常に大きな電力の変動がある。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\n最初からループしている。\n\nその投稿の返信先であるJunyuan Shang の投稿は次のとおり。\n1回の処理あたりの有効パラメータは約100Bで、kが2なら実効は約200Bだと推測する。\nFP8でのMFUは15パーセント未満だ。\nそれでも、22万基のGPUというのはすごい。\n\n@elonmusk 初日からkが2なのか、それとも学習の途中でkが1から2になるのか。👀\n\nその投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
