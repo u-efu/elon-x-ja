@@ -32064,5 +32064,129 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2136610716605878511",
+    "elon_url": "https://x.com/elonmusk/status/2136610716605878511",
+    "created_at_jst": "2026-12-26T08:51:05+09:00",
+    "type": "post",
+    "source_author": "Elon Musk",
+    "elon_text_en": "SpaceX team has significantly improved power usage of training compute for each successive training run",
+    "elon_text_ja": "",
+    "source_text_en": "",
+    "body_ja": "スペースXのチームは、学習を重ねるごとに、学習用計算の電力使用を大きく改善してきた。",
+    "note_ja": "※ 画像が1枚付いている。\n見出しは、学習モデル別のMinihard電源シェルフのAC入力電力、136 kWのMaxP定格に対する割合、完全な学習、p50、2分、だ。\n赤い破線は、100パーセントのMaxP定格、136 kW、を示す。\n左の縦軸はMaxP定格に対する割合で0パーセントから100パーセント、右の縦軸は0 kWから136 kWだ。\n横軸は10月26日、11月2日、11月9日、11月16日、11月23日、11月30日、12月7日、12月14日、12月21日と並ぶ。\n凡例の値は、学習が稼働していた間のラックのAC入力電力の中央値で、定格の50パーセントを超えるサンプルによる、とある。\n灰色は、これらのモデルの学習以外の、Minihardの期間だ。\n凡例は、1p6T papers+ が91 kWで定格の67パーセント、10月26日から11月2日、灰色。\n1p6T supp が86 kWで63パーセント、11月2日から11月8日、茶色。\nBundle007 が79 kWで58パーセント、11月20日から11月24日、水色。\n1p7 xCookie が100 kWで74パーセント、11月25日から12月6日、青。\nxGift 1p8T が117 kWで86パーセント、12月12日から12月22日、緑。\nxMas 3p6T が124 kWで91パーセント、12月24日から12月25日、赤。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スペースX",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HabEH3-XoAENTD0.jpg",
+        "source_label": "イーロン・マスクの投稿の画像",
+        "width": 2048,
+        "height": 632
+      }
+    ]
+  },
+  {
+    "id": "2136611598852845871",
+    "elon_url": "https://x.com/elonmusk/status/2136611598852845871",
+    "created_at_jst": "2026-12-26T08:54:36+09:00",
+    "type": "reply",
+    "source_author": "Maciej Mikuła",
+    "elon_text_en": "@maciekmikula The team vibe and execution has become excellent and you are one of the key reasons why. Much appreciated!\n\nTalent density of the core training team is great. We are locked in.",
+    "elon_text_ja": "チームの雰囲気と実行力はすばらしいものになり、あなたはその重要な理由のひとりだ。\n本当に感謝している。\n\n中核の学習チームの人材密度はすばらしい。\n私たちは本気で取り組んでいる。",
+    "source_text_en": "Appreciate the trust. We’re just getting started.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のMaciej Mikuła の投稿は次のとおり。\n信頼してくれてありがとう。\n私たちはまだ始めたばかりだ。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136612295086346258",
+    "elon_url": "https://x.com/elonmusk/status/2136612295086346258",
+    "created_at_jst": "2026-12-26T08:57:22+09:00",
+    "type": "repost",
+    "source_author": "Beff",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "\"Elon v China\" visualized:",
+    "body_ja": "イーロン対中国を、図で示したものだ。",
+    "note_ja": "※ 約24秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スペースX",
+      "#中国",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136361611933765632/vid/avc1/720x900/J4k2ykYpdXW5ZwFC.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136361611933765632/img/zZXbfn2SaVMcaMd5.jpg",
+        "source_label": "リポスト元のBeffの投稿の動画",
+        "duration_ms": 23600,
+        "width": 720,
+        "height": 900
+      }
+    ]
+  },
+  {
+    "id": "2136612502897303597",
+    "elon_url": "https://x.com/elonmusk/status/2136612502897303597",
+    "created_at_jst": "2026-12-26T08:58:11+09:00",
+    "type": "repost",
+    "source_author": "Tesla Owners Silicon Valley",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "The Starlink software team solving flappy satellite links in orbit ended up unlocking the networking layer for a ~2.5e26 FLOP Grok training run on the ground.\n\nCross-company engineering compounding in real time.",
+    "body_ja": "軌道上の不安定な衛星リンクを解決したスターリンクのソフトウェアチームが、地上での約2.5e26 FLOPのグロック学習のネットワーク層を切り開くことにつながった。\n\n会社をまたぐエンジニアリングが、リアルタイムで積み重なっている。",
+    "note_ja": "※ リポスト元の投稿が引用しているElon Musk の投稿は次のとおり。\nここには、改善の余地が大いに残っている。\nこれは、最小単位がBF16の場合だ。\n\n可能なところまでNVFP4に下げる、最適に量子化した学習なら、はるかに速くなるだろう。\n特に、大きな制約要因であるNVLinkとイーサネットのスループットを改善するうえでそうだ。\n余剰の計算資源は十分にある。\n\nほかにも、遅れるGPUを直したり外したりする、実務上の地道な作業がある。\n大規模な学習では、それがとても難しくなる。\n\nスターリンクのソフトウェアチームには、特別に感謝したい。\n衛星間の大規模なネットワーク通信を最適化してきた彼らの専門知識は、不安定なリンクを解決し、パケットのオーバーヘッドを減らすうえで、かけがえのないものだった。\n学習のネットワーク層にスターリンクのソフトウェアを使わなければ、この学習は不可能だっただろう。\nとても大きなことだ。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\n約2.5e26だ。\n\nその投稿の返信先であるJason Li の投稿は次のとおり。\nおおよそ1から2かける10の26乗のFLOPsだ。\n有効なパラメータが3から5パーセントで、層の半分がループしていると仮定し、係数は約1.5倍としている。\n\n約130Tトークンでの話だ。\nMAI-Base-2の約5から9倍だ。\n\n22万基のGB300で20日間なら、BF16のMFUは約13から22パーセントだ。\nMAI-Base-2は21パーセントだ。\n\nその投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スターリンク",
+      "#グロック",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136612528046391688",
+    "elon_url": "https://x.com/elonmusk/status/2136612528046391688",
+    "created_at_jst": "2026-12-26T08:58:17+09:00",
+    "type": "repost",
+    "source_author": "Elon Musk",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Lot of room for improvement here. This is with the smallest unit being BF16.\n\nAn optimally quantized run going down to NVFP4 where possible would be much faster, especially for improving NVLink and Ethernet throughput, which are major limiting factors (we have plenty of excess compute).\n\nThere is also the practical grind of fixing/removing straggler GPUs, which becomes very hard with large runs.\n\nSpecial acknowledgement to the Starlink software team. Their expertise in optimizing large network communication between satellites was invaluable to solve flappy links and reduce packet overhead. This run would not be possible without using Starlink software for the training networking layer. Very big deal.",
+    "body_ja": "ここには、改善の余地が大いに残っている。\nこれは、最小単位がBF16の場合だ。\n\n可能なところまでNVFP4に下げる、最適に量子化した学習なら、はるかに速くなるだろう。\n特に、大きな制約要因であるNVLinkとイーサネットのスループットを改善するうえでそうだ。\n余剰の計算資源は十分にある。\n\nほかにも、遅れるGPUを直したり外したりする、実務上の地道な作業がある。\n大規模な学習では、それがとても難しくなる。\n\nスターリンクのソフトウェアチームには、特別に感謝したい。\n衛星間の大規模なネットワーク通信を最適化してきた彼らの専門知識は、不安定なリンクを解決し、パケットのオーバーヘッドを減らすうえで、かけがえのないものだった。\n学習のネットワーク層にスターリンクのソフトウェアを使わなければ、この学習は不可能だっただろう。\nとても大きなことだ。",
+    "note_ja": "※ リポスト元の投稿の返信先であるElon Musk の投稿は次のとおり。\n約2.5e26だ。\n\n返信先の投稿の返信先であるJason Li の投稿は次のとおり。\nおおよそ1から2かける10の26乗のFLOPsだ。\n有効なパラメータが3から5パーセントで、層の半分がループしていると仮定し、係数は約1.5倍としている。\n\n約130Tトークンでの話だ。\nMAI-Base-2の約5から9倍だ。\n\n22万基のGB300で20日間なら、BF16のMFUは約13から22パーセントだ。\nMAI-Base-2は21パーセントだ。\n\nその投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#スターリンク",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136612740097859628",
+    "elon_url": "https://x.com/elonmusk/status/2136612740097859628",
+    "created_at_jst": "2026-12-26T08:59:08+09:00",
+    "type": "reply",
+    "source_author": "Autism Capital 🧩",
+    "elon_text_en": "@AutismCapital @jk_rowling 😂",
+    "elon_text_ja": "😂",
+    "source_text_en": "@jk_rowling How dare you support J.K. Rowling!",
+    "body_ja": "",
+    "note_ja": "※ 返信先のAutism Capital 🧩 の投稿は次のとおり。\nよくもJ.K. ローリングを支持したものだ。\n\n返信先の投稿の返信先であるJ.K. Rowling の投稿は次のとおり。\nメリークリスマス。\n家族と一緒に、HBOのハリー・ポッターを観た。\n私はもう観ていたが、家族はまだだった。\n4人が10点満点中10点、1人が12点をつけた。❤️⚡️🎄",
+    "hashtags": [],
+    "sensitive": true
   }
 ]
