@@ -32961,5 +32961,61 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2136743953839849542",
+    "elon_url": "https://x.com/elonmusk/status/2136743953839849542",
+    "created_at_jst": "2026-12-26T17:40:32+09:00",
+    "type": "reply",
+    "source_author": "Harris",
+    "elon_text_en": "Dynamic looping is next",
+    "elon_text_ja": "動的なループが次だ。",
+    "source_text_en": "I've been experimenting with looping on a significantly larger model (26B). Interestingly, the gains seem to scale with problem complexity too (up to a point).\nAt 1.8T, xAI might really be onto something here.\n\nDoes Grok 4.8 dynamically vary the loop count per token?",
+    "body_ja": "",
+    "note_ja": "※ 返信先のHarris の投稿は次のとおり。\nかなり大きなモデル、260億パラメータ、でループを試している。\n興味深いことに、得られる効果は、ある程度までは、問題の複雑さに応じても大きくなるようだ。\n1.8Tでは、xAIは本当に何かすごいことをつかんでいるのかもしれない。\n\nグロック4.8は、トークンごとにループ回数を動的に変えているのか。\n\n返信先の投稿の返信先であるElon Musk の投稿は次のとおり。\nループは小規模では性能が悪く、小さなモデルには層が多すぎるが、大規模では非常に優れている。\n\nその投稿の返信先であるHux の投稿は次のとおり。\n私たちは、ループ型トランスフォーマーの効率をゼロから調べるため、4億400万パラメータで48回の事前学習を行った。\n\n初期の兆候は、ほとんどすべてが誤っていた。\n\n密な対照は、2000万トークンの時点で先頭だったが、2億5000万トークンでは20位中20位で終わった。\n64のエキスパートは、1億2500万トークンでは8つの情報源すべてで16を上回ったが、2億5000万トークンでは8つすべてで負けた。\n10億トークンでは、同じGPU時間と同じトークン数で、異なる勝者が選ばれた。\n\n実験ノート、8分の1。\n\nその投稿には画像が1枚付いている。\nグラフの見出しは、4億400万のスクリーニング、A1からA3、速度とトークンあたりの品質、だ。\n右上には、ローカル評価、とある。\n副題は、DEV1での20の複数プロファイルモデル、272文書、シード101、学習率4e-4、で、両方の軸でBPBが低いほどよい、とある。\n縦軸は、等トークン、2億5000万トークンでのDEV1加重BPB、下のほうがよい、だ。\n横軸は、等GPU時間、70分20秒、でのDEV1加重BPB、下のほうがよい、だ。\n\n凡例は、灰色の点がほかの12のスクリーニング対象、濃紺の丸がE16のベースラインと状態および差分、濃紺のひし形がE16ベースライン、赤い四角がより遅い、またはBPBが高い対照、だ。\n\n左下の薄い青の領域は、時間とトークンの両方でE16よりよい、とある。\nWINは1.0945と1.0557で、同じGPU時間で最速だ。\nSTATEは1.1489と1.0532で、時間では2番目に速い。\nBETA25は1.1588と1.0510で、同じ2億5000万トークンで最良だ。\nE16ベースラインは1.1628と1.0531だ。\nE64は1.1670と1.0563で、エキスパートを増やすと不利だ。\nDENSEは1.1808と1.0800で、トークン効率が最悪だ。\nCORE16は1.2370と1.0532で、よいトークンだが遅すぎる。\nCORE24は1.3162と1.0652で、全体で最も遅い。\n\n下部には、出典は8かけるH200の段階A1からA3、70分20秒の等GPU時間と2億5000万の等トークン、2026年12月16日、とあり、右下には第1段階、ループ型トランスフォーマー研究、とある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Haax20dW8AAD98C.jpg",
+        "source_label": "返信先の投稿の返信先の返信先であるHuxの投稿の画像",
+        "width": 2400,
+        "height": 1350
+      }
+    ]
+  },
+  {
+    "id": "2136746059128766540",
+    "elon_url": "https://x.com/elonmusk/status/2136746059128766540",
+    "created_at_jst": "2026-12-26T17:48:53+09:00",
+    "type": "repost",
+    "source_author": "Zack",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "With FSD v15.2 you can now say, “Hey Grok, turn right at the next light/exit” and it will change the navigation to do so.",
+    "body_ja": "FSD v15.2では、いま、ねえグロック、次の信号か出口で右に曲がって、と言えるようになり、そうするようにナビゲーションを変更する。",
+    "note_ja": "※ 約9秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136671535759085568/vid/avc1/1280x720/ga81aiiTzOx8JRGP.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136671535759085568/img/WJSqPeo1JAAgU0RI.jpg",
+        "source_label": "リポスト元のZackの投稿の動画",
+        "duration_ms": 8768,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
