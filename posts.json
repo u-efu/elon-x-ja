@@ -33427,5 +33427,34 @@
         "height": 1308
       }
     ]
+  },
+  {
+    "id": "2136871325927125203",
+    "elon_url": "https://x.com/elonmusk/status/2136871325927125203",
+    "created_at_jst": "2026-12-27T02:06:39+09:00",
+    "type": "quote",
+    "source_author": "matt palmer",
+    "elon_text_en": "Use your Grok @Bot like a team of employees with specific roles",
+    "elon_text_ja": "グロックボットを、特定の役割を持つ従業員のチームのように使ってほしい。",
+    "source_text_en": "We see 3 levels of Grok Bot adoption:\n\n1. Assistant\n2. Employee\n3. Team of employees\n\nNew users gravitate towards level 1, but our biggest power users are sitting on level 3\n\nHere’s how I see engineers using @bot at level 3",
+    "body_ja": "",
+    "note_ja": "※ 引用されているmatt palmer の投稿は次のとおり。\nグロックボットの導入には、3つの段階があると考えている。\n\n1. アシスタント\n2. 従業員\n3. 従業員のチーム\n\n新しいユーザーは段階1に向かいがちだが、最も大きなパワーユーザーは段階3にいる。\n\nエンジニアが段階3でボットをどう使っているか、私の見方は次のとおりだ。\n\nその投稿が引用しているmatt palmer の投稿は次のとおり。\nアシスタントからソフトウェア工場へ、ボットとビルドとともに\n\n0:31 グロックボットとは何か\n3:06 ボットとビルドを一緒に使う\n3:54 グロックボットとグロックビルドの比較\n4:55 3つの段階\n6:06 段階1、アシスタント\n8:48 段階2、仕事を持つボット\n14:42 段階3、ボットのチーム\n\nその投稿には約17分58秒の動画が付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロックボット",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2131249731208978432/vid/avc1/1280x720/jg_OFWooeWi02LQc.mp4",
+        "preview_image_url": "https://pbs.twimg.com/media/HZO6K1BagAAcqsS.jpg",
+        "source_label": "引用されている投稿が引用しているmatt palmerの投稿の動画",
+        "duration_ms": 1078186,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
