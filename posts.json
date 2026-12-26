@@ -32188,5 +32188,63 @@
     "note_ja": "※ 返信先のAutism Capital 🧩 の投稿は次のとおり。\nよくもJ.K. ローリングを支持したものだ。\n\n返信先の投稿の返信先であるJ.K. Rowling の投稿は次のとおり。\nメリークリスマス。\n家族と一緒に、HBOのハリー・ポッターを観た。\n私はもう観ていたが、家族はまだだった。\n4人が10点満点中10点、1人が12点をつけた。❤️⚡️🎄",
     "hashtags": [],
     "sensitive": true
+  },
+  {
+    "id": "2136614513986228592",
+    "elon_url": "https://x.com/elonmusk/status/2136614513986228592",
+    "created_at_jst": "2026-12-26T09:06:11+09:00",
+    "type": "repost",
+    "source_author": "Stellarix",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "🚀 Why does Starship suddenly lean right before Mechazilla catches it?\n\nIt's not losing control! 😮 That dramatic tilt is part of its maneuvering and braking sequence, helping Starship position itself precisely for the tower catch. 🤯🔥\n\nWhat looks like a crash is actually incredible flight control.🛰️\nCredit:whyplusorg",
+    "body_ja": "🚀 なぜスターシップは、メカジラが捕まえる直前に、突然右へ傾くのか。\n\n制御を失っているわけではない。😮\nあの劇的な傾きは、機動と減速の一連の動作の一部で、スターシップが塔での捕獲に向けて正確に位置を合わせるのを助けている。🤯🔥\n\n墜落のように見えるものは、実際には驚くべき飛行制御だ。🛰️\nクレジットはwhyplusorg。",
+    "note_ja": "※ 約1分40秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#メカジラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136509916131323904/vid/avc1/720x1280/QpiFw-yr7C3Kl_4q.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136509916131323904/img/4TuBnz0puA7cMX55.jpg",
+        "source_label": "リポスト元のStellarixの投稿の動画",
+        "duration_ms": 100010,
+        "width": 720,
+        "height": 1280
+      }
+    ]
+  },
+  {
+    "id": "2136614548203503850",
+    "elon_url": "https://x.com/elonmusk/status/2136614548203503850",
+    "created_at_jst": "2026-12-26T09:06:19+09:00",
+    "type": "reply",
+    "source_author": "Stellarix",
+    "elon_text_en": "@Stellarixorine Accurate",
+    "elon_text_ja": "正確だ。",
+    "source_text_en": "🚀 Why does Starship suddenly lean right before Mechazilla catches it?\n\nIt's not losing control! 😮 That dramatic tilt is part of its maneuvering and braking sequence, helping Starship position itself precisely for the tower catch. 🤯🔥\n\nWhat looks like a crash is actually incredible flight control.🛰️\nCredit:whyplusorg",
+    "body_ja": "",
+    "note_ja": "※ 返信先のStellarix の投稿は次のとおり。\n🚀 なぜスターシップは、メカジラが捕まえる直前に、突然右へ傾くのか。\n\n制御を失っているわけではない。😮\nあの劇的な傾きは、機動と減速の一連の動作の一部で、スターシップが塔での捕獲に向けて正確に位置を合わせるのを助けている。🤯🔥\n\n墜落のように見えるものは、実際には驚くべき飛行制御だ。🛰️\nクレジットはwhyplusorg。\n\n返信先の投稿には約1分40秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#メカジラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136509916131323904/vid/avc1/720x1280/QpiFw-yr7C3Kl_4q.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136509916131323904/img/4TuBnz0puA7cMX55.jpg",
+        "source_label": "返信先のStellarixの投稿の動画",
+        "duration_ms": 100010,
+        "width": 720,
+        "height": 1280
+      }
+    ]
   }
 ]
