@@ -32943,5 +32943,23 @@
         "height": 900
       }
     ]
+  },
+  {
+    "id": "2136701328810524687",
+    "elon_url": "https://x.com/elonmusk/status/2136701328810524687",
+    "created_at_jst": "2026-12-26T14:51:09+09:00",
+    "type": "reply",
+    "source_author": "Jared Tate ©️",
+    "elon_text_en": "Not object oriented, just C",
+    "elon_text_ja": "オブジェクト指向ではなく、ただのCだ。",
+    "source_text_en": "My man. C++ for the win. These python academics been slowing us down this whole time.\n\nOnce you go hyper efficient object oriented logic you don’t go back.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のJared Tate ©️ の投稿は次のとおり。\nさすがだ。\nC++の勝利だ。\nこうしたパイソンの学者たちが、ずっと私たちの足を引っ張ってきた。\n\n超効率的なオブジェクト指向の論理を一度使えば、もう戻れない。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
