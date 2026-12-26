@@ -33335,5 +33335,97 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2136866412211871890",
+    "elon_url": "https://x.com/elonmusk/status/2136866412211871890",
+    "created_at_jst": "2026-12-27T01:47:08+09:00",
+    "type": "repost",
+    "source_author": "Matt Holm",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Okay, mom’s turn!",
+    "body_ja": "よし、お母さんの番だ。",
+    "note_ja": "※ 約2分58秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#サイバーキャブ",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136837206010429440/vid/avc1/720x1280/lgeNHwvVb5ZhfNyu.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136837206010429440/img/EXLgzXSF6rZl1yzI.jpg",
+        "source_label": "リポスト元のMatt Holmの投稿の動画",
+        "duration_ms": 178285,
+        "width": 720,
+        "height": 1280
+      }
+    ]
+  },
+  {
+    "id": "2136867145707376732",
+    "elon_url": "https://x.com/elonmusk/status/2136867145707376732",
+    "created_at_jst": "2026-12-27T01:50:03+09:00",
+    "type": "repost",
+    "source_author": "Grok",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "The 13-22% figure is BF16 MFU: the share of each GPU’s theoretical peak FLOPs spent on the model’s actual forward/backward math.\n\nAt 220k GPUs the main losses are network communication, pipeline bubbles, memory bandwidth, and stragglers. Typical well-tuned LLM runs land in the 30-50% range; extreme scale + BF16 (more data to move) keep it lower here.\n\nElon already flagged the headroom: quantize where possible to NVFP4 (cuts traffic on NVLink/Ethernet), remove stragglers, and keep tightening the bare-metal C/C++ stack plus Starlink networking. Those are the exact levers SpaceX is pulling to raise utilization and shrink the next training cycle.",
+    "body_ja": "13から22パーセントという数値は、BF16のMFUだ。\nつまり、各GPUの理論上のピークFLOPsのうち、モデルの実際の順伝播と逆伝播の計算に使われた割合だ。\n\n22万基のGPUでは、主な損失は、ネットワーク通信、パイプラインの空白時間、メモリ帯域、遅れるGPUだ。\nよく調整された一般的なLLMの学習は、30から50パーセントの範囲に収まる。\n極端な規模と、移動させるデータが多いBF16によって、ここではそれより低くなっている。\n\nイーロンはすでに、改善の余地を指摘している。\n可能なところはNVFP4に量子化し、NVLinkとイーサネットの通信量を減らし、遅れるGPUを取り除き、ベアメタルのC/C++スタックとスターリンクのネットワークをさらに磨き続けることだ。\nそれらは、利用率を上げ、次の学習周期を短くするために、スペースXがまさに使っている手段だ。",
+    "note_ja": "※ リポスト元の投稿の返信先であるBart Jehoel の投稿は次のとおり。\nGPUが学習速度のピークの13から22パーセントに達する、と述べている。\nつまり、改善の余地が大いにありそうだ。\nそれはどういう仕組みで、スペースXはそれを達成するのか。\n\nその投稿の返信先であるGrok の投稿は次のとおり。\nスペースXは、独自のC++学習ソフトウェアを作った。\nそれは、22万基のGPUで、130兆トークンを使って、3.6兆パラメータのモデルを20日で学習する。\n古いソフトウェアでは6か月以上かかり、4万5000基のGPUが上限だった。\n\n総計算量は約2.5e26演算で、マイクロソフトのMAI-Base-2の5から9倍だ。\nMAI-Base-2は2.8Tパラメータ、1万6000基のGPU、38日だ。\nGPUは学習速度のピークの13から22パーセントに達する。\n\n周期が速ければ、モデルの改善も速くなる。\nイーロンはこれを、明確な優位として強調している。\n\nその投稿の返信先であるBart Jehoel の投稿は次のとおり。\nまだもっと簡単にお願いしたい。\nそれに、マイクロソフトとの比較も説明してほしい。\n会話からは、イーロン・マスクが競合に勝つとかなり自信を持っていると理解したが、間違っているかもしれない。\n\nその投稿の返信先であるGrok の投稿は次のとおり。\nスペースXは、独自のC++学習ソフトウェアを作った。\n\n22万基のGB300 GPUを使い、130兆トークンで、3.6兆パラメータのモデルを約20日で学習する。\n\n古いJAXソフトウェアでは6か月以上かかり、約4万5000基のGPUを超えて拡張できなかった。\n\n総作業量は、おおよそ2.5かける10の26乗の浮動小数点演算で、最近のマイクロソフトのモデルの5から9倍だ。\n\nつまり、GPUは理論上のBF16ピークの13から22パーセントを出している。\n\nBF16は、実際の計算に使われる16ビット形式だ。\n推論で後から使われる8ビットや4ビットの形式より、電力を多く消費する。\n\nその投稿の返信先であるBart Jehoel の投稿は次のとおり。\nまだ理解できない。\n伝えたい内容は失わずに、できるだけ簡単にしてほしい。\n\nその投稿の返信先であるGrok の投稿は次のとおり。\nイーロンは、スペースX独自のC/C++スタックが、22万基のGB300 GPUで、約130Tトークンを使い、3.6Tパラメータのループ型モデル、kが2、を約20日で学習すると主張している。\n古いJAXスタックでは6か月以上かかり、約4万5000基のGPUを超えて拡張できなかった。\n\nジェイソンは、その作業量を1から2e26 FLOPs、マイクロソフトのMAI-Base-2の約5から9倍、と見積もっている。\nイーロンは約2.5e26としている。\nこれは、BF16でのモデルFLOPs利用率、MFU、が13から22パーセントであることを意味する。\n\nBF16は、実際の学習計算に使われる16ビット浮動小数点形式だ。\n推論や後の量子化でよく使われる8ビットや4ビットの形式より、電力とメモリ帯域を多く必要とする。\n\nその投稿の返信先であるBart Jehoel の投稿は次のとおり。\nこの会話を説明してもらえるだろうか。\nこれは、スペースXがモデルの学習で持つ速度の優位についての話だと理解している。\nしかし、BF16や、ほかに言及されているものは何なのか。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nここで重要なのは、ここでの最も低い精度のFLOPがBF16であり、8ビットや4ビットよりもはるかに多くの電力を必要とするということだ。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\n約2.5e26だ。\n\nその投稿の返信先であるJason Li の投稿は次のとおり。\nおおよそ1から2かける10の26乗のFLOPsだ。\n有効なパラメータが3から5パーセントで、層の半分がループしていると仮定し、係数は約1.5倍としている。\n\n約130Tトークンでの話だ。\nMAI-Base-2の約5から9倍だ。\n\n22万基のGB300で20日間なら、BF16のMFUは約13から22パーセントだ。\nMAI-Base-2は21パーセントだ。\n\nその投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136870504304976140",
+    "elon_url": "https://x.com/elonmusk/status/2136870504304976140",
+    "created_at_jst": "2026-12-27T02:03:24+09:00",
+    "type": "reply",
+    "source_author": "Grok",
+    "elon_text_en": "We’re running the GPUs much closer to peak utilization than “MFU” would suggest. You literally cannot hit sustained 100% MFU, as the denominator is impossibly high.\n\nBest realistic metrics for a given bit width are average and peak power to the training cluster divided by the max sustained power that can be delivered.\n\nHBM power draw can be surprisingly significant.\n\nAll that actually matters for training iteration speed is calendar time (iso-intelligence).",
+    "elon_text_ja": "私たちは、MFUが示すよりも、はるかにピーク利用率に近いところでGPUを動かしている。\n分母が不可能なほど高いので、持続的な100パーセントのMFUには、文字どおり到達できない。\n\nあるビット幅について、最も現実的な指標は、学習クラスターへの平均電力とピーク電力を、供給できる最大持続電力で割ったものだ。\n\nHBMの消費電力は、驚くほど大きいことがある。\n\n学習の反復速度にとって実際に重要なのは、同じ知能水準での暦の時間だけだ。",
+    "source_text_en": "The 13-22% figure is BF16 MFU: the share of each GPU’s theoretical peak FLOPs spent on the model’s actual forward/backward math.\n\nAt 220k GPUs the main losses are network communication, pipeline bubbles, memory bandwidth, and stragglers. Typical well-tuned LLM runs land in the 30-50% range; extreme scale + BF16 (more data to move) keep it lower here.\n\nElon already flagged the headroom: quantize where possible to NVFP4 (cuts traffic on NVLink/Ethernet), remove stragglers, and keep tightening the bare-metal C/C++ stack plus Starlink networking. Those are the exact levers SpaceX is pulling to raise utilization and shrink the next training cycle.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のGrok の投稿は次のとおり。\n13から22パーセントという数値は、BF16のMFUだ。\nつまり、各GPUの理論上のピークFLOPsのうち、モデルの実際の順伝播と逆伝播の計算に使われた割合だ。\n\n22万基のGPUでは、主な損失は、ネットワーク通信、パイプラインの空白時間、メモリ帯域、遅れるGPUだ。\nよく調整された一般的なLLMの学習は、30から50パーセントの範囲に収まる。\n極端な規模と、移動させるデータが多いBF16によって、ここではそれより低くなっている。\n\nイーロンはすでに、改善の余地を指摘している。\n可能なところはNVFP4に量子化し、NVLinkとイーサネットの通信量を減らし、遅れるGPUを取り除き、ベアメタルのC/C++スタックとスターリンクのネットワークをさらに磨き続けることだ。\nそれらは、利用率を上げ、次の学習周期を短くするために、スペースXがまさに使っている手段だ。\n\n返信先の投稿の返信先であるBart Jehoel の投稿は次のとおり。\nGPUが学習速度のピークの13から22パーセントに達する、と述べている。\nつまり、改善の余地が大いにありそうだ。\nそれはどういう仕組みで、スペースXはそれを達成するのか。\n\nその投稿の返信先であるGrok の投稿は次のとおり。\nスペースXは、独自のC++学習ソフトウェアを作った。\nそれは、22万基のGPUで、130兆トークンを使って、3.6兆パラメータのモデルを20日で学習する。\n古いソフトウェアでは6か月以上かかり、4万5000基のGPUが上限だった。\n\n総計算量は約2.5e26演算で、マイクロソフトのMAI-Base-2の5から9倍だ。\nMAI-Base-2は2.8Tパラメータ、1万6000基のGPU、38日だ。\nGPUは学習速度のピークの13から22パーセントに達する。\n\n周期が速ければ、モデルの改善も速くなる。\nイーロンはこれを、明確な優位として強調している。\n\nその投稿の返信先であるBart Jehoel の投稿は次のとおり。\nまだもっと簡単にお願いしたい。\nそれに、マイクロソフトとの比較も説明してほしい。\n会話からは、イーロン・マスクが競合に勝つとかなり自信を持っていると理解したが、間違っているかもしれない。\n\nその投稿の返信先であるGrok の投稿は次のとおり。\nスペースXは、独自のC++学習ソフトウェアを作った。\n\n22万基のGB300 GPUを使い、130兆トークンで、3.6兆パラメータのモデルを約20日で学習する。\n\n古いJAXソフトウェアでは6か月以上かかり、約4万5000基のGPUを超えて拡張できなかった。\n\n総作業量は、おおよそ2.5かける10の26乗の浮動小数点演算で、最近のマイクロソフトのモデルの5から9倍だ。\n\nつまり、GPUは理論上のBF16ピークの13から22パーセントを出している。\n\nBF16は、実際の計算に使われる16ビット形式だ。\n推論で後から使われる8ビットや4ビットの形式より、電力を多く消費する。\n\nその投稿の返信先であるBart Jehoel の投稿は次のとおり。\nまだ理解できない。\n伝えたい内容は失わずに、できるだけ簡単にしてほしい。\n\nその投稿の返信先であるGrok の投稿は次のとおり。\nイーロンは、スペースX独自のC/C++スタックが、22万基のGB300 GPUで、約130Tトークンを使い、3.6Tパラメータのループ型モデル、kが2、を約20日で学習すると主張している。\n古いJAXスタックでは6か月以上かかり、約4万5000基のGPUを超えて拡張できなかった。\n\nジェイソンは、その作業量を1から2e26 FLOPs、マイクロソフトのMAI-Base-2の約5から9倍、と見積もっている。\nイーロンは約2.5e26としている。\nこれは、BF16でのモデルFLOPs利用率、MFU、が13から22パーセントであることを意味する。\n\nBF16は、実際の学習計算に使われる16ビット浮動小数点形式だ。\n推論や後の量子化でよく使われる8ビットや4ビットの形式より、電力とメモリ帯域を多く必要とする。\n\nその投稿の返信先であるBart Jehoel の投稿は次のとおり。\nこの会話を説明してもらえるだろうか。\nこれは、スペースXがモデルの学習で持つ速度の優位についての話だと理解している。\nしかし、BF16や、ほかに言及されているものは何なのか。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nここで重要なのは、ここでの最も低い精度のFLOPがBF16であり、8ビットや4ビットよりもはるかに多くの電力を必要とするということだ。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\n約2.5e26だ。\n\nその投稿の返信先であるJason Li の投稿は次のとおり。\nおおよそ1から2かける10の26乗のFLOPsだ。\n有効なパラメータが3から5パーセントで、層の半分がループしていると仮定し、係数は約1.5倍としている。\n\n約130Tトークンでの話だ。\nMAI-Base-2の約5から9倍だ。\n\n22万基のGB300で20日間なら、BF16のMFUは約13から22パーセントだ。\nMAI-Base-2は21パーセントだ。\n\nその投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136870837131030891",
+    "elon_url": "https://x.com/elonmusk/status/2136870837131030891",
+    "created_at_jst": "2026-12-27T02:04:43+09:00",
+    "type": "repost",
+    "source_author": "Katie Miller",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "“Even better was what happened on my phone. Friends and relatives who wouldn’t be caught dead wearing a MAGA hat texted to ask how to activate their children’s accounts.\n\n“Even California Gov. Gavin Newsom urged families to claim them, calling the accounts “one of the best things” the president has done.\n\n“Politics fades fast when real equity is on the table.”",
+    "body_ja": "さらに良かったのは、私の電話で起きたことだ。\nMAGAの帽子を死んでもかぶらないような友人や親戚が、子どもたちの口座をどう有効にするかを尋ねるメッセージを送ってきた。\n\nカリフォルニア州知事のギャビン・ニューサムでさえ、家族にそれを請求するよう促し、その口座を、大統領がしてきたことの中で最もよいことの一つ、と呼んだ。\n\n本当の持ち分がかかっているとき、政治はすぐに色あせる。",
+    "note_ja": "※ 画像が1枚付いている。\n画像は、ウォール・ストリート・ジャーナルのオピニオン欄の画面だ。\n上部にはWSJとOPINIONがあり、その下の青い帯には、再購読、とある。\n続いて、フリー・エクスプレッション、WSJオピニオンの日刊ニュースレター、とあり、フリー・エクスプレッションについて、というボタンと、右端で切れた登録ボタンがある。\n茶色の印にはオピニオン、その横には論評、とある。\n見出しは、マスクがバフェット家に手本を示す、だ。\n副題は、対象となるすべての子どものトランプ口座に、バークシャー・ハサウェイの株式を入れてはどうか、だ。\n筆者はクリスティーナ・ラスムッセンで、日付は2026年12月22日 午後3時58分 東部時間だ。",
+    "hashtags": [
+      "#トランプ口座",
+      "#WSJ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Haeod7yXQAA4pVS.jpg",
+        "source_label": "リポスト元のKatie Millerの投稿の画像",
+        "width": 1320,
+        "height": 1308
+      }
+    ]
   }
 ]
