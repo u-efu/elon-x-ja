@@ -33306,5 +33306,34 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2136779545843822695",
+    "elon_url": "https://x.com/elonmusk/status/2136779545843822695",
+    "created_at_jst": "2026-12-26T20:01:57+09:00",
+    "type": "repost",
+    "source_author": "Zack",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "I LOVE Grok integration with FSD v15.2!\n\nI said “Hey Grok, take Highway 90 instead of the Venice Blvd exit” and it instantly changed to the route that I prefer.",
+    "body_ja": "FSD v15.2とのグロックの連携が大好きだ。\n\nねえグロック、ベニス大通りの出口ではなく、ハイウェイ90を通って、と言ったら、すぐに私が好むルートに変わった。",
+    "note_ja": "※ 約8秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136674678639063040/vid/avc1/1280x720/ycH4yH1ADqiOQC_G.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136674678639063040/img/6zrJFtwpCHdBvpoS.jpg",
+        "source_label": "リポスト元のZackの投稿の動画",
+        "duration_ms": 8491,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
