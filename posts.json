@@ -32824,5 +32824,124 @@
         "height": 477
       }
     ]
+  },
+  {
+    "id": "2136681743839318389",
+    "elon_url": "https://x.com/elonmusk/status/2136681743839318389",
+    "created_at_jst": "2026-12-26T13:33:20+09:00",
+    "type": "repost",
+    "source_author": "Robert Scoble",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "I studied the American consumer for a long time about their attitudes towards buttons, argued with Mercedes-Benz engineers about buttons, and had many other arguments or discussions about buttons, including with Wassym Bensaid, who used to run software for Rivian. Actually, Phil Beisel @pbeisel told me he tried to get rid of buttons, but there is so much inertia in the auto industry to keep adding buttons. And I'm talking about physical buttons.\n\nWhen you get into a Cybercab, try to find the buttons. There are a few, but they're hidden well: a couple underneath the screen, and two more in the doors for the handles.\n\nI won't be shocked if Elon figures out how to get rid of every button in new vehicles from now on. He already got rid of the steering wheel. He's good at getting rid of things.\n\nThis will be a trend at the Consumer Electronics Show: products will have fewer and fewer buttons. \n\nWhy do you need a button? There's no reason for buttons in products anymore. As they get smarter, you all will figure that out.",
+    "body_ja": "私は長いあいだ、ボタンに対するアメリカの消費者の態度を調べ、メルセデス・ベンツのエンジニアとボタンについて議論し、リビアンでソフトウェアを率いていたワッシム・ベンサイドを含め、ボタンについてほかにも多くの議論や話し合いをしてきた。\n実は、フィル・バイセル @pbeisel は、ボタンをなくそうとしたが、自動車業界にはボタンを増やし続ける慣性がとても強い、と私に話した。\n私が言っているのは、物理的なボタンのことだ。\n\nサイバーキャブに乗ったら、ボタンを探してみてほしい。\nいくつかあるが、うまく隠されている。\n画面の下にいくつかあり、ドアには取っ手用のものがさらに2つある。\n\nイーロンが、これからの新しい車からすべてのボタンをなくす方法を見つけても、私は驚かない。\n彼はすでにハンドルをなくしている。\n彼はものをなくすのが得意だ。\n\nこれはコンシューマー・エレクトロニクス・ショーでの傾向になるだろう。\n製品のボタンはますます少なくなる。\n\nなぜボタンが必要なのか。\n製品にもうボタンが必要な理由はない。\n製品が賢くなるにつれて、みんなもそれに気づくだろう。",
+    "note_ja": "※ 約2分32秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#サイバーキャブ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136674776005632000/vid/avc1/1280x720/YOqyjaaGFoZiNN1L.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136674776005632000/img/7ZUiKFpdy-atd8rZ.jpg",
+        "source_label": "リポスト元のRobert Scobleの投稿の動画",
+        "duration_ms": 152026,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2136683301104451955",
+    "elon_url": "https://x.com/elonmusk/status/2136683301104451955",
+    "created_at_jst": "2026-12-26T13:39:31+09:00",
+    "type": "reply",
+    "source_author": "Hux",
+    "elon_text_en": "Looping performs worse at small scale (too many layers for a small model), but excellent at large scale",
+    "elon_text_ja": "ループは小規模では性能が悪く、小さなモデルには層が多すぎるが、大規模では非常に優れている。",
+    "source_text_en": "We ran 48 pretraining runs at 404M parameters to study Looped Transformer efficiency from scratch.\n\nAlmost every early signal lied:\n\n→ Dense control led at 20M tokens, finished 20th/20 at 250M.\n→ 64 experts beat 16 on 8/8 sources at 125M, lost on 8/8 at 250M.\n→ At 1B tokens, equal GPU time and equal tokens picked different winners.\n\nLab notes (1/8):",
+    "body_ja": "",
+    "note_ja": "※ 返信先のHux の投稿は次のとおり。\n私たちは、ループ型トランスフォーマーの効率をゼロから調べるため、4億400万パラメータで48回の事前学習を行った。\n\n初期の兆候は、ほとんどすべてが誤っていた。\n\n密な対照は、2000万トークンの時点で先頭だったが、2億5000万トークンでは20位中20位で終わった。\n64のエキスパートは、1億2500万トークンでは8つの情報源すべてで16を上回ったが、2億5000万トークンでは8つすべてで負けた。\n10億トークンでは、同じGPU時間と同じトークン数で、異なる勝者が選ばれた。\n\n実験ノート、8分の1。\n\n返信先の投稿には画像が1枚付いている。\nグラフの見出しは、4億400万のスクリーニング、A1からA3、速度とトークンあたりの品質、だ。\n右上には、ローカル評価、とある。\n副題は、DEV1での20の複数プロファイルモデル、272文書、シード101、学習率4e-4、で、両方の軸でBPBが低いほどよい、とある。\n縦軸は、等トークン、2億5000万トークンでのDEV1加重BPB、下のほうがよい、だ。\n横軸は、等GPU時間、70分20秒、でのDEV1加重BPB、下のほうがよい、だ。\n\n凡例は、灰色の点がほかの12のスクリーニング対象、濃紺の丸がE16のベースラインと状態および差分、濃紺のひし形がE16ベースライン、赤い四角がより遅い、またはBPBが高い対照、だ。\n\n左下の薄い青の領域は、時間とトークンの両方でE16よりよい、とある。\nWINは1.0945と1.0557で、同じGPU時間で最速だ。\nSTATEは1.1489と1.0532で、時間では2番目に速い。\nBETA25は1.1588と1.0510で、同じ2億5000万トークンで最良だ。\nE16ベースラインは1.1628と1.0531だ。\nE64は1.1670と1.0563で、エキスパートを増やすと不利だ。\nDENSEは1.1808と1.0800で、トークン効率が最悪だ。\nCORE16は1.2370と1.0532で、よいトークンだが遅すぎる。\nCORE24は1.3162と1.0652で、全体で最も遅い。\n\n下部には、出典は8かけるH200の段階A1からA3、70分20秒の等GPU時間と2億5000万の等トークン、2026年12月16日、とあり、右下には第1段階、ループ型トランスフォーマー研究、とある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Haax20dW8AAD98C.jpg",
+        "source_label": "返信先のHuxの投稿の画像",
+        "width": 2400,
+        "height": 1350
+      }
+    ]
+  },
+  {
+    "id": "2136683599974052153",
+    "elon_url": "https://x.com/elonmusk/status/2136683599974052153",
+    "created_at_jst": "2026-12-26T13:40:42+09:00",
+    "type": "reply",
+    "source_author": "Yingru Li",
+    "elon_text_en": "Exactly",
+    "elon_text_ja": "そのとおりだ。",
+    "source_text_en": "that 5% math is way off: dividing total N by s pretends the whole model is uniformly sparse and ignores dense/attention FLOPs, k=2 execution, and BF16 (which @elonmusk already noted). \nreal MFU is way higher, and today we look at achieved TFLOPS more than MFU anyway.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のYingru Li の投稿は次のとおり。\nその5パーセントという計算は大きく外れている。\n総数Nをsで割るのは、モデル全体が一様にスパースだと仮定し、密な部分やアテンションのFLOPs、kが2の実行、そしてイーロン・マスクがすでに指摘したBF16を無視している。\n実際のMFUはずっと高く、それに今日では、私たちはMFUよりも、達成されたTFLOPSのほうを見ている。\n\n返信先の投稿が引用しているDinghuai Zhang 张鼎怀 の投稿は次のとおり。\n私の計算が悪いのか、それとも誰かが報酬ハッキングに成功して、MFUが5パーセントの学習スタックを成果を上げているように見せたのか、のどちらかだ。🫡\n\nその投稿が引用しているGrok の投稿は次のとおり。\nFP8の密なピーク、GPU1基あたり5 PFLOPS、6かけるNをsで割ったものかけるDのFLOPs、22万基のGPUで20日間を使うと、次のようになる。\n\nsが32なら、MFUは約4.6パーセントだ。\nsが64なら、MFUは約2.3パーセントだ。\n\nBF16のピーク、2.5 PFLOPSでは、それらは倍になり、9.2パーセントと4.6パーセントになる。\nkが2のループは、中間層をすべて再利用するならモデルのFLOPsをおよそ倍にするので、MFUはさらに倍になる。\n実際の値には、アテンション、ルーティング、パイプラインのオーバーヘッドも含まれる。\n\nその投稿の返信先であるJuntang Zhuang の投稿は次のとおり。\n@elonmusk @grok 実効MFUを計算してほしい。\nスパース性の係数が異なる場合、たとえば32や64を考えてほしい。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136685846657175600",
+    "elon_url": "https://x.com/elonmusk/status/2136685846657175600",
+    "created_at_jst": "2026-12-26T13:49:38+09:00",
+    "type": "repost",
+    "source_author": "agim𓍯",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "translating elon's tweet into normal english:\n\n- \"3.6t looped (k=2)\" = a massive ai brain that runs thoughts through itself twice so it thinks deeper without needing twice the hardware\n- \"130t token horizon\" = the crazy amount of data it studies while training\n- \"c/c++ stack vs old jax\" = they threw out standard ai training software and rebuilt it from scratch to run 220,000 nvidia chips at once (old setup maxed out at 45,000)\n- \"~20 days vs 6+ months\" = what used to take half a year now takes 3 weeks\n\nthis is the exact same move google made before its breakout. if xai can train 18 giant models a year while rivals train 2 or 3, they won't stay behind for long",
+    "body_ja": "イーロンの投稿を、普通の英語に訳すと次のようになる。\n\n3.6Tのループ型、kが2、とは、思考を自分自身の中で2回通す巨大なAIの頭脳のことで、ハードウェアを倍にせずに、より深く考える。\n130Tトークンの学習量、とは、学習中に学ぶ、とんでもない量のデータだ。\nC/C++スタックと古いJAX、とは、標準的なAI学習ソフトウェアを捨て、22万基のエヌビディアのチップを同時に動かすためにゼロから作り直した、ということだ。\n古い構成は4万5000基で限界だった。\n約20日と6か月以上、とは、以前は半年かかっていたものが、いまは3週間で済む、ということだ。\n\nこれは、グーグルが飛躍する前に行ったのとまったく同じ動きだ。\nxAIが年に18の巨大モデルを学習でき、競合が2つか3つなら、彼らは長く遅れたままにはならない。",
+    "note_ja": "※ リポスト元の投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2136686372417384622",
+    "elon_url": "https://x.com/elonmusk/status/2136686372417384622",
+    "created_at_jst": "2026-12-26T13:51:43+09:00",
+    "type": "reply",
+    "source_author": "Alex V.",
+    "elon_text_en": "You had me at “fan of Monty Python” 🥰",
+    "elon_text_ja": "モンティ・パイソンのファン、という言葉で、もう心をつかまれた。🥰",
+    "source_text_en": "In December 1989, a Dutch programmer was bored over Christmas and started a hobby project.\n\nToday it's the language AI is built with.\n\nHis name is Guido van Rossum. He worked at a government research lab in Amsterdam, and the office was closing for the holidays.\n\nIn his own words, he was \"looking for a 'hobby' programming project that would keep me occupied during the week around Christmas.\"\n\nHe had a home computer and not much else on his hands. So he started writing a new programming language.\n\nIt needed a working title. He was a big fan of Monty Python's Flying Circus, so he called it Python.\n\nIn February 1991 he put it online for free. Anyone could use it, copy it and change it.\n\nThat one decision changed the world.\n\nBecause it was free and simple, students learned it. Scientists used it for their data. Google and Dropbox built on it, and both later hired Guido.\n\nThen AI happened.\n\nThe tools researchers use to build AI models, like PyTorch, are made for Python. In 2024 GitHub said Python had overtaken JavaScript as the most popular language on its platform, driven by data science and machine learning.\n\nA Christmas side project became the language of AI.\n\nIt wasn't all smooth. In 2018, after a bitter fight over a proposal to change the language, Guido stepped down as Python's leader.\n\nHe wrote, \"I don't ever want to have to fight so hard for a PEP and find that so many people despise my decisions.\"\n\nHere's the business lesson.\n\nHe never sold Python, he just gave it away, and that's exactly why it won. Today any business can build AI on it for free, on its own machines, without asking anyone's permission.\n\nThe most important tool in AI started as something to do over the holidays.\n\nWhat are you building this Christmas week?",
+    "body_ja": "",
+    "note_ja": "※ 返信先のAlex V. の投稿は次のとおり。\n1989年12月、オランダ人のプログラマーがクリスマスに退屈して、趣味のプロジェクトを始めた。\n\n今日、それはAIが作られる言語になっている。\n\n彼の名前はグイド・ヴァン・ロッサムだ。\n彼はアムステルダムの政府の研究所で働いていて、事務所は休暇のために閉まろうとしていた。\n\n彼自身の言葉では、クリスマス前後の1週間、自分を忙しくさせてくれる趣味のプログラミングプロジェクトを探していた。\n\n彼には家庭用コンピューターがあり、ほかにすることはあまりなかった。\nそこで、新しいプログラミング言語を書き始めた。\n\n仮の名前が必要だった。\n彼はモンティ・パイソンズ・フライング・サーカスの大ファンだったので、それをパイソンと呼んだ。\n\n1991年2月、彼はそれを無料でオンラインに公開した。\n誰でも使い、コピーし、変更できた。\n\nそのひとつの決断が、世界を変えた。\n\n無料で単純だったので、学生たちがそれを学んだ。\n科学者たちは自分たちのデータに使った。\nグーグルとドロップボックスはそれを基盤にし、どちらも後にグイドを雇った。\n\nそしてAIがやってきた。\n\n研究者がAIモデルを作るために使うツール、たとえばPyTorchは、パイソン向けに作られている。\n2024年、GitHubは、データサイエンスと機械学習に後押しされて、パイソンが自社プラットフォームで最も人気のある言語としてジャバスクリプトを追い抜いた、と述べた。\n\nクリスマスのサイドプロジェクトが、AIの言語になった。\n\nすべてが順調だったわけではない。\n2018年、言語を変える提案をめぐる激しい争いのあと、グイドはパイソンのリーダーを退いた。\n\n彼は、PEPのためにこれほど激しく戦い、これほど多くの人が自分の決定を嫌うのを見るようなことは、二度としたくない、と書いた。\n\nここからがビジネスの教訓だ。\n\n彼はパイソンを売らず、ただ無償で提供した。\nそして、まさにそれゆえにパイソンは勝った。\n今日、どの企業も、誰の許可も求めずに、自分たちのマシンで、無料でその上にAIを構築できる。\n\nAIで最も重要なツールは、休暇中の暇つぶしとして始まった。\n\nこのクリスマスの週、あなたは何を作っているのか。\n\n返信先の投稿には画像が1枚付いている。\n左側には、眼鏡をかけ、ひげを生やした男性の写真がある。\n右側には、青と黄色のパイソンのロゴがある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#AI",
+      "#パイソン",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaXrW4ubwAAEOiJ.jpg",
+        "source_label": "返信先のAlex V.の投稿の画像",
+        "width": 1600,
+        "height": 900
+      }
+    ]
   }
 ]
