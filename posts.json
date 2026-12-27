@@ -34248,5 +34248,164 @@
         "height": 950
       }
     ]
+  },
+  {
+    "id": "2137069071673802935",
+    "elon_url": "https://x.com/elonmusk/status/2137069071673802935",
+    "created_at_jst": "2026-12-27T15:12:26+09:00",
+    "type": "reply",
+    "source_author": "Federico Cassano",
+    "elon_text_en": "Just a few days in so far, but the 3.6T will clearly be much better than the 1.8T",
+    "elon_text_ja": "まだ始まって数日だが、3.6Tは明らかに1.8Tよりずっと良くなる。",
+    "source_text_en": "The 3.6T is still cooking BTW",
+    "body_ja": "",
+    "note_ja": "※ 返信先のFederico Cassano の投稿は次のとおり。\nところで、3.6Tはまだ仕込み中だ。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nこれらは以前のAAベンチマークだが、それ以降、私たちは多くの改善を重ねてきた。\n\nその投稿には画像が1枚付いている。\n画像は、Artificial Analysis Intelligence Index v5.1.1の棒グラフだ。\n説明文は、保留中のタスク範囲の中点で、黒いひげは正確な最小と最大の範囲を示す、とある。\n各棒の順位は、AAが公開した47件の主要なモデル公開に対する実際の位置で、派生版同士が互いの順位を押し下げることはない、とある。\n凡例は、1.8T frontrunner、d47-500B front runner、d47-1224-soupの-a、1.8T SFT base、1.7T SFT base、グロック4.7の34.4で26位、だ。\n\n左から順に、次のとおりだ。\n1位、Claude Opus 5.6のmax、65.2。\n2位、Claude Fable 5.2のmax、61.9。\n3位、GPT-6.3 Astraのmax、61.5。\n4位、Gemini 4 Neonのhigh、59.4。\n5位、Claude Sonnet 5.6、59.3。\n6位、1.8T frontrunner、56.8。\n6位、Gemini 4 Carbonのhigh、55.3。\n7位、Gemini Heliumのhigh、55.3。\n8位、Claude Opus 5.5のmax、55.1。\n9位、GPT-6.2 Solのmax、53.8。\n10位、Claude Sonnet 5.5のmax、52.2。\n11位、Gemini 4 Hydrogen、50.9。\n12位、GPT-6.1 Terraのmax、47.1。\n13位、d47-500B front runner、46.7。\n13位、Muse Wonderのmax、46.5。\n14位、Kimi K3.2 Flashのmax、43.7。\n15位、MiniMax-M4のmax、43.4。\n16位、Kimi K3 Proのmax、43.2。\n17位、d47-1224-soupの-a、43.1。\n17位、Muse Wonderのmax、40.3。\n18位、DeepSeek-V4.1 Flash 1214のmax、39.6。\n19位、Qwen4 Max、39.4。\n20位、1.8T SFT base、38.1。\n20位、SubQ Savant 1.5、37.5。\n21位、Muse Emberのmax、37.4。\n22位、GLM-5.4のmax、37.2。\n23位、Mistral 5 Flashのmax、36.7。\n24位、Step 5、36.6。\n25位、Amazon Ergo、35.1。\n26位、グロック4.7のxhigh、34.4。\n27位、Claude Haiku 5.5のmax、34.2。\n28位、Mistral 5 Nanoのmax、33.5。\n29位、1.7T SFT base、32.6。\n29位、Tencent Hy4、32.2。\n30位、DeepSeek-V4.1 Flash 1017のmax、31.4。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8は、いくつかのベンチマークでNeonを上回っている。\nだが、もしNeon 2の数値が正しければ、Neon 2に並ぶには、おそらく3.6Tが必要だ。\n\n返信先の投稿の返信先であるTim Sweeney の投稿は次のとおり。\nGemini Neonが順位を上げているのを見るのは、すばらしい。\n次のグロックのモデルも、すぐにチャートを駆け上がるはずだ。\n\nその投稿が引用しているVikas の投稿は次のとおり。\n🚨 Gemini 4 Neon 2の、流出したベンチマークだ。\n\nGeminiが、Opus 5.6のベンチマークを上回っている。\n\nAIにおけるGoogle Geminiは、いまや止められない。\n\nその投稿には画像が1枚付いている。\n画像は、ベンチマークの比較表だ。\n列は、ベンチマーク、Gemini 4 Neon 2、Gemini 4 Neon、Claude Opus 5.6、GPT-6.3 Astraだ。\nGemini 4 Neon 2の列には、星印が付いている。\n\n能力指標では、AA Index v5.1が67、59、65、61だ。\nVals Index v2.3が74.8%、69.8%、70.0%、71.7%だ。\n\nエージェント型コーディングでは、CursorBench 4.1のスコアが72.4%、65.4%、63.9%、67.7%だ。\nTerminal-bench 4.1の、不正を調整した精度が74.6%、65.2%、73.0%、67.3%だ。\nFrontierCode 2.0のメインスコアが56.8%、46.2%、57.6%、44.1%だ。\nSWE-sweepのプロバイダーハーネスが49.5%、39.0%、記載なし、記載なしだ。\nMini-SWEハーネスが21.4%、12.8%、記載なし、記載なしだ。\n\n知識労働では、AutomationBench v1.5が79.0%、71.0%、63.0%、45.0%だ。\nAgents' Last Exam v1.1が83.2%、75.8%、記載なし、79.9%だ。\n\n科学と数学では、RiemannBenchが91.4%、87.2%、70.7%、80.0%だ。\nTerminal-Bench-Science 0.1が81.2%、70.5%、79.3%、78.9%だ。\n\n推論では、HLE-Diamondが78.4%、71.3%、75.9%、74.6%だ。\n\nマルチモーダル理解では、MKAのClimb WSRが63.4%、56.5%、57.5%、55.8%だ。\nChartographyが91.6%、86.6%、91.0%、92.3%だ。\nLVBenchが93.4%、89.0%、記載なし、90.6%だ。\n\n長い文脈では、GraphWalksの256kから1M、BFSのF1が97.4%、95.2%、記載なし、記載なしだ。\n\nサイバーセキュリティでは、CWE-Bench v2が79.6%、70.7%、75.7%、72.3%だ。\nSEC-bench Proが94.2%、90.5%、記載なし、89.9%だ。\nWebExploitBench v1.2が62.8%、51.3%、記載なし、記載なしだ。\n\n注記には、Gemini 4 Neon 2のスコアは予測値であり、公開されているスコアは公式リーダーボードとモデルカードから取ったもので、2026年12月時点だ、とある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HahWOt3WYAAZrkc.jpg",
+        "source_label": "返信先の投稿が引用しているElon Muskの投稿の画像",
+        "width": 2048,
+        "height": 1002
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HacXIp1bwAEYyU5.jpg",
+        "source_label": "返信先の投稿が引用している投稿の返信先の返信先が引用しているVikasの投稿の画像",
+        "width": 1189,
+        "height": 950
+      }
+    ]
+  },
+  {
+    "id": "2137069128213250430",
+    "elon_url": "https://x.com/elonmusk/status/2137069128213250430",
+    "created_at_jst": "2026-12-27T15:12:39+09:00",
+    "type": "reply",
+    "source_author": "akshey",
+    "elon_text_en": "💯😂",
+    "elon_text_ja": "💯😂",
+    "source_text_en": "Direct from Slack to X 🤣",
+    "body_ja": "",
+    "note_ja": "※ 返信先のakshey の投稿は次のとおり。\nSlackから直接Xへ 🤣\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nこれらは以前のAAベンチマークだが、それ以降、私たちは多くの改善を重ねてきた。\n\nその投稿には画像が1枚付いている。\n画像は、Artificial Analysis Intelligence Index v5.1.1の棒グラフだ。\n説明文は、保留中のタスク範囲の中点で、黒いひげは正確な最小と最大の範囲を示す、とある。\n各棒の順位は、AAが公開した47件の主要なモデル公開に対する実際の位置で、派生版同士が互いの順位を押し下げることはない、とある。\n凡例は、1.8T frontrunner、d47-500B front runner、d47-1224-soupの-a、1.8T SFT base、1.7T SFT base、グロック4.7の34.4で26位、だ。\n\n左から順に、次のとおりだ。\n1位、Claude Opus 5.6のmax、65.2。\n2位、Claude Fable 5.2のmax、61.9。\n3位、GPT-6.3 Astraのmax、61.5。\n4位、Gemini 4 Neonのhigh、59.4。\n5位、Claude Sonnet 5.6、59.3。\n6位、1.8T frontrunner、56.8。\n6位、Gemini 4 Carbonのhigh、55.3。\n7位、Gemini Heliumのhigh、55.3。\n8位、Claude Opus 5.5のmax、55.1。\n9位、GPT-6.2 Solのmax、53.8。\n10位、Claude Sonnet 5.5のmax、52.2。\n11位、Gemini 4 Hydrogen、50.9。\n12位、GPT-6.1 Terraのmax、47.1。\n13位、d47-500B front runner、46.7。\n13位、Muse Wonderのmax、46.5。\n14位、Kimi K3.2 Flashのmax、43.7。\n15位、MiniMax-M4のmax、43.4。\n16位、Kimi K3 Proのmax、43.2。\n17位、d47-1224-soupの-a、43.1。\n17位、Muse Wonderのmax、40.3。\n18位、DeepSeek-V4.1 Flash 1214のmax、39.6。\n19位、Qwen4 Max、39.4。\n20位、1.8T SFT base、38.1。\n20位、SubQ Savant 1.5、37.5。\n21位、Muse Emberのmax、37.4。\n22位、GLM-5.4のmax、37.2。\n23位、Mistral 5 Flashのmax、36.7。\n24位、Step 5、36.6。\n25位、Amazon Ergo、35.1。\n26位、グロック4.7のxhigh、34.4。\n27位、Claude Haiku 5.5のmax、34.2。\n28位、Mistral 5 Nanoのmax、33.5。\n29位、1.7T SFT base、32.6。\n29位、Tencent Hy4、32.2。\n30位、DeepSeek-V4.1 Flash 1017のmax、31.4。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8は、いくつかのベンチマークでNeonを上回っている。\nだが、もしNeon 2の数値が正しければ、Neon 2に並ぶには、おそらく3.6Tが必要だ。\n\n返信先の投稿の返信先であるTim Sweeney の投稿は次のとおり。\nGemini Neonが順位を上げているのを見るのは、すばらしい。\n次のグロックのモデルも、すぐにチャートを駆け上がるはずだ。\n\nその投稿が引用しているVikas の投稿は次のとおり。\n🚨 Gemini 4 Neon 2の、流出したベンチマークだ。\n\nGeminiが、Opus 5.6のベンチマークを上回っている。\n\nAIにおけるGoogle Geminiは、いまや止められない。\n\nその投稿には画像が1枚付いている。\n画像は、ベンチマークの比較表だ。\n列は、ベンチマーク、Gemini 4 Neon 2、Gemini 4 Neon、Claude Opus 5.6、GPT-6.3 Astraだ。\nGemini 4 Neon 2の列には、星印が付いている。\n\n能力指標では、AA Index v5.1が67、59、65、61だ。\nVals Index v2.3が74.8%、69.8%、70.0%、71.7%だ。\n\nエージェント型コーディングでは、CursorBench 4.1のスコアが72.4%、65.4%、63.9%、67.7%だ。\nTerminal-bench 4.1の、不正を調整した精度が74.6%、65.2%、73.0%、67.3%だ。\nFrontierCode 2.0のメインスコアが56.8%、46.2%、57.6%、44.1%だ。\nSWE-sweepのプロバイダーハーネスが49.5%、39.0%、記載なし、記載なしだ。\nMini-SWEハーネスが21.4%、12.8%、記載なし、記載なしだ。\n\n知識労働では、AutomationBench v1.5が79.0%、71.0%、63.0%、45.0%だ。\nAgents' Last Exam v1.1が83.2%、75.8%、記載なし、79.9%だ。\n\n科学と数学では、RiemannBenchが91.4%、87.2%、70.7%、80.0%だ。\nTerminal-Bench-Science 0.1が81.2%、70.5%、79.3%、78.9%だ。\n\n推論では、HLE-Diamondが78.4%、71.3%、75.9%、74.6%だ。\n\nマルチモーダル理解では、MKAのClimb WSRが63.4%、56.5%、57.5%、55.8%だ。\nChartographyが91.6%、86.6%、91.0%、92.3%だ。\nLVBenchが93.4%、89.0%、記載なし、90.6%だ。\n\n長い文脈では、GraphWalksの256kから1M、BFSのF1が97.4%、95.2%、記載なし、記載なしだ。\n\nサイバーセキュリティでは、CWE-Bench v2が79.6%、70.7%、75.7%、72.3%だ。\nSEC-bench Proが94.2%、90.5%、記載なし、89.9%だ。\nWebExploitBench v1.2が62.8%、51.3%、記載なし、記載なしだ。\n\n注記には、Gemini 4 Neon 2のスコアは予測値であり、公開されているスコアは公式リーダーボードとモデルカードから取ったもので、2026年12月時点だ、とある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HahWOt3WYAAZrkc.jpg",
+        "source_label": "返信先の投稿が引用しているElon Muskの投稿の画像",
+        "width": 2048,
+        "height": 1002
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HacXIp1bwAEYyU5.jpg",
+        "source_label": "返信先の投稿が引用している投稿の返信先の返信先が引用しているVikasの投稿の画像",
+        "width": 1189,
+        "height": 950
+      }
+    ]
+  },
+  {
+    "id": "2137071022192972262",
+    "elon_url": "https://x.com/elonmusk/status/2137071022192972262",
+    "created_at_jst": "2026-12-27T15:20:11+09:00",
+    "type": "repost",
+    "source_author": "jimmah",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "So - after 4590 miles I think V14 to V15  is a VERY LARGE step forward - similar to the V11 to V12 increment.  11 to 12 was huge: the driving (riding?) experience was transformed.  14 to 15 is also transformative - not for new features or pet peeve resolution, but because \"really good\" driving is now \"more or less perfect\".  Its defects are now very hard to detect and I may never have another intervention. It will outperform 99.9% of human drivers 99.9999% of the time.  In our 4590 miles of testing so far there have been NO complaints - not even small complaints. \n\nBravo @Tesla - you continue to amaze me.",
+    "body_ja": "というわけで、4590マイルを走ったあと、V14からV15への進化は、V11からV12への伸びと同じくらい、非常に大きな前進だと思う。\n11から12は巨大だった。\n運転、あるいは乗車の体験が、一変した。\n14から15も変革的だ。\n新しい機能や、かねてからの不満の解消のためではなく、本当に良い運転が、ほぼ完璧になったからだ。\nその欠陥はいまや見つけるのが非常に難しく、もう二度と介入することはないかもしれない。\n99.9%の人間のドライバーを、99.9999%の時間、上回るだろう。\nこれまでの4590マイルのテストでは、苦情はまったくなかった。\n小さな苦情さえもなかった。\n\n見事だ、テスラ。\n君たちは、私を驚かせ続けている。",
+    "note_ja": "※ リポスト元の投稿が引用しているThe Girl with the Mozart Tattoo の投稿は次のとおり。\nロードトリップの振り返りだ。\n✅ ソノマ、パームスプリングス、ツーソン、サンアントニオ、サウスパドレ島、オースティン、アルバカーキ、ラスベガス、ソノマ\n✅ 4590マイル、すべてFSDで\n✅ 10日間\n✅ アメリカの5つの州\n✅ 新しいスーパーチャージャー35か所、新しい合計は1353\n✅ 大きなロケット1基\n✅ ブースターのキャッチ1回\n✅ シップのキャッチ1回\n✅ ロボタクシー2台\n✅ サイバーキャブ5台\n✅ 燃料費の合計は7.93ドル、1泊したホテルの充電器によるものだ\n\nその投稿には画像が6枚付いている。\n1枚目は、車の画面に表示された走行データのグラフだ。\n上部には、スターベースとある。\n緑とオレンジの折れ線が描かれている。\n左下には、1マイルあたり267.7ワット時と、1,229キロワット時がある。\n右下には、4,590マイルと、3日と4時間がある。\n\n2枚目は、道路を走るテスラの車両だ。\n左に銀色のサイバートラック、中央に金色の車があり、テキサスのナンバープレートが見える。\n右には別の車があり、手前には赤いポールがある。\n奥には高架と、Victory Medicalの看板がある。\n\n3枚目は、黄色い衣装に赤いヘルメットをかぶったバンド、ディーヴォのステージ写真だ。\n下部には、あの船を捕まえろ、とある。\n\n4枚目は、砂浜から海の向こうを見る人々だ。\n色とりどりのパラソルがあり、海上には船が浮かび、対岸には2基の塔と白い煙が見える。\n\n5枚目は、木々と塀を背に道路を走る金色の車だ。\n\n6枚目は、夕焼けの高速道路を車内から見た写真だ。\n中央の画面には、自動運転の表示と、道路を走る車の映像がある。\n速度は55で、Saint Peters Rdまで0.4マイルとある。\n画面には、走行距離計48,493マイル、今回の走行は1マイルあたり213.1ワット時、3.4キロワット時、16.2マイル、31分、と表示されている。\n到着予定は午後7時12分で、1時間21分、83マイル、ツーソン、アリゾナ方面、電池残量17%とある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#FSD",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HahTFsjbkAAGfee.jpg",
+        "source_label": "リポスト元の投稿が引用しているThe Girl with the Mozart Tattooの投稿の画像",
+        "width": 938,
+        "height": 464
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HahTY-PbAAApj0Q.jpg",
+        "source_label": "リポスト元の投稿が引用しているThe Girl with the Mozart Tattooの投稿の画像",
+        "width": 3072,
+        "height": 4096
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HahTY-OacAA7-Rn.jpg",
+        "source_label": "リポスト元の投稿が引用しているThe Girl with the Mozart Tattooの投稿の画像",
+        "width": 1127,
+        "height": 667
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HahTY-Ta0AASeBM.jpg",
+        "source_label": "リポスト元の投稿が引用しているThe Girl with the Mozart Tattooの投稿の画像",
+        "width": 3024,
+        "height": 4032
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HahTY-ZaUAA8wPd.jpg",
+        "source_label": "リポスト元の投稿が引用しているThe Girl with the Mozart Tattooの投稿の画像",
+        "width": 3024,
+        "height": 4032
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HahTY-UbAAArtWB.jpg",
+        "source_label": "リポスト元の投稿が引用しているThe Girl with the Mozart Tattooの投稿の画像",
+        "width": 4096,
+        "height": 3072
+      }
+    ]
+  },
+  {
+    "id": "2137072818986922239",
+    "elon_url": "https://x.com/elonmusk/status/2137072818986922239",
+    "created_at_jst": "2026-12-27T15:27:19+09:00",
+    "type": "repost",
+    "source_author": "Abhimanyu Yadav",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "This is pretty insane ngl. You can talk to your car with barely any context and it understands what you want to do. This isn’t built-in commands. This is sentience",
+    "body_ja": "正直、これはかなりすごい。\nほとんど文脈がなくても、車に話しかけると、何をしたいかを理解する。\nこれは組み込みのコマンドではない。\nこれは意識だ。",
+    "note_ja": "※ 約11秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#車",
+      "#音声操作",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136984557350158336/vid/avc1/720x1280/ik4ZHxSI8I7Owo0L.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136984557350158336/img/svwCbolJVa2cj1zn.jpg",
+        "source_label": "リポスト元のAbhimanyu Yadavの投稿の動画",
+        "duration_ms": 11098,
+        "width": 2160,
+        "height": 3840
+      }
+    ]
   }
 ]
