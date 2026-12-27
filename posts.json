@@ -34108,5 +34108,50 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2137043760143814680",
+    "elon_url": "https://x.com/elonmusk/status/2137043760143814680",
+    "created_at_jst": "2026-12-27T13:31:51+09:00",
+    "type": "reply",
+    "source_author": "Tim Sweeney",
+    "elon_text_en": "Grok 4.8 is bearing Neon on several benchmarks, but, if Neon 2 numbers are right, we probably need the 3.6T to match Neon 2",
+    "elon_text_ja": "グロック4.8は、いくつかのベンチマークでNeonを上回っている。\nだが、もしNeon 2の数値が正しければ、Neon 2に並ぶには、おそらく3.6Tが必要だ。",
+    "source_text_en": "Awesome seeing Gemini Neon move up. The next Grok model should jump up the charts soon too.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のTim Sweeney の投稿は次のとおり。\nGemini Neonが順位を上げているのを見るのは、すばらしい。\n次のグロックのモデルも、すぐにチャートを駆け上がるはずだ。\n\n返信先の投稿が引用しているVikas の投稿は次のとおり。\n🚨 Gemini 4 Neon 2の、流出したベンチマークだ。\n\nGeminiが、Opus 5.6のベンチマークを上回っている。\n\nAIにおけるGoogle Geminiは、いまや止められない。\n\nその投稿には画像が1枚付いている。\n画像は、ベンチマークの比較表だ。\n列は、ベンチマーク、Gemini 4 Neon 2、Gemini 4 Neon、Claude Opus 5.6、GPT-6.3 Astraだ。\nGemini 4 Neon 2の列には、星印が付いている。\n\n能力指標では、AA Index v5.1が67、59、65、61だ。\nVals Index v2.3が74.8%、69.8%、70.0%、71.7%だ。\n\nエージェント型コーディングでは、CursorBench 4.1のスコアが72.4%、65.4%、63.9%、67.7%だ。\nTerminal-bench 4.1の、不正を調整した精度が74.6%、65.2%、73.0%、67.3%だ。\nFrontierCode 2.0のメインスコアが56.8%、46.2%、57.6%、44.1%だ。\nSWE-sweepのプロバイダーハーネスが49.5%、39.0%、記載なし、記載なしだ。\nMini-SWEハーネスが21.4%、12.8%、記載なし、記載なしだ。\n\n知識労働では、AutomationBench v1.5が79.0%、71.0%、63.0%、45.0%だ。\nAgents' Last Exam v1.1が83.2%、75.8%、記載なし、79.9%だ。\n\n科学と数学では、RiemannBenchが91.4%、87.2%、70.7%、80.0%だ。\nTerminal-Bench-Science 0.1が81.2%、70.5%、79.3%、78.9%だ。\n\n推論では、HLE-Diamondが78.4%、71.3%、75.9%、74.6%だ。\n\nマルチモーダル理解では、MKAのClimb WSRが63.4%、56.5%、57.5%、55.8%だ。\nChartographyが91.6%、86.6%、91.0%、92.3%だ。\nLVBenchが93.4%、89.0%、記載なし、90.6%だ。\n\n長い文脈では、GraphWalksの256kから1M、BFSのF1が97.4%、95.2%、記載なし、記載なしだ。\n\nサイバーセキュリティでは、CWE-Bench v2が79.6%、70.7%、75.7%、72.3%だ。\nSEC-bench Proが94.2%、90.5%、記載なし、89.9%だ。\nWebExploitBench v1.2が62.8%、51.3%、記載なし、記載なしだ。\n\n注記には、Gemini 4 Neon 2のスコアは予測値であり、公開されているスコアは公式リーダーボードとモデルカードから取ったもので、2026年12月時点だ、とある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HacXIp1bwAEYyU5.jpg",
+        "source_label": "返信先の投稿が引用しているVikasの投稿の画像",
+        "width": 1189,
+        "height": 950
+      }
+    ]
+  },
+  {
+    "id": "2137049498333384847",
+    "elon_url": "https://x.com/elonmusk/status/2137049498333384847",
+    "created_at_jst": "2026-12-27T13:54:39+09:00",
+    "type": "reply",
+    "source_author": "Joe Doliner",
+    "elon_text_en": "😂💯",
+    "elon_text_ja": "😂💯",
+    "source_text_en": "Once you get used to C++ everything else feels like coding with a condom.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のJoe Doliner の投稿は次のとおり。\n一度C++に慣れると、ほかのものはすべて、コンドームをつけてコードを書いているように感じる。",
+    "hashtags": [
+      "#C++",
+      "#プログラミング",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
