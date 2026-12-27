@@ -34773,5 +34773,152 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2137249346693566474",
+    "elon_url": "https://x.com/elonmusk/status/2137249346693566474",
+    "created_at_jst": "2026-12-28T03:08:47+09:00",
+    "type": "repost",
+    "source_author": "X Freeze",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok Bot just got 27 new updates in a single week, and the biggest one is that it no longer waits for you to ask",
+    "body_ja": "グロックボットは、たった1週間で27件の新しいアップデートを受け、その最大のものは、あなたが頼むのを待たなくなったことだ。\n\nあなたのボットはいま、接続したツールに目を配り、やるべき仕事を見つけ、行動する前にあなたに確認する。\n\nサンフランシスコ行きの便が45分遅れ、午後4時の会議と重なったとする。\nボットはその重なりに気づき、会議を午後5時に移したいか尋ねる。\nあなたがそうだと言えば、会議を移し、相手にも知らせる。\nカレンダーを開く必要は一度もない。\n\nどんなウェブページでも、あなたのために見張ることもできる。\n欲しいものが売り切れだったり、価格が高すぎたり、空いている予約がなかったりする場合、ボットに一度伝えれば、それが変わったときにメッセージを送ってくれる。\n\nそして、いまはもっと多くの場所から連絡できる。\n\niMessageでは、ボットにメッセージを送るか、グループチャットに追加できる。\nApple CarPlayでは、運転中にハンズフリーで話しかけられる。\nSlackでは、スレッドでボットをタグ付けすると、自分のボットがチームメイトのように加わる。\n電話では、アメリカの50州すべて、カナダ、イギリスで使える。\n\nアプリの接続も簡単になった。\nどのチャットでもアットマークとアプリ名を入力し、接続をタップする。\n新しいコネクタは150以上あり、Google WorkspaceやMicrosoft 365はワンクリックでつながる。\n\n個人プランでは、1月4日まで週間の利用上限も2倍になるので、今週は実際の仕事を任せるのに良い週だ。\n\n見えるアプリが多いほど、それがあなたの問題になる前に、より多くを見つけられる。\nそのとき、チャットボットのように感じるのをやめ、チームの一員のように感じ始める。",
+    "note_ja": "※ 画像が1枚付いている。\n画像は、グロックボットの機能を紹介する6つの画面を並べたものだ。\n上部には、グロックボットのロゴと名前がある。\n\n左上は、重なりを見つける、という画面だ。\nチーフ・オブ・スタッフとの会話に、サンフランシスコ行きの便が45分遅れ、サラとの午後4時の予定と重なっている、午後5時に移そうか、とある。\nオレンジのボタンには、そうだ、午後5時に移して、とある。\nその下には、午後5時に移し、サラに短く知らせた、とある。\n\n右上は、iMessageの画面だ。\nマヤの30歳の誕生日は土曜日、アイデアはあるか、とある。\n8人全員が入れる場所、と続く。\nグロックボットを会話に追加した、という表示がある。\nグロック、私たちが行ける場所を探して、という青い吹き出しがある。\n\n左の中段は、CarPlayの画面だ。\nジュノが話している、とある。\n遅れている、10時の予定を10時30分に移して、とある。\n完了、10時の予定はいま10時30分だ、とある。\n\n右の中段は、電話の画面だ。\nバンクーバーで自転車の整備を予約して、とある。\nハーバー・ループ・サイクルズに電話するか、という確認と、電話番号がある。\nキャンセルと電話のボタンがある。\n\n左下は、Slackの画面だ。\nリー・ロビンソンが、来週ブライトサイドと会える空き時間はいつか、とボットに尋ねている。\nリーのチーフ・オブ・スタッフが、火曜日の午後2時から4時と、木曜日の正午前まで空いている、と答えている。\n\n右下は、どんなページでも見張る、という画面だ。\n湾岸地域のNWSの嵐の警報を知らせて、とある。\n午後7時までのNWSの洪水注意報、サンフランシスコを東へ進む大雨、とあり、天気図が付いている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロックボット",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HakILPbasAAWMHN.jpg",
+        "source_label": "リポスト元のX Freezeの投稿の画像",
+        "width": 1920,
+        "height": 2400
+      }
+    ]
+  },
+  {
+    "id": "2137250135520194936",
+    "elon_url": "https://x.com/elonmusk/status/2137250135520194936",
+    "created_at_jst": "2026-12-28T03:11:55+09:00",
+    "type": "repost",
+    "source_author": "David",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "a young japanese entrepreneur asked me what was really going to be important in the future. after a pause, i told him: a love of beauty, a love of truth, and a love for people",
+    "body_ja": "若い日本人の起業家が、将来本当に重要になるものは何か、と私に尋ねた。\n少し考えてから、私は彼にこう答えた。\n美への愛、真実への愛、そして人々への愛だ。",
+    "note_ja": "",
+    "hashtags": [
+      "#美しさ",
+      "#真実",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2137253348294434837",
+    "elon_url": "https://x.com/elonmusk/status/2137253348294434837",
+    "created_at_jst": "2026-12-28T03:24:41+09:00",
+    "type": "reply",
+    "source_author": "X Freeze",
+    "elon_text_en": "Latest results this morning show that the Grok 1.8T is meeting or exceeding all frontier models (that are accessible to the public) at real-world chip design",
+    "elon_text_ja": "今朝の最新の結果は、グロック1.8Tが、現実のチップ設計において、一般に利用できるすべての最先端モデルに並ぶか、上回っていることを示している。",
+    "source_text_en": "If you know Elon, you should be trying Grok 1.8T on real-world use cases instead of judging it solely by benchmarks",
+    "body_ja": "",
+    "note_ja": "※ 返信先のX Freeze の投稿は次のとおり。\nイーロンを知っているなら、ベンチマークだけで判断するのではなく、現実の用途でグロック1.8Tを試すべきだ。\n\nその体験は、ベンチマークが示すものとは大きく違うものになると思う。\n\nクロードOpus 5.6は優れたモデルだが、実際にどれだけ信頼できるかは、いつも疑問符がつく。\nそれは私だけではなく、私が話したほとんどすべての人、そしてインターネットのあちこちで同じことを見ている人たちの意見だ。\n\nグロックなら、その心配をする必要はない。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nグロック1.8Tなら、それをものすごく速く作り出せるはずだ。\n\n私たちはいま、シミュレーションやゲームの見た目とリアリティを調整することに集中している。\n\nその投稿の返信先であるtetsuo の投稿は次のとおり。\n私はグロック4.7で、C言語9000行のQuakeエンジンを作り、すでにC言語プログラミングに最も優れたモデルの一つだと確信していた。\nそれが、このチャートで26位にいるモデルだ。\n\n1.8Tは6位に入り、Gemini 4 Neonとの差のほぼ90%を埋めている。\n\nそして、これらの数値はすでに古い。\n\nこれをグロックビルドに入れてもらいたくてたまらない。\n\nその投稿には画像が1枚付いている。\n画像は、Artificial Analysis Intelligence Index v5.1.1の棒グラフだ。\n説明文は、保留中のタスク範囲の中点で、黒いひげは正確な最小と最大の範囲を示す、とある。\n各棒の順位は、AAが公開した47件の主要なモデル公開に対する実際の位置で、派生版同士が互いの順位を押し下げることはない、とある。\n凡例は、1.8T frontrunner、d47-500B front runner、d47-1224-soupの-a、1.8T SFT base、1.7T SFT base、グロック4.7の34.4で26位、だ。\n\n左から順に、次のとおりだ。\n1位、Claude Opus 5.6のmax、65.2。\n2位、Claude Fable 5.2のmax、61.9。\n3位、GPT-6.3 Astraのmax、61.5。\n4位、Gemini 4 Neonのhigh、59.4。\n5位、Claude Sonnet 5.6、59.3。\n6位、1.8T frontrunner、56.8。\n6位、Gemini 4 Carbonのhigh、55.3。\n7位、Gemini Heliumのhigh、55.3。\n8位、Claude Opus 5.5のmax、55.1。\n9位、GPT-6.2 Solのmax、53.8。\n10位、Claude Sonnet 5.5のmax、52.2。\n11位、Gemini 4 Hydrogen、50.9。\n12位、GPT-6.1 Terraのmax、47.1。\n13位、d47-500B front runner、46.7。\n13位、Muse Wonderのmax、46.5。\n14位、Kimi K3.2 Flashのmax、43.7。\n15位、MiniMax-M4のmax、43.4。\n16位、Kimi K3 Proのmax、43.2。\n17位、d47-1224-soupの-a、43.1。\n17位、Muse Wonderのmax、40.3。\n18位、DeepSeek-V4.1 Flash 1214のmax、39.6。\n19位、Qwen4 Max、39.4。\n20位、1.8T SFT base、38.1。\n20位、SubQ Savant 1.5、37.5。\n21位、Muse Emberのmax、37.4。\n22位、GLM-5.4のmax、37.2。\n23位、Mistral 5 Flashのmax、36.7。\n24位、Step 5、36.6。\n25位、Amazon Ergo、35.1。\n26位、グロック4.7のxhigh、34.4。\n27位、Claude Haiku 5.5のmax、34.2。\n28位、Mistral 5 Nanoのmax、33.5。\n29位、1.7T SFT base、32.6。\n29位、Tencent Hy4、32.2。\n30位、DeepSeek-V4.1 Flash 1017のmax、31.4。\n\nその投稿が引用しているElon Musk の投稿は次のとおり。\nグロック4.8は、いくつかのベンチマークでNeonを上回っている。\nだが、もしNeon 2の数値が正しければ、Neon 2に並ぶには、おそらく3.6Tが必要だ。\n\nその投稿の返信先であるTim Sweeney の投稿は次のとおり。\nGemini Neonが順位を上げているのを見るのは、すばらしい。\n次のグロックのモデルも、すぐにチャートを駆け上がるはずだ。\n\nその投稿が引用しているVikas の投稿は次のとおり。\n🚨 Gemini 4 Neon 2の、流出したベンチマークだ。\n\nGeminiが、Opus 5.6のベンチマークを上回っている。\n\nAIにおけるGoogle Geminiは、いまや止められない。\n\nその投稿には画像が1枚付いている。\n画像は、ベンチマークの比較表だ。\n列は、ベンチマーク、Gemini 4 Neon 2、Gemini 4 Neon、Claude Opus 5.6、GPT-6.3 Astraだ。\nGemini 4 Neon 2の列には、星印が付いている。\n\n能力指標では、AA Index v5.1が67、59、65、61だ。\nVals Index v2.3が74.8%、69.8%、70.0%、71.7%だ。\n\nエージェント型コーディングでは、CursorBench 4.1のスコアが72.4%、65.4%、63.9%、67.7%だ。\nTerminal-bench 4.1の、不正を調整した精度が74.6%、65.2%、73.0%、67.3%だ。\nFrontierCode 2.0のメインスコアが56.8%、46.2%、57.6%、44.1%だ。\nSWE-sweepのプロバイダーハーネスが49.5%、39.0%、記載なし、記載なしだ。\nMini-SWEハーネスが21.4%、12.8%、記載なし、記載なしだ。\n\n知識労働では、AutomationBench v1.5が79.0%、71.0%、63.0%、45.0%だ。\nAgents' Last Exam v1.1が83.2%、75.8%、記載なし、79.9%だ。\n\n科学と数学では、RiemannBenchが91.4%、87.2%、70.7%、80.0%だ。\nTerminal-Bench-Science 0.1が81.2%、70.5%、79.3%、78.9%だ。\n\n推論では、HLE-Diamondが78.4%、71.3%、75.9%、74.6%だ。\n\nマルチモーダル理解では、MKAのClimb WSRが63.4%、56.5%、57.5%、55.8%だ。\nChartographyが91.6%、86.6%、91.0%、92.3%だ。\nLVBenchが93.4%、89.0%、記載なし、90.6%だ。\n\n長い文脈では、GraphWalksの256kから1M、BFSのF1が97.4%、95.2%、記載なし、記載なしだ。\n\nサイバーセキュリティでは、CWE-Bench v2が79.6%、70.7%、75.7%、72.3%だ。\nSEC-bench Proが94.2%、90.5%、記載なし、89.9%だ。\nWebExploitBench v1.2が62.8%、51.3%、記載なし、記載なしだ。\n\n注記には、Gemini 4 Neon 2のスコアは予測値であり、公開されているスコアは公式リーダーボードとモデルカードから取ったもので、2026年12月時点だ、とある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hah35yobAAEzcs1.jpg",
+        "source_label": "返信先の投稿が引用している投稿の返信先であるtetsuoの投稿の画像",
+        "width": 2048,
+        "height": 1002
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HacXIp1bwAEYyU5.jpg",
+        "source_label": "引用の連鎖の中のVikasの投稿の画像",
+        "width": 1189,
+        "height": 950
+      }
+    ]
+  },
+  {
+    "id": "2137253439830982699",
+    "elon_url": "https://x.com/elonmusk/status/2137253439830982699",
+    "created_at_jst": "2026-12-28T03:25:02+09:00",
+    "type": "reply",
+    "source_author": "Vardhan Agnihotri",
+    "elon_text_en": "Exactly",
+    "elon_text_ja": "そのとおりだ。",
+    "source_text_en": "helping out on the games front has been particularly exciting just because of its future implications",
+    "body_ja": "",
+    "note_ja": "※ 返信先のVardhan Agnihotri の投稿は次のとおり。\nゲームの方面を手伝うことは、将来への意味があるというだけで、特にわくわくするものだった。\n\n考えてみれば、現実世界は超高精細なビデオゲームにすぎない。\nシミュレーション仮説を見てほしい。\nこうした超リアルなゲームを作れるなら、オプティマスもより良く訓練できる。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nグロック1.8Tなら、それをものすごく速く作り出せるはずだ。\n\n私たちはいま、シミュレーションやゲームの見た目とリアリティを調整することに集中している。\n\nその投稿の返信先であるtetsuo の投稿は次のとおり。\n私はグロック4.7で、C言語9000行のQuakeエンジンを作り、すでにC言語プログラミングに最も優れたモデルの一つだと確信していた。\nそれが、このチャートで26位にいるモデルだ。\n\n1.8Tは6位に入り、Gemini 4 Neonとの差のほぼ90%を埋めている。\n\nそして、これらの数値はすでに古い。\n\nこれをグロックビルドに入れてもらいたくてたまらない。\n\nその投稿には画像が1枚付いている。\n画像は、Artificial Analysis Intelligence Index v5.1.1の棒グラフだ。\n説明文は、保留中のタスク範囲の中点で、黒いひげは正確な最小と最大の範囲を示す、とある。\n各棒の順位は、AAが公開した47件の主要なモデル公開に対する実際の位置で、派生版同士が互いの順位を押し下げることはない、とある。\n凡例は、1.8T frontrunner、d47-500B front runner、d47-1224-soupの-a、1.8T SFT base、1.7T SFT base、グロック4.7の34.4で26位、だ。\n\n左から順に、次のとおりだ。\n1位、Claude Opus 5.6のmax、65.2。\n2位、Claude Fable 5.2のmax、61.9。\n3位、GPT-6.3 Astraのmax、61.5。\n4位、Gemini 4 Neonのhigh、59.4。\n5位、Claude Sonnet 5.6、59.3。\n6位、1.8T frontrunner、56.8。\n6位、Gemini 4 Carbonのhigh、55.3。\n7位、Gemini Heliumのhigh、55.3。\n8位、Claude Opus 5.5のmax、55.1。\n9位、GPT-6.2 Solのmax、53.8。\n10位、Claude Sonnet 5.5のmax、52.2。\n11位、Gemini 4 Hydrogen、50.9。\n12位、GPT-6.1 Terraのmax、47.1。\n13位、d47-500B front runner、46.7。\n13位、Muse Wonderのmax、46.5。\n14位、Kimi K3.2 Flashのmax、43.7。\n15位、MiniMax-M4のmax、43.4。\n16位、Kimi K3 Proのmax、43.2。\n17位、d47-1224-soupの-a、43.1。\n17位、Muse Wonderのmax、40.3。\n18位、DeepSeek-V4.1 Flash 1214のmax、39.6。\n19位、Qwen4 Max、39.4。\n20位、1.8T SFT base、38.1。\n20位、SubQ Savant 1.5、37.5。\n21位、Muse Emberのmax、37.4。\n22位、GLM-5.4のmax、37.2。\n23位、Mistral 5 Flashのmax、36.7。\n24位、Step 5、36.6。\n25位、Amazon Ergo、35.1。\n26位、グロック4.7のxhigh、34.4。\n27位、Claude Haiku 5.5のmax、34.2。\n28位、Mistral 5 Nanoのmax、33.5。\n29位、1.7T SFT base、32.6。\n29位、Tencent Hy4、32.2。\n30位、DeepSeek-V4.1 Flash 1017のmax、31.4。\n\nその投稿が引用しているElon Musk の投稿は次のとおり。\nグロック4.8は、いくつかのベンチマークでNeonを上回っている。\nだが、もしNeon 2の数値が正しければ、Neon 2に並ぶには、おそらく3.6Tが必要だ。\n\nその投稿の返信先であるTim Sweeney の投稿は次のとおり。\nGemini Neonが順位を上げているのを見るのは、すばらしい。\n次のグロックのモデルも、すぐにチャートを駆け上がるはずだ。\n\nその投稿が引用しているVikas の投稿は次のとおり。\n🚨 Gemini 4 Neon 2の、流出したベンチマークだ。\n\nGeminiが、Opus 5.6のベンチマークを上回っている。\n\nAIにおけるGoogle Geminiは、いまや止められない。\n\nその投稿には画像が1枚付いている。\n画像は、ベンチマークの比較表だ。\n列は、ベンチマーク、Gemini 4 Neon 2、Gemini 4 Neon、Claude Opus 5.6、GPT-6.3 Astraだ。\nGemini 4 Neon 2の列には、星印が付いている。\n\n能力指標では、AA Index v5.1が67、59、65、61だ。\nVals Index v2.3が74.8%、69.8%、70.0%、71.7%だ。\n\nエージェント型コーディングでは、CursorBench 4.1のスコアが72.4%、65.4%、63.9%、67.7%だ。\nTerminal-bench 4.1の、不正を調整した精度が74.6%、65.2%、73.0%、67.3%だ。\nFrontierCode 2.0のメインスコアが56.8%、46.2%、57.6%、44.1%だ。\nSWE-sweepのプロバイダーハーネスが49.5%、39.0%、記載なし、記載なしだ。\nMini-SWEハーネスが21.4%、12.8%、記載なし、記載なしだ。\n\n知識労働では、AutomationBench v1.5が79.0%、71.0%、63.0%、45.0%だ。\nAgents' Last Exam v1.1が83.2%、75.8%、記載なし、79.9%だ。\n\n科学と数学では、RiemannBenchが91.4%、87.2%、70.7%、80.0%だ。\nTerminal-Bench-Science 0.1が81.2%、70.5%、79.3%、78.9%だ。\n\n推論では、HLE-Diamondが78.4%、71.3%、75.9%、74.6%だ。\n\nマルチモーダル理解では、MKAのClimb WSRが63.4%、56.5%、57.5%、55.8%だ。\nChartographyが91.6%、86.6%、91.0%、92.3%だ。\nLVBenchが93.4%、89.0%、記載なし、90.6%だ。\n\n長い文脈では、GraphWalksの256kから1M、BFSのF1が97.4%、95.2%、記載なし、記載なしだ。\n\nサイバーセキュリティでは、CWE-Bench v2が79.6%、70.7%、75.7%、72.3%だ。\nSEC-bench Proが94.2%、90.5%、記載なし、89.9%だ。\nWebExploitBench v1.2が62.8%、51.3%、記載なし、記載なしだ。\n\n注記には、Gemini 4 Neon 2のスコアは予測値であり、公開されているスコアは公式リーダーボードとモデルカードから取ったもので、2026年12月時点だ、とある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#オプティマス",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hah35yobAAEzcs1.jpg",
+        "source_label": "返信先の投稿が引用している投稿の返信先であるtetsuoの投稿の画像",
+        "width": 2048,
+        "height": 1002
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HacXIp1bwAEYyU5.jpg",
+        "source_label": "引用の連鎖の中のVikasの投稿の画像",
+        "width": 1189,
+        "height": 950
+      }
+    ]
+  },
+  {
+    "id": "2137253568021156118",
+    "elon_url": "https://x.com/elonmusk/status/2137253568021156118",
+    "created_at_jst": "2026-12-28T03:25:33+09:00",
+    "type": "reply",
+    "source_author": "Henry Zhang",
+    "elon_text_en": "😂",
+    "elon_text_ja": "😂",
+    "source_text_en": "Had to do a double take to make sure I’m on X and not slack",
+    "body_ja": "",
+    "note_ja": "※ 返信先のHenry Zhang の投稿は次のとおり。\nここがXで、Slackではないことを確かめるために、思わず二度見してしまった。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nこれらは以前のAAベンチマークだが、それ以降、私たちは多くの改善を重ねてきた。\n\nその投稿には画像が1枚付いている。\n画像は、Artificial Analysis Intelligence Index v5.1.1の棒グラフだ。\n説明文は、保留中のタスク範囲の中点で、黒いひげは正確な最小と最大の範囲を示す、とある。\n各棒の順位は、AAが公開した47件の主要なモデル公開に対する実際の位置で、派生版同士が互いの順位を押し下げることはない、とある。\n凡例は、1.8T frontrunner、d47-500B front runner、d47-1224-soupの-a、1.8T SFT base、1.7T SFT base、グロック4.7の34.4で26位、だ。\n\n左から順に、次のとおりだ。\n1位、Claude Opus 5.6のmax、65.2。\n2位、Claude Fable 5.2のmax、61.9。\n3位、GPT-6.3 Astraのmax、61.5。\n4位、Gemini 4 Neonのhigh、59.4。\n5位、Claude Sonnet 5.6、59.3。\n6位、1.8T frontrunner、56.8。\n6位、Gemini 4 Carbonのhigh、55.3。\n7位、Gemini Heliumのhigh、55.3。\n8位、Claude Opus 5.5のmax、55.1。\n9位、GPT-6.2 Solのmax、53.8。\n10位、Claude Sonnet 5.5のmax、52.2。\n11位、Gemini 4 Hydrogen、50.9。\n12位、GPT-6.1 Terraのmax、47.1。\n13位、d47-500B front runner、46.7。\n13位、Muse Wonderのmax、46.5。\n14位、Kimi K3.2 Flashのmax、43.7。\n15位、MiniMax-M4のmax、43.4。\n16位、Kimi K3 Proのmax、43.2。\n17位、d47-1224-soupの-a、43.1。\n17位、Muse Wonderのmax、40.3。\n18位、DeepSeek-V4.1 Flash 1214のmax、39.6。\n19位、Qwen4 Max、39.4。\n20位、1.8T SFT base、38.1。\n20位、SubQ Savant 1.5、37.5。\n21位、Muse Emberのmax、37.4。\n22位、GLM-5.4のmax、37.2。\n23位、Mistral 5 Flashのmax、36.7。\n24位、Step 5、36.6。\n25位、Amazon Ergo、35.1。\n26位、グロック4.7のxhigh、34.4。\n27位、Claude Haiku 5.5のmax、34.2。\n28位、Mistral 5 Nanoのmax、33.5。\n29位、1.7T SFT base、32.6。\n29位、Tencent Hy4、32.2。\n30位、DeepSeek-V4.1 Flash 1017のmax、31.4。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8は、いくつかのベンチマークでNeonを上回っている。\nだが、もしNeon 2の数値が正しければ、Neon 2に並ぶには、おそらく3.6Tが必要だ。\n\nその投稿の返信先であるTim Sweeney の投稿は次のとおり。\nGemini Neonが順位を上げているのを見るのは、すばらしい。\n次のグロックのモデルも、すぐにチャートを駆け上がるはずだ。\n\nその投稿が引用しているVikas の投稿は次のとおり。\n🚨 Gemini 4 Neon 2の、流出したベンチマークだ。\n\nGeminiが、Opus 5.6のベンチマークを上回っている。\n\nAIにおけるGoogle Geminiは、いまや止められない。\n\nその投稿には画像が1枚付いている。\n画像は、ベンチマークの比較表だ。\n列は、ベンチマーク、Gemini 4 Neon 2、Gemini 4 Neon、Claude Opus 5.6、GPT-6.3 Astraだ。\nGemini 4 Neon 2の列には、星印が付いている。\n\n能力指標では、AA Index v5.1が67、59、65、61だ。\nVals Index v2.3が74.8%、69.8%、70.0%、71.7%だ。\n\nエージェント型コーディングでは、CursorBench 4.1のスコアが72.4%、65.4%、63.9%、67.7%だ。\nTerminal-bench 4.1の、不正を調整した精度が74.6%、65.2%、73.0%、67.3%だ。\nFrontierCode 2.0のメインスコアが56.8%、46.2%、57.6%、44.1%だ。\nSWE-sweepのプロバイダーハーネスが49.5%、39.0%、記載なし、記載なしだ。\nMini-SWEハーネスが21.4%、12.8%、記載なし、記載なしだ。\n\n知識労働では、AutomationBench v1.5が79.0%、71.0%、63.0%、45.0%だ。\nAgents' Last Exam v1.1が83.2%、75.8%、記載なし、79.9%だ。\n\n科学と数学では、RiemannBenchが91.4%、87.2%、70.7%、80.0%だ。\nTerminal-Bench-Science 0.1が81.2%、70.5%、79.3%、78.9%だ。\n\n推論では、HLE-Diamondが78.4%、71.3%、75.9%、74.6%だ。\n\nマルチモーダル理解では、MKAのClimb WSRが63.4%、56.5%、57.5%、55.8%だ。\nChartographyが91.6%、86.6%、91.0%、92.3%だ。\nLVBenchが93.4%、89.0%、記載なし、90.6%だ。\n\n長い文脈では、GraphWalksの256kから1M、BFSのF1が97.4%、95.2%、記載なし、記載なしだ。\n\nサイバーセキュリティでは、CWE-Bench v2が79.6%、70.7%、75.7%、72.3%だ。\nSEC-bench Proが94.2%、90.5%、記載なし、89.9%だ。\nWebExploitBench v1.2が62.8%、51.3%、記載なし、記載なしだ。\n\n注記には、Gemini 4 Neon 2のスコアは予測値であり、公開されているスコアは公式リーダーボードとモデルカードから取ったもので、2026年12月時点だ、とある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HahWOt3WYAAZrkc.jpg",
+        "source_label": "返信先の投稿が引用しているElon Muskの投稿の画像",
+        "width": 2048,
+        "height": 1002
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HacXIp1bwAEYyU5.jpg",
+        "source_label": "引用の連鎖の中のVikasの投稿の画像",
+        "width": 1189,
+        "height": 950
+      }
+    ]
   }
 ]
