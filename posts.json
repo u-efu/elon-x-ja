@@ -34457,5 +34457,39 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2137209672721432779",
+    "elon_url": "https://x.com/elonmusk/status/2137209672721432779",
+    "created_at_jst": "2026-12-28T00:31:08+09:00",
+    "type": "reply",
+    "source_author": "Tyler Storm",
+    "elon_text_en": "😂",
+    "elon_text_ja": "😂",
+    "source_text_en": "Pocket Groket",
+    "body_ja": "",
+    "note_ja": "※ 返信先のTyler Storm の投稿は次のとおり。\nポケット・グロケット\n\n返信先の投稿の返信先であるElon Musk の投稿は次のとおり。\n小さな500Bのベビーグロックは、実際かなりすばらしい。\n信じられないほど速い。\n\nその投稿の返信先であるTokla Xen の投稿は次のとおり。\nその500Bを、グロックミニとして公開する必要がある。\nあるいは、TerraやSonnetと競える、別の小型モデルとしてだ。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nこれらは以前のAAベンチマークだが、それ以降、私たちは多くの改善を重ねてきた。\n\nその投稿には画像が1枚付いている。\n画像は、Artificial Analysis Intelligence Index v5.1.1の棒グラフだ。\n説明文は、保留中のタスク範囲の中点で、黒いひげは正確な最小と最大の範囲を示す、とある。\n各棒の順位は、AAが公開した47件の主要なモデル公開に対する実際の位置で、派生版同士が互いの順位を押し下げることはない、とある。\n凡例は、1.8T frontrunner、d47-500B front runner、d47-1224-soupの-a、1.8T SFT base、1.7T SFT base、グロック4.7の34.4で26位、だ。\n\n左から順に、次のとおりだ。\n1位、Claude Opus 5.6のmax、65.2。\n2位、Claude Fable 5.2のmax、61.9。\n3位、GPT-6.3 Astraのmax、61.5。\n4位、Gemini 4 Neonのhigh、59.4。\n5位、Claude Sonnet 5.6、59.3。\n6位、1.8T frontrunner、56.8。\n6位、Gemini 4 Carbonのhigh、55.3。\n7位、Gemini Heliumのhigh、55.3。\n8位、Claude Opus 5.5のmax、55.1。\n9位、GPT-6.2 Solのmax、53.8。\n10位、Claude Sonnet 5.5のmax、52.2。\n11位、Gemini 4 Hydrogen、50.9。\n12位、GPT-6.1 Terraのmax、47.1。\n13位、d47-500B front runner、46.7。\n13位、Muse Wonderのmax、46.5。\n14位、Kimi K3.2 Flashのmax、43.7。\n15位、MiniMax-M4のmax、43.4。\n16位、Kimi K3 Proのmax、43.2。\n17位、d47-1224-soupの-a、43.1。\n17位、Muse Wonderのmax、40.3。\n18位、DeepSeek-V4.1 Flash 1214のmax、39.6。\n19位、Qwen4 Max、39.4。\n20位、1.8T SFT base、38.1。\n20位、SubQ Savant 1.5、37.5。\n21位、Muse Emberのmax、37.4。\n22位、GLM-5.4のmax、37.2。\n23位、Mistral 5 Flashのmax、36.7。\n24位、Step 5、36.6。\n25位、Amazon Ergo、35.1。\n26位、グロック4.7のxhigh、34.4。\n27位、Claude Haiku 5.5のmax、34.2。\n28位、Mistral 5 Nanoのmax、33.5。\n29位、1.7T SFT base、32.6。\n29位、Tencent Hy4、32.2。\n30位、DeepSeek-V4.1 Flash 1017のmax、31.4。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8は、いくつかのベンチマークでNeonを上回っている。\nだが、もしNeon 2の数値が正しければ、Neon 2に並ぶには、おそらく3.6Tが必要だ。\n\nその投稿の返信先であるTim Sweeney の投稿は次のとおり。\nGemini Neonが順位を上げているのを見るのは、すばらしい。\n次のグロックのモデルも、すぐにチャートを駆け上がるはずだ。\n\nその投稿が引用しているVikas の投稿は次のとおり。\n🚨 Gemini 4 Neon 2の、流出したベンチマークだ。\n\nGeminiが、Opus 5.6のベンチマークを上回っている。\n\nAIにおけるGoogle Geminiは、いまや止められない。\n\nその投稿には画像が1枚付いている。\n画像は、ベンチマークの比較表だ。\n列は、ベンチマーク、Gemini 4 Neon 2、Gemini 4 Neon、Claude Opus 5.6、GPT-6.3 Astraだ。\nGemini 4 Neon 2の列には、星印が付いている。\n\n能力指標では、AA Index v5.1が67、59、65、61だ。\nVals Index v2.3が74.8%、69.8%、70.0%、71.7%だ。\n\nエージェント型コーディングでは、CursorBench 4.1のスコアが72.4%、65.4%、63.9%、67.7%だ。\nTerminal-bench 4.1の、不正を調整した精度が74.6%、65.2%、73.0%、67.3%だ。\nFrontierCode 2.0のメインスコアが56.8%、46.2%、57.6%、44.1%だ。\nSWE-sweepのプロバイダーハーネスが49.5%、39.0%、記載なし、記載なしだ。\nMini-SWEハーネスが21.4%、12.8%、記載なし、記載なしだ。\n\n知識労働では、AutomationBench v1.5が79.0%、71.0%、63.0%、45.0%だ。\nAgents' Last Exam v1.1が83.2%、75.8%、記載なし、79.9%だ。\n\n科学と数学では、RiemannBenchが91.4%、87.2%、70.7%、80.0%だ。\nTerminal-Bench-Science 0.1が81.2%、70.5%、79.3%、78.9%だ。\n\n推論では、HLE-Diamondが78.4%、71.3%、75.9%、74.6%だ。\n\nマルチモーダル理解では、MKAのClimb WSRが63.4%、56.5%、57.5%、55.8%だ。\nChartographyが91.6%、86.6%、91.0%、92.3%だ。\nLVBenchが93.4%、89.0%、記載なし、90.6%だ。\n\n長い文脈では、GraphWalksの256kから1M、BFSのF1が97.4%、95.2%、記載なし、記載なしだ。\n\nサイバーセキュリティでは、CWE-Bench v2が79.6%、70.7%、75.7%、72.3%だ。\nSEC-bench Proが94.2%、90.5%、記載なし、89.9%だ。\nWebExploitBench v1.2が62.8%、51.3%、記載なし、記載なしだ。\n\n注記には、Gemini 4 Neon 2のスコアは予測値であり、公開されているスコアは公式リーダーボードとモデルカードから取ったもので、2026年12月時点だ、とある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HahWOt3WYAAZrkc.jpg",
+        "source_label": "返信先の連鎖の中のElon Muskの投稿の画像",
+        "width": 2048,
+        "height": 1002
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HacXIp1bwAEYyU5.jpg",
+        "source_label": "返信先の連鎖の中で引用されているVikasの投稿の画像",
+        "width": 1189,
+        "height": 950
+      }
+    ]
   }
 ]
