@@ -33828,5 +33828,46 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2136999706479993236",
+    "elon_url": "https://x.com/elonmusk/status/2136999706479993236",
+    "created_at_jst": "2026-12-27T10:36:48+09:00",
+    "type": "reply",
+    "source_author": "John Cleese",
+    "elon_text_en": "NYT is pure woke propaganda.\n\nStopped being credible a long time ago.",
+    "elon_text_ja": "ニューヨーク・タイムズは、純粋なウォークのプロパガンダだ。\n\nずっと前に、信頼できるものではなくなった。",
+    "source_text_en": "I used to think the NYT was a really good paper\n\nIt has completely lost it\n\nRemarkable",
+    "body_ja": "",
+    "note_ja": "※ 返信先のJohn Cleese の投稿は次のとおり。\n以前は、ニューヨーク・タイムズは本当に良い新聞だと思っていた。\n\n完全におかしくなってしまった。\n\n驚くべきことだ。\n\n返信先の投稿が引用しているDavid Rutz の投稿は次のとおり。\nニューヨーク・タイムズで、J.K. ローリングが、どちらも性的暴行で有罪になったビル・コスビーとハーヴェイ・ワインスタインと比較されている。\n\nその投稿には画像が1枚付いている。\n画像は、スマートフォンに表示されたニューヨーク・タイムズの記事の画面だ。\n上部には時刻1時15分と、電池残量がある。\n本文は、ハリー・ポッターは特異な現象だが、良い芸術とひどい芸術家を切り離すという古くからの問いを提起する、と始まる。\nリヒャルト・ワーグナーからハーヴェイ・ワインスタイン、R・ケリー、ビル・コスビーまで、と続く。\nそしてもちろん、ハリー・ポッターが特に幼い子ども向けのシリーズであるという、さらなる複雑さがある、とある。\nそのため、これらの問題についての微妙な説明や会話は、難しく、不可能ではないにしても厄介になりうるが、それが起きるべきではないという意味ではない、とある。\n\n続く段落では、クリスマスの日に家族をソファに集めて新しいシリーズを見るつもりはない、とある。\nそうする家族を恥じても、何も解決しないこともわかっている、とある。\nそして、遅かれ早かれ、過去または現在のポッターヘッズは、自分たちのファンであることの性質と、自分たち自身の、しばしば無邪気な責任について、子どもたちに説明しなければならなくなることもわかっている、とある。\n\nその下には、ハリー・ポッターとミレニアル世代についてもっと、という欄と、ニューヨーク・タイムズの表示がある。\n\nその投稿にはリンクが付いている。\nリンク先の記事の見出しは、オピニオン、ハリー・ポッターはかつて魔法だった、いまは難題だ、だ。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HafBgmuWMAAoYP3.jpg",
+        "source_label": "返信先の投稿が引用しているDavid Rutzの投稿の画像",
+        "width": 945,
+        "height": 2048
+      }
+    ]
+  },
+  {
+    "id": "2136999973866897692",
+    "elon_url": "https://x.com/elonmusk/status/2136999973866897692",
+    "created_at_jst": "2026-12-27T10:37:51+09:00",
+    "type": "reply",
+    "source_author": "Joe Doliner",
+    "elon_text_en": "All high-performance software at SpaceX and Tesla is C/C++. Some Rust here and there.",
+    "elon_text_ja": "スペースXとテスラの高性能ソフトウェアは、すべてC/C++だ。\nところどころに、ラストがある。",
+    "source_text_en": "It's weird seeing people struggle to understand why we'd do a from scratch C++ stack. Code is cheap now, C++ with an agent is much more flexible than Python ever was, and there's a huge performance cost to Python.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のJoe Doliner の投稿は次のとおり。\nなぜ私たちが一からC++のスタックを作るのかを、人々が理解するのに苦労しているのを見るのは奇妙だ。\nいまはコードが安く、エージェントを使ったC++は、パイソンがかつてそうだったよりもはるかに柔軟で、パイソンには大きな性能上の代償がある。\n\n返信先の投稿が引用しているElon Musk の投稿は次のとおり。\nはっきりさせておくと、私が言っているのは、スペースXがいま、22万基のGB300で、約130Tトークンの学習量を見込む、kが2の3.6Tのループ型モデルを学習するのに、わずか約20日しかかからないということだ。\n私たちの第一原理に基づくC/C++スタックの効率が、成果を上げている。\n\n約4万5000基のGPUを超えて拡張できず、ほかにも多くの問題があった、扱いにくい古いJAXスタックでは、6か月以上かかっていただろう。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nグロック4.8には、1.8Tのループ型モデルを採用することにした。\n1.7Tのループなしモデルを大きく上回ったからだ。\n1.8Tはいま強化学習の段階にあり、性能が上がっている。\nクリスマスのすぐあとに、少なくともベータ版を公開する。\n\n3.6Tのループ型モデルは学習を始めていて、独自の学習データがはるかに多い。\n完成まで約20日だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スペースX",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
