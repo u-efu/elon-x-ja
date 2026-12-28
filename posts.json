@@ -35237,5 +35237,23 @@
         "height": 1186
       }
     ]
+  },
+  {
+    "id": "2137396968959946843",
+    "elon_url": "https://x.com/elonmusk/status/2137396968959946843",
+    "created_at_jst": "2026-12-28T12:55:22+09:00",
+    "type": "repost",
+    "source_author": "anabology",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "SpaceXSI has the mandate of heaven",
+    "body_ja": "スペースXSIには天命がある。",
+    "note_ja": "",
+    "hashtags": [
+      "#スペースXSI",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
