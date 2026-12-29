@@ -37529,5 +37529,111 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2137784052581339511",
+    "elon_url": "https://x.com/elonmusk/status/2137784052581339511",
+    "created_at_jst": "2026-12-29T14:33:30+09:00",
+    "type": "reply",
+    "source_author": "Yahoo Finance",
+    "elon_text_en": "As far as I know, we’re paying the same price as everyone else. Nvidia is rigorous about consistent pricing. \n\nWe are developing the Starmind version of the VR with Nvidia, but that’s public knowledge.",
+    "elon_text_ja": "私の知る限り、私たちはほかの誰もと同じ価格を払っている。\nエヌビディアは、価格の一貫性について厳格だ。\n\n私たちはエヌビディアとVRのスターマインド版を開発しているが、それはすでに公表されていることだ。",
+    "source_text_en": "Nvidia is rolling out the red carpet for SpaceX.\n\nYahoo Finance’s Brian Sozzi breaks down what it means: https://t.co/Txgq8DgwK0. https://t.co/anen938nXp",
+    "body_ja": "",
+    "note_ja": "※ 返信先のYahoo Finance の投稿は次のとおり。\nエヌビディアはスペースXを大歓迎している。\n\nそれが何を意味するのか、ヤフーファイナンスのブライアン・ソッツィが詳しく解説する。\n\nその投稿には画像が1枚付いている。\n複数の旗の前に、右手を上げたイーロン・マスクとジェンセン・フアンが並んで立っている写真だ。\n緑色のラベルには、友人と家族向け、とある。\n見出しは、エヌビディアは他のどの顧客も受けられない特典をスペースXに与えている、だ。\n左下には写真提供ゲッティイメージズ、右下にはヤフーファイナンス、とある。\n\nリンク先の記事の見出しは、イーロン・マスクはほとんどの企業が夢見るしかないような対応をエヌビディアから受けている、だ。\n説明文は、スペースXは新たな重要な競争優位性を築いている可能性がある、だ。",
+    "hashtags": [
+      "#スペースX",
+      "#エヌビディア",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaozRasWEAEvyY2.jpg",
+        "source_label": "返信先のYahoo Financeの投稿の画像",
+        "width": 1080,
+        "height": 1350
+      }
+    ]
+  },
+  {
+    "id": "2137784216859681048",
+    "elon_url": "https://x.com/elonmusk/status/2137784216859681048",
+    "created_at_jst": "2026-12-29T14:34:10+09:00",
+    "type": "repost",
+    "source_author": "Visegrád 24",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "French-Algerian writer Louisa Yousfi:\n\n“They [White people] are not connected to what we call generic humanity.”\n\nFollowing outrage over her remarks, the Bouches-du-Rhône Department in southern France suspended a vote on a €90,000 subsidy for Marseille’s Actoral festival, where https://t.co/buC3g6Mwyh",
+    "body_ja": "フランス系アルジェリア人の作家ルイザ・ユースフィの発言だ。\n\n白人である彼らは、私たちが普遍的な人間性と呼ぶものとはつながっていない。\n\n彼女の発言に対する憤りの声を受けて、南フランスのブーシュ＝デュ＝ローヌ県は、ユースフィが10月6日に出演するマルセイユのアクトラル祭への9万ユーロの補助金についての採決を見送った。\n\nマルティーヌ・ヴァサル県知事は、ユースフィの発言を容認できないと呼び、祭典側が彼女を招く決定について説明するまで、資金提供についての決定は行わないと述べた。\n\nフランスの国会議員も、ユースフィの発言は反白人的な人種差別だと非難して、検察に付託した。",
+    "note_ja": "※ リポスト元の投稿には画像が1枚付いている。\nフランス国旗とアルジェリア国旗を背景に、あごに手を当てた女性が写っている。\n上部にはVisegrád 24のロゴがある。\n画像の文章は、白人である彼らは、私たちが普遍的な人間性と呼ぶものとはつながっていない、だ。\nその下には、ルイザ・ユースフィ、フランス系アルジェリア人の作家、とある。\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaP-jTHWIAAhohj.jpg",
+        "source_label": "リポスト元のVisegrád 24の投稿の画像",
+        "width": 1080,
+        "height": 1350
+      }
+    ]
+  },
+  {
+    "id": "2137784431486373962",
+    "elon_url": "https://x.com/elonmusk/status/2137784431486373962",
+    "created_at_jst": "2026-12-29T14:35:01+09:00",
+    "type": "repost",
+    "source_author": "X Freeze",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Back in September 2008, inside a cramped mission control trailer, Elon Musk watched Falcon 1 lift off after three consecutive launch failures\n\nOn its fourth attempt, SpaceX finally reached orbit, making Falcon 1 the first privately developed liquid-fueled rocket to reach Earth https://t.co/usix4sxa1b",
+    "body_ja": "2008年9月、イーロン・マスクは狭い管制トレーラーの中で、3回連続の打ち上げ失敗のあとに行われるファルコン1の打ち上げを見守っていた。\n\n4回目の挑戦で、スペースXはついに軌道に到達した。\nファルコン1は、民間で開発された液体燃料ロケットとして初めて地球周回軌道に到達したロケットとなった。\n\n宇宙飛行の未来を永遠に変えた瞬間だ。",
+    "note_ja": "※ リポスト元の投稿には画像が1枚付いている。\n狭い管制室で、ノートパソコンや機器が並ぶ机に多くの人が座り、壁際にも立って大型モニターを見ている写真だ。\nモニターには、発射台から煙を上げるロケットが映っている。",
+    "hashtags": [
+      "#スペースX",
+      "#ファルコン1",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaroXc7bkAAbgjY.jpg",
+        "source_label": "リポスト元のX Freezeの投稿の画像",
+        "width": 3300,
+        "height": 2192
+      }
+    ]
+  },
+  {
+    "id": "2137785198687506879",
+    "elon_url": "https://x.com/elonmusk/status/2137785198687506879",
+    "created_at_jst": "2026-12-29T14:38:04+09:00",
+    "type": "reply",
+    "source_author": "Adrian Dittmann",
+    "elon_text_en": "Sorry to hear that. \n\nImportant to triple-check all medical results and conclusions with all the best AIs. Doctors are often wrong.",
+    "elon_text_ja": "それを聞いて気の毒に思う。\n\nすべての医療検査の結果と結論を、最高のAIすべてを使って何度も確認することが大切だ。\n医師はよく間違える。",
+    "source_text_en": "I thought I'd torn a muscle on leg day. It was cancer.\n\nGray zone lymphoma, a rare kind. I'm in Singapore for treatment and chemo starts soon. In the video: how I found out, and what happens next.\n\nWish me luck. https://t.co/1d4vPw28Ew",
+    "body_ja": "",
+    "note_ja": "※ 返信先のAdrian Dittmann の投稿は次のとおり。\n脚のトレーニングの日に筋肉を断裂したのだと思っていた。\n実際はがんだった。\n\n珍しい種類の、グレーゾーンリンパ腫だ。\n今は治療のためにシンガポールにいて、まもなく化学療法が始まる。\nこの動画では、どうやって病気が分かったのか、この先どうなるのかを話している。\n\n幸運を祈ってほしい。\n\nその投稿には約7分59秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#AI",
+      "#医療",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137702838679801856/vid/avc1/1280x720/XSpIBYICU-1Cr4YH.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2137702838679801856/img/3bnRvYUTjVPW0AAs.jpg",
+        "source_label": "返信先のAdrian Dittmannの投稿の動画",
+        "duration_ms": 478600,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
