@@ -38275,5 +38275,61 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2138061014746997185",
+    "elon_url": "https://x.com/elonmusk/status/2138061014746997185",
+    "created_at_jst": "2026-12-30T08:54:03+09:00",
+    "type": "quote",
+    "source_author": "Shane Ross",
+    "elon_text_en": "Important to have Internet & GPS for the Moon civilization! https://t.co/pCAtfAlShO",
+    "elon_text_ja": "月の文明にとって、インターネットとGPSを備えることは重要だ。",
+    "source_text_en": "SpaceX has asked the FCC to license hundreds of satellites around the Moon and in high Earth orbit. It's called Lunarlink.\n\nI rebuilt the orbits from the filing to see what's being proposed. One surprise: the 48 \"cyclers\" aren't true cyclers.\n\nDetails and sources below. https://t.co/MLDWoFHeY8",
+    "body_ja": "",
+    "note_ja": "※ 引用されているShane Ross の投稿は次のとおり。\nスペースXは、月の周囲と高い地球軌道に数百基の衛星を配置するための許可を、米連邦通信委員会に申請した。\nその名はルナリンクだ。\n\n何が提案されているのかを見るために、申請書類をもとに軌道を再現した。\n驚いたことの一つは、サイクラーと呼ばれる48基の衛星が、本当のサイクラーではないことだ。\n\n詳細と情報源はこの下に書く。\n\nその投稿には55秒の動画が付いているが、内容は確認していない。\n数値は確認していない。",
+    "hashtags": [
+      "#スペースX",
+      "#ルナリンク",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137980453961302016/vid/avc1/720x900/pp0oanVs_bwDc44P.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2137980453961302016/img/arnoYOA2H9RtIXYu.jpg",
+        "source_label": "引用されているShane Rossの投稿の動画",
+        "duration_ms": 55000,
+        "width": 1080,
+        "height": 1350
+      }
+    ]
+  },
+  {
+    "id": "2138061152429170761",
+    "elon_url": "https://x.com/elonmusk/status/2138061152429170761",
+    "created_at_jst": "2026-12-30T08:54:36+09:00",
+    "type": "reply",
+    "source_author": "Kevin Wimer",
+    "elon_text_en": "@kevinace @aelluswamy ❤️",
+    "elon_text_ja": "❤️",
+    "source_text_en": "@aelluswamy I have severe nerve pain from cancer tumors pressing on shit...which is somehow exacerbated by the normal sitting position.\n\nHad a palliative care appointment to get to today.\n\nWas able to recline back with FSD and make it there without all of that pain! https://t.co/81BOM3f3bo",
+    "body_ja": "",
+    "note_ja": "※ 返信先のKevin Wimer の投稿は次のとおり。\nがんの腫瘍が体のあちこちを圧迫していて、ひどい神経痛がある…それがどういうわけか、普通に座った姿勢だと悪化するんだ。\n\n今日は緩和ケアの予約があって、そこへ行かなければならなかった。\n\nFSDを使って座席を倒し、そんな痛みはまったく感じずにたどり着くことができた。\n\nその投稿には画像が1枚付いている。\n車内の写真で、運転席の男性は座席を倒し、ハンドルに手を置いていない。\n中央の画面には、走行状況とカメラ映像、地図が表示されている。\n助手席の人はスマートフォンを持っている。\n\nその投稿の返信先であるAshok Elluswamy の投稿は次のとおり。\nこれは物理的な汎用人工知能の始まりだ。\n\nその投稿が引用しているPatrick Collison の投稿は次のとおり。\nどの投稿も正しい。\n最新のテスラFSDは驚くべきものだ。\n数年前よりも飛躍的に良くなり、曲がり方も滑らかだ。\nこのように自動運転しない車に戻ることを考えるのは、ダイヤルアップ接続に切り替えたり、木の上によじ登って戻ったりすることを考えるような気がする。",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HavWmZKXoAAF_X7.jpg",
+        "source_label": "返信先のKevin Wimerの投稿の画像",
+        "width": 4096,
+        "height": 2304
+      }
+    ]
   }
 ]
