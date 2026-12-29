@@ -37328,5 +37328,59 @@
         "height": 1462
       }
     ]
+  },
+  {
+    "id": "2137749518611579330",
+    "elon_url": "https://x.com/elonmusk/status/2137749518611579330",
+    "created_at_jst": "2026-12-29T12:16:17+09:00",
+    "type": "repost",
+    "source_author": "Tesla",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "⛄️ https://t.co/eNuNYYqxqh",
+    "body_ja": "⛄️",
+    "note_ja": "※ リポスト元の投稿が引用しているDaniel Geiger の投稿は次のとおり。\nFSDは雪や氷の上でも問題なく機能する。\n\nその投稿には約30秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137622789314289664/vid/avc1/1080x1920/EMfVA6QA9IVglTV-.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2137622789314289664/img/25FZJ88tZMfTeIUP.jpg",
+        "source_label": "引用されているDaniel Geigerの投稿の動画",
+        "duration_ms": 29898,
+        "width": 1080,
+        "height": 1920
+      }
+    ]
+  },
+  {
+    "id": "2137751470330236952",
+    "elon_url": "https://x.com/elonmusk/status/2137751470330236952",
+    "created_at_jst": "2026-12-29T12:24:02+09:00",
+    "type": "reply",
+    "source_author": "@amuse",
+    "elon_text_en": "Yeah",
+    "elon_text_ja": "そうだ。",
+    "source_text_en": "SOROS 2.0: Bill Gates intends to outdo George Soros in his effort to destroy the republic. https://t.co/tcntXCOBEl",
+    "body_ja": "",
+    "note_ja": "※ 返信先の@amuse の投稿は次のとおり。\nソロス2.0。\nビル・ゲイツは、共和国を破壊しようとする取り組みで、ジョージ・ソロスを上回ろうとしている。\n\nその投稿には約46秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137690851052556288/vid/avc1/1080x1440/Givm2j555WJTZrlZ.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2137690851052556288/img/OYuwRmf8cqbKfx9B.jpg",
+        "source_label": "返信先の@amuseの投稿の動画",
+        "duration_ms": 45600,
+        "width": 1080,
+        "height": 1440
+      }
+    ]
   }
 ]
