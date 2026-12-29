@@ -37060,5 +37060,68 @@
         "height": 1080
       }
     ]
+  },
+  {
+    "id": "2137722883732578369",
+    "elon_url": "https://x.com/elonmusk/status/2137722883732578369",
+    "created_at_jst": "2026-12-29T10:30:27+09:00",
+    "type": "reply",
+    "source_author": "No Safe Words",
+    "elon_text_en": "Don’t worry about it. Any issues like this receive an automatic refund.",
+    "elon_text_ja": "心配しなくていい。\nこのような問題は、すべて自動的に返金される。",
+    "source_text_en": "Hang on, hang on, hang on.\nWhat the hell?\nI just asked Grok to generate a video for me that I’m working on and I was charged $20 without being asked or notified.  \n\nDefinitely never seen that before.\nThat’s definitely a major fuck up @grok @bot @XMoney https://t.co/Z2LzrH4z90",
+    "body_ja": "",
+    "note_ja": "※ 返信先のNo Safe Words の投稿は次のとおり。\n待って、待って、ちょっと待って。\nいったいどういうことだ。\n今、制作中の作品のためにグロックに動画を生成するよう頼んだら、確認も通知もないまま20ドル請求された。\n\nこんなことは絶対に今まで見たことがない。\nこれは間違いなく大失態だ。\n@grok @bot @XMoney\n\nその投稿には画像が2枚付いている。\n1枚目は支払い明細の画面で、スペースX スーパーインテリジェンス宛ての2026年12月28日午後3時30分の20ドルの取引が表示されている。\n状態は保留中、場所はオンライン、カテゴリーは一般サービス、とある。\n\n2枚目はチャットの画面で、利用者は、いつ20ドル払いたいか聞かれたのか、と尋ねている。\n回答は次のとおり。\nあなたに確認はしていない。\nこの会話では、あなたが映像をアップロードし、希望するキャラクターの変更点を説明した。\nその後、私が動画生成ツールを何度か使って、あなたに見せた各バージョンを作成した。\n生成を実行する前に、これには20ドルかかる、あるいは、進めて料金の請求を受けてもよいか、といった確認の表示や確認手順、私からのメッセージはなかった。\n\n保留中の20ドルの請求、GROK XAI または スペースX スーパーインテリジェンス名義のものは、これらの動画生成に対するものだ。\nこのツールは映像1本ごとに課金され、その料金は動画が作成された時点で自動的に適用された。\n確認や返金を希望する場合は、取引ID CiUzbF73L7Szi8P4TaZ1r を伝えてxAIとグロックのサポートに連絡し、請求について事前に知らされておらず、承認も求められなかったと説明してほしい。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#動画生成",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Haqd4HebAAAL1xd.jpg",
+        "source_label": "返信先のNo Safe Wordsの投稿の画像",
+        "width": 1320,
+        "height": 1249
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Haqd4Hga8AAtmm_.jpg",
+        "source_label": "返信先のNo Safe Wordsの投稿の画像",
+        "width": 1320,
+        "height": 1776
+      }
+    ]
+  },
+  {
+    "id": "2137723553814581562",
+    "elon_url": "https://x.com/elonmusk/status/2137723553814581562",
+    "created_at_jst": "2026-12-29T10:33:06+09:00",
+    "type": "repost",
+    "source_author": "Rohan Paul",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "In Dec-2025, Elon Musk gave the same 300 km per millisecond argument against a single AI mind.\n\n\"The speed of light is what will prevent a single mind from existing. So light, it takes a millisecond to travel 300 kilometers in a vacuum, and you can only get a little over 200 km in a millisecond in glass. In fiber, right? Yeah. So even on Earth, there will be multiple AIs because of the speed of light. There are clusters of compute that you could try to synchronize, but they weren't synchronized completely. So therefore, you will have many minds because of the speed of light.\"\n\n---\nFull video on \"Peter H. Diamandis\" YouTube channel, (link in comment)",
+    "body_ja": "2025年12月、イーロン・マスクは、1ミリ秒あたり300kmという同じ根拠を挙げて、単一のAIの意識は存在しないと論じていた。\n\n光速こそが、単一の意識が存在することを妨げるものだ。\n光は真空中を300km進むのに1ミリ秒かかり、ガラスの中では1ミリ秒に200kmを少し超える程度しか進めない。\n光ファイバーの中のことだよね。\nそうだ。\nだから、光速の制限があるため、地球上でさえ複数のAIが存在することになる。\n同期させようとすることはできる計算資源のクラスターもあるが、それらは完全には同期していなかった。\nしたがって、光速の制限があるため、多くの意識が存在することになる。\n\n---\n動画の全編は、ピーター・H・ディアマンディスのYouTubeチャンネルにある。\nリンクはコメント欄にある。",
+    "note_ja": "※ リポスト元の投稿には約1分17秒の動画が付いているが、内容は確認していない。\n\nリポスト元の投稿が引用しているElon Musk の投稿は次のとおり。\n局所的であっても、多数になる。\n\n光は、空気中や真空中では1ミリ秒あたり約300kmしか進まず、光ファイバーの中では200kmを少し超える程度だ。\n\n数千km離れたスーパーインテリジェンス同士は、完全に同期したままではいられない。\nそうした小さな違いが重要になると、私は思う。\n\nその投稿の返信先であるBeff の投稿は次のとおり。\nグロックが、私たちの局所的な光円錐で勝つ存在になるのだろうか。\n\n数値は確認していない。",
+    "hashtags": [
+      "#AI",
+      "#光速",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137635358586318848/vid/avc1/1920x1080/PxJrNqj5bbkrmGan.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2137635358586318848/img/xr3Z5lNpY_TJ4uCY.jpg",
+        "source_label": "リポスト元のRohan Paulの投稿の動画",
+        "duration_ms": 77482,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
   }
 ]
