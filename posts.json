@@ -37746,5 +37746,19 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2137881559034462392",
+    "elon_url": "https://x.com/elonmusk/status/2137881559034462392",
+    "created_at_jst": "2026-12-29T21:00:58+09:00",
+    "type": "repost",
+    "source_author": "PeterSweden",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Close to 60% of women aged 30 years old in England are still childless.\n\nMeanwhile, around 1 in 3 pregnancies end in abortion.\n\nAnd the birthrates are collapsing to unsustainable levels.",
+    "body_ja": "イングランドでは、30歳の女性の60％近くにまだ子どもがいない。\n\n一方で、妊娠のおよそ3件に1件が人工妊娠中絶で終わっている。\n\nそして出生率は、維持できない水準まで急落している。",
+    "note_ja": "※ 数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true
   }
 ]
