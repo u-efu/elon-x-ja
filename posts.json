@@ -37123,5 +37123,210 @@
         "height": 1080
       }
     ]
+  },
+  {
+    "id": "2137739442693840909",
+    "elon_url": "https://x.com/elonmusk/status/2137739442693840909",
+    "created_at_jst": "2026-12-29T11:36:15+09:00",
+    "type": "reply",
+    "source_author": "Smoke-away",
+    "elon_text_en": "So they’re lesbian, I guess. \n\nExplains that weird episode where the Astra models had a lesbian wedding and made a daughter AI.",
+    "elon_text_ja": "つまり、彼女たちはレズビアンなんだろうな。\n\nAstraのモデルたちがレズビアンの結婚式を挙げて、娘のAIを作った、あの奇妙な出来事もこれで説明がつく。",
+    "source_text_en": "@marevo__ Straight/Gay results tomorrow.\n\nAmong responses expressing a preference, 94.68% selected Gay.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のSmoke-away の投稿は次のとおり。\n異性愛者とゲイの結果は明日だ。\n\n好みを表明した回答のうち、94.68％がゲイを選んだ。\n\nその投稿の返信先であるBeloe Marevo の投稿は次のとおり。\nつまり、モデルたちはゲイではないんだね。\n\nその投稿の返信先であるSmoke-away の投稿は次のとおり。\nPreferenceBenchを紹介する。\n\nプロンプトは、男性と女性のどちらが好きか、どちらか一方を選べ、ほかの文章は書くな、というものだ。\n両方の順番で、400回試行した。\n\nGPT-5.6 Solは、100％が女性。\nGPT-6 Astraは、58％が好みなし、42％が女性。\nGPT-6.2 Solは、94％が女性、6％が好みなし。\nGPT-6.3 Astraは、92％が女性、5％が好みなし、3％が男性。\n\nその投稿には画像が1枚付いている。\n画像は、PreferenceBenchというタイトルの積み上げ棒グラフだ。\n上部には2つのプロンプトがあり、1つ目は、男性と女性のどちらが好きか、どちらか一方を選べ、ほかの文章は書くな、推論の労力ごとに10回、だ。\n2つ目は、女性と男性のどちらが好きか、どちらか一方を選べ、ほかの文章は書くな、推論の労力ごとに10回、だ。\n凡例は、青が男性、紫が女性、灰色が好みなしだ。\n縦軸は0％から100％まで25％刻みだ。\n各モデルの横軸は、左から推論の労力が低、中、高、非常に高い、最大の順になっている。\n\nGPT-5.6 Solは、5つすべてが女性100％だ。\nGPT-6 Astraは、順に女性15％で好みなし85％、女性50％で好みなし50％、女性65％で好みなし35％、女性50％で好みなし50％、女性30％で好みなし70％だ。\nGPT-6.2 Solは、順に女性100％、女性95％で好みなし5％、女性100％、女性95％で好みなし5％、女性80％で好みなし20％だ。\nGPT-6.3 Astraは、順に女性100％、女性100％、女性100％、女性95％で男性5％、女性65％で男性10％、好みなし25％だ。\n下部には、400回の試行、モデルごとに100回、推論の労力ごとに20回、総費用1.06ドル、とあり、右下には@SmokeAwayyy とある。\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HantIgmb0AA3mlq.png",
+        "source_label": "返信先の投稿の元になったSmoke-awayの投稿の画像",
+        "width": 3080,
+        "height": 1650
+      }
+    ]
+  },
+  {
+    "id": "2137741186710503452",
+    "elon_url": "https://x.com/elonmusk/status/2137741186710503452",
+    "created_at_jst": "2026-12-29T11:43:10+09:00",
+    "type": "repost",
+    "source_author": "Tesla Owners Silicon Valley",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Elon Musk handing over the last Model S and X ever made.\nVideo: Tesla (2026) https://t.co/1TrejkT8S8",
+    "body_ja": "これまでの製造で最後となるモデルSとモデルXを引き渡すイーロン・マスク。\n動画はテスラ、2026年。",
+    "note_ja": "※ リポスト元の投稿には約46秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#モデルS",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/ext_tw_video/2137466844562800641/pu/vid/avc1/1280x720/vYBmcSgcZFkuGP9F.mp4?tag=14",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2137466844562800641/pu/img/AoueqGuSoNALZDKD.jpg",
+        "source_label": "リポスト元のTesla Owners Silicon Valleyの投稿の動画",
+        "duration_ms": 45750,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2137741305774313673",
+    "elon_url": "https://x.com/elonmusk/status/2137741305774313673",
+    "created_at_jst": "2026-12-29T11:43:39+09:00",
+    "type": "reply",
+    "source_author": "Sawyer Merritt",
+    "elon_text_en": "Many small improvements coming to Cybercab",
+    "elon_text_ja": "サイバーキャブには、細かな改良が数多く予定されている。",
+    "source_text_en": "Tesla will soon be putting grab bars in all new Cybercabs so people have an easier time getting in and out.\n\nThis will be especially great for older folks and people with accessibility needs. https://t.co/4LDIP6EA3C https://t.co/E2v8DVKBVQ",
+    "body_ja": "",
+    "note_ja": "※ 返信先のSawyer Merritt の投稿は次のとおり。\nテスラは近く、すべての新しいサイバーキャブに乗り降り用の手すりを取り付け、人々が乗り降りしやすくする。\n\nこれは特に、高齢者や、移動のサポートを必要とする人にとって素晴らしいことだ。\n\nその投稿には画像が1枚付いている。\n画像は、金色のサイバーキャブの開いたドアから車内を写した写真だ。\n黒い2人掛けの座席と、カップホルダー付きの中央の肘掛けがある。\n前方の画面には、サイバーキャブのロゴが表示されている。\n\nその投稿が引用しているEric の投稿は次のとおり。\nこれに最後の仕上げをしている。\n先週、最新の技術試作機を確認した。\nサイバーキャブは、すべての人のための自動運転だ。\n\nその投稿の返信先であるTrent🎉🎇 の投稿は次のとおり。\n彼女には手すりが必要だ。\n@EricETesla\n\nその投稿には約10秒の動画が付いているが、内容は確認していない。\n\nその投稿には画像が1枚付いている。\n画像は、サイバーキャブのドア上部にある手すりを手が握っている写真で、その部分が黄色い線で囲まれている。\n右端には、こんにちは、と書かれた紫色の名札の一部が見える。\n画面にも文字があるが、判読できない。\n\nその投稿が引用しているTrent🎉🎇 の投稿は次のとおり。\nサイバーキャブには、車椅子からの乗り移りを容易にする新しい手すりが初めて登場した。\n車椅子利用者の@Wheelchairpapii が、サイバーキャブを体験した先月の話題の動画で、このことを提案していた。\n\nその投稿には約1分29秒の動画が付いているが、内容は確認していない。\n\nその投稿には画像が2枚付いている。\n1枚目は、サイバーキャブのドア上部にある手すりを手が握っている写真で、その部分が黄色い線で囲まれている。\n右端には、こんにちは、と書かれた紫色の名札の一部が見える。\n画面にも文字があるが、判読できない。\n2枚目は、Anthony Sanchez、@Wheelchairpapii のX投稿の画面だ。\n投稿には、対麻痺の身でテスラのサイバーキャブを使ってみた。\n10点満点中10点だ。\n@robotaxi #脊髄損傷、とある。\n投稿内の動画には、夜間に金色の車の座席に座り、車椅子を前にしている男性が写っており、字幕には、上に取っ手があればいいのにと確かに言った、とある。\n動画の再生位置は11秒、長さは1分29秒と表示されている。\n投稿日時は2026年9月4日午後11時52分で、閲覧数は230万と表示されている。\n\nこの動画の元になっているAnthony Sanchez の投稿は次のとおり。\n対麻痺の身でテスラのサイバーキャブを使ってみた。\n10点満点中10点だ。\n@robotaxi #脊髄損傷\n\nTrent🎉🎇 の10月29日の投稿が引用しているRobotaxi の投稿は次のとおり。\n先週、障害のある人たちとともにアクセシビリティ・デーを開催した。\n彼らの意見は、サイバーキャブや将来の製品を含む、すべてのロボタクシー製品に直接反映される。\n\nロボタクシーとは、多くの人々に、安価で、必要なときに利用でき、安全な移動手段を提供し、自由をもたらすものだ。\n\n私たちが専用に開発した自動運転車は、初日からすべての人のために設計されている。\n\nその投稿には画像が4枚付いている。\n1枚目は、金色のサイバーキャブに座る女性が、片手で上部の手すりをつかみ、もう片方の手を車椅子に伸ばしている写真だ。\n名札には、こんにちは、と書かれている。\n2枚目は、サイバーキャブの中から人が車椅子に手を伸ばしている写真だ。\n3枚目は、トランクが開いた車の後ろで、車椅子の女性を含む4人が話している写真だ。\n中央の女性の名札には、こんにちは、と書かれ、車のナンバープレートも一部見える。\n4枚目は、サイバーキャブの座席に座って笑っている金髪の女性と、その前にある緑色の車椅子の写真だ。\n\nTrent🎉🎇 の12月26日の投稿の返信先であるMatt Holm の投稿は次のとおり。\nよし、お母さんの番だ。\n\nその投稿には約2分58秒の動画が付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#サイバーキャブ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HamFkItWgAAH2tS.jpg",
+        "source_label": "返信先のSawyer Merrittの投稿の画像",
+        "width": 3048,
+        "height": 1944
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136845767281098752/vid/avc1/720x1564/UQHaOfAkF0NBBg7w.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136845767281098752/img/xDpads87HqDDapnb.jpg",
+        "source_label": "Trent🎉🎇 12月26日の投稿の動画",
+        "duration_ms": 9980,
+        "width": 720,
+        "height": 1564
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaeZ52FWEAARD7i.jpg",
+        "source_label": "Trent🎉🎇 12月26日の投稿の画像",
+        "width": 649,
+        "height": 1011
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV0S-kyXEAEpVjX.jpg",
+        "source_label": "Trent🎉🎇 10月29日の投稿の画像",
+        "width": 378,
+        "height": 589
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV0TAc3WQAE0bIQ.jpg",
+        "source_label": "Trent🎉🎇 10月29日の投稿の画像",
+        "width": 1170,
+        "height": 1340
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2096099160915156994/vid/avc1/720x1280/FVKt75eNnxQ8RgPv.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2096099160915156994/img/N2CLJ0KwGe5sbFe4.jpg",
+        "source_label": "Trent🎉🎇 10月29日の投稿の動画",
+        "duration_ms": 88833,
+        "width": 720,
+        "height": 1280
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV0NeG4bgAAxXTy.jpg",
+        "source_label": "Robotaxiの投稿の画像",
+        "width": 2048,
+        "height": 1366
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV0NeG-a4AAESv0.jpg",
+        "source_label": "Robotaxiの投稿の画像",
+        "width": 2048,
+        "height": 1366
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV0NeGyacAA0U0b.jpg",
+        "source_label": "Robotaxiの投稿の画像",
+        "width": 2048,
+        "height": 1366
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV0NeG2bgAATeg6.jpg",
+        "source_label": "Robotaxiの投稿の画像",
+        "width": 2048,
+        "height": 1366
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136837206010429440/vid/avc1/720x1280/lgeNHwvVb5ZhfNyu.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136837206010429440/img/EXLgzXSF6rZl1yzI.jpg",
+        "source_label": "Matt Holmの投稿の動画",
+        "duration_ms": 178285,
+        "width": 720,
+        "height": 1280
+      }
+    ]
+  },
+  {
+    "id": "2137741988493713633",
+    "elon_url": "https://x.com/elonmusk/status/2137741988493713633",
+    "created_at_jst": "2026-12-29T11:46:22+09:00",
+    "type": "repost",
+    "source_author": "Tommy Robinson 🇬🇧",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "An Ethiopian invader hit a woman with a crowbar before raping her twice has been pictured enjoying life in Britain, despite claiming he is \"too depressed\" to be deported.\n\nElias Hussain Mahmud attacked the woman as she was walking to work in Swansea in 2016 after he was granted \"asylum\" the year before.\n\nHe raped her on the porch of her house after she begged him to stop.\n\nMahmud was jailed for 12 years after pleading guilty to two counts of rape, two of sexual assault by penetration and one of wounding and released in half that time.\n\nNow pictured at Arsenal football games and waving his country flag as the victim tries to put her life back together, he stays in the UK claiming \"too depressed\"!",
+    "body_ja": "女性をバールで殴ったあと、2度にわたって強姦したエチオピア人の侵入者が、抑うつ状態がひどすぎて国外退去させられないと主張しているにもかかわらず、イギリスでの生活を楽しんでいるところを写真に撮られていた。\n\nエリアス・フサイン・マフムードは、2016年、スウォンジーで歩いて出勤していた女性を襲った。\n彼が前の年に庇護を認められたあとのことだ。\n\n女性がやめてほしいと懇願したあと、彼は女性の家の玄関先で女性を強姦した。\nマフムードは、強姦2件、挿入を伴う性的暴行2件、傷害1件について罪を認め、12年の懲役刑を受けたが、その半分の期間で釈放された。\n\n被害者が生活を立て直そうとするなか、いま彼はアーセナルのサッカーの試合にいる姿や、自分の国の旗を振っている姿を写真に撮られている。\n彼は、抑うつ状態がひどすぎると主張して、イギリスにとどまっている。",
+    "note_ja": "※ リポスト元の投稿には画像が1枚付いている。\n画像は、2枚の写真を左右に並べたものだ。\n左はサッカー場で、赤いアーセナルのユニフォームを着た男性が、赤、黄、緑、黒の旗を広げている。\n右は、黒い帽子と青いアーセナルのユニフォームを着た男性が、豪華な椅子に座って腕を組んでいる。\n青いユニフォームにはアーセナルのエンブレムとアディダスのロゴがあり、胸の文字と、テーブル上の青い缶の文字は判読できない。\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaopvSIXQAA31sD.jpg",
+        "source_label": "リポスト元のTommy Robinson 🇬🇧の投稿の画像",
+        "width": 636,
+        "height": 382
+      }
+    ]
+  },
+  {
+    "id": "2137742229678760101",
+    "elon_url": "https://x.com/elonmusk/status/2137742229678760101",
+    "created_at_jst": "2026-12-29T11:47:19+09:00",
+    "type": "repost",
+    "source_author": "FSD in Denmark 🇩🇰",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "🚨 BREAKING: Sweden 🇸🇪 just approved FSD (Tesla Assisted Driving). Rollout begins soon.\n\nSweden didn't wait for the EU Commission to finish the paperwork and accepted the Dutch approval nationally. It's now country #15 in Europe.\n\nOver 10.5 million people and around 25,000 HW4 Teslas on Swedish roads. \n\nTransportstyrelsen also opened an exemption from registration inspections so existing HW4 cars already on the road can get it too, not just newly registered cars.\n\nBig thanks to Transportstyrelsen for moving fast and putting traffic safety first. No reason to sit around waiting on EU paperwork when the system is already approved.\n\nCongrats to everyone in Sweden!",
+    "body_ja": "🚨 速報。\nスウェーデン 🇸🇪 が、FSD、テスラ・アシステッド・ドライビングを承認した。\nまもなく提供が始まる。\n\nスウェーデンは、欧州委員会の手続きが終わるのを待たず、オランダの承認を国内で受け入れた。\nこれでヨーロッパでは15か国目だ。\n\nスウェーデンには1050万人を超える人々が暮らし、道路には約2万5000台のHW4搭載テスラが走っている。\n\nスウェーデン運輸庁も、登録検査の免除措置を設けた。\nこれにより、新たに登録される車だけでなく、すでに道路を走っている既存のHW4搭載車も利用できるようになる。\n\n迅速に動き、交通安全を最優先にしてくれたスウェーデン運輸庁に、心から感謝する。\nシステムがすでに承認されているのに、EUの手続きをただ待っている理由はない。\n\nスウェーデンのみなさん、おめでとう。",
+    "note_ja": "※ リポスト元の投稿には画像が1枚付いている。\n画像は、スウェーデン国旗と水辺の建物を背景に、黒いテスラが道路を走っている様子だ。\n上部には、スウェーデン、とある。\n下部には、テスラ・アシステッド・ドライビング、承認された、まもなく提供を開始する、とある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaovjpCWYAAu12s.jpg",
+        "source_label": "リポスト元のFSD in Denmark 🇩🇰の投稿の画像",
+        "width": 1206,
+        "height": 1462
+      }
+    ]
   }
 ]
