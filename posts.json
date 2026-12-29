@@ -37382,5 +37382,73 @@
         "height": 1440
       }
     ]
+  },
+  {
+    "id": "2137759461746106445",
+    "elon_url": "https://x.com/elonmusk/status/2137759461746106445",
+    "created_at_jst": "2026-12-29T12:55:47+09:00",
+    "type": "reply",
+    "source_author": "Bill Perkins (Guy)",
+    "elon_text_en": "Have you tried telling it to always allow?",
+    "elon_text_ja": "常に許可するよう、それに伝えてみたか。",
+    "source_text_en": "@bot is too cautious I ask it to do something and it asks for ten approvals. Needs to be more assistant like and just di the task.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のBill Perkins の投稿は次のとおり。\n@bot は用心深すぎる。\n何かを頼むと、10回も承認を求めてくる。\nもっとアシスタントらしく、ただ作業をこなすべきだ。",
+    "hashtags": [
+      "#AI",
+      "#AIアシスタント",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2137759598560100776",
+    "elon_url": "https://x.com/elonmusk/status/2137759598560100776",
+    "created_at_jst": "2026-12-29T12:56:20+09:00",
+    "type": "repost",
+    "source_author": "Gad Saad",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "But George Clooney explained to all of you simpletons that Jesus was an \"immigrant\": https://t.co/bG4KTb4G1l https://t.co/czqZTSgLxL",
+    "body_ja": "だが、ジョージ・クルーニーが、お前たち単純な連中みんなに、イエスは移民だったと説明してくれたはずだ。",
+    "note_ja": "※ リポスト元の投稿が引用しているLeon Hill の投稿は次のとおり。\n2019年から2025年までのフィンランドでは、ヘルシンキで強姦を犯したタクシー運転手の100％が外国人だった。\n全員だ。\n一人残らずそうだった。\n\nその投稿には約34秒の動画が付いているが、内容は確認していない。\n\nリポスト元の投稿に付いているYouTube動画のタイトルは、ジョージ・クルーニーは堕落した思い上がり屋の自己愛者だ、で、THE SAAD TRUTHの第2164回だ。\n説明文は、自殺的な共感の注文はこちら、という内容で、その後は途中で切れている。\nリンク先の動画の内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137545678632951809/vid/avc1/1440x2560/b-s86-MeeGE4Wu7e.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2137545678632951809/img/QPvtPKBLIGftYvOS.jpg",
+        "source_label": "引用されているLeon Hillの投稿の動画",
+        "duration_ms": 33900,
+        "width": 1440,
+        "height": 2560
+      }
+    ]
+  },
+  {
+    "id": "2137759608089497877",
+    "elon_url": "https://x.com/elonmusk/status/2137759608089497877",
+    "created_at_jst": "2026-12-29T12:56:22+09:00",
+    "type": "reply",
+    "source_author": "Gad Saad",
+    "elon_text_en": "Wow",
+    "elon_text_ja": "すごいな。",
+    "source_text_en": "But George Clooney explained to all of you simpletons that Jesus was an \"immigrant\": https://t.co/bG4KTb4G1l https://t.co/czqZTSgLxL",
+    "body_ja": "",
+    "note_ja": "※ 返信先のGad Saad の投稿は次のとおり。\nだが、ジョージ・クルーニーが、お前たち単純な連中みんなに、イエスは移民だったと説明してくれたはずだ。\n\n返信先の投稿が引用しているLeon Hill の投稿は次のとおり。\n2019年から2025年までのフィンランドでは、ヘルシンキで強姦を犯したタクシー運転手の100％が外国人だった。\n全員だ。\n一人残らずそうだった。\n\nその投稿には約34秒の動画が付いているが、内容は確認していない。\n\n返信先の投稿に付いているYouTube動画のタイトルは、ジョージ・クルーニーは堕落した思い上がり屋の自己愛者だ、で、THE SAAD TRUTHの第2164回だ。\n説明文は、自殺的な共感の注文はこちら、という内容で、その後は途中で切れている。\nリンク先の動画の内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137545678632951809/vid/avc1/1440x2560/b-s86-MeeGE4Wu7e.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2137545678632951809/img/QPvtPKBLIGftYvOS.jpg",
+        "source_label": "引用されているLeon Hillの投稿の動画",
+        "duration_ms": 33900,
+        "width": 1440,
+        "height": 2560
+      }
+    ]
   }
 ]
