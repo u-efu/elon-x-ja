@@ -38065,5 +38065,41 @@
         "height": 834
       }
     ]
+  },
+  {
+    "id": "2137951440077549711",
+    "elon_url": "https://x.com/elonmusk/status/2137951440077549711",
+    "created_at_jst": "2026-12-30T01:38:39+09:00",
+    "type": "repost",
+    "source_author": "Aaron Levie",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Been in software for 25 years and in less than 1 year the entire thing has flipped. \n\nThe entirety of creating software since the beginning was that you were constrained on how hard it was to write code, so shipping could never outrun the design and planning process even if you tried your hardest. The long pole was generally always the time it took to build what you were imagining.\n\nNow it’s all inverted. Writing the code is going to become the fastest part of the whole exercise, and the planning and then delivery will be trying to keep up for dear life. 2 major bottlenecks are emerging: (1) knowing the right, coherent things to build for your customers a few steps ahead of the coding, and (2) getting product to customers in a safe, secure, and reliable way. \n\nThere will be a huge premium on the companies that can build systems that support the front and back end of delivering software into market at agent speed. And inevitably this is going to fundamentally change most of the practices of a tech company.\n\nProduct management (or equivalent) has to move about 10X quicker than before, somehow staying extremely close to customer problems and coming up with coherent approaches to how it all comes together. Design systems are going to be gold because you can’t be bottlenecked on UX. \n\nYour testing, code review, and security infra have to be wildly upgraded to ensure you’re not slowed down after the coding agents are done. And even product marketing and adoption is fundamentally different because the release planning cycles of the past no longer work.\n\nTech companies are going to look entirely different in the next year, basically time to rethink everything.",
+    "body_ja": "ソフトウェアの分野に携わって25年になるが、1年も経たないうちにすべてが逆転した。\n\nソフトウェアの開発は、その始まりからずっと、コードを書くことの難しさに制約されてきた。\nだから、どれだけ頑張っても、公開のペースが設計や計画のプロセスを追い越すことはなかった。\n一般的に、最も時間のかかる工程はいつも、思い描いたものを実際に作る作業だった。\n\n今はすべてが逆になった。\nコードを書くことがプロセス全体で最も速い部分になり、計画とその後の提供が必死にそれに追いつこうとすることになる。\n大きなボトルネックが2つ現れつつある。\n1つ目は、コーディングの数歩先を見据えて、顧客のために作るべき適切で一貫性のあるものを把握することだ。\n2つ目は、製品を安全かつ確実に、セキュリティを確保して顧客に届けることだ。\n\nエージェントの速さでソフトウェアを市場に出すための、前工程と後工程を支える仕組みを構築できる企業の価値は、非常に高くなるだろう。\nそしてこれは必然的に、テック企業の業務慣行の大半を根本から変えることになる。\n\nプロダクトマネジメント、またはそれに相当する業務は、以前より約10倍速く進める必要がある。\nそのうえで、何とかして顧客の課題に極めて近いところにとどまり、すべてをどう組み合わせるかについて一貫性のある方針を考えなければならない。\nユーザー体験の設計がボトルネックになるわけにはいかないので、デザインシステムは非常に価値のあるものになる。\n\nコーディングエージェントの作業が終わった後に速度が落ちないよう、テスト、コードレビュー、セキュリティの基盤を大幅に強化しなければならない。\nそして、プロダクトマーケティングや普及の進め方さえも根本的に変わってくる。\nこれまでのリリース計画のサイクルが、もう通用しないからだ。\n\nこの先1年で、テック企業はまったく違う姿になるだろう。\n要するに、すべてを考え直す時が来たということだ。",
+    "note_ja": "※ リポスト元の投稿が引用しているGergely Oroszの投稿は次のとおり。\n私たちは、計画を立てるよりも速く製品を公開できる。\n\n公開するよりも速く計画を立てられるように速度を上げるか、公開のペースを落とすか、どちらかだ。\n\n計画なしで、つまりあまり考えずに公開すれば、必ず事業を損なうことになる。\n\nAIを前提に作られたスタートアップの多くが、すぐにこのことに気づくだろう。\nすでに気づき始めている企業もある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#AI",
+      "#ソフトウェア開発",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2137951458255589472",
+    "elon_url": "https://x.com/elonmusk/status/2137951458255589472",
+    "created_at_jst": "2026-12-30T01:38:43+09:00",
+    "type": "repost",
+    "source_author": "Gergely Orosz",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "“We can ship faster than we can plan”\n\nEither speed up so you still plan faster than you ship or slow down shipping\n\nShipping without planning (aka without thinking much) is how you inevitably hurt your business\n\nLots of AI-native startups will find out soon. Some already are",
+    "body_ja": "私たちは、計画を立てるよりも速く製品を公開できる。\n\n公開するよりも速く計画を立てられるように速度を上げるか、公開のペースを落とすか、どちらかだ。\n\n計画なしで、つまりあまり考えずに公開すれば、必ず事業を損なうことになる。\n\nAIを前提に作られたスタートアップの多くが、すぐにこのことに気づくだろう。\nすでに気づき始めている企業もある。",
+    "note_ja": "",
+    "hashtags": [
+      "#AI",
+      "#ソフトウェア開発",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
