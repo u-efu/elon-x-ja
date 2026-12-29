@@ -37710,5 +37710,41 @@
         "height": 1080
       }
     ]
+  },
+  {
+    "id": "2137878554776109447",
+    "elon_url": "https://x.com/elonmusk/status/2137878554776109447",
+    "created_at_jst": "2026-12-29T20:49:01+09:00",
+    "type": "repost",
+    "source_author": "Phil Duan",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Finalized the FSD v15.2.1 model tonight. Further improvements to speed (especially on YL) and parking.\n\nRolling out before the new year.",
+    "body_ja": "今夜、FSD v15.2.1のモデルを完成させた。\n速度、特にテスラYLでの速度と、駐車をさらに改善した。\n\n新年前に配信する。",
+    "note_ja": "",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2137880994271350801",
+    "elon_url": "https://x.com/elonmusk/status/2137880994271350801",
+    "created_at_jst": "2026-12-29T20:58:43+09:00",
+    "type": "reply",
+    "source_author": "Adrian Dittmann",
+    "elon_text_en": "The AIs all agree on the optimal steps for addressing the cancer?\n\nAlso worth asking about drugs currently available or in testing that may have off-label benefits. \n\nA friend of mine’s Mom was diagnosed with terminal cancer and the docs all said it was hopeless. My friend found a drug meant for a different cancer (Welireg), tried it on her and it worked!",
+    "elon_text_ja": "がんに対処するための最適な手順について、どのAIも意見が一致しているのか。\n\n現在入手できる薬や試験中の薬で、承認された対象以外にも効果がある可能性のあるものについて、尋ねてみる価値もある。\n\n私の友人のお母さんは末期がんと診断され、医師たちはみんな手遅れだと言った。\n友人は別のがんのための薬であるウェルイレグを見つけ、お母さんに試したところ、効果があった。",
+    "source_text_en": "@elonmusk @tetsuoai True, ironically that’s how I discovered it.\n\nI ran my first scan by multiple AIs and some of my friends, and it was pretty conclusive even before I got the biopsy that it was going to be cancer.\n\nSo now we hope for the best.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のAdrian Dittmann の投稿は次のとおり。\nそのとおりだ。\n皮肉なことに、私もそうやって病気を見つけた。\n\n最初に撮った検査画像を複数のAIと何人かの友人に見てもらったところ、生検を受ける前から、がんだということはかなり確実だった。\n\nだから今は、いい結果になることを願っている。\n\nその投稿の返信先であるイーロン・マスクの投稿は次のとおり。\nそれを聞いて気の毒に思う。\n\nすべての医療検査の結果と結論を、最高のAIすべてを使って何度も確認することが大切だ。\n医師はよく間違える。",
+    "hashtags": [
+      "#AI",
+      "#医療",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
