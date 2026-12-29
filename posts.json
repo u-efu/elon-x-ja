@@ -38239,5 +38239,41 @@
         "height": 1043
       }
     ]
+  },
+  {
+    "id": "2138048679399629035",
+    "elon_url": "https://x.com/elonmusk/status/2138048679399629035",
+    "created_at_jst": "2026-12-30T08:05:02+09:00",
+    "type": "repost",
+    "source_author": "Patrick Collison",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "All the tweets are right: latest Tesla FSD is remarkable. Leaps and bounds (and smooth turns) better than it was a few years ago. The idea of migrating back to a car that doesn’t drive itself this way feels like the idea of switching to dialup or clambering back up into the trees.",
+    "body_ja": "どの投稿も正しい。\n最新のテスラFSDは驚くべきものだ。\n数年前よりも飛躍的に良くなり、曲がり方も滑らかだ。\nこのように自動運転しない車に戻ることを考えるのは、ダイヤルアップ接続に切り替えたり、木の上によじ登って戻ったりすることを考えるような気がする。",
+    "note_ja": "",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2138048796944912813",
+    "elon_url": "https://x.com/elonmusk/status/2138048796944912813",
+    "created_at_jst": "2026-12-30T08:05:30+09:00",
+    "type": "reply",
+    "source_author": "Patrick Collison",
+    "elon_text_en": "@patrickc @tonyduan_ 🦾",
+    "elon_text_ja": "🦾",
+    "source_text_en": "All the tweets are right: latest Tesla FSD is remarkable. Leaps and bounds (and smooth turns) better than it was a few years ago. The idea of migrating back to a car that doesn’t drive itself this way feels like the idea of switching to dialup or clambering back up into the trees.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のPatrick Collisonの投稿は次のとおり。\nどの投稿も正しい。\n最新のテスラFSDは驚くべきものだ。\n数年前よりも飛躍的に良くなり、曲がり方も滑らかだ。\nこのように自動運転しない車に戻ることを考えるのは、ダイヤルアップ接続に切り替えたり、木の上によじ登って戻ったりすることを考えるような気がする。",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
