@@ -37635,5 +37635,30 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2137798420463251545",
+    "elon_url": "https://x.com/elonmusk/status/2137798420463251545",
+    "created_at_jst": "2026-12-29T15:30:36+09:00",
+    "type": "reply",
+    "source_author": "TopGamerEly",
+    "elon_text_en": "Pretty sure I killed her in PoE2, act 1",
+    "elon_text_ja": "彼女は、パス・オブ・エグザイル2の第1章で倒したはずだ。",
+    "source_text_en": "Asmongold hears a congresswoman admit she never uses AI but wants to regulate it and he did not hold back \"This woman should be in a swamp selling mushrooms\" 💀😭 https://t.co/W6W0nUYWIg",
+    "body_ja": "",
+    "note_ja": "※ 返信先のTopGamerEly の投稿は次のとおり。\nAsmongoldは、ある女性下院議員が、自分はAIをまったく使わないがAIを規制したいと認めるのを聞き、遠慮せずに言った。\nこの女は沼地でキノコでも売っているのがお似合いだ。💀😭\n\nその投稿には約1分12秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/ext_tw_video/2137301740407902209/pu/vid/avc1/1920x1080/jgmhbPcpxnmNAq5B.mp4?tag=14",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2137301740407902209/pu/img/TBeICOmXZZKOFGAO.jpg",
+        "source_label": "返信先のTopGamerElyの投稿の動画",
+        "duration_ms": 72000,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
   }
 ]
