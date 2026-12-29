@@ -37828,5 +37828,219 @@
     "note_ja": "※ 返信先のDavid Sinclair の投稿は次のとおり。\nゆっくりと進む社会的、経済的な災害だ。\n\nその投稿が引用しているPeterSweden の投稿は次のとおり。\nイングランドでは、30歳の女性の60％近くにまだ子どもがいない。\n\n一方で、妊娠のおよそ3件に1件が人工妊娠中絶で終わっている。\n\nそして出生率は、維持できない水準まで急落している。\n\n数値は確認していない。",
     "hashtags": [],
     "sensitive": true
+  },
+  {
+    "id": "2137927355851259990",
+    "elon_url": "https://x.com/elonmusk/status/2137927355851259990",
+    "created_at_jst": "2026-12-30T00:02:57+09:00",
+    "type": "repost",
+    "source_author": "Sam Korus",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "I don’t think people fully appreciate the shape of the cost curve for a reusable rocket.\n\nThe chart is crude numbers, but just using to demonstrate the point. Economics change rapidly when marginal cost to launch (fuel + refurb) is low. https://t.co/nZcewCJbQS https://t.co/1RXFpFOVD7",
+    "body_ja": "人々は、再利用可能なロケットのコスト曲線がどのような形になるのか、十分に理解していないと思う。\n\nこのグラフは大まかな数値を使ったものだが、要点を示すために使っているだけだ。\n打ち上げの限界費用、つまり燃料費と整備費が低いと、経済性は急速に変化する。",
+    "note_ja": "※ リポスト元のSam Korus の投稿には画像が1枚付いている。\n見出しは、毎回の飛行で100トンを運ぶ場合の、地球低軌道までの1キログラムあたりの費用、だ。\n実線は1キログラムあたりの平均費用、破線は追加の1回の飛行における限界費用で、1キログラムあたり25ドルだ。\n縦軸は0ドル、200ドル、400ドル、600ドル、800ドル、1000ドルだ。\n横軸は同じブースターと宇宙船の累計飛行回数で、1回、10回、20回、30回、40回、50回、60回、70回、80回、90回、100回とある。\nグラフには925ドル、475ドル、205ドル、12回目の飛行で100ドル、36回目の飛行で50ドル、60回目付近で40ドル、100回目で34ドルと記されている。\n下部には、このモデルでは製造費を9000万ドル、1回の飛行あたりの費用を250万ドルと仮定している、とある。\n追加の飛行では、大掛かりな分解整備をせずに既存の機体を使用する。\n直接費用のみを示した説明用の例であり、開発費、固定インフラ費、機体の損失、利益は含まれていない。\n\nリポスト元の投稿が引用しているAaron Burnett の投稿は次のとおり。\n背景を説明すると、私たちは年間打ち上げ回数をUBSの予測のほぼ2倍、つまり3時間に1回の打ち上げと見積もっている。\nそしてスペースXの社内目標は、その3倍で、ほぼ同じ時期に年間約1万回、1時間に1回打ち上げることだ。\n\nここで示されている1キログラムあたり250ドルという費用は、文脈に合っていないように思える。\nこれらの年間打ち上げ回数のいずれから推測される費用よりも、劇的に高いからだ。\nスターシップが3時間に1回打ち上げられるようになった時点で、社内コストは打ち上げ1回あたり約250万ドル、つまり1キログラムあたり20ドル未満になると予想している。\n\n1キログラムあたり1000ドル未満になれば、スターリンクとスターマインドの道が開ける。\n1キログラムあたり100ドル未満になれば、S1で言及されている宇宙空間での製造や小惑星採掘など、SF的な市場のいくつかが開けるが、これらの市場を本格的に事業として採算評価している人は、まだ誰もいないと思う。\n2030年代は、信じられないほどのスタービトラージの10年になると、私は確信している。\n\nその投稿が引用しているShay Boloor の投稿は次のとおり。\nUBSは、SPCXが2031年にスターシップを1500回以上打ち上げると予想しており、これは1年を通して6時間に1回打ち上げることになる。\n\n宇宙に行くための費用が、スペースシャトル時代の1キログラムあたり約5万4000ドルから、いずれ1キログラムあたり約250ドル、つまり約200分の1になったとき、宇宙でどれほど多くの事業が成り立つようになるか想像してほしい。\n\nスターシップには、輸送コンテナが大陸間の貨物輸送にもたらした変革を、宇宙経済にもたらす可能性がある。\n\nその投稿には画像が2枚付いている。\n1枚目は、黒い背景に白いスペースXのロゴがある画像だ。\n2枚目は、火星のような赤茶けた地表に、2機のスターシップが垂直に立っているイメージ画像だ。\nそれぞれの機体からケーブルでプラットフォームが地表へ下ろされており、周囲には筒状の機材を積んだ運搬車両や設備がある。\n読み取れる文字はない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スターシップ",
+      "#スペースX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HatdFG_XEAAFIew.jpg",
+        "source_label": "リポスト元のSam Korusの投稿の画像",
+        "width": 1878,
+        "height": 878
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaojTPsbUAA7g5c.png",
+        "source_label": "引用の連鎖の中のShay Boloorの投稿の画像",
+        "width": 360,
+        "height": 360
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaojUG5aIAAGCw8.png",
+        "source_label": "引用の連鎖の中のShay Boloorの投稿の画像",
+        "width": 809,
+        "height": 875
+      }
+    ]
+  },
+  {
+    "id": "2137927401552355598",
+    "elon_url": "https://x.com/elonmusk/status/2137927401552355598",
+    "created_at_jst": "2026-12-30T00:03:07+09:00",
+    "type": "repost",
+    "source_author": "DogeDesigner",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "BREAKING: SpaceX seeks FCC approval to bring high-speed connectivity to the Moon with 605 Lunarlink satellites.\n\nIn a December 28 filing, SpaceX revealed plans for Lunarlink, designed to become the communications backbone of the Moon.\n\nHere’s what SpaceX is planning:\n\n• 288 satellites orbiting the Moon to provide lunar surface connectivity.\n\n• 317 satellites to keep Starship crews and other spacecraft connected between Earth and the Moon.\n\n• Laser links to Starlink to carry most network traffic back to Earth.\n\n• Near-real-time satellite imagery of the lunar surface.\n\n• Positioning, navigation and timing services for lunar missions.\n\n• Dedicated high-resolution imaging satellites operating below 300 km above the Moon.\n\nSpaceX says a university team could one day connect and navigate a lunar rover as easily as setting up Starlink on a truck here on Earth.\n\nSpaceX is laying the groundwork for a permanent human presence on the Moon.",
+    "body_ja": "速報。\nスペースXは、605基のルナリンク衛星によって月に高速通信をもたらすため、米連邦通信委員会に承認を求めている。\n\nスペースXは12月28日の提出書類で、月の通信の基盤となるように設計されたルナリンクの計画を明らかにした。\n\nスペースXが計画している内容は次のとおりだ。\n\n・月を周回し、月面での通信を提供する衛星288基。\n・地球と月の間を移動するスターシップの乗組員やほかの宇宙船の通信を維持する衛星317基。\n・ネットワーク通信の大半を地球へ送り返すための、スターリンクへのレーザー通信回線。\n・ほぼリアルタイムの月面の衛星画像。\n・月ミッション向けの測位、航法、時刻配信サービス。\n・月面上空300キロメートル未満で運用される、専用の高解像度撮影衛星。\n\nスペースXによると、いつの日か大学のチームが、今この地球でトラックにスターリンクを設置するのと同じくらい簡単に、月面探査車を通信に接続し、航行させられるようになるという。\n\nスペースXは、人類が月に恒久的に滞在するための基盤を築いている。",
+    "note_ja": "※ リポスト元のDogeDesigner の投稿には画像が1枚付いている。\n月を背景に、上部にスペースXのロゴがあり、その下に申請書の2ページ分が並んでいる。\nどちらのページの上部にも、米連邦通信委員会御中、コロンビア特別区ワシントン、郵便番号20554、とある。\n\n1ページ目には次のように書かれている。\nスペースエクスプロレーションホールディングスLLCによる申請。\nスペースXルナリンク非静止軌道衛星システムの打ち上げと運用の認可を求めるものだ。\nコールサインの欄は空欄だ。\n国際通信ファイリングシステムICFSの書類番号は、SAT-LOAに続く部分が空欄だ。\n\nスペースXルナリンク非静止軌道衛星システムの打ち上げおよび運用申請書。\n\nマデリーン・チャン。\n衛星政策マネージャー。\nスペースエクスプロレーションテクノロジーズ社。\nコロンビア特別区ワシントン20004、北西Fストリート1155番地、スイート475。\n電話202-649-2700。\n\n2026年12月28日。\n1ページ。\n\n2ページ目には次のように書かれている。\nスペースエクスプロレーションホールディングスLLCによる申請。\nスペースXルナリンク非静止軌道衛星システムの打ち上げと運用の認可を求めるものだ。\nコールサインの欄は空欄だ。\n国際通信ファイリングシステムICFSの書類番号は、SAT-LOAに続く部分が空欄だ。\n\nスペースXルナリンク非静止軌道衛星システムの打ち上げおよび運用申請書。\n\nスペースXは、新しいルナリンクシステムを月面の通信基盤として設計した。\n月のマスドライバーは、月の弱い重力を利用して持続可能な計算設備を迅速に配備し、ほかの恒星や惑星に向けて宇宙船を送り出すことになる。\nそして、より近い将来には、ルナリンクの大容量通信基盤が、政府と民間による新たな月ミッションの波を促すだろう。\n委員会は、全人類の利益のためにアメリカの宇宙探査を加速させるべく、ルナリンクを速やかに認可すべきだ。\n\nルナリンクの衛星網は、月面通信のために月の円軌道を回る衛星288基と、地球と月の間を移動するスターシップの乗組員やほかの宇宙船との通信のために地球と月の間の空間に配置される衛星317基で構成される。\nネットワーク通信は主に光通信回線を通じてスターリンクの衛星網へ中継され、テレメトリー、追跡、制御を担うTT&Cと利用者向けサービスには無線周波数による通信回線が使われる。\nこの前例のない大容量の月通信ネットワークにより、革新的で新しい形の月の探査と開発が可能になる。\n\n今後数年のうちに、ルナリンクの通信基盤は、費用と…。\n2ページ。\nここで画像は途切れている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スペースX",
+      "#月",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HatSntBa4AAypvR.jpg",
+        "source_label": "リポスト元のDogeDesignerの投稿の画像",
+        "width": 1125,
+        "height": 1125
+      }
+    ]
+  },
+  {
+    "id": "2137927590468071681",
+    "elon_url": "https://x.com/elonmusk/status/2137927590468071681",
+    "created_at_jst": "2026-12-30T00:03:52+09:00",
+    "type": "reply",
+    "source_author": "DogeDesigner",
+    "elon_text_en": "The cities on the Moon will need communications and positioning (GPS)",
+    "elon_text_ja": "月の都市には、通信と位置測定、つまりGPSが必要になる。",
+    "source_text_en": "BREAKING: SpaceX seeks FCC approval to bring high-speed connectivity to the Moon with 605 Lunarlink satellites.\n\nIn a December 28 filing, SpaceX revealed plans for Lunarlink, designed to become the communications backbone of the Moon.\n\nHere’s what SpaceX is planning:\n\n• 288 satellites orbiting the Moon to provide lunar surface connectivity.\n\n• 317 satellites to keep Starship crews and other spacecraft connected between Earth and the Moon.\n\n• Laser links to Starlink to carry most network traffic back to Earth.\n\n• Near-real-time satellite imagery of the lunar surface.\n\n• Positioning, navigation and timing services for lunar missions.\n\n• Dedicated high-resolution imaging satellites operating below 300 km above the Moon.\n\nSpaceX says a university team could one day connect and navigate a lunar rover as easily as setting up Starlink on a truck here on Earth.\n\nSpaceX is laying the groundwork for a permanent human presence on the Moon.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のDogeDesigner の投稿は次のとおり。\n速報。\nスペースXは、605基のルナリンク衛星によって月に高速通信をもたらすため、米連邦通信委員会に承認を求めている。\n\nスペースXは12月28日の提出書類で、月の通信の基盤となるように設計されたルナリンクの計画を明らかにした。\n\nスペースXが計画している内容は次のとおりだ。\n\n・月を周回し、月面での通信を提供する衛星288基。\n・地球と月の間を移動するスターシップの乗組員やほかの宇宙船の通信を維持する衛星317基。\n・ネットワーク通信の大半を地球へ送り返すための、スターリンクへのレーザー通信回線。\n・ほぼリアルタイムの月面の衛星画像。\n・月ミッション向けの測位、航法、時刻配信サービス。\n・月面上空300キロメートル未満で運用される、専用の高解像度撮影衛星。\n\nスペースXによると、いつの日か大学のチームが、今この地球でトラックにスターリンクを設置するのと同じくらい簡単に、月面探査車を通信に接続し、航行させられるようになるという。\n\nスペースXは、人類が月に恒久的に滞在するための基盤を築いている。\n\nその投稿には画像が1枚付いている。\n月を背景に、上部にスペースXのロゴがあり、その下に申請書の2ページ分が並んでいる。\nどちらのページの上部にも、米連邦通信委員会御中、コロンビア特別区ワシントン、郵便番号20554、とある。\n\n1ページ目には次のように書かれている。\nスペースエクスプロレーションホールディングスLLCによる申請。\nスペースXルナリンク非静止軌道衛星システムの打ち上げと運用の認可を求めるものだ。\nコールサインの欄は空欄だ。\n国際通信ファイリングシステムICFSの書類番号は、SAT-LOAに続く部分が空欄だ。\n\nスペースXルナリンク非静止軌道衛星システムの打ち上げおよび運用申請書。\n\nマデリーン・チャン。\n衛星政策マネージャー。\nスペースエクスプロレーションテクノロジーズ社。\nコロンビア特別区ワシントン20004、北西Fストリート1155番地、スイート475。\n電話202-649-2700。\n\n2026年12月28日。\n1ページ。\n\n2ページ目には次のように書かれている。\nスペースエクスプロレーションホールディングスLLCによる申請。\nスペースXルナリンク非静止軌道衛星システムの打ち上げと運用の認可を求めるものだ。\nコールサインの欄は空欄だ。\n国際通信ファイリングシステムICFSの書類番号は、SAT-LOAに続く部分が空欄だ。\n\nスペースXルナリンク非静止軌道衛星システムの打ち上げおよび運用申請書。\n\nスペースXは、新しいルナリンクシステムを月面の通信基盤として設計した。\n月のマスドライバーは、月の弱い重力を利用して持続可能な計算設備を迅速に配備し、ほかの恒星や惑星に向けて宇宙船を送り出すことになる。\nそして、より近い将来には、ルナリンクの大容量通信基盤が、政府と民間による新たな月ミッションの波を促すだろう。\n委員会は、全人類の利益のためにアメリカの宇宙探査を加速させるべく、ルナリンクを速やかに認可すべきだ。\n\nルナリンクの衛星網は、月面通信のために月の円軌道を回る衛星288基と、地球と月の間を移動するスターシップの乗組員やほかの宇宙船との通信のために地球と月の間の空間に配置される衛星317基で構成される。\nネットワーク通信は主に光通信回線を通じてスターリンクの衛星網へ中継され、テレメトリー、追跡、制御を担うTT&Cと利用者向けサービスには無線周波数による通信回線が使われる。\nこの前例のない大容量の月通信ネットワークにより、革新的で新しい形の月の探査と開発が可能になる。\n\n今後数年のうちに、ルナリンクの通信基盤は、費用と…。\n2ページ。\nここで画像は途切れている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スペースX",
+      "#月",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HatSntBa4AAypvR.jpg",
+        "source_label": "返信先のDogeDesignerの投稿の画像",
+        "width": 1125,
+        "height": 1125
+      }
+    ]
+  },
+  {
+    "id": "2137927938163269646",
+    "elon_url": "https://x.com/elonmusk/status/2137927938163269646",
+    "created_at_jst": "2026-12-30T00:05:15+09:00",
+    "type": "quote",
+    "source_author": "X Freeze",
+    "elon_text_en": "𝕏 is growing super fast! https://t.co/UMF0rBQJPy",
+    "elon_text_ja": "Xは猛烈な勢いで成長している。",
+    "source_text_en": "Time spent on 𝕏 is skyrocketing both inside and outside the US\n\nAverage daily time spent per user since January 2026:\n• US — UP 37%\n• Outside the US — UP 21%\n\nOutside the US, 𝕏 recorded roughly 4 TIMES Instagram’s growth, while TikTok, YouTube and Reddit all declined https://t.co/IzwOcrEqm2",
+    "body_ja": "",
+    "note_ja": "※ 引用されているX Freeze の投稿は次のとおり。\nXで過ごす時間は、米国内でも米国外でも急増している。\n\n2026年1月以降の、ユーザー1人あたりの1日の平均利用時間の変化は次のとおりだ。\n・米国は37％増加。\n・米国外は21％増加。\n\n米国外では、Xはインスタグラムのおよそ4倍の伸びを記録した一方、ティックトック、ユーチューブ、レディットはいずれも減少した。\n\nその投稿には画像が1枚付いている。\n期間は2026年1月から11月まで。\n見出しは、Xで過ごす時間、だ。\n副見出しは、1月以降のユーザー1人あたりの1日の平均利用時間の変化、だ。\n縦軸は0％、プラス10％、プラス20％、プラス30％、プラス40％だ。\n横軸は1月、3月、5月、7月、9月、11月だ。\n黒い線の米国はプラス37％、紫の線の米国外はプラス21％と示されている。\n出典は、アンドリーセン・ホロウィッツを通じて紹介されたセンサー・タワーのデータだ。\n右下には、2026年11月24日まで、丸めた推計値、とある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#X",
+      "#SNS",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HatuNdRbMAACkAL.jpg",
+        "source_label": "引用されているX Freezeの投稿の画像",
+        "width": 1800,
+        "height": 1620
+      }
+    ]
+  },
+  {
+    "id": "2137928968867336250",
+    "elon_url": "https://x.com/elonmusk/status/2137928968867336250",
+    "created_at_jst": "2026-12-30T00:09:21+09:00",
+    "type": "reply",
+    "source_author": "Matt and Justus",
+    "elon_text_en": "😂",
+    "elon_text_ja": "😂",
+    "source_text_en": "When you dislike Elon https://t.co/ul2F9v1VqO",
+    "body_ja": "",
+    "note_ja": "※ 返信先のMatt and Justus の投稿は次のとおり。\nイーロンのことが嫌いなとき。\n\nその投稿には約1分の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#ユーモア",
+      "#動画",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137752219785285632/vid/avc1/720x1280/EPAYrC6uatF6rTQR.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2137752219785285632/img/UQP6qO0W1oAwqgcj.jpg",
+        "source_label": "返信先のMatt and Justusの投稿の動画",
+        "duration_ms": 59958,
+        "width": 720,
+        "height": 1280
+      }
+    ]
+  },
+  {
+    "id": "2137929005051625552",
+    "elon_url": "https://x.com/elonmusk/status/2137929005051625552",
+    "created_at_jst": "2026-12-30T00:09:30+09:00",
+    "type": "repost",
+    "source_author": "Matt and Justus",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "When you dislike Elon https://t.co/ul2F9v1VqO",
+    "body_ja": "イーロンのことが嫌いなとき。",
+    "note_ja": "※ リポスト元のMatt and Justus の投稿には約1分の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#ユーモア",
+      "#動画",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137752219785285632/vid/avc1/720x1280/EPAYrC6uatF6rTQR.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2137752219785285632/img/UQP6qO0W1oAwqgcj.jpg",
+        "source_label": "リポスト元のMatt and Justusの投稿の動画",
+        "duration_ms": 59958,
+        "width": 720,
+        "height": 1280
+      }
+    ]
+  },
+  {
+    "id": "2137933496748564501",
+    "elon_url": "https://x.com/elonmusk/status/2137933496748564501",
+    "created_at_jst": "2026-12-30T00:27:21+09:00",
+    "type": "repost",
+    "source_author": "Sawyer Merritt",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "SpaceX has asked the FCC for permission to launch and operate a new 605-satellite communications network for the Moon called Lunarlink, according to a new filing.\n\n• 288 satellites would orbit the Moon to provide communications on the lunar surface.\n• The other 317 would connect crews on Starship and other spacecraft traveling between Earth and the Moon.\n• Most traffic would route through Starlink using laser links.\n• The satellites would also provide lunar imagery, navigation, and positioning.\n• SpaceX describes Lunarlink as the communications backbone for future government and commercial lunar missions, and further out, for lunar mass drivers.\n• The Dec. 28 application also requests several waivers, including for radio frequencies outside current spectrum allocations.\n\nSpaceX: \"In the next few years, Lunarlink’s communications platform will reduce the cost and resource barriers for lunar operations, readily supporting a new generation of government and commercial deep space missions. For instance, a university team could use Lunarlink to seamlessly establish communications and navigate a lunar rover as easily as readers today could set up Starlink on their trucks. Furthermore, a world with abundant lunar communications will include humans working with superintelligent agents for space and medical research, safety service deployment, city planning, and more.\n\nLunarlink will also enable the safe, sustainable, and reliable deployment of future lunar operations with critical situational awareness in cislunar space and on the lunar surface. Mounted cameras will return nearly real-time satellite imagery coverage of the lunar surface. These cameras, in addition to position, navigation, and timing capabilities, will help ensure that future lunar operations are safe and predictable.\"",
+    "body_ja": "新たな提出書類によると、スペースXはルナリンクと呼ばれる、605基の衛星からなる月向けの新しい通信ネットワークを打ち上げて運用する許可を、米連邦通信委員会に申請した。\n\n・288基の衛星が月を周回し、月面での通信を提供する。\n・残りの317基は、地球と月の間を移動するスターシップやほかの宇宙船の乗組員をつなぐ。\n・通信の大半は、レーザー通信回線を使ってスターリンクを経由する。\n・これらの衛星は、月の画像の取得、航法、測位も提供する。\n・スペースXはルナリンクを、将来の政府および民間の月ミッションのための通信基盤であり、さらに先の将来には月のマスドライバーのための通信基盤でもあると説明している。\n・12月28日の申請では、現在の周波数割り当てに含まれない無線周波数の使用をはじめ、いくつかの適用免除も求めている。\n\nスペースXの説明は次のとおりだ。\n今後数年のうちに、ルナリンクの通信基盤は月面運用における費用と資源の障壁を減らし、新たな世代の政府および民間の深宇宙ミッションを容易に支えるようになる。\nたとえば、大学のチームは、今日の読者が自分のトラックにスターリンクを設置するのと同じくらい簡単に、ルナリンクを使って滞りなく通信を確立し、月面探査車を誘導することができるだろう。\nさらに、月で通信がふんだんに使える世界では、人間が超知能のエージェントとともに、宇宙研究、医学研究、安全サービスの展開、都市計画などに取り組むことになる。\n\nルナリンクはまた、地球と月の間の空間と月面における不可欠な状況把握を提供し、将来の月面運用を安全かつ持続可能で、信頼性の高い形で展開できるようにする。\n搭載されたカメラは、月面をほぼリアルタイムで撮影した衛星画像を送ってくる。\nこれらのカメラは、測位、航法、時刻配信の機能に加えて、将来の月面運用の安全性と予測可能性を確保するのに役立つ。",
+    "note_ja": "※ リポスト元のSawyer Merritt の投稿には画像が2枚付いている。\n1枚目は申請書の一部で、上部のコロンビア特別区ワシントン、郵便番号20554から始まっている。\nスペースエクスプロレーションホールディングスLLCによる申請。\nスペースXルナリンク非静止軌道衛星システムの打ち上げと運用の認可を求めるものだ。\nコールサインの欄は空欄だ。\n国際通信ファイリングシステムICFSの書類番号は、SAT-LOAに続く部分が空欄だ。\n\nスペースXルナリンク非静止軌道衛星システムの打ち上げおよび運用申請書。\n\nスペースXは、新しいルナリンクシステムを月面の通信基盤として設計した。\n月のマスドライバーは、月の弱い重力を利用して持続可能な計算設備を迅速に配備し、ほかの恒星や惑星に向けて宇宙船を送り出すことになる。\nそして、より近い将来には、ルナリンクの大容量通信基盤が、政府と民間による新たな月ミッションの波を促すだろう。\n委員会は、全人類の利益のためにアメリカの宇宙探査を加速させるべく、ルナリンクを速やかに認可すべきだ。\n\nルナリンクの衛星網は、月面通信のために月の円軌道を回る衛星288基と、地球と月の間を移動するスターシップの乗組員やほかの宇宙船との通信のために地球と月の間の空間に配置される衛星317基で構成される。\nネットワーク通信は主に光通信回線を通じてスターリンクの衛星網へ中継され、テレメトリー、追跡、制御を担うTT&Cと利用者向けサービスには無線周波数による通信回線が使われる。\nこの前例のない大容量の月通信ネットワークにより、革新的で新しい形の月の探査と開発が可能になる。\n\n今後数年のうちに、ルナリンクの通信基盤は、費用と…。\n2ページ。\nここで画像は途切れている。\n\n2枚目は、黒い宇宙空間に浮かぶ月の画像だ。\n月の手前には小さな人工衛星のようなものがいくつか見える。\n文字はない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スペースX",
+      "#月",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hat0GvOXgAAsN9q.png",
+        "source_label": "リポスト元のSawyer Merrittの投稿の画像",
+        "width": 1588,
+        "height": 1726
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hat0QkOWEAASr_E.jpg",
+        "source_label": "リポスト元のSawyer Merrittの投稿の画像",
+        "width": 1920,
+        "height": 1919
+      }
+    ]
   }
 ]
