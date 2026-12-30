@@ -39408,5 +39408,23 @@
         "height": 1620
       }
     ]
+  },
+  {
+    "id": "2138321934698139808",
+    "elon_url": "https://x.com/elonmusk/status/2138321934698139808",
+    "created_at_jst": "2026-12-31T02:10:51+09:00",
+    "type": "repost",
+    "source_author": "Tesla Asia",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "FSD Supervised v14 coming soon to Malaysia 🇲🇾 & Thailand 🇹🇭",
+    "body_ja": "監視付きFSDのバージョン14が、まもなくマレーシア🇲🇾とタイ🇹🇭に登場する。",
+    "note_ja": "※ リポスト元はTesla Asia の投稿。",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
