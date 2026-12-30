@@ -38394,5 +38394,32 @@
         "height": 868
       }
     ]
+  },
+  {
+    "id": "2138088310027563104",
+    "elon_url": "https://x.com/elonmusk/status/2138088310027563104",
+    "created_at_jst": "2026-12-30T10:42:31+09:00",
+    "type": "quote",
+    "source_author": "Mark Hill",
+    "elon_text_en": "Join us! https://t.co/msxxBYCY95",
+    "elon_text_ja": "私たちに加わってほしい。",
+    "source_text_en": "I recently joined @spacexai to work on the new C++ training stack. It’s been really exciting working across the stack, from CUDA kernels to cluster networking. My work directly impacts the shape and capability of future models, which then build things like future Starship and Starlink generations!\n\nThank you to everyone at Etched, it was great learning from you all and building inference hardware. Writing performant C++ for accelerator firmware prepared me well for optimizing the custom C++ training codebase\n\nIf you want to join the team, reach out!",
+    "body_ja": "",
+    "note_ja": "※ 引用されているMark Hill の投稿は次のとおり。\n私は最近スペースXAIに加わり、C++による新しいAI学習基盤の開発に取り組んでいる。\nCUDAカーネルからクラスターのネットワークまで、幅広い層にわたる仕事ができて、本当にわくわくしている。\n私の仕事は将来のモデルの形と能力に直接影響し、そのモデルが将来世代のスターシップやスターリンクなどを作ることになる。\n\nEtchedのみんなに感謝する。\nみんなから学び、推論用ハードウェアを作れたことはすばらしかった。\nアクセラレーターのファームウェア向けに高速なC++を書いた経験は、独自のC++学習コードベースを最適化するのに大いに役立った。\n\nチームに加わりたい人は、連絡してほしい。\n\nその投稿には画像が1枚付いている。\n火星のような地表を背景に、自撮りをする巨大な宇宙飛行士が描かれた壁画の前で、黒いジャケットとジーンズ姿の男性が立っている写真だ。\n宇宙飛行士のヘルメットのバイザーには、打ち上げられるロケットが映っている。",
+    "hashtags": [
+      "#スペースXAI",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HavjKa6aQAAYkMd.jpg",
+        "source_label": "引用されているMark Hillの投稿の画像",
+        "width": 900,
+        "height": 1200
+      }
+    ]
   }
 ]
