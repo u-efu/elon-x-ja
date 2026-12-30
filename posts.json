@@ -39650,5 +39650,48 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2138338069463912780",
+    "elon_url": "https://x.com/elonmusk/status/2138338069463912780",
+    "created_at_jst": "2026-12-31T03:14:58+09:00",
+    "type": "reply",
+    "source_author": "S.E. Robinson, Jr.",
+    "elon_text_en": "@SERobinsonJr The NY Times trades in half-truths and outright lies. In 2013, they published a completely fabricated story about Tesla running out of charge and having to be towed, which was proven false by the vehicle logs! Utter garbage publication.  \n\nRegarding Grok, we train with ~130 trillion tokens. Some microscopic number of Anthropic coding examples is irrelevant. \n\nI was the one who briefly cut Anthropic usage off at SpaceX and Tesla recently over a dispute regarding what I would call “tainted data”. To be clear, they did not cut us off, I cut them off. \n\nIt simply cannot be the case that any SpaceX/Tesla data that is touched by Anthropic, OpenAI or Google means that they now own that data in any way shape or form, anymore than using other software applications to do engineering work means that that company now owns your IP!\n\nThis is an impossible situation for EVERYONE, as eventually all data will be contaminated by multiple AI/SI programs and no one will be able to do anything with it. An obvious absurdity.\n\nThe dispute with Anthropic was resolved rapidly in a common sense way and I restored access within a few days. Tesla signed a long-term usage agreement with Anthropic last week and the relationship with Anthropic is very positive.",
+    "elon_text_ja": "ニューヨーク・タイムズは、半分だけの真実と真っ赤な嘘を売り物にしている。\n2013年、同紙はテスラの充電が切れてレッカー移動が必要になったという、完全に捏造された記事を掲載したが、車両の記録によって誤りが証明された。\nまったくのくだらない出版物だ。\n\nグロックについて言うと、私たちは約130兆トークンで学習させている。\nアンソロピックのコーディング例など、ごくわずかな数にすぎず、何の意味もない。\n\n最近、私が汚染されたデータと呼ぶものをめぐる争いがあり、スペースXとテスラにおけるアンソロピックの利用を一時的に停止させたのは私だ。\nはっきり言っておくと、向こうが私たちの利用を止めたのではなく、私が向こうの利用をやめたのだ。\n\nスペースXやテスラのデータを、アンソロピック、OpenAI、グーグルが扱ったからといって、それらの企業がそのデータをいかなる形であれ所有することになるなど、あり得ない。\nエンジニアリングの仕事に他のソフトウェアアプリケーションを使ったからといって、その会社が自分の知的財産を所有することにならないのと同じだ。\n\nこれはすべての人にとって受け入れられない状況だ。\nいずれすべてのデータが複数のAIやSIのプログラムによって汚染され、誰もそのデータを使って何もできなくなるからだ。\n明らかにばかげている。\n\nアンソロピックとの争いは、常識的な方法ですぐに解決し、私は数日以内にアクセスを回復させた。\nテスラは先週、アンソロピックと長期利用契約を結び、アンソロピックとの関係は非常に良好だ。",
+    "source_text_en": "Even if this was true and assuming a generous average of 500 to 1,000 tokens per coding example, 1 million examples equals 500 million to 1 billion tokens. Grok trains on 10 trillion to +30 trillion tokens!\n\nThe 100,000 examples amount to just 0.0005%! 🤦‍♂️ https://t.co/MMDwzjjfeu",
+    "body_ja": "",
+    "note_ja": "※ 返信先のS.E. Robinson, Jr. の投稿は次のとおり。\n仮にこれが本当で、コーディング例1件あたりの平均を多めに見積もって500から1000トークンとしても、100万件の例は5億から10億トークンに相当する。\nグロックは10兆から30兆以上のトークンで学習している。\n\n10万件の例は、わずか0.0005％にすぎない。🤦‍♂️\n\nその投稿が引用しているMTS Markets の投稿は次のとおり。\n続報を待つ事態だ。\nニューヨーク・タイムズによると、スペースXのエンジニアは1年以上にわたり、グロックの学習にアンソロピックのクロードを密かに使い、計画していた100万件に対して10万件のコーディング例を収集した。\nアンソロピックが抗議した後、グロックの学習担当者は永久にアクセスを遮断され、アンソロピックは監査権を得た。\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true
+  },
+  {
+    "id": "2138338241606565984",
+    "elon_url": "https://x.com/elonmusk/status/2138338241606565984",
+    "created_at_jst": "2026-12-31T03:15:39+09:00",
+    "type": "quote",
+    "source_author": "Brad Gerstner",
+    "elon_text_en": "Make sure to claim your child’s account! https://t.co/nLebxZp2KL",
+    "elon_text_ja": "子どもの口座の受け取り手続きを忘れずにしよう。",
+    "source_text_en": "70 million open. 15 million claimed!  A new birthright forevermore where every American is a shareholder.  America’s 250th bday 2026 - Capitalism 2.0.  🇺🇸🚀📈 https://t.co/2sDYo9vbMg",
+    "body_ja": "",
+    "note_ja": "※ 引用されているBrad Gerstner の投稿は次のとおり。\n7000万口座が開設された。\n1500万口座が受け取られた。\nすべてのアメリカ人が株主となる、これから永続する新しい生まれながらの権利だ。\n2026年、アメリカ建国250周年、資本主義2.0。🇺🇸🚀📈\n\nその投稿には約17秒の動画が付いている。\n動画の内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#投資",
+      "#アメリカ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138333579251720192/vid/avc1/480x608/R7ptEp98L3wg8n2l.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138333579251720192/img/r27J25zaf9XJJkft.jpg",
+        "source_label": "引用元のBrad Gerstnerの投稿の動画",
+        "duration_ms": 17100,
+        "width": 480,
+        "height": 608
+      }
+    ]
   }
 ]
