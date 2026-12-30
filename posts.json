@@ -38871,5 +38871,215 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2138276671379890615",
+    "elon_url": "https://x.com/elonmusk/status/2138276671379890615",
+    "created_at_jst": "2026-12-30T23:11:00+09:00",
+    "type": "quote",
+    "source_author": "Captain Eli",
+    "elon_text_en": "Will adjust terms of service, so people can travel with their pets, whether or not they’re service animals. \n\nPeople still own the outcome of leaving the Cybercab clean, but it’s important to be able to travel with your pets. https://t.co/JJCaFjm0W2",
+    "elon_text_ja": "補助動物かどうかにかかわらず、ペットと一緒に移動できるように、利用規約を調整するつもりだ。\nサイバーキャブを清潔な状態にして降りる責任は、引き続き利用者にある。\nそれでも、ペットと一緒に移動できることは重要だ。",
+    "source_text_en": "The trend of women filming their rides in the Tesla Cybercab says a lot about where this technology is headed.\n\nIn this one, she brings her service dog along. The car detects the dog, and before the ride even starts, Robotaxi support calls to confirm it's a service dog. Minutes later she's asking Grok for music and forgetting there's nobody driving.\n\nThe beauty of it is how normal it all looks. A private ride with no stranger behind the wheel, and a system that pays attention to who gets in. These videos reach people who would never watch a tech review, and Tesla couldn't buy better advertising than this. https://t.co/CDPlNYlSX7",
+    "body_ja": "",
+    "note_ja": "※ 引用されているCaptain Eli の投稿は次のとおり。\n女性たちがテスラのサイバーキャブに乗っている様子を撮影する流行は、この技術がどこへ向かっているかを多く物語っている。\n\nこの動画では、彼女が補助犬を連れている。\n車が犬を検知し、移動が始まる前にロボタクシーのサポートから電話があり、補助犬であることが確認される。\n数分後には、彼女はグロックに音楽を頼み、誰も運転していないことを忘れている。\n\n素晴らしいのは、そのすべてがごく当たり前のことに見える点だ。\n見知らぬ人が運転席にいない自分だけの移動であり、誰が乗車したかに気を配るシステムがある。\nこうした動画は、技術レビューを決して見ない人たちにも届く。\nテスラにとって、これほどよい宣伝はお金を払っても手に入らないだろう。\n\nその投稿には約36秒の動画が付いているが、内容は確認していない。\nこの動画の元になっているGigi の投稿は次のとおり。\nオースティンで犬と一緒にテスラのサイバーキャブに乗ったときの、率直な体験だ。\n\n車が動き出す前に、車内の犬を検知したため、ロボタクシーのサポートから電話があり、チャンプが補助犬であることを確認された。\n\n数分後、車が私たちを乗せて走っている間に、私はグロックにバッド・バニーの音楽をかけるよう頼みながら、犬を撫でていた。\n\n面白いことに、信号で止まるたびに人々が私たちを撮影していたが、私の犬のせいなのか、サイバーキャブのせいなのか、私のピンクの髪のせいなのかはわからない 笑。\n\n誰も運転していないことを、本当にあっという間に忘れてしまう。\n\n降りるときに、ありがとうとまで言ってしまった 😭\n\nお見事だ、@elonmusk。",
+    "hashtags": [
+      "#サイバーキャブ",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137969926459510784/vid/avc1/720x1280/wiZLBY8lyBo5649-.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2137969926459510784/img/L0Vu2yfxC0oda5dJ.jpg",
+        "source_label": "引用されているCaptain Eliの投稿の動画",
+        "duration_ms": 35800,
+        "width": 1080,
+        "height": 1920
+      }
+    ]
+  },
+  {
+    "id": "2138277535976931511",
+    "elon_url": "https://x.com/elonmusk/status/2138277535976931511",
+    "created_at_jst": "2026-12-30T23:14:26+09:00",
+    "type": "reply",
+    "source_author": "X Freeze",
+    "elon_text_en": "@XFreeze We will probably move that up to ~300kW of solar per satellite, maybe 400kW, for reasons that will become obvious in a few weeks",
+    "elon_text_ja": "おそらく、それを衛星1基あたり約300kW、もしかすると400kWの太陽光発電まで引き上げるだろう。\nその理由は、数週間後には明らかになるはずだ。",
+    "source_text_en": "SpaceX’s Starmind network can harness 175 GIGAWATTS of solar power for computing in space\n\nSpaceX’s first-generation Starmind satellite is designed with\n\n• 175 kW average power for computing\n• Up to 250 kW peak power\n• 75-meter wingspan\n• High-speed laser connectivity through Starlink\n\nNow look at what happens when you scale that design to 1 MILLION satellites\n\n• 10,000 satellites → 1.75 GW\n• 100,000 satellites → 17.5 GW\n• 500,000 satellites → 87.5 GW\n• 1 million satellites → 175 GW\n\nAt that scale, Starmind would consume 1,533 TWh of electricity annually for computing alone\n\nThat’s roughly 3.7 TIMES the electricity consumed by ALL the data centers on Earth combined in 2024\n\nAnd SpaceX is bringing everything together to make this possible\n\n• Starship for mass deployment\n• Starlink for laser connectivity\n• Terafab for advanced chips\n• Gigasat Factory for satellite manufacturing\n\nElon Musk is working toward moving humanity’s computing infrastructure beyond the energy constraints of Earth and tapping directly into the enormous power of the Sun ☀️",
+    "body_ja": "",
+    "note_ja": "※ 返信先のX Freeze の投稿は次のとおり。\nスペースXのスターマインド・ネットワークは、宇宙での計算に175ギガワットの太陽光エネルギーを利用できる。\n\nスペースXの第1世代スターマインド衛星は、次の仕様で設計されている。\n\n・計算用の平均電力は175kW。\n・最大電力は250kW。\n・翼幅は75メートル。\n・スターリンクを介した高速レーザー通信。\n\nでは、この設計を100万基の衛星に拡大するとどうなるかを見てほしい。\n\n・1万基で1.75GW。\n・10万基で17.5GW。\n・50万基で87.5GW。\n・100万基で175GW。\n\nその規模になると、スターマインドは計算だけで年間1,533TWhの電力を消費することになる。\n\nこれは、2024年に地球上のすべてのデータセンターが消費した電力の合計の、およそ3.7倍だ。\n\nそして、スペースXはこれを実現するために、すべてを結集させている。\n\n・大量配備のためのスターシップ。\n・レーザー通信のためのスターリンク。\n・先端チップのためのテラファブ。\n・衛星製造のためのギガサット工場。\n\nイーロン・マスクは、人類の計算インフラを地球のエネルギー制約の外へ移し、太陽の膨大なエネルギーを直接利用しようと取り組んでいる ☀️\n\nその投稿には画像が1枚付いている。\n地球の上空で、大きな太陽光パネルを広げた衛星の画像だ。\n上部にはスペースXのロゴがあり、100万基のスターマインド衛星による175GW、と書かれている。\n下部の棒グラフでは、スターマインドを最大規模で展開した場合、計算だけで年間1,533TWhと示されている。\nもう一方の棒は、2024年の地球上のすべてのデータセンターで、415TWhと示されている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スターマインド",
+      "#スペースX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaytB1rawAEBudp.jpg",
+        "source_label": "返信先のX Freezeの投稿の画像",
+        "width": 2160,
+        "height": 2700
+      }
+    ]
+  },
+  {
+    "id": "2138278006237835643",
+    "elon_url": "https://x.com/elonmusk/status/2138278006237835643",
+    "created_at_jst": "2026-12-30T23:16:18+09:00",
+    "type": "quote",
+    "source_author": "Beff",
+    "elon_text_en": "Physics is simply discovering the compression/decompression formulas for the Universe https://t.co/jS0SJnwPnd",
+    "elon_text_ja": "物理学とは、要するに宇宙を圧縮し、展開するための数式を発見することだ。",
+    "source_text_en": "A natural consequence of trying to compress everything in the universe: finding the hidden latent conceptual structure behind all of mathematics and physics\n\nIf you try to minimize cross entropy enough with limited parameters you force these models to discover latent truths https://t.co/2C5rR8PrgS",
+    "body_ja": "",
+    "note_ja": "※ 引用されているBeff の投稿は次のとおり。\n宇宙のあらゆるものを圧縮しようとすると、自然な結果として、すべての数学と物理学の背後に隠れた潜在的な概念構造が見つかる。\n\n限られたパラメーターで交差エントロピーを十分に最小化しようとすると、これらのモデルは潜在的な真実を発見せざるを得なくなる。\n\nその投稿が引用しているchristian の投稿は次のとおり。\n結局のところ、数学は実は宇宙論であり、宇宙は代数的構造からできている。\n物理的な現実は、あらかじめ存在する空間を占める物質的な物体ではなく、数学的な関係と演算によって構成されている。\nビッグバンは物質が空間へと膨張したものではなく、原初の数学的構造が分化していく過程であり、その幾何学的な表現として時空が現れたのだ。\n\nその投稿が引用しているchristian の別の投稿は次のとおり。\n要するに、数学は比喩的なものだ。\n\n今では、一見無関係なシステムに共通する根底の構造を発見することで、それらの間に隠れた関係を描き出すことができる。\n\nそして、それらの関係が一度描き出されれば、あるシステムで得た知識によって、別のシステムについて、これまで得られなかった情報が明らかになる。\n\n根本的に異なって見えるものも、同じ根底の現実が異なる形に置き換えられて表現されたものだ。\n\n実際、比喩が現実の構造にとって根本的なものであり、現実そのものを寓話によって意味のある形で表現できることが、わかるかもしれない。\n\n数学は、こうした比喩を正確に描き出すための鍵であることが明らかになる。\n\nその投稿が引用しているChubby♨️ の投稿は次のとおり。\nなんてことだ、いったいどういうことだ。\n誰かが匿名で、1,800万行のLeanのコードをGitHubに公開し、ラングランズ・プログラムと大リーマン予想の主要な部分を解決したと主張している。\n\nもし正しければ、歴史上最大級の数学的突破口の一つになりうる。\n\n比較のために言えば、アンドリュー・ワイルズは、このプログラムが一般化しようとしている対応関係の特殊な一例を確立することで、フェルマーの最終定理を証明した。\n\n今、誰かがこれをはるかに大きな規模で成し遂げたと主張している。\n\nMITの数学者アンドリュー・サザーランドはすでに、8つの独立した検証のうち4つに合格したと報告している。\n2つはまだ実行中で、2つはサイズの制限に達した。\n証明を却下した検証は一つもない。\n\nこの背後にいるのが誰なのか、また、AIモデルが関わっていたのかどうか、関わっていたならどのモデルなのかは、まだまったくわかっていない。\n\n数学にとって、本当にとんでもない1年だ。\n\nその投稿には画像が1枚付いている。\n検証ページのスクリーンショットだ。\n見出しは、GLₙにおけるラングランズ相互法則と関連する結果について、Leanで書かれた証明を検証するためのファイル、だ。\n著者はアンドリュー・V・サザーランド。\nページの最終更新は、日本時間2026年12月29日午後3時34分。\n8つの検証のうち4つが合格。\n2つは実行中で、比較検証ツールと、より慎重に検査するLeanのカーネルによるものだ。\n2つは判定が出ておらず、書き出されたデータが大きすぎてcon-ronでは処理できないためだ。\n却下されたものはない、とある。\n\nこのページには、Leanの証明のライブラリーを独立して検証するためのファイルがある。\n対象はconstantterm/glnというリポジトリーで、129,496個のLeanファイル、18,164,373行からなり、Lean v4.34.1と、タグv4.34.1のMathlibを使用している。\n著者の比較検証用の課題であるChallenge.leanとcomparator.jsonに照らして検証し、公理としてpropext、Classical.choice、Quot.soundを用いる。\n下には証明を書き出したデータがある。\nMathlibとLeanのライブラリーを含め、課題の定理が依存するすべての宣言が、Leanのndjson形式で書き出されている。\nこれを使えば、誰でもライブラリーをビルドせずに証明を検証できる。\n別の隔離されたマシンで検証しており、結果は届き次第ここに掲載している。\n\n強調表示された状況欄には、上記と同じ検証状況が記されている。\n日本時間12月29日午後3時18分の時点で、比較検証ツールによる検査では、Leanのカーネルが105GB、より慎重に検査するカーネルが131GBを使用しており、いずれも安定していた。\nマシンの空きメモリーは1154GBだった。\n検査は日本時間12月29日午前4時22分に始まった。\n\n検証されている命題は、著者の課題ファイルに書かれたものだ。\nそれらが名前から想定される内容を述べているかどうかは別の問題であり、これらの検証では答えられない。\n課題ファイルは、その命題が使用するあらゆるものをMathlibの上に定義しており、37,779行ある。\n\nその投稿が引用しているSahibzada Allahyar の投稿は次のとおり。\n私たちは、数学の大統一が今まさに起こるのをリアルタイムで目撃している。\n\n匿名の誰かが、史上最大の数学の成果をアップロードしたばかりで、私はそれが正しいと確信している。\nMITの数学者アンドリュー・サザーランドはすでに8つの結果のうち4つを検証しており、すべてはLeanで書かれている。\n\nこれは、リーマン予想やその他すべてのミレニアム懸賞問題の解決を含め、今年発表されたあらゆる数学の成果をかすませるものだ。\nなぜなら、まったく無関係に見えた数学の分野が、実は最初から同じものだったことを示しているからだ。\n\n数学のすべてが、一つの美しく継ぎ目のない理論へと収束している。\n\nアインシュタインは人生最後の30年間を、物理学において、あらゆるものの根底にある一つの美しく継ぎ目のない理論を探すことに費やしたが、それを見つける前に亡くなった。\n数学が先にそこへ到達しつつある。\n次は理論物理学だと私は信じており、その他のあらゆる分野も続くだろう。\n\nこれらの新しい証明がどれほど途方もなく強力で広大なのか、その一端を紹介しよう。\nリーマン予想は一つの関数に関するものだ。\n今回の成果は、無限個の関数からなる族について、それが成り立つと主張している。\nこの巨大な数学の食事において、リーマン予想は小さく取るに足りない前菜のようなものだ。\n伝説的な数学者アンドリュー・ワイルズは、今回の匿名の成果のほんの一部を証明することで、フェルマーの最終定理を証明した。\nそれだけでも、彼は生涯を費やした。\n\nこの構想全体は、1966年のクリスマス休暇に、当時プリンストン大学にいた30歳のロバート・ラングランズから始まった。\n彼はそれを伝説的な数学者アンドレ・ヴェイユに送り、もし価値がなければ、きっと手元に紙くずかごがあるでしょう、と述べた。\n\nその証明には、1966年12月25日と2026年12月25日という二つの日付が記されている。\n\nクリスマスからクリスマスまで。\n60年間だ。\n\n私は、この匿名の数学者はレベント・アルポゲではないかという気がしている。\n今回の一連の出来事には、その兆候がすべてそろっている。\n文体、影響力を見てもそうだし、これほどの計算資源を利用でき、こうしたセンスを持っているのは彼だけだ。\n\n宇宙は一体であることを好む。\n宇宙はずっと一つの詩しか書いてこなかったのに、私たちは何千年間も、その一節一節を別々の本だと思い込んできた。\n私たちがこれまで名前を付けたすべての川は、同じ海を探す同じ水だった。\n宇宙は初めから一つの言葉を語り続けてきたのに、私たちはそのこだまの一つ一つに、別々の科学を築いてきた。\n\n私はケンブリッジ大学で数学を学んだ。\nこれから誰にでもわかるように説明するので、しっかり集中して聞いてほしい。\n全4回の1回目だ 🧵\n\nその投稿には画像が1枚付いている。\nGitHubのREADMEで、ライセンスはApache-2.0と表示されている。\n本文は次のとおり。\n1966年12月25日から2026年12月25日まで。\n匿名。\n代数体上のGLₙについてのラングランズ相互法則、ラマヌジャン、セルバーグなどの結果、固有値ラムダが4分の1のマース波動形式の代数性、大リーマン予想、モチーフについてのリーマン予想と保型性、アーベル多様体についてのフォンテーヌ・マズール予想などは、Challenge.leanにある。\n多彩な楽しみもある。\n被覆としてのカスプ形式や、遠アーベル的な相互法則で遊んでみよう。\n\nその投稿からリンクされているGitHubのページの見出しは、GitHubのconstantterm/glnだ。\n説明文は、アカウントを作成するかサインインして、constantterm/glnの開発に参加しよう、だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#数学",
+      "#物理学",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hater0hWkAAu9Ly.jpg",
+        "source_label": "さらに前のChubby♨️の投稿の画像",
+        "width": 1680,
+        "height": 1302
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HatBtocXwAAzc6m.jpg",
+        "source_label": "さらに前のSahibzada Allahyarの投稿の画像",
+        "width": 1818,
+        "height": 484
+      }
+    ]
+  },
+  {
+    "id": "2138278117290430790",
+    "elon_url": "https://x.com/elonmusk/status/2138278117290430790",
+    "created_at_jst": "2026-12-30T23:16:45+09:00",
+    "type": "reply",
+    "source_author": "Captain Eli",
+    "elon_text_en": "@TheCaptainEli Exactly",
+    "elon_text_ja": "そのとおりだ。",
+    "source_text_en": "Elon has never been against research. He's against treating a diploma as more important than results.\n\nSpaceX and Tesla do more useful research than most universities could dream of. Starship coming back from orbit in one piece is worth more than a library full of papers nobody reads.\n\nAnd this is the part I love most. In his companies there are no lords and peasants. Whoever you are, you work on whatever problem is holding the mission back.\n\nThat's how you actually build the future.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のCaptain Eli の投稿は次のとおり。\nイーロンはこれまで一度も研究に反対したことがない。\n彼が反対しているのは、学位を成果よりも重要視することだ。\n\nスペースXとテスラは、ほとんどの大学が夢見ることもできないほど多くの有用な研究を行っている。\nスターシップが軌道から無傷で帰還することは、誰も読まない論文でいっぱいの図書館よりも価値がある。\n\nそして、私が最も気に入っているのはここだ。\n彼の会社には、領主も農民もいない。\n誰であっても、任務を妨げている問題に取り組む。\n\n未来は、まさにそうやって築かれるのだ。\n\nその投稿が引用しているElon Musk の投稿は次のとおり。\nそうだ、当然ながら、私は毎週何百人もの博士号保持者と仕事をしている。\nそれに、インターネットがあの時期に登場していなかったら、私はスタンフォードの大学院を修了していたかもしれない。\n組織が人に一枚の紙を与えることが重要だとは思わないが、世界の役に立つ何かを発見することは確かに重要だ。\n\nスペースXとテスラは、信じられないほど多くの研究を行っている。\n\n地球上のあらゆる学術機関の航空宇宙研究室で行われている研究をすべて合わせても、スペースXが行っている研究ほど未来に関係するものにはならないだろう。\nスターシップが今、史上初めて完全に回収された軌道ロケットとなったことは、その取り組みの集大成だ。\n\n私が反対しているのは、会社の中を研究者とエンジニアに分けるような、領主と農民という階級構造を生み出すあらゆる仕組みだ。\n何であれ、限界を決めている要因の解決に取り組むべきだ。\nそれは、新しいアイデアを幅広く探る発散的な問題であることもあれば、焦点を絞って実際に動くものにする収束的な問題であることもあり、ほとんどの場合は後者だ。\n\nその投稿の返信先であるDmitry Sigaev の投稿は次のとおり。\n私は以前、イーロンの会社で働いていた博士号を持つ従業員で、今はもうそこにいないので、自由に話すことができる。\nイーロンの研究に対する意見について、以前も良く思っていたし、今も良く思っている。\n\nその投稿の返信先であるYann LeCun の投稿は次のとおり。\nわかった、それなら、今後はあなたもあなたのスタッフも、候補者を研究職に採用するかどうか決める前に、候補者の論文一覧を見ないと約束してくれるのか。\nああ、そうだったね、もう研究科学者は雇わず、エンジニアしか雇わないんだったよね。\n\nイーロンの会社で働く博士号を持つ従業員のみなさん、イーロンの研究に対する意見をどう思うか。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\n学界は、ほとんどが的外れな論文で埋まっており、ときに不正がある程度だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スペースX",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2138278199024861446",
+    "elon_url": "https://x.com/elonmusk/status/2138278199024861446",
+    "created_at_jst": "2026-12-30T23:17:04+09:00",
+    "type": "reply",
+    "source_author": "Natalie F Danelishen",
+    "elon_text_en": "@Chesschick01 💯😂",
+    "elon_text_ja": "💯😂",
+    "source_text_en": "Peer reviewed papers won’t build a rocket… no matter how high you stack them 😂 https://t.co/KE1WydvRZJ",
+    "body_ja": "",
+    "note_ja": "※ 返信先のNatalie F Danelishen の投稿は次のとおり。\nどれだけ高く積み上げても、査読済みの論文でロケットは作れない 😂\n\n返信先の投稿が引用しているArthur MacWaters の投稿は次のとおり。\nしかし私には資格や学歴がある、というのは、歴史上のまさに今この瞬間、つまりシンギュラリティにおいては、正直言って最もおかしく、最も皮肉な自己弁護だ。\n\nその投稿には画像が1枚付いている。\n認証バッジのあるYann LeCun、ユーザー名@ylecunによる、1日前の投稿のスクリーンショットだ。\nわかった、それなら、今後はあなたもあなたのスタッフも、候補者を研究職に採用するかどうか決める前に、候補者の論文一覧を見ないと約束してくれるのか。\nああ、そうだったね、もう研究科学者は雇わず、エンジニアしか雇わないんだったよね。\n\nイーロンの会社で働く博士号を持つ従業員のみなさん、イーロンの研究に対する意見をどう思うか。\n\n返信は123件、リポストは48件、いいねは1.1Kと表示されている。\n\nその投稿が引用しているElon Musk の投稿は次のとおり。\nそうだ、当然ながら、私は毎週何百人もの博士号保持者と仕事をしている。\nそれに、インターネットがあの時期に登場していなかったら、私はスタンフォードの大学院を修了していたかもしれない。\n組織が人に一枚の紙を与えることが重要だとは思わないが、世界の役に立つ何かを発見することは確かに重要だ。\n\nスペースXとテスラは、信じられないほど多くの研究を行っている。\n\n地球上のあらゆる学術機関の航空宇宙研究室で行われている研究をすべて合わせても、スペースXが行っている研究ほど未来に関係するものにはならないだろう。\nスターシップが今、史上初めて完全に回収された軌道ロケットとなったことは、その取り組みの集大成だ。\n\n私が反対しているのは、会社の中を研究者とエンジニアに分けるような、領主と農民という階級構造を生み出すあらゆる仕組みだ。\n何であれ、限界を決めている要因の解決に取り組むべきだ。\nそれは、新しいアイデアを幅広く探る発散的な問題であることもあれば、焦点を絞って実際に動くものにする収束的な問題であることもあり、ほとんどの場合は後者だ。\n\nその投稿の返信先であるDmitry Sigaev の投稿は次のとおり。\n私は以前、イーロンの会社で働いていた博士号を持つ従業員で、今はもうそこにいないので、自由に話すことができる。\nイーロンの研究に対する意見について、以前も良く思っていたし、今も良く思っている。\n\nその投稿の返信先であるYann LeCun の投稿は次のとおり。\nわかった、それなら、今後はあなたもあなたのスタッフも、候補者を研究職に採用するかどうか決める前に、候補者の論文一覧を見ないと約束してくれるのか。\nああ、そうだったね、もう研究科学者は雇わず、エンジニアしか雇わないんだったよね。\n\nイーロンの会社で働く博士号を持つ従業員のみなさん、イーロンの研究に対する意見をどう思うか。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\n学界は、ほとんどが的外れな論文で埋まっており、ときに不正がある程度だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スペースX",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaxfPX5aQAAVcye.jpg",
+        "source_label": "返信先の投稿が引用しているArthur MacWatersの投稿の画像",
+        "width": 1206,
+        "height": 844
+      }
+    ]
+  },
+  {
+    "id": "2138278341236985977",
+    "elon_url": "https://x.com/elonmusk/status/2138278341236985977",
+    "created_at_jst": "2026-12-30T23:17:38+09:00",
+    "type": "quote",
+    "source_author": "X Freeze",
+    "elon_text_en": "Solid state transformers are the future https://t.co/Mr2jYezavJ",
+    "elon_text_ja": "ソリッドステート変圧器が未来だ。",
+    "source_text_en": "Tesla is replacing one of the oldest machines on the power grid, and now it can decide how fast SI data centers get built\n\nIt's called Powercore, and it does the work of three machines in one box: the transformer, the inverter and the breaker\n\nHere's why that matters. The grid runs on AC, but batteries, solar panels and SI chips all run on DC. So every big energy project needs heavy equipment in the middle to convert the power. The transformer in that chain is still mostly copper coils in a tank of oil, a design that is over 100 years old. Each one is made to order, and the wait for some of them now runs into years\n\nPowercore does the job with power electronics instead, the same kind of technology Tesla already builds into its cars, Superchargers and Megapacks:\n\n• 7.4 MW of continuous power from a single unit\n• 98.86% peak efficiency\n• Shuts off a fault up to 1,000x faster than a conventional breaker\n• No flammable oil, and parts can be swapped on site\n\nAt a battery site, power used to be converted twice. Powercore does it once, which cuts the losses in half. The same batteries deliver more energy\n\nIn a data center, it takes power from the grid line straight to the 800 volts DC that next-generation SI servers are moving to. Less power wasted on the way means more GPUs running on the same grid connection\n\nAnd it completes the set. Solar makes the power, Megapack stores it and Powercore delivers it. In many parts of the world, 500 MW of solar and 1.7 GWh of batteries can effectively run a 100 MW data center\n\nPowercore will be made in America, with the first units operating in 2027\n\nEveryone is racing to get more chips. Tesla is building the hardware that gets power to them",
+    "body_ja": "",
+    "note_ja": "※ 引用されているX Freeze の投稿は次のとおり。\nテスラは、電力網で最も古い機械の一つを置き換えようとしている。\nそして今や、それがスーパーインテリジェンスのデータセンターの建設速度を左右しうる。\n\nその名はパワーコアで、変圧器、インバーター、ブレーカーという3つの機械の働きを、一つの筐体でこなす。\n\nこれが重要である理由は次のとおりだ。\n電力網は交流で動いているが、バッテリー、太陽光パネル、スーパーインテリジェンスのチップは、すべて直流で動く。\nそのため、大規模なエネルギー事業には必ず、中間で電力を変換する大型設備が必要になる。\nその流れの中にある変圧器は、今も大半が油の入ったタンクに銅のコイルを収めたもので、100年以上前の設計だ。\nそれぞれが受注生産で、現在は一部の製品の待ち時間が数年に及んでいる。\n\nこれに対してパワーコアは、パワーエレクトロニクスでその役割を果たす。\nこれは、テスラがすでに自動車、スーパーチャージャー、メガパックに組み込んでいるものと同じ種類の技術だ。\n\n・1基で7.4MWの連続電力を供給する。\n・最大効率は98.86％。\n・従来のブレーカーより最大1,000倍速く、故障時の電流を遮断する。\n・可燃性の油を使わず、部品を現場で交換できる。\n\nバッテリー施設では、これまで電力を2回変換していた。\nパワーコアは1回で変換するため、損失が半分になる。\n同じバッテリーで、より多くのエネルギーを供給できる。\n\nデータセンターでは、電力網からの電力を、次世代のスーパーインテリジェンス用サーバーが移行しつつある直流800ボルトへ直接変換する。\n途中で無駄になる電力が少なければ、同じ電力網への接続で、より多くのGPUを動かせる。\n\nそして、これで一式がそろう。\n太陽光が電力を作り、メガパックが蓄え、パワーコアが届ける。\n世界の多くの地域では、500MWの太陽光発電と1.7GWhのバッテリーで、100MWのデータセンターを実質的に稼働させられる。\n\nパワーコアはアメリカで製造され、最初の製品は2027年に稼働する予定だ。\n\n誰もが競ってより多くのチップを手に入れようとしている。\nテスラは、それらのチップに電力を届けるハードウェアを作っている。\n\nその投稿には画像が1枚付いている。\n上部にはテスラとパワーコアのロゴがある。\n左側の従来の構成として、インバーター、変圧器、ブレーカーの3つが描かれている。\nそこから右の矢印が、テスラのロゴが付いた白い筐体の装置を指している。\nその上には、損失は半分、と書かれている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#エネルギー",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HayBVsGbgAAuOSn.jpg",
+        "source_label": "引用されているX Freezeの投稿の画像",
+        "width": 2400,
+        "height": 1350
+      }
+    ]
+  },
+  {
+    "id": "2138278599060812208",
+    "elon_url": "https://x.com/elonmusk/status/2138278599060812208",
+    "created_at_jst": "2026-12-30T23:18:39+09:00",
+    "type": "repost",
+    "source_author": "Eva Vlaardingerbroek",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Ben (39), a Dutch father of five, was murdered last Sunday by three \"teenage boys\". On Saturday he had stood up for his daughter when the same boys harassed her.\n\nThe next day, they took revenge and stabbed Ben several times. He tried to escape in his car, but lost control and crashed into a house, dying from his stab wounds and blood loss.\n\nThe media are completely silent about the suspects' background. That tells us enough. Things like this, these types of retaliation killings, didn't used to happen here. \n\nA father who does what every father should do, standing up for his daughter, pays for it with his life in Europe 2026; because some pieces of shit think they have the right to rob five Dutch children and a wife of their beloved husband and father, just because he reprimanded them. \n\nHow many more times is all I can ask. \n\nRest in peace, Ben. You died a hero standing up for your child, but this should never have happened to you. We will fight for you with @SaveEuropeAct. \n\nHere’s the GoFundMe started by his friends to cover the funeral costs and to support his wife and children: \n\nhttps://t.co/jz1hJi3CAG",
+    "body_ja": "5人の子どもの父親だった39歳のオランダ人、ベンは、先週の日曜日に3人の十代の少年とされる者たちによって殺害された。\n土曜日、同じ少年たちがベンの娘に嫌がらせをした際、ベンは娘を守るために彼らに立ち向かっていた。\n\n翌日、彼らは報復としてベンを何度も刺した。\nベンは車で逃げようとしたが、制御を失って家に衝突し、刺し傷と出血によって亡くなった。\n\nメディアは容疑者たちの背景について完全に沈黙している。\nそれだけで十分にわかる。\nこのようなこと、こうした種類の報復殺人は、以前はここでは起きていなかった。\n\n2026年のヨーロッパでは、父親なら誰もがすべきことをし、娘を守るために立ち向かった父親が、その代償として命を奪われる。\n自分たちが叱られたというだけで、5人のオランダ人の子どもと妻から、愛する夫であり父親である人を奪う権利があると、ど畜生どもが思い込んでいるからだ。\n\nあと何回繰り返されればいいのか、と私は問うことしかできない。\n\n安らかに眠れ、ベン。\nあなたは子どもを守って英雄として亡くなったが、こんなことは決してあなたに起きてはならなかった。\n私たちは@SaveEuropeActとともに、あなたのために戦う。\n\n以下は、葬儀費用をまかない、彼の妻と子どもたちを支援するために、彼の友人たちが始めたGoFundMeだ。",
+    "note_ja": "※ リポスト元のEva Vlaardingerbroek の投稿には画像が2枚付いている。\n1枚目は、屋外で赤い花の模様が入った紺色のTシャツを着て、笑顔を見せている男性の写真だ。\n読める文字はない。\n2枚目は、家の壊れた窓に衝突している白い車を、消防隊員が見ている夜の写真だ。\n車のナンバープレートとごみ箱に印が見えるが、文字ははっきり読み取れない。\n\nリンク先のGoFundMeの見出しは、ベンのために、彼の妻と5人の子どもたちを支援してください、だ。\n説明文は、ベンと彼の妻、5人の子どもたちのために、みんなで力を合わせましょう、だ。\n愛するベンが無意味な暴力によってあまりにも早く命を奪われ、深い悲しみと信じられない思いの中で別れを告げなければならなかった、という内容が続いている。\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hax6k04XcAA7S-V.jpg",
+        "source_label": "リポスト元のEva Vlaardingerbroekの投稿の画像",
+        "width": 1199,
+        "height": 674
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hax6k03XgAAVdfp.jpg",
+        "source_label": "リポスト元のEva Vlaardingerbroekの投稿の画像",
+        "width": 1195,
+        "height": 1200
+      }
+    ]
+  },
+  {
+    "id": "2138279051252957429",
+    "elon_url": "https://x.com/elonmusk/status/2138279051252957429",
+    "created_at_jst": "2026-12-30T23:20:27+09:00",
+    "type": "repost",
+    "source_author": "Tesla Thailand",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "FSD(Supervised)* V14 เร็ว ๆ นี้ที่ประเทศไทย🇹🇭",
+    "body_ja": "まもなくタイで、監視付きFSD* V14が登場する。🇹🇭",
+    "note_ja": "※ リポスト元はタイ語の投稿だ。\n原文ではFSDの製品名の後にアスタリスクが付いているが、それに対応するカードや脚注は確認できなかった。\n\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#FSD",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
