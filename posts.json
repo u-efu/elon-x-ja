@@ -39081,5 +39081,32 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2138304895585329153",
+    "elon_url": "https://x.com/elonmusk/status/2138304895585329153",
+    "created_at_jst": "2026-12-31T01:03:09+09:00",
+    "type": "reply",
+    "source_author": "DogeDesigner",
+    "elon_text_en": "@cb_doge No, we now have over 1.2M Blackwells, of which 1M are GB300s, operational",
+    "elon_text_ja": "いや、今では120万基を超えるブラックウェルが稼働していて、そのうち100万基がGB300だ。",
+    "source_text_en": "BREAKING: SpaceXSI’s Colossus 2 ranks #1 among 102 AI data centers worldwide, with nearly 45% more computing power than OpenAI’s Stargate.\n\nIn its December 30 update, Epoch AI estimates that the Memphis facility alone has the computing power of 1.475 million NVIDIA H100 GPUs. https://t.co/Ax86SjAmS4",
+    "body_ja": "",
+    "note_ja": "※ 返信先のDogeDesigner の投稿は次のとおり。\n速報、スペースXSIのコロッサス2は、世界のAIデータセンター102か所の中で1位となり、オープンAIのスターゲートより計算能力が45％近く高い。\nEpoch AIは12月30日の更新で、メンフィスの施設だけで、エヌビディアのH100 GPU147万5000基分の計算能力があると推定している。\n\n返信先の投稿には画像が1枚付いている。\nスペースXSIとEpoch AIのロゴがあり、計算能力によるAIデータセンターの順位を示した横棒グラフだ。\n時間軸は2023年第1四半期から2030年第1四半期までで、現在の2026年12月30日を示している。\n横軸はH100換算の計算能力で、0、100万、200万の目盛りがある。\n上から順に次のとおり。\nコロッサス2。\nオープンAI スターゲート アビリーン。\nメタ プロメテウス。\nアンソロピックとアマゾン ニューカーライル。\nマイクロソフト フェアウォーター アトランタ。\nグーグル プライアー北部。\nデイワン ヌサジャヤ。\nデイワン ケンパス。\nマイクロソフト フェアウォーター ウィスコンシン。\nグーグル フォートウェイン。\nグーグル コロンバス。\nグーグル ニューオールバニー。\nアンソロピック レイクマリナー。\nグーグル メサ。\nグーグル レッドオーク。\nコロッサス1。\nグーグル カウンシルブラフス東部。\nオープンAI スターゲート アラブ首長国連邦。\nコアウィーブ デントン テキサス。\nQTS リッチモンド1。\n図の下には、比較として、xAIは8万基のH100 GPUを使ってグロック3を学習させたと書かれている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スペースXSI",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hay14CcbUAAVOV-.jpg",
+        "source_label": "返信先のDogeDesignerの投稿の画像",
+        "width": 2048,
+        "height": 2048
+      }
+    ]
   }
 ]
