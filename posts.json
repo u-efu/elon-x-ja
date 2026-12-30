@@ -39426,5 +39426,63 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2138323624239284690",
+    "elon_url": "https://x.com/elonmusk/status/2138323624239284690",
+    "created_at_jst": "2026-12-31T02:17:34+09:00",
+    "type": "repost",
+    "source_author": "Jason Crandall",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Tesla vs. Rolls Royce https://t.co/h8ZwNIzT5l",
+    "body_ja": "テスラ対ロールス・ロイス。",
+    "note_ja": "※ リポスト元のJason Crandall の投稿には約3分の動画が付いている。\n動画の内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#ロールスロイス",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138270816827551744/vid/avc1/720x1280/OPrhw4MXRRCl1HJv.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138270816827551744/img/r3tZ8-_taihw-BP9.jpg",
+        "source_label": "リポスト元のJason Crandallの投稿の動画",
+        "duration_ms": 181033,
+        "width": 1080,
+        "height": 1920
+      }
+    ]
+  },
+  {
+    "id": "2138323924622471443",
+    "elon_url": "https://x.com/elonmusk/status/2138323924622471443",
+    "created_at_jst": "2026-12-31T02:18:46+09:00",
+    "type": "quote",
+    "source_author": "Jason Crandall",
+    "elon_text_en": "Tesla vs other cars is like smartphone vs flip phone https://t.co/LG0JFbWaWQ",
+    "elon_text_ja": "テスラと他の車の違いは、スマートフォンと折りたたみ式携帯電話の違いのようなものだ。",
+    "source_text_en": "Tesla vs. Rolls Royce https://t.co/h8ZwNIzT5l",
+    "body_ja": "",
+    "note_ja": "※ 引用されているJason Crandall の投稿は次のとおり。\nテスラ対ロールス・ロイス。\n\nその投稿には約3分の動画が付いている。\n動画の内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#ロールスロイス",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138270816827551744/vid/avc1/720x1280/OPrhw4MXRRCl1HJv.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138270816827551744/img/r3tZ8-_taihw-BP9.jpg",
+        "source_label": "引用元のJason Crandallの投稿の動画",
+        "duration_ms": 181033,
+        "width": 1080,
+        "height": 1920
+      }
+    ]
   }
 ]
