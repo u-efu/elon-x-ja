@@ -39108,5 +39108,66 @@
         "height": 2048
       }
     ]
+  },
+  {
+    "id": "2138306213955723468",
+    "elon_url": "https://x.com/elonmusk/status/2138306213955723468",
+    "created_at_jst": "2026-12-31T01:08:23+09:00",
+    "type": "repost",
+    "source_author": "Adam Lowisz X Meetup 🇺🇸🇵🇱🇪🇺🇬🇧🇺🇦",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok Bot is worth every penny and it is only getting smarter with time. It can automate large parts of a business. https://t.co/eB93wPwzks",
+    "body_ja": "グロックボットには、払ったお金に十分見合う価値がある。\nしかも、時間とともにますます賢くなっている。\n事業の大部分を自動化できる。",
+    "note_ja": "※ リポスト元の投稿が引用しているBrady Jolly の投稿は次のとおり。\n昨日、グロックボットが私たちの会社の給与計算をすべて行った。\n従業員90人分、総額22万ドルだ。\nすべて処理したうえで、経理責任者に確認用の報告書を渡した。\n最初の処理で間違いは一つもなかった。\n彼女の作業時間を約6時間節約できた。\nまさに革命的だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロックボット",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2138307473333158011",
+    "elon_url": "https://x.com/elonmusk/status/2138307473333158011",
+    "created_at_jst": "2026-12-31T01:13:24+09:00",
+    "type": "quote",
+    "source_author": "Not the Bee",
+    "elon_text_en": "🤨 https://t.co/i3C5Y43O2Y",
+    "elon_text_ja": "🤨",
+    "source_text_en": "Nick Shirley revisits Somali \"daycares\" that got shut down for fraud, finds some have reopened and others have guys with guns (still no kids)\nhttps://t.co/2moeZTEzsp",
+    "body_ja": "",
+    "note_ja": "※ 引用されているNot the Bee の投稿は次のとおり。\nニック・シャーリーが、不正行為によって閉鎖されたソマリア系のいわゆる保育施設を再び訪れたところ、いくつかの施設は再開しており、別の施設には銃を持った男たちがいたが、相変わらず子どもはいなかった。\n\nその投稿からリンクされているNot the Bee の記事の見出しも、上記の投稿と同じ文だ。\n記事の説明文は、ソマリアの海賊たちはほとんど手間をかけていないのに、それでも私たちから数十億ドルを盗んでいる、だ。",
+    "hashtags": [],
+    "sensitive": true
+  },
+  {
+    "id": "2138307869640663470",
+    "elon_url": "https://x.com/elonmusk/status/2138307869640663470",
+    "created_at_jst": "2026-12-31T01:14:58+09:00",
+    "type": "repost",
+    "source_author": "Tesla Owners Silicon Valley",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Tony Fadell on Elon Musk: \"You have to just be absolutely in awe of what he has been able to manifest in this world and change the whole auto industry.\"\n\nHe knows how hard it is to launch a product that reshapes an industry. He's watched @elonmusk do it with cars while many people said it couldn't be done. https://t.co/78ISkQwS5y",
+    "body_ja": "イーロン・マスクについてのトニー・ファデルの言葉。\n彼がこの世に実現できたこと、そして自動車業界全体を変えたことに、ただただ驚嘆するしかない。\n\n彼は、業界を一変させる製品を世に出すことがどれほど難しいかを知っている。\n多くの人が実現は不可能だと言う中、@elonmusk が自動車でそれを成し遂げたのを見てきた。",
+    "note_ja": "※ リポスト元のTesla Owners Silicon Valley の投稿には約40秒の動画が付いている。\n動画の内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#自動車業界",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/ext_tw_video/2138301236684214272/pu/vid/avc1/720x1280/LYKRWNteQ6QDR_o0.mp4?tag=14",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2138301236684214272/pu/img/2m-oFpqeTuxIkF7w.jpg",
+        "source_label": "リポスト元のTesla Owners Silicon Valleyの投稿の動画",
+        "duration_ms": 40400,
+        "width": 1080,
+        "height": 1920
+      }
+    ]
   }
 ]
