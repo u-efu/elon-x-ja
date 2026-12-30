@@ -39693,5 +39693,42 @@
         "height": 608
       }
     ]
+  },
+  {
+    "id": "2138370175477170401",
+    "elon_url": "https://x.com/elonmusk/status/2138370175477170401",
+    "created_at_jst": "2026-12-31T05:22:33+09:00",
+    "type": "repost",
+    "source_author": "DogeDesigner",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "2023:\nThe New York Times said 𝕏 was unlikely to survive under Elon Musk.\n\n2026:\n• New all-time usage records • #1 news app in 150+ countries • World’s 6th most-visited website • Nearly 40% increase in time spent per user in the US this year • Record creator payouts • Empowering citizen journalism worldwide\n\n𝕏 didn’t just survive. It’s thriving.\n\nNY Times is truly the worst.",
+    "body_ja": "2023年。\nニューヨーク・タイムズは、Xがイーロン・マスクのもとで存続する可能性は低いと述べた。\n\n2026年。\n• 利用状況が史上最高を更新。\n• 150か国以上でニュースアプリ1位。\n• 世界で6番目にアクセス数の多いウェブサイト。\n• 今年、アメリカでユーザー1人あたりの利用時間が約40％増加。\n• クリエイターへの支払い額が過去最高。\n• 世界中の市民ジャーナリズムを後押し。\n\nXは生き残っただけではない。\n繁栄している。\n\nニューヨーク・タイムズは本当に最悪だ。",
+    "note_ja": "※ リポスト元はDogeDesigner の投稿で、ニューヨーク・タイムズの記事を表示した画像が1枚付いている。\n画像の内容は次のとおり。\nニューヨーク・タイムズ。\n週1ドルで購読。\n論説。\nポール・クルーグマン。\nツイッター、いや、Xはイーロン・マスクのもとで生き残れるのか。\n2023年10月19日。\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaznsJya4AA7Gn_.jpg",
+        "source_label": "リポスト元のDogeDesignerの投稿の画像",
+        "width": 914,
+        "height": 706
+      }
+    ]
+  },
+  {
+    "id": "2138370332847153632",
+    "elon_url": "https://x.com/elonmusk/status/2138370332847153632",
+    "created_at_jst": "2026-12-31T05:23:11+09:00",
+    "type": "repost",
+    "source_author": "DogeDesigner",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Open your eyes, New York Times lies.",
+    "body_ja": "目を覚ませ、ニューヨーク・タイムズは嘘をつく。",
+    "note_ja": "※ リポスト元はDogeDesigner の投稿。\n原文は語尾が韻を踏んでいる。",
+    "hashtags": [],
+    "sensitive": true
   }
 ]
