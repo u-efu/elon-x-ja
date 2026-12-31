@@ -40669,5 +40669,55 @@
         "height": 1080
       }
     ]
+  },
+  {
+    "id": "2138523654501683429",
+    "elon_url": "https://x.com/elonmusk/status/2138523654501683429",
+    "created_at_jst": "2026-12-31T15:32:25+09:00",
+    "type": "quote",
+    "source_author": "DJ",
+    "elon_text_en": "It’s that good https://t.co/J1GykSPcVx",
+    "elon_text_ja": "それほどすごいんだ。",
+    "source_text_en": "My Grok Bots began looking into a network issue that’s been plaguing my home for years. After running some tests, my Bot discovered it was packet loss originating from a bad Fios ONT box outside our house. The Bot called Verizon, relayed and escalated the issue, then booked the appointment. Today, the tech arrived and replaced the box, for free. \n\nWe finally have stable internet after years of dealing with varying degrees of human troubleshooting! \n\nThanks Grok Bot!",
+    "body_ja": "",
+    "note_ja": "※ 引用元のDJの投稿は次のとおり。\n私のグロックボットたちは、何年も自宅を悩ませてきたネットワークの問題を調べ始めた。\nいくつかのテストを実行した後、ボットは、原因が家の外にあるファイオスの光回線終端装置の故障によるパケット損失だと突き止めた。\nボットはベライゾンに電話して問題を伝え、上位の担当者に対応を求め、その後、訪問の予約をした。\n今日、技術者が来て、その装置を無償で交換してくれた。\n\n何年もの間、精度にばらつきのある人間のトラブル対応に悩まされてきたが、ついに安定したインターネットを手に入れた。\n\nありがとう、グロックボット。\n\n引用元の投稿には画像が1枚付いている。\nハイスコア。\nダウンロードは858Mbps。\nアップロードは270Mbps。\n続ける。\n過去の結果を見る。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロックボット",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Haz9kA5WAAAyo2a.jpg",
+        "source_label": "引用元のDJの投稿の画像",
+        "width": 1341,
+        "height": 1242
+      }
+    ]
+  },
+  {
+    "id": "2138525063775436982",
+    "elon_url": "https://x.com/elonmusk/status/2138525063775436982",
+    "created_at_jst": "2026-12-31T15:38:01+09:00",
+    "type": "reply",
+    "source_author": "John Cleese",
+    "elon_text_en": "@JohnCleese 🎯😂",
+    "elon_text_ja": "🎯😂",
+    "source_text_en": "Best laugh of the day https://t.co/UFmlYz8Etq",
+    "body_ja": "",
+    "note_ja": "※ 返信先のJohn Cleeseの投稿は次のとおり。\n今日一番笑えた。\n\nその投稿が引用しているMark Curtisの投稿は次のとおり。\n間違いなく史上最高の見出しだ。\n\nその投稿には画像が1枚付いている。\n2018年3月26日のテレグラフ紙、@Telegraphの投稿のスクリーンショットだ。\nBBCの記者が、子どもたちにフェイクニュースの見分け方を教える予定。\nBBCの記者が学校を訪れ、子どもたちにフェイクニュースの見分け方を教えることになっている。\n画像にはBBCのロゴが入った建物が写っている。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Haxg1PYX0AATMcH.jpg",
+        "source_label": "返信先の投稿が引用しているMark Curtisの投稿の画像",
+        "width": 1078,
+        "height": 1158
+      }
+    ]
   }
 ]
