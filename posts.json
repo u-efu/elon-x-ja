@@ -40859,5 +40859,34 @@
         "height": 468
       }
     ]
+  },
+  {
+    "id": "2138675802698912212",
+    "elon_url": "https://x.com/elonmusk/status/2138675802698912212",
+    "created_at_jst": "2027-01-01T01:37:00+09:00",
+    "type": "repost",
+    "source_author": "Harley Finkelstein",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "“The test of friendship is who supports you when the chips are down and the times are tough and everyone’s against you. That’s a real friend, and that’s you, Ron.”\n\nThat’s @elonmusk on @RonBaronAnalyst, an early backer and one of his most important partners at @Tesla and @SpaceX.\n\nTo close out 2026, we sat down with Ron. Two generations ago, his family sold shoes from a pushcart on the Lower East Side.\n\nStories like his are why we built @BigShotPodcast.\n\nThe full episode is out now.",
+    "body_ja": "友情の試金石は、状況が苦しく、時代が厳しく、誰もが自分に敵対しているときに、誰が支えてくれるかだ。\nそれこそが本当の友人で、ロン、それが君だ。\n\nこれは、イーロン・マスクがロン・バロンについて語った言葉だ。\nロン・バロンは初期の支援者で、テスラとスペースXにおける最も重要なパートナーの一人だ。\n\n2026年を締めくくるにあたり、私たちはロンと対談した。\n2世代前、彼の家族はロウアー・イースト・サイドで手押し車から靴を売っていた。\n\n彼のような物語こそ、私たちがビッグ・ショット・ポッドキャストを始めた理由だ。\n\n全編が公開中だ。",
+    "note_ja": "※ リポスト元はハーレー・フィンケルスタインの投稿だ。\n\n約60秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#スペースX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138654913324544000/vid/avc1/1280x720/J7zZ_T4iEFjrPlpj.mp4",
+        "preview_image_url": "https://pbs.twimg.com/media/Ha4H2o4b0AAzlUD.jpg",
+        "source_label": "リポスト元のHarley Finkelsteinの投稿の動画",
+        "duration_ms": 59907,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
