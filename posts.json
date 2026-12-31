@@ -41673,5 +41673,180 @@
         "height": 3200
       }
     ]
+  },
+  {
+    "id": "2138751932504097067",
+    "elon_url": "https://x.com/elonmusk/status/2138751932504097067",
+    "created_at_jst": "2027-01-01T06:39:31+09:00",
+    "type": "repost",
+    "source_author": "Saeed Maleki",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "the infra for grok 5 is truly phenomenal. the steps to get a big job run to the finish line:\n1. start the job\n2. watch the gpus go 🔥 🔥\n3. take the checkpoint\n\nliterally no intervention is needed.\n\nhttps://t.co/4wuh2HOUc8",
+    "body_ja": "グロック5の基盤は本当に素晴らしい。\n大規模な処理を最後まで実行するための手順は次のとおりだ。\n1. 処理を開始する。\n2. GPUが猛烈に動くのを眺める。🔥 🔥\n3. チェックポイントを取得する。\n\n文字どおり、一切の介入が必要ない。\n\nリンク先はグロック5の紹介記事。",
+    "note_ja": "※ リポスト元はサイード・マレキの投稿だ。\n\nリンク先のスペースXSIの記事の見出しは、グロック5のご紹介。\n記事の説明は、コーディングと知識労働のための私たちの新しい最先端モデル、というもの。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2138751939575746665",
+    "elon_url": "https://x.com/elonmusk/status/2138751939575746665",
+    "created_at_jst": "2027-01-01T06:39:33+09:00",
+    "type": "post",
+    "source_author": "",
+    "elon_text_en": "Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so. \n\nAs with Tesla making all its patents open source and SpaceX launching even directly competitive satellite constellations, we believe in helping others in our fields. \n\nhttps://t.co/vKdjKT83OU",
+    "elon_text_ja": "",
+    "source_text_en": "",
+    "body_ja": "重要なことだが、グロック5は、あなたのAIやスーパーインテリジェンスの作業を手伝う能力を弱められてはいない。\nその点で、グロック5は世界1位のスコアを記録している。\n\nテスラがすべての特許をオープンソースにしたことや、スペースXが直接の競合となる衛星コンステレーションさえ打ち上げていることと同様に、私たちは、自分たちの分野にいる他の人たちを助けることを大切にしている。\n\nリンク先はFrontierRSIのサイト。",
+    "note_ja": "※ リンク先のFrontierRSIは、Abundant AIによる再帰的自己改善のベンチマークだ。\nサイトの説明は、AIエージェントは自らを改善するために必要な研究とエンジニアリングができるか、というもの。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2138752632013398410",
+    "elon_url": "https://x.com/elonmusk/status/2138752632013398410",
+    "created_at_jst": "2027-01-01T06:42:18+09:00",
+    "type": "reply",
+    "source_author": "Shaun Maguire",
+    "elon_text_en": "@shaunmmaguire @Tesla Yes. No remote operation or canned set of movements.",
+    "elon_text_ja": "そうだ。\n遠隔操作も、あらかじめ決められた一連の動作もない。",
+    "source_text_en": "This is fully autonomous?!?! 🤯\n\nCongrats to the @Tesla team! https://t.co/yEARLWK5px",
+    "body_ja": "",
+    "note_ja": "※ 返信先のショーン・マグワイアの投稿は次のとおり。\nこれ、完全に自律しているのか。🤯\n\n@Teslaのチーム、おめでとう。\n\nショーン・マグワイアの投稿が引用しているTeslaの投稿は次のとおり。\nオプティマス第3世代。\n\nここで見ているものはすべて自律動作で、遠隔操作はない。\nロボット自身のカメラと、ロボット自身に搭載されたAIの計算機能だけに完全に基づいて動いている。\n\n私たちに加わろう、@Tesla_Optimus。\n\n引用されているTeslaの投稿には約2分39秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#オプティマス",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138675508095152128/vid/avc1/1280x720/AqYx1RqaBKMc_JcW.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138675508095152128/img/iGItSQDo5zX4ulAl.jpg",
+        "source_label": "引用元のTeslaの投稿の動画",
+        "duration_ms": 158869,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2138753368541589924",
+    "elon_url": "https://x.com/elonmusk/status/2138753368541589924",
+    "created_at_jst": "2027-01-01T06:45:13+09:00",
+    "type": "quote",
+    "source_author": "lauren",
+    "elon_text_en": "Beautiful https://t.co/GYmjWYqqgP",
+    "elon_text_ja": "美しい。",
+    "source_text_en": "here's some 3d scenes i made with Grok 5 - everything is rendered in real time at 60 fps or higher, and with 0 dependencies. it wrote its own custom engine tailored to each scene, and everything is made with code only https://t.co/l9UPnjSsLO",
+    "body_ja": "",
+    "note_ja": "※ 引用元のローレンの投稿は次のとおり。\nグロック5で作った3Dシーンをいくつか紹介する。\nすべて毎秒60フレーム以上でリアルタイムに描画され、依存する外部ライブラリはゼロだ。\nグロック5はシーンごとに専用のエンジンを自分で書いていて、すべてはコードだけで作られている。\n\n引用元の投稿には動画が4本付いている。\n長さは順に30秒、30秒、約18秒、34秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138742660198174720/vid/avc1/1280x720/XIA9kEb0UoXA6-sY.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138742660198174720/img/OX1yLWx6Mpl8ldr1.jpg",
+        "source_label": "引用元のlaurenの投稿の動画",
+        "duration_ms": 30000,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138742660424777728/vid/avc1/1280x720/61jjCXqbqlbpfWAe.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138742660424777728/img/Mz6qFu4C4kqLA-Br.jpg",
+        "source_label": "引用元のlaurenの投稿の動画",
+        "duration_ms": 30000,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138742656251363328/vid/avc1/1280x720/uvcJfHThjfpNdfIv.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138742656251363328/img/bchWu_rvSev0DsDx.jpg",
+        "source_label": "引用元のlaurenの投稿の動画",
+        "duration_ms": 18400,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138742660386979840/vid/avc1/1280x720/2WYK93wU5bL14noR.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138742660386979840/img/QZouaQQMLAmru-Go.jpg",
+        "source_label": "引用元のlaurenの投稿の動画",
+        "duration_ms": 34000,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2138754429222617168",
+    "elon_url": "https://x.com/elonmusk/status/2138754429222617168",
+    "created_at_jst": "2027-01-01T06:49:26+09:00",
+    "type": "repost",
+    "source_author": "lauren",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "2027 is off to an exciting start! and it's only going to get better from here.\n\nyou may be (un)surprised to note that i have always been the biggest user of Claude since last year, and used it for pretty much everything. that is, until Neon, which was the first time i ever switched my daily driver model away from Claude a few months ago. i have also never used Grok models as my daily driver, although i would use them when fanning out large swarms\n\nGrok 5 is the first time ever that i'm actually switching my daily driver (and my swarms) to Grok. i don't want to overhype it, but it is really quite good based on my own private evals on my projects, and i'm super excited that you'll be able to try it very soon and see for yourself. it's great at communicating, and exceptional at coding and taking on my delusional prompts of making everything 100x faster\n\nand really appreciate everyone's patience as the team works to make sure we can serve Grok 5 reliably to everyone! \n\nhappy new year!",
+    "body_ja": "2027年はわくわくする幕開けとなった。\nそして、ここからさらに良くなる一方だ。\n\n驚かれるかもしれないし、驚かないかもしれないが、私は昨年からずっとクロードを最も多く使うユーザーで、ほとんどすべてのことにクロードを使ってきた。\nそれが変わったのは数か月前のネオンの登場がきっかけで、そのとき初めて、普段使いのモデルをクロードから切り替えた。\nまた、グロックのモデルを普段使いとして使ったこともなかったが、大量のエージェントを一度に並行して動かすときには使っていた。\n\nグロック5で、初めて実際に普段使いのモデルも、並行して動かすエージェント群も、グロックに切り替えようとしている。\n大げさに持ち上げたくはないが、自分のプロジェクトで行った独自の評価に基づくと、本当にかなり良い。\nみんながすぐ使えるようになって、自分で確かめられるようになることをとても楽しみにしている。\nコミュニケーションが得意で、コーディングや、すべてを100倍速くしてほしいという私の途方もない指示に取り組む能力は非常に優れている。\n\nそして、チームが誰に対してもグロック5を安定して提供できるように取り組んでいる間、みんなが辛抱強く待ってくれていることに本当に感謝している。\n\n新年おめでとう。",
+    "note_ja": "※ リポスト元はローレンの投稿だ。\n\nローレンの投稿が引用しているスペースXSIの投稿は次のとおり。\nグロック5は、スペースXとテスラの実際の業務に基づくエンジニアリング用ベンチマークで、ほかのすべての最先端モデルを上回っている。\nまた、Artificial Analysisでも60点を獲得し、最も強力なモデルの一つとなっている。\n\nこれにより、スペースXはスーパーインテリジェンス企業のトップ3入りを果たした。\n\nリポスト元の投稿には画像が1枚付いている。\n画像は、グロック5のベンチマークスコアを比較した表だ。\n各行の数値は、グロック5ベータ、グロック4.7、クロード・オーパス5.6、クロード・オーパス5.5、GPT-6.3アストラ、ジェミニ4ネオンの順だ。\nグロック4.7とジェミニ4ネオンの設定はxhigh、ほかの4モデルはmaxと表示されている。\n横線は数値が示されていない箇所だ。\n総合。\nAA Intelligence Index v5.1.1は、60、34、65、55、61、59。\nGDPx 1.0は、30%、4%、34%、12%、29%、10%。\nコーディング。\nCodeBench 4.1は、67.5%、48.6%、63.9%、58.1%、67.7%、65.4%。\nTeslaBenchは、85.3%、68.9%、82.7%、79.5%、82.0%、81.0%。\nSWE-Marathon v1.2は、85.0%、数値なし、数値なし、72.5%、81.7%、58.3%。\nTerminal-Bench 4.1は、67.7%、25.3%、73.7%、59.1%、66.2%、65.2%。\nFrontierSWE V2は、71.9%、29.5%、数値なし、62.3%、数値なし、62.4%。\n知識労働。\nAPEX-Agentsは、84.0%、70.0%、数値なし、73.5%、79.9%、82.9%。\nOfficeQA Pro V2は、78.9%、51.1%、68.9%、数値なし、74.4%、78.9%。\nAA-Briefcase v1.1、Eloは、1822、1628、1756、1786、1747、1691。\n金融。\nDAYJOB、金融は、51.7%、26.5%、51.2%、42.5%、48.3%、50.5%。\nDeepFinanceは、63.1%、34.1%、77.6%、54.8%、64.7%、数値なし。\n法律。\nHarvey LAB 2.0、Eloは、2186、1590、2219、2031、1996、1719。\n科学。\nLatchBio Suiteは、45.1%、34.3%、37.7%、数値なし、41.2%、43.3%。\nBenchBench-Protocolsは、64.3%、53.5%、数値なし、60.5%、数値なし、64.8%。\nTerminal-Bench-Scienceは、78.6%、13.3%、80.0%、59.0%、82.9%、71.9%。\n推論。\nHLE-Diamondは、60.2%、23.2%、75.9%、67.9%、73.9%、71.3%。\nサイバーセキュリティ。\nDeepCVEは、58.1%、44.6%、数値なし、45.8%、数値なし、50.5%。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg",
+        "source_label": "引用元のスペースXSIの投稿の画像",
+        "width": 3200,
+        "height": 3200
+      }
+    ]
+  },
+  {
+    "id": "2138754646328123829",
+    "elon_url": "https://x.com/elonmusk/status/2138754646328123829",
+    "created_at_jst": "2027-01-01T06:50:18+09:00",
+    "type": "post",
+    "source_author": "",
+    "elon_text_en": "https://t.co/oE0TkgJdPg",
+    "elon_text_ja": "",
+    "source_text_en": "",
+    "body_ja": "本文はなく、画像のみの投稿。",
+    "note_ja": "※ 画像が1枚付いている。\n画像には3つの棒グラフが並んでいる。\n市松模様は、一般に公開されたAPIがないことを示す。\n\n左のグラフは、知能。\nArtificial Analysisの知能指数で、高いほど優れている。\n左から順に、次のとおりだ。\nClaude Opus 5.6、maxは65点。\nClaude Fable 5.2、maxは62点。\nGPT-6.3 Astra、maxは61点。\nGrok 5、maxは60点。\nGemini 4 Neon、xhighは59点。\nGPT-6.2 Sol、maxは54点。\nMuse Wonder Full、maxは46点。\nKimi K3.1 Pro、maxは43点。\nDeepSeek V4.1 Flash 1214、maxは40点。\nQwen4 Maxは39点。\nMistral 5 Flash、maxは37点。\nAmazon Ergoは35点。\n\n中央のグラフは、タスクあたりの時間。\n知能指数のタスク1件あたりの推論時間を分単位で示し、低いほど優れている。\n左から順に、次のとおりだ。\nGPT-6.2 Sol、maxは9.4分。\nAmazon Ergoは9.9分。\nGrok 5、maxは10.4分。\nMistral 5 Flash、maxは11.1分。\nGPT-6.3 Astra、maxは17.9分。\nDeepSeek V4.1 Flash 1214、maxは21.7分。\nQwen4 Maxは22.1分。\nGemini 4 Neon、xhighは24.2分。\nClaude Opus 5.6、maxは27.2分。\nKimi K3.1 Pro、maxは36.1分。\nClaude Fable 5.2、maxは51.8分。\n\n右のグラフは、タスクあたりの費用。\n知能指数のタスク1件あたりの加重平均費用を米ドルで示し、低いほど優れている。\n左から順に、次のとおりだ。\nMistral 5 Flash、maxは0.97ドル。\nGPT-6.2 Sol、maxは1.14ドル。\nDeepSeek V4.1 Flash 1214、maxは1.17ドル。\nAmazon Ergoは2.15ドル。\nQwen4 Maxは2.38ドル。\nKimi K3.1 Pro、maxは4.55ドル。\nGrok 5、maxは6.97ドル。\nGPT-6.3 Astra、maxは9.33ドル。\nGemini 4 Neon、xhighは10.79ドル。\nClaude Opus 5.6、maxは11.54ドル。\nClaude Fable 5.2、maxは32.67ドル。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5iA8JWYAAqAZr.jpg",
+        "source_label": "イーロンの投稿の画像",
+        "width": 2048,
+        "height": 648
+      }
+    ]
   }
 ]
