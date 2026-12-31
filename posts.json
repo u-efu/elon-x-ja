@@ -41164,5 +41164,59 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2138741684707951046",
+    "elon_url": "https://x.com/elonmusk/status/2138741684707951046",
+    "created_at_jst": "2027-01-01T05:58:48+09:00",
+    "type": "repost",
+    "source_author": "Artificial Analysis",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models\n\nGrok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning\n\nCongratulations to @spacexai and @ElonMusk on the release!\n\nKey takeaways\n\n➤ Grok 5 ranks #1 on AA-Briefcase: Grok 5 (max) scores 1822 Elo on AA-Briefcase, our benchmark for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 (max)\n\n➤ Significantly improved Intelligence per dollar over Grok 4.7: At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)\n\n➤ The biggest gains come in terminal use: Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, substantial improvements over 13% and 25% for Grok 4.7 (xhigh)\n\n➤ Grok 5 is transparent and informative: Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%\n\nModel details\n\n➤ Context window: 500K tokens\n\n➤ Pricing: Split between standard ($2 input, $0.20 cached, $6 output / 1M tokens) and long context (>256K tokens; $4 input, $0.40 cached, $12 output / 1M tokens)\n\n➤ Cache discount: Increased from 75% for Grok 4.7 to 90% for Grok 5\n\n➤ Effort levels: low, medium, high, and max\n\n➤ Availability: Grok 5 is currently available upon request on the @spacexai platform",
+    "body_ja": "グロック5は、Artificial Analysisの知能指数で60点を獲得した。\nこれはジェミニ4ネオンのxhigh設定と同水準で、グロック5を上回るのはアンソロピックとオープンAIのモデルだけだ。\n\nグロック5は、知能指数でグロック4.7から25ポイント上昇した。\n自律的に作業を進める知識労働、コーディング、科学的推論で高い性能を示している。\n\n@spacexaiと@ElonMusk、公開おめでとう。\n\n主なポイント\n\n➤ グロック5はAA-Briefcaseで1位。\nグロック5のmax設定は、自律的に作業を進める知識労働を評価する私たちのベンチマーク、AA-Briefcaseで1822 Eloを記録し、クロード・ソネット5.5のmax設定をわずかに上回った。\n\n➤ グロック4.7に比べて、1ドルあたりの知能が大幅に向上。\nlow、high、および各モデルの最高の推論負荷設定において、グロック5はグロック4.7より知能指数が20〜26ポイント高い一方、タスクあたりの費用は52〜89%低い。\nグロック5のhigh設定とmax設定はどちらも60点で、high設定のタスクあたりの費用は57%安く、6.97ドルに対して2.98ドルだ。\n\n➤ 最も大きく向上したのはターミナル操作。\nグロック5のmax設定は、Terminal-Bench-Scienceで79%、Terminal-Bench 4.1で68%を記録した。\nグロック4.7のxhigh設定のそれぞれ13%と25%から大幅に向上している。\n\n➤ グロック5は透明性が高く、情報も豊富。\nグロック5はAA-PersonalityBenchで、透明性が上位1%、情報の豊富さが上位18%に入る。\nまた、AA-Omniscienceでのハルシネーション率は6%で、最も低い部類に入る。\n\nモデルの詳細\n\n➤ コンテキストウィンドウは50万トークン。\n\n➤ 料金は、標準と長いコンテキストの2種類に分かれている。\n標準では、100万トークンあたり入力が2ドル、キャッシュが0.20ドル、出力が6ドルだ。\n25万6000トークンを超える長いコンテキストでは、100万トークンあたり入力が4ドル、キャッシュが0.40ドル、出力が12ドルだ。\n\n➤ キャッシュの割引率は、グロック4.7の75%からグロック5では90%に引き上げられた。\n\n➤ 推論負荷の設定は、low、medium、high、max。\n\n➤ 利用状況については、グロック5は現在、@spacexaiのプラットフォームでリクエストに応じて利用できる。",
+    "note_ja": "※ リポスト元はArtificial Analysisの投稿だ。\n\nリポスト元の投稿には画像が1枚付いている。\n画像は、Artificial Analysisの知能指数の棒グラフだ。\nArtificial Analysis Intelligence Index v5.1.1は、AA-Briefcase v1.1、AutomationBench-AA v1.5、Terminal-Bench 4.1、FrontierCode-AA 2.0、AA-Omniscience v1.1、GDPpdf v1.1、HLE-Diamond、FrontierPhysics、Terminal-Bench-Science 0.1の9つの評価で構成されている。\n市松模様は、一般に公開されたAPIがないことを示す。\nグロック4.7からグロック5へ向かう矢印が描かれている。\n左から順に、次のとおりだ。\nClaude Opus 5.6、maxは65点。\nClaude Fable 5.2、maxは62点。\nGPT-6.3 Astra、maxは61点。\nGrok 5、maxは60点。\nGemini 4 Neon、xhighは59点。\nClaude Sonnet 5.6、maxは59点。\nGemini 4 Carbon、highは55点。\nClaude Opus 5.5、maxは55点。\nGPT-6.2 Sol、maxは54点。\nMuse Wonder Full、maxは46点。\nMiniMax-M4、maxは43点。\nKimi K3.1 Pro、maxは43点。\nMuse Wonder、maxは40点。\nDeepSeek V4.1 Flash 1214、maxは40点。\nQwen4は39点。\nGLM-5.4、maxは37点。\nMistral 5 Flash、maxは37点。\nAmazonは35点。\nGrok 4.7、xhighは34点。\nMuse Glimmer 1.5、xhighは31点。\nInkling 2 Smallは28点。\nQwen4 35B A3B、xhighは24点。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg",
+        "source_label": "リポスト元のArtificial Analysisの投稿の画像",
+        "width": 2232,
+        "height": 1036
+      }
+    ]
+  },
+  {
+    "id": "2138741860680306908",
+    "elon_url": "https://x.com/elonmusk/status/2138741860680306908",
+    "created_at_jst": "2027-01-01T05:59:30+09:00",
+    "type": "reply",
+    "source_author": "Artificial Analysis",
+    "elon_text_en": "@ArtificialAnlys The 1M context Grok 5 is cooking and will be released in a few days",
+    "elon_text_ja": "100万トークンのコンテキストに対応するグロック5は、順調に仕上がってきている。\n数日中に公開される。",
+    "source_text_en": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models\n\nGrok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning\n\nCongratulations to @spacexai and @ElonMusk on the release!\n\nKey takeaways\n\n➤ Grok 5 ranks #1 on AA-Briefcase: Grok 5 (max) scores 1822 Elo on AA-Briefcase, our benchmark for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 (max)\n\n➤ Significantly improved Intelligence per dollar over Grok 4.7: At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)\n\n➤ The biggest gains come in terminal use: Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, substantial improvements over 13% and 25% for Grok 4.7 (xhigh)\n\n➤ Grok 5 is transparent and informative: Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%\n\nModel details\n\n➤ Context window: 500K tokens\n\n➤ Pricing: Split between standard ($2 input, $0.20 cached, $6 output / 1M tokens) and long context (>256K tokens; $4 input, $0.40 cached, $12 output / 1M tokens)\n\n➤ Cache discount: Increased from 75% for Grok 4.7 to 90% for Grok 5\n\n➤ Effort levels: low, medium, high, and max\n\n➤ Availability: Grok 5 is currently available upon request on the @spacexai platform",
+    "body_ja": "",
+    "note_ja": "※ 返信先のArtificial Analysisの投稿は次のとおり。\nグロック5は、Artificial Analysisの知能指数で60点を獲得した。\nこれはジェミニ4ネオンのxhigh設定と同水準で、グロック5を上回るのはアンソロピックとオープンAIのモデルだけだ。\n\nグロック5は、知能指数でグロック4.7から25ポイント上昇した。\n自律的に作業を進める知識労働、コーディング、科学的推論で高い性能を示している。\n\n@spacexaiと@ElonMusk、公開おめでとう。\n\n主なポイント\n\n➤ グロック5はAA-Briefcaseで1位。\nグロック5のmax設定は、自律的に作業を進める知識労働を評価する私たちのベンチマーク、AA-Briefcaseで1822 Eloを記録し、クロード・ソネット5.5のmax設定をわずかに上回った。\n\n➤ グロック4.7に比べて、1ドルあたりの知能が大幅に向上。\nlow、high、および各モデルの最高の推論負荷設定において、グロック5はグロック4.7より知能指数が20〜26ポイント高い一方、タスクあたりの費用は52〜89%低い。\nグロック5のhigh設定とmax設定はどちらも60点で、high設定のタスクあたりの費用は57%安く、6.97ドルに対して2.98ドルだ。\n\n➤ 最も大きく向上したのはターミナル操作。\nグロック5のmax設定は、Terminal-Bench-Scienceで79%、Terminal-Bench 4.1で68%を記録した。\nグロック4.7のxhigh設定のそれぞれ13%と25%から大幅に向上している。\n\n➤ グロック5は透明性が高く、情報も豊富。\nグロック5はAA-PersonalityBenchで、透明性が上位1%、情報の豊富さが上位18%に入る。\nまた、AA-Omniscienceでのハルシネーション率は6%で、最も低い部類に入る。\n\nモデルの詳細\n\n➤ コンテキストウィンドウは50万トークン。\n\n➤ 料金は、標準と長いコンテキストの2種類に分かれている。\n標準では、100万トークンあたり入力が2ドル、キャッシュが0.20ドル、出力が6ドルだ。\n25万6000トークンを超える長いコンテキストでは、100万トークンあたり入力が4ドル、キャッシュが0.40ドル、出力が12ドルだ。\n\n➤ キャッシュの割引率は、グロック4.7の75%からグロック5では90%に引き上げられた。\n\n➤ 推論負荷の設定は、low、medium、high、max。\n\n➤ 利用状況については、グロック5は現在、@spacexaiのプラットフォームでリクエストに応じて利用できる。\n\n返信先の投稿には画像が1枚付いている。\n画像は、Artificial Analysisの知能指数の棒グラフだ。\nArtificial Analysis Intelligence Index v5.1.1は、AA-Briefcase v1.1、AutomationBench-AA v1.5、Terminal-Bench 4.1、FrontierCode-AA 2.0、AA-Omniscience v1.1、GDPpdf v1.1、HLE-Diamond、FrontierPhysics、Terminal-Bench-Science 0.1の9つの評価で構成されている。\n市松模様は、一般に公開されたAPIがないことを示す。\nグロック4.7からグロック5へ向かう矢印が描かれている。\n左から順に、次のとおりだ。\nClaude Opus 5.6、maxは65点。\nClaude Fable 5.2、maxは62点。\nGPT-6.3 Astra、maxは61点。\nGrok 5、maxは60点。\nGemini 4 Neon、xhighは59点。\nClaude Sonnet 5.6、maxは59点。\nGemini 4 Carbon、highは55点。\nClaude Opus 5.5、maxは55点。\nGPT-6.2 Sol、maxは54点。\nMuse Wonder Full、maxは46点。\nMiniMax-M4、maxは43点。\nKimi K3.1 Pro、maxは43点。\nMuse Wonder、maxは40点。\nDeepSeek V4.1 Flash 1214、maxは40点。\nQwen4は39点。\nGLM-5.4、maxは37点。\nMistral 5 Flash、maxは37点。\nAmazonは35点。\nGrok 4.7、xhighは34点。\nMuse Glimmer 1.5、xhighは31点。\nInkling 2 Smallは28点。\nQwen4 35B A3B、xhighは24点。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg",
+        "source_label": "返信先のArtificial Analysisの投稿の画像",
+        "width": 2232,
+        "height": 1036
+      }
+    ]
   }
 ]
