@@ -39954,5 +39954,49 @@
     "note_ja": "※ リポスト元はAssociate Attorney General Stanley Woodward, Jr. の投稿。\n\nその投稿が引用しているHans Mahncke の投稿は次のとおり。\n今、次々と暴かれている学術不正は、腐敗した学界の既成勢力が罰を受けずに済む仕組みを解体し、学界を本来の目的に戻す、人生で一度きりの機会だ。\n\n私たちは、この機会をつかみ取らなければならない。\n\nCounterlawfareの新着記事。\n\nリンク先の記事の見出しは、現代において、法的手段を利用した攻撃に対抗する最大の機会、だ。\n説明文は、人工知能の助けを借りて今暴かれつつある学術不正の規模は、人生で一度きりの機会をもたらしている、という内容で、何に立ち向かう機会かという部分で途中で切れている。",
     "hashtags": [],
     "sensitive": true
+  },
+  {
+    "id": "2138455436718211374",
+    "elon_url": "https://x.com/elonmusk/status/2138455436718211374",
+    "created_at_jst": "2026-12-31T11:01:21+09:00",
+    "type": "reply",
+    "source_author": "Marc Benioff",
+    "elon_text_en": "@Benioff @TIME I do!",
+    "elon_text_ja": "読んでいるよ。",
+    "source_text_en": "@elonmusk Drop NY and read @TIME. ❤️ https://t.co/ObCOZMHh6r",
+    "body_ja": "",
+    "note_ja": "※ 返信先のMarc Benioff の投稿は次のとおり。\nニューヨークはやめて、タイムを読んでほしい。❤️\n\nここでのニューヨークは、ニューヨーク・タイムズを指している。\n返信先の投稿には画像が1枚付いている。\nイーロン・マスクを今年の人として取り上げた、2021年12月27日と2022年1月3日のタイム誌の合併号の表紙だ。\n上部に合併号、2021年12月27日、2022年1月3日、今年の人、タイムと書かれ、左下にイーロン・マスク、右下にタイム誌のウェブサイト名が記されている。\n\nその投稿の返信先であるElon Musk の投稿は次のとおり。\nニューヨーク・タイムズは、これまで地球上を汚してきた新聞の中で、本当に最悪のクソみたいな三流新聞だ。\n\nあの新聞の信用は、マイナスとされるのが当然だ。",
+    "hashtags": [
+      "#タイム誌",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha1FgsIaIAALGgX.jpg",
+        "source_label": "返信先のMarc Benioffの投稿の画像",
+        "width": 1537,
+        "height": 2048
+      }
+    ]
+  },
+  {
+    "id": "2138456388376379572",
+    "elon_url": "https://x.com/elonmusk/status/2138456388376379572",
+    "created_at_jst": "2026-12-31T11:05:08+09:00",
+    "type": "repost",
+    "source_author": "Michael Truell",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Allow @Bot to become a customer of your website with a few lines of code.\n\nBots are legitimate, productive, profitable users of the internet. They already spend the equivalent of billions a year on online stores and SaaS, and it will soon be normal to design products to work well for them.\n\nPlease be loud if you run into any issues! The team and I are here to help.",
+    "body_ja": "数行のコードで、グロックボットをあなたのウェブサイトの顧客にしよう。\n\nボットは、正当で生産的、かつ利益をもたらすインターネットの利用者だ。\nボットはすでに、オンラインストアやSaaSに年間何十億もの金額を使っており、ボットにとっても使いやすい製品を設計することは、まもなく当たり前になるだろう。\n\n何か問題に遭遇したら、遠慮なく大きく声を上げてほしい。\n私とチームがサポートする。",
+    "note_ja": "※ リポスト元はMichael Truell の投稿。\n\nその投稿が引用しているGrok Bot の投稿は次のとおり。\nあなたのお店や商品、開発ツールをグロックボットに対応させたいですか。\n\nグロックボットがあなたのサイトを閲覧できるようにし、商品カタログを追加すれば、グロックボットがあなたのもとへ顧客を連れてくる。\n\nリンク先のページのタイトルは、販売事業者向け、グロックボット、グロックだ。\n説明文は、グロックボットに顧客を連れてきてもらおう、という内容から始まり、人々はグロックボットに商品探しやおすすめ、購入を頼んでいるので、グロックボットがあなたの商品について学び、買い物客に勧められるように協力してほしい、と続いている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロックボット",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
