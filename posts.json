@@ -43086,5 +43086,245 @@
         "height": 1080
       }
     ]
+  },
+  {
+    "id": "2138772688281759833",
+    "elon_url": "https://x.com/elonmusk/status/2138772688281759833",
+    "created_at_jst": "2027-01-01T08:02:00+09:00",
+    "type": "repost",
+    "source_author": "Ritvik Rawat",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Join Tesla AI, build the future! https://t.co/ixQBP2dLIE",
+    "body_ja": "テスラAIに加わろう。\n未来を作ろう。",
+    "note_ja": "※ リポスト元はリトヴィク・ラワットの投稿だ。\n\n※ リトヴィク・ラワットの投稿が引用しているテスラの投稿は次のとおり。\nオプティマス第3世代。\n\nここで見ているものはすべて自律動作で、遠隔操作はない。\nロボット自身のカメラと、ロボット自身に搭載されたAIの計算機能だけに完全に基づいて動いている。\n\n私たちに加わろう、@Tesla_Optimus。\n\n引用元のテスラの投稿には約2分39秒の動画が付いているが、内容は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#オプティマス",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138675508095152128/vid/avc1/1280x720/AqYx1RqaBKMc_JcW.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138675508095152128/img/iGItSQDo5zX4ulAl.jpg",
+        "source_label": "引用元のテスラの投稿の動画",
+        "duration_ms": 158869,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2138774005779755413",
+    "elon_url": "https://x.com/elonmusk/status/2138774005779755413",
+    "created_at_jst": "2027-01-01T08:07:14+09:00",
+    "type": "post",
+    "source_author": "",
+    "elon_text_en": "Grok 5 only started training on Dec 12",
+    "elon_text_ja": "",
+    "source_text_en": "",
+    "body_ja": "グロック5は12月12日に学習を始めたばかりだ。",
+    "note_ja": "",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2138774039028003004",
+    "elon_url": "https://x.com/elonmusk/status/2138774039028003004",
+    "created_at_jst": "2027-01-01T08:07:22+09:00",
+    "type": "repost",
+    "source_author": "Mark Hill",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "It’s been amazing working with this team, and now we’re back on the podium! https://t.co/kXul36HpVS",
+    "body_ja": "このチームと一緒に働けたのは素晴らしかった。\nそして今、私たちは再び表彰台に戻ってきた。",
+    "note_ja": "※ リポスト元はマーク・ヒルの投稿だ。\n\n※ マーク・ヒルの投稿が引用しているスペースXSIの投稿は次のとおり。\nグロック5は、スペースXとテスラの実際の業務に基づくエンジニアリング用ベンチマークで、ほかのすべての最先端モデルを上回っている。\nまた、Artificial Analysisでも60点を獲得し、最も強力なモデルの一つとなっている。\n\nこれにより、スペースXはスーパーインテリジェンス企業のトップ3入りを果たした。\n\n引用元のスペースXSIの投稿には画像が1枚付いている。\n画像は、グロック5のベンチマークスコアを比較した表だ。\n各行の数値は、グロック5ベータ、グロック4.7、クロード・オーパス5.6、クロード・オーパス5.5、GPT-6.3アストラ、ジェミニ4ネオンの順だ。\nグロック4.7とジェミニ4ネオンの設定はxhigh、ほかの4モデルはmaxと表示されている。\n横線は数値が示されていない箇所だ。\n総合。\nAA Intelligence Index v5.1.1は、60、34、65、55、61、59。\nGDPx 1.0は、30%、4%、34%、12%、29%、10%。\nコーディング。\nCodeBench 4.1は、67.5%、48.6%、63.9%、58.1%、67.7%、65.4%。\nTeslaBenchは、85.3%、68.9%、82.7%、79.5%、82.0%、81.0%。\nSWE-Marathon v1.2は、85.0%、数値なし、数値なし、72.5%、81.7%、58.3%。\nTerminal-Bench 4.1は、67.7%、25.3%、73.7%、59.1%、66.2%、65.2%。\nFrontierSWE V2は、71.9%、29.5%、数値なし、62.3%、数値なし、62.4%。\n知識労働。\nAPEX-Agentsは、84.0%、70.0%、数値なし、73.5%、79.9%、82.9%。\nOfficeQA Pro V2は、78.9%、51.1%、68.9%、数値なし、74.4%、78.9%。\nAA-Briefcase v1.1、Eloは、1822、1628、1756、1786、1747、1691。\n金融。\nDAYJOB、金融は、51.7%、26.5%、51.2%、42.5%、48.3%、50.5%。\nDeepFinanceは、63.1%、34.1%、77.6%、54.8%、64.7%、数値なし。\n法律。\nHarvey LAB 2.0、Eloは、2186、1590、2219、2031、1996、1719。\n科学。\nLatchBio Suiteは、45.1%、34.3%、37.7%、数値なし、41.2%、43.3%。\nBenchBench-Protocolsは、64.3%、53.5%、数値なし、60.5%、数値なし、64.8%。\nTerminal-Bench-Scienceは、78.6%、13.3%、80.0%、59.0%、82.9%、71.9%。\n推論。\nHLE-Diamondは、60.2%、23.2%、75.9%、67.9%、73.9%、71.3%。\nサイバーセキュリティ。\nDeepCVEは、58.1%、44.6%、数値なし、45.8%、数値なし、50.5%。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg",
+        "source_label": "引用元のスペースXSIの投稿の画像",
+        "width": 3200,
+        "height": 3200
+      }
+    ]
+  },
+  {
+    "id": "2138774872109310277",
+    "elon_url": "https://x.com/elonmusk/status/2138774872109310277",
+    "created_at_jst": "2027-01-01T08:10:40+09:00",
+    "type": "repost",
+    "source_author": "Ashlee Vance",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Happy New Year! Here's rocket god @lrocket on the Core Memory podcast. \n\nTom Mueller helped build @SpaceX and now he's making engines and spacecraft to move things around in space at @GoToImpulse.  AND he's helping the US build a Moon Base. \n\nIn this episode, we get into SpaceX war stories, @elonmusk building a Starship every six days, space data centers, the Moon and the aerospace market overall. \n\nTimestamps\n00:00:00 Intro\n00:04:07 Where Falcon 9 Leaves Off\n00:09:33 Supplying NASA’s Moon Base\n00:16:42 Why Put Servers in Space?\n00:23:59 Tom’s First Starship Launch\n00:26:50 Who Can Build Enough Rockets?\n00:33:12 NASA Under Jared Isaacman\n00:38:32 India’s Private Rocket Boom",
+    "body_ja": "新年おめでとう。\nこちらは、Core Memoryのポッドキャストに出演したロケットの神、@lrocketだ。\n\nトム・ミューラーは@SpaceXの立ち上げに協力し、現在は@GoToImpulseで、宇宙空間で物を移動させるためのエンジンや宇宙機を作っている。\nしかも、米国による月面基地の建設も支援している。\n\n今回のエピソードでは、スペースXでの奮闘の逸話、@elonmuskが6日に1機のペースでスターシップを製造していること、宇宙データセンター、月、そして航空宇宙市場全体について掘り下げる。\n\nタイムスタンプ\n00:00:00 はじめに\n00:04:07 ファルコン9のその先\n00:09:33 NASAの月面基地への物資供給\n00:16:42 なぜ宇宙にサーバーを置くのか\n00:23:59 トムが初めて見たスターシップの打ち上げ\n00:26:50 誰が十分な数のロケットを作れるのか\n00:33:12 ジャレッド・アイザックマンの下でのNASA\n00:38:32 インドの民間ロケットの急成長",
+    "note_ja": "※ リポスト元はアシュリー・バンスの投稿だ。\n\nリポスト元のアシュリー・バンスの投稿には動画が1本付いている。\n動画の長さは約1時間3分13秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スペースX",
+      "#スターシップ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138680382400966656/vid/avc1/1280x720/p7QPkGmddp-wDoiF.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138680382400966656/img/HERMaEGxgcqU0Esc.jpg",
+        "source_label": "リポスト元のアシュリー・バンスの投稿の動画",
+        "duration_ms": 3793583,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2138775577318625604",
+    "elon_url": "https://x.com/elonmusk/status/2138775577318625604",
+    "created_at_jst": "2027-01-01T08:13:28+09:00",
+    "type": "repost",
+    "source_author": "Kai Morales",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "EVERYBODY is missing the actual headline on Grok 5.\n\nit just scored 60 on Artificial Analysis for $6.97/task. \n\nbeating Gemini 4 Neon ($10.79) and Sonnet 5.6 max ($7.96) while costing LESS than BOTH.\n\nOpus 5.6 is still #1 (65), but xAI just took the frontier price-to-intelligence crown.",
+    "body_ja": "グロック5の本当の注目点を、みんな見落としている。\n\nグロック5は今、Artificial Analysisで、1タスクあたり6.97ドルで60点を記録した。\n\n10.79ドルのジェミニ4ネオンと、7.96ドルのソネット5.6のmax設定を上回りながら、費用はどちらよりも安い。\n\nオーパス5.6はまだ65点で1位だが、xAIが、最先端モデルの中で価格に対する知能の王者となった。",
+    "note_ja": "※ リポスト元はカイ・モラレスの投稿だ。\n\nリポスト元のカイ・モラレスの投稿には画像が1枚付いている。\n上部には、Artificial Analysis、最先端モデルの上位6つ、とある。\nタイトルは、グロック5のタスクあたりの費用で、右上には@kmurakmiとある。\n各行は、モデル、指数、タスクあたりの費用の順だ。\n費用は米ドルで、低いほど優れている。\nグロック5、maxは60点、6.97ドル。\nクロード・ソネット5.6、maxは59点、7.96ドル。\nGPT-6.3 Astra、maxは61点、9.33ドル。\nジェミニ4ネオン、xhighは59点、10.79ドル。\nクロード・オーパス5.6、maxは65点、11.54ドル。\nクロード・フェーブル5.2、maxは62点、32.67ドル。\n下部には、知能指数v5.1.1、2026年12月31日、とある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5bLR1XwAAMQ8D.jpg",
+        "source_label": "リポスト元のカイ・モラレスの投稿の画像",
+        "width": 2400,
+        "height": 1560
+      }
+    ]
+  },
+  {
+    "id": "2138775621660770660",
+    "elon_url": "https://x.com/elonmusk/status/2138775621660770660",
+    "created_at_jst": "2027-01-01T08:13:39+09:00",
+    "type": "reply",
+    "source_author": "Recliner",
+    "elon_text_en": "@Recliningdad 😂",
+    "elon_text_ja": "😂",
+    "source_text_en": "@elonmusk Grok 5 should have a good training montage. https://t.co/ZIwnxlgcZX",
+    "body_ja": "",
+    "note_ja": "※ 返信先のReclinerの投稿は次のとおり。\nグロック5には、いい特訓シーンのモンタージュ映像が必要だ。\n\n返信先のReclinerの投稿には画像が1枚付いている。\n映画のトレーニングや準備の場面を集めたコラージュで、走る人、階段を上る人、装備を身につけた人たち、空手やその他の訓練をする人たちが写っている。\n文字ははっきりとは読み取れない。\n\n※ Reclinerの投稿の返信先であるイーロン・マスクの投稿は次のとおり。\nグロック5は12月12日に学習を始めたばかりだ。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha50Zx8XwAEK6il.jpg",
+        "source_label": "返信先のReclinerの投稿の画像",
+        "width": 588,
+        "height": 330
+      }
+    ]
+  },
+  {
+    "id": "2138776380817170668",
+    "elon_url": "https://x.com/elonmusk/status/2138776380817170668",
+    "created_at_jst": "2027-01-01T08:16:40+09:00",
+    "type": "repost",
+    "source_author": "Jason Ginsberg",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Just a single Grok 5 session of mine was able to launch over 29k+ agents on its own to fully reconstruct Manhattan down to every building (inside and out), subway stop, and even scaffolding placed from real city permit data (a detail Grok came up with itself).\n\nThis is a truly powerful model, capable of managing entire virtual engineering company. A game makes that easy to see, but the same intelligence applies to all kinds of coding and professional work.\n \nTry it out: https://t.co/EPilmPa3e3",
+    "body_ja": "私が使ったグロック5のたった一つのセッションが、自ら2万9000体を超えるエージェントを起動し、内外を含むすべての建物、すべての地下鉄駅、さらには実際の都市の許可データに基づいて配置された足場まで、マンハッタンを完全に再現できた。\n足場は、グロックが自分で思いついた細部だ。\n\nこれは本当に強力なモデルで、仮想のエンジニアリング会社全体を運営できる。\nゲームならそれがわかりやすいが、同じ知能はあらゆる種類のコーディングや専門的な仕事にも使える。\n\nぜひ試してみよう。\nリンク先はマンハッタン計画のサイト。",
+    "note_ja": "※ リポスト元はジェイソン・ギンズバーグの投稿だ。\n\nリポスト元のジェイソン・ギンズバーグの投稿には動画が1本付いている。\n動画の長さは1分24秒だが、内容は確認していない。\n\nリンク先のマンハッタン計画のサイトのタイトルは、マンハッタン計画、グロック5。\nサイトの説明は、実際の建物データからグロック5で構築された、探索できる3Dのマンハッタン、というもの。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138738595288543232/vid/avc1/1280x720/ZbjPNrT2NsfT3-ZC.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138738595288543232/img/SgBvNIfvLUlKy7a3.jpg",
+        "source_label": "リポスト元のジェイソン・ギンズバーグの投稿の動画",
+        "duration_ms": 84010,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2138777966830068061",
+    "elon_url": "https://x.com/elonmusk/status/2138777966830068061",
+    "created_at_jst": "2027-01-01T08:22:58+09:00",
+    "type": "repost",
+    "source_author": "Yun-Ta Tsai",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "I had Grok 5 rebuild an entire Diablo-like game simply by watching publicly available gameplay videos—while simultaneously shipping FSD v15 and handling many other tasks.\n\nOne of the most labor-intensive parts of game development is character animation. Grok 5 self-improved by generating generalized skeletal joints and blend shapes, then optimized performance all the way down to low-level texture caching.\n\nIt also independently built rich dialogue trees and intelligent NPCs. I ended up spending countless hours playing the Diablo clone.",
+    "body_ja": "私はグロック5に、公開されているゲームプレイ動画を見るだけで、ディアブロ風のゲームを丸ごと再構築させた。\nそれと同時に、FSD v15のリリースや、ほかの多くの作業も進めていた。\n\nゲーム開発で最も手間のかかる作業の一つが、キャラクターのアニメーションだ。\nグロック5は汎用的な骨格の関節とブレンドシェイプを生成して自らを改善し、その後、低レベルのテクスチャキャッシュに至るまで性能を最適化した。\n\nまた、豊富な会話の分岐と賢いNPCも独自に作った。\n結局、私は数え切れないほどの時間を、そのディアブロ風のゲームで遊んで過ごした。",
+    "note_ja": "※ リポスト元はユンタ・ツァイの投稿だ。\n\nリポスト元のユンタ・ツァイの投稿には動画が3本と画像が1枚付いている。\n1番目、3番目、4番目が動画で、長さは順に1分12秒、1分25秒、52秒だが、内容は確認していない。\n2番目は、キャラクターの骨格アニメーションを12行に並べた画像だ。\n各骨格の下には、順に増えていくフレーム番号が表示されている。\nroar3_0からroar3_3までの4行は、人が頭を後ろにのけぞらせ、両腕を大きく広げて空に向かって咆哮する、という内容だ。\nroar2_0からroar2_3までの4行は、激怒した人が前かがみになり、握りしめた両拳を後ろ下へ引いて、激しく叫ぶ、という内容だ。\ncl__roar__0とcl__roar__1の2行は、大柄な怪物が足を大きく開いてしっかり立ち、両腕を広げて咆哮する、という内容だ。\ncry__0は、人がしゃがみ、両拳を握りしめて、力を高めながら咆哮する、という内容だ。\ngs__cry__0は、戦士が右手で大剣を頭上高く掲げ、雄たけびを上げる、という内容だ。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138753000617156608/vid/avc1/1280x720/nfAarNICksRO7KwF.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138753000617156608/img/PZBsoQ3myovvKZLP.jpg",
+        "source_label": "リポスト元のユンタ・ツァイの投稿の動画1",
+        "duration_ms": 72000,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5g3jcXYAA3HjD.jpg",
+        "source_label": "リポスト元のユンタ・ツァイの投稿の画像",
+        "width": 1500,
+        "height": 1800
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138754462415978496/vid/avc1/1280x720/7BcEYnFhaxQc-BOD.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138754462415978496/img/qTqo77o1kLy-t68K.jpg",
+        "source_label": "リポスト元のユンタ・ツァイの投稿の動画2",
+        "duration_ms": 85000,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138755962953424896/vid/avc1/1280x720/eTJSxrc8GPx1M4h0.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138755962953424896/img/FjqDRl-C9RGO_5_7.jpg",
+        "source_label": "リポスト元のユンタ・ツァイの投稿の動画3",
+        "duration_ms": 52000,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
