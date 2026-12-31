@@ -39922,5 +39922,37 @@
         "height": 3500
       }
     ]
+  },
+  {
+    "id": "2138440381725319215",
+    "elon_url": "https://x.com/elonmusk/status/2138440381725319215",
+    "created_at_jst": "2026-12-31T10:01:31+09:00",
+    "type": "post",
+    "source_author": "",
+    "elon_text_en": "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. \n\nMakes sense to call it Grok 5. \n\nWe have opened up usage of Grok 5 beta to a select number of users for feedback on what rough edges still need to be addressed.",
+    "elon_text_ja": "",
+    "source_text_en": "",
+    "body_ja": "新しいグロックのモデルは今、テスラやスペースXの実際のエンジニアリングを題材にした一部のベンチマークで、一般公開されているすべての最先端モデルを上回っており、さらに良くなり続けている。\n\nこれをグロック5と呼ぶのは理にかなっている。\n\nまだ改善が必要な粗削りな点について意見をもらうため、限られた数のユーザーにグロック5のベータ版を公開した。",
+    "note_ja": "",
+    "hashtags": [
+      "#グロック5",
+      "#グロック",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2138440582133629232",
+    "elon_url": "https://x.com/elonmusk/status/2138440582133629232",
+    "created_at_jst": "2026-12-31T10:02:19+09:00",
+    "type": "repost",
+    "source_author": "Associate Attorney General Stanley Woodward, Jr.",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "@TheJusticeDept will hold accountable the \"academics\" and institutions that have defrauded the federal government and American people with bogus research funded by taxpayer grants. This is not just a matter of people lying to get ahead. It is a matter of institutional rot, stagnation, and fake science harming Americans.",
+    "body_ja": "司法省は、納税者の資金による助成金を受けた偽の研究で、連邦政府とアメリカ国民を欺いた学者もどきや機関の責任を追及する。\nこれは単に、人々がのし上がるために嘘をついているという問題ではない。\n組織の腐敗、停滞、そして偽の科学がアメリカ国民に害を及ぼしているという問題だ。",
+    "note_ja": "※ リポスト元はAssociate Attorney General Stanley Woodward, Jr. の投稿。\n\nその投稿が引用しているHans Mahncke の投稿は次のとおり。\n今、次々と暴かれている学術不正は、腐敗した学界の既成勢力が罰を受けずに済む仕組みを解体し、学界を本来の目的に戻す、人生で一度きりの機会だ。\n\n私たちは、この機会をつかみ取らなければならない。\n\nCounterlawfareの新着記事。\n\nリンク先の記事の見出しは、現代において、法的手段を利用した攻撃に対抗する最大の機会、だ。\n説明文は、人工知能の助けを借りて今暴かれつつある学術不正の規模は、人生で一度きりの機会をもたらしている、という内容で、何に立ち向かう機会かという部分で途中で切れている。",
+    "hashtags": [],
+    "sensitive": true
   }
 ]
