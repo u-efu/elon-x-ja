@@ -40719,5 +40719,30 @@
         "height": 1158
       }
     ]
+  },
+  {
+    "id": "2138656523702137111",
+    "elon_url": "https://x.com/elonmusk/status/2138656523702137111",
+    "created_at_jst": "2027-01-01T00:20:24+09:00",
+    "type": "reply",
+    "source_author": "Visegrád 24",
+    "elon_text_en": "@visegrad24 !!",
+    "elon_text_ja": "なんてことだ。",
+    "source_text_en": "Spanish judges have released a 23-year-old Moroccan illegal migrant who was just arrested for setting 22 cars on fire while shouting “f*ck Spain.”\n\nHe will have to show up at a police station twice a month ahead of his trial  https://t.co/0x7X3Jxfjn",
+    "body_ja": "",
+    "note_ja": "※ 返信先のVisegrád 24の投稿は次のとおり。\nスペインの裁判官たちは、スペインなんてくたばれと叫びながら車22台に火をつけたとして逮捕されたばかりの、23歳のモロッコ人不法移民を釈放した。\n\n彼は裁判までの間、月に2回警察署に出頭しなければならない。\n\n返信先の投稿には約14秒の動画が付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138285865822572544/vid/avc1/720x1296/Etia_yhGXFNVR9g5.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138285865822572544/img/iyxTxWysIVKJPFz2.jpg",
+        "source_label": "返信先のVisegrád 24の投稿の動画",
+        "duration_ms": 13973,
+        "width": 720,
+        "height": 1296
+      }
+    ]
   }
 ]
