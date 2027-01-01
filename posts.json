@@ -45576,5 +45576,138 @@
     "note_ja": "※ リポスト元はアリス・スミスの投稿だ。\n\n数値は確認していない。",
     "hashtags": [],
     "sensitive": true
+  },
+  {
+    "id": "2139059816668786886",
+    "elon_url": "https://x.com/elonmusk/status/2139059816668786886",
+    "created_at_jst": "2027-01-02T03:02:56+09:00",
+    "type": "reply",
+    "source_author": "Libs of TikTok",
+    "elon_text_en": "@libsoftiktok !!",
+    "elon_text_ja": "なんてことだ。",
+    "source_text_en": "A navy veteran just died after being attacked on a bus in North Carolina \n\n0 stories on ABC, NBC, CNN, the NYT, or Washington Post. https://t.co/dmp3zwM4Qs",
+    "body_ja": "",
+    "note_ja": "※ 返信先のLibs of TikTokの投稿は次のとおり。\nノースカロライナ州で、海軍の退役軍人がバスの中で襲われ、亡くなったばかりだ。\n\nABC、NBC、CNN、ニューヨーク・タイムズ、ワシントン・ポストでは、関連記事が0件だ。\n\n返信先のLibs of TikTokの投稿には画像が1枚付いている。\n画像は左右2枚の写真を並べたものだ。\n左は白いひげの年配の男性で、黒い服を着て正面を向いている。\n右はオレンジ色の服を着た男性の正面写真だ。\n画像内に文字はない。\n\n事件や報道状況については確認していない。\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha91_YbX0AE-Nay.jpg",
+        "source_label": "返信先のLibs of TikTokの画像",
+        "width": 876,
+        "height": 612
+      }
+    ]
+  },
+  {
+    "id": "2139061614485889218",
+    "elon_url": "https://x.com/elonmusk/status/2139061614485889218",
+    "created_at_jst": "2027-01-02T03:10:05+09:00",
+    "type": "repost",
+    "source_author": "Fireside Alpha",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Travis Kalanick says he uses Tesla’s Cybercab almost every day: \"It's beautiful. Love it.\"\n\nTRAVIS: \"I have deep respect for what’s going on on the Cybercab side. I use Cybercab, I don’t know, maybe not every day, but almost every day.\"\n\n\"It’s great. It’s a great application.\"\n\n\"They did this thing with a sensor-light, compute-light, but wisdom-heavy sort of solution.\"\n\n\"It’s beautiful. Love it.\"\n\n\"But yeah, are they the only game in town? No, they’re not the only game in town. Will they be the only game in town? Probably not.\"\n\n\"Will we happily let other folks use our autonomy if we have it up and running? Sure. But we’re sort of focused on the industrial side. That’s our main jam.\"",
+    "body_ja": "トラヴィス・カラニックは、テスラのサイバーキャブをほぼ毎日利用していると話している。\n美しい。\n大好きだ。\n\nトラヴィス：サイバーキャブの取り組みには、深い敬意を抱いている。\nサイバーキャブを使っているんだ。\nどうだろう、毎日ではないかもしれないけれど、ほぼ毎日使っている。\n\n素晴らしい。\n素晴らしいアプリケーションだ。\n\n彼らは、センサーが少なく、計算量も少ない一方で、知恵に富んだような解決策を作り上げた。\n\n美しい。\n大好きだ。\n\nでも、まあ、彼らが唯一の選択肢なのか。\nいや、唯一の選択肢ではない。\n今後、唯一の選択肢になるのか。\nおそらくならないだろう。\n\n私たちの自動運転技術が稼働するようになったら、ほかの人たちにも喜んで使ってもらうのか。\nもちろん。\nでも、私たちはどちらかといえば産業分野に集中している。\nそれが私たちの主力だ。",
+    "note_ja": "※ リポスト元はFireside Alphaの投稿だ。\n\nリポスト元のFireside Alphaの投稿には動画が1本付いている。\n動画の長さは約51秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#サイバーキャブ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138713035636379648/vid/avc1/1280x720/tMXqANdZ-gVpSXcY.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138713035636379648/img/NkRKNYVPYdF6k1ak.jpg",
+        "source_label": "リポスト元のFireside Alphaの動画",
+        "duration_ms": 51291,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139065083338609039",
+    "elon_url": "https://x.com/elonmusk/status/2139065083338609039",
+    "created_at_jst": "2027-01-02T03:23:52+09:00",
+    "type": "reply",
+    "source_author": "Pietro Schirano",
+    "elon_text_en": "@skirano @stephenx_ Critical feedback is much appreciated",
+    "elon_text_ja": "批判的なフィードバックをとてもありがたく思う。",
+    "source_text_en": "@stephenx_ It definitely still has the typical \"AI sins\": way too much type, uneven sizing, and a general lack of good layout. Would love to work with you guys on this. We should bring Juice to Grok Build as a tool.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のピエトロ・スキラーノの投稿は次のとおり。\n確かに、まだ典型的なAIの悪癖が残っている。\n文字が多すぎること、サイズが不統一なこと、そして全体的にレイアウトがよくないことだ。\nこの件について、ぜひ君たちと一緒に取り組みたい。\nJuiceをツールとしてグロックビルドに導入するべきだ。\n\n※ ピエトロ・スキラーノの投稿の返信先であるStephen Xieの投稿は次のとおり。\n気に入ってもらえてうれしい。\nグロックのビジュアルデザインの質について、ぜひフィードバックを聞かせてほしい。\n\n※ Stephen Xieの投稿の返信先であるピエトロ・スキラーノの投稿は次のとおり。\nグロック5は本当にとんでもない。\n明日、いくつか動画を投稿するつもりだ。\n大差をつけて世界最高のモデルだ。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2139065246836814283",
+    "elon_url": "https://x.com/elonmusk/status/2139065246836814283",
+    "created_at_jst": "2027-01-02T03:24:31+09:00",
+    "type": "reply",
+    "source_author": "gaut",
+    "elon_text_en": "@0xgaut 1000%",
+    "elon_text_ja": "1000%そのとおりだ。",
+    "source_text_en": "yea i’m thinking the frontier accelerates https://t.co/BPyjbIiawq",
+    "body_ja": "",
+    "note_ja": "※ 返信先のgautの投稿は次のとおり。\nうん、最先端の進歩は加速していくと思う。\n\n※ gautの投稿が引用しているイーロン・マスクの投稿は次のとおり。\nグロック5は12月12日に学習を始めたばかりだ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2139065945670762724",
+    "elon_url": "https://x.com/elonmusk/status/2139065945670762724",
+    "created_at_jst": "2027-01-02T03:27:18+09:00",
+    "type": "reply",
+    "source_author": "Teacher in RI",
+    "elon_text_en": "@teacherinRI 😂",
+    "elon_text_ja": "😂",
+    "source_text_en": "Elon’s dad gave him THOUSANDS!  From that, it was easy to build Tesla and SpaceX.  That’s why everyone with a few thousand dollars also build world-changing billion dollar companies. https://t.co/8d8eZf0lr2",
+    "body_ja": "",
+    "note_ja": "※ 返信先のTeacher in RIの投稿は次のとおり。\nイーロンのお父さんは彼に数千ドルを渡した。\nそれを元手にすれば、テスラとスペースXを築くのは簡単だった。\nだから、数千ドルを持っている人なら誰でも、世界を変える数十億ドル規模の会社を築けるのだ。\n\nTeacher in RIの投稿は皮肉で、原文では数千ドルにあたるTHOUSANDSがすべて大文字で強調されている。\n\n※ Teacher in RIの投稿が引用しているDudeの投稿は次のとおり。\n実質的には、そうだ。\n彼のお父さんには、彼に投資するための数千ドルがあった。\n彼はそのお金を自分のプロジェクトの資金に使い、そのプロジェクトを当時のもっと大きな会社に売却し、売却で得たお金をさらなる事業に投資した。\nそれが、すでに創業していたテスラへの投資につながった。\n\n※ Dudeの投稿の返信先であるTeacher in RIの投稿は次のとおり。\nこれが最悪の経済危機だなんて、よくも考えられるものだ。\nそれに、イーロン・マスクについて30秒以上調べようともせずに、彼がたまたま運よく1兆ドルを手に入れただけだと今でも思っているなんて、驚くばかりだ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#スペースX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2139066448525865413",
+    "elon_url": "https://x.com/elonmusk/status/2139066448525865413",
+    "created_at_jst": "2027-01-02T03:29:17+09:00",
+    "type": "quote",
+    "source_author": "Andrew Carr 🤸",
+    "elon_text_en": "All super intelligence companies are experiencing the same curve https://t.co/PGaq3pRVRt",
+    "elon_text_ja": "どのスーパーインテリジェンス企業も、同じ曲線をたどっている。",
+    "source_text_en": "This may be the most impressive figure of the bunch. https://t.co/P7nGXPpqJ6",
+    "body_ja": "",
+    "note_ja": "※ 引用元のアンドリュー・カーの投稿は次のとおり。\nこれは、これらの中で最も印象的な図表かもしれない。\n\n引用元のアンドリュー・カーの投稿には画像が1枚付いている。\nグラフは、ベースモデルの1バイトあたりのビット数を示しており、低いほどよい。\n縦軸は0.150から0.185まで、0.005刻みだ。\n横軸は学習完了日で、2026年4月、2026年7月、2026年10月、2027年1月と表示されている。\n折れ線には順に、2250億、グロック4.5の1.5兆、グロック4.7の2.1兆、1.6兆、1.7兆のラベルが付き、最後に大きく下がった青く強調された点に、グロック5の1.8兆というラベルが付いている。\n各点に正確な縦軸の数値は記載されていない。\n最初の点は0.180付近、最後のグロック5の点は0.150と0.155の間だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5xD6YbUAAIwnw.jpg",
+        "source_label": "引用元のアンドリュー・カーの画像",
+        "width": 1080,
+        "height": 1307
+      }
+    ]
   }
 ]
