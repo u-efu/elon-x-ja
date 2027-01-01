@@ -45709,5 +45709,63 @@
         "height": 1307
       }
     ]
+  },
+  {
+    "id": "2139067487882977765",
+    "elon_url": "https://x.com/elonmusk/status/2139067487882977765",
+    "created_at_jst": "2027-01-02T03:33:25+09:00",
+    "type": "quote",
+    "source_author": "JUMPERZ",
+    "elon_text_en": "Graphics from first principles https://t.co/o6CDEbF5kU",
+    "elon_text_ja": "第一原理から作ったグラフィックスだ。",
+    "source_text_en": "do you guys realise grok 5 literally made all of this without even touching blender..\n\nit casually wrote its own 3d engine from scratch for each scene and everything runs in real time in your browser using webgpu..\n\nlike look even the way the manta rays swim is based on how they move in real life and the fish actually react to them passing by lol \n\nthe fact that we’re getting this level of detail from code alone is genuinely insane to me..",
+    "body_ja": "",
+    "note_ja": "※ 引用元のJUMPERZの投稿は次のとおり。\nみんな気づいているだろうか。\nグロック5は、Blenderに一切触れずに、これを全部作ったんだ。\n\n場面ごとに独自の3Dエンジンを一から何気なく書き上げ、すべてがWebGPUを使ってブラウザでリアルタイムに動いている。\n\nほら、マンタの泳ぎ方まで実際の動きに基づいているし、魚たちもマンタが通り過ぎると本当に反応している。笑\n\nコードだけでこれほどの細かさが出せるなんて、本当にとんでもないことだと思う。\n\n引用元のJUMPERZの投稿には動画が1本付いている。\n動画の長さは約1分27秒だが、内容は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138753701992951809/vid/avc1/1280x720/Ee1ZXtqKAd0WbXBu.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138753701992951809/img/oxdI2BUyxpNkPRE6.jpg",
+        "source_label": "引用元のJUMPERZの投稿の動画",
+        "duration_ms": 86633,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139067641742627202",
+    "elon_url": "https://x.com/elonmusk/status/2139067641742627202",
+    "created_at_jst": "2027-01-02T03:34:02+09:00",
+    "type": "repost",
+    "source_author": "Pietro Schirano",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 is insane. In just a couple hours, it made this incredible cyberpunk game.\nIt created everything from scratch, from the 3D elements to the lively city and the music.\n\nIt's definitely the best model we have for physics. https://t.co/nCvA4VxEsi",
+    "body_ja": "グロック5はとんでもない。\nほんの数時間で、この素晴らしいサイバーパンクのゲームを作った。\n3Dの要素から、にぎやかな街や音楽まで、すべてを一から作り上げた。\n\n物理表現に関しては、間違いなく今ある中で最高のモデルだ。",
+    "note_ja": "※ リポスト元はピエトロ・スキラーノの投稿だ。\n\nリポスト元のピエトロ・スキラーノの投稿には動画が1本付いている。\n動画の長さは約1分9秒だが、内容は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139062059958468608/vid/avc1/1280x720/8g-9UzAUv26Oj3wU.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139062059958468608/img/GXsWOYS3G0E-HcIN.jpg",
+        "source_label": "リポスト元のピエトロ・スキラーノの投稿の動画",
+        "duration_ms": 69266,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
