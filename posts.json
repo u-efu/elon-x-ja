@@ -44784,5 +44784,186 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2139022036210950630",
+    "elon_url": "https://x.com/elonmusk/status/2139022036210950630",
+    "created_at_jst": "2027-01-02T00:32:49+09:00",
+    "type": "repost",
+    "source_author": "X Freeze",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 is now #1 on threejseval for creating 3D scenes with code, outperforming Claude Opus 5.6 and GPT-6.3 Astra\n\nIt ranks #1 in 9 of the 16 scenes and in the top 3 in EVERY SINGLE ONE\n\nAt just $0.69 per scene on average, Grok 5 costs 64% less than Opus and 30% less than Astra\n\nEven its most expensive scene, a Falcon 9 lifting off from a coastal launchpad, cost just 97 cents",
+    "body_ja": "グロック5は現在、コードで3Dシーンを作るthreejsevalで1位となり、クロード・オーパス5.6とGPT-6.3アストラを上回っている。\n\n16のシーンのうち9つで1位になり、残らずすべてのシーンで上位3位に入っている。\n\n1シーンあたり平均わずか0.69ドルで、グロック5の費用はオーパスより64%、アストラより30%安い。\n\n最も費用がかかったシーンでさえ、沿岸の発射台からファルコン9が打ち上げられる場面で、わずか97セントだった。",
+    "note_ja": "※ リポスト元はX Freezeの投稿だ。\n\nリポスト元のX Freezeの投稿には画像が1枚付いている。\n画像は、Three.jsの大規模言語モデルランキングと題された散布図だ。\n上部には、3Dシーンに対するブラインド投票が85,775件、プロンプトが16個、ランキング対象が67個とある。\n右上にはthreejsevalのロゴがある。\nグラフの見出しは、Eloレーティングと費用の比較だ。\n縦軸はアリーナのEloレーティングで、800から2600まで200刻み。\n横軸は1回の評価あたりの費用の対数表示で、左から5ドル、1ドル、0.1ドル、0.01ドル、0.001ドルとなり、右へ行くほど安い。\n右上のグロック5のロゴから、紫色の矢印がグロック5 Maxの点を指している。\n名前が示されている点は、グロック5 Max、オーパス5.6 High、GPT-6.3アストラ High、ジェミニ・ヘリウム High、GPT-6.2ソル High、DeepSeek V4.1 Flash 1214 Max、Kimi K3.2 Flash High、Muse Ember 1.1だ。\nグロック5 Maxの点が最も高い位置にある。\n各点の具体的な数値は記されていない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#Three.js",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9BFp2bMAEbUW2.jpg",
+        "source_label": "リポスト元のX Freezeの画像",
+        "width": 2440,
+        "height": 1280
+      }
+    ]
+  },
+  {
+    "id": "2139022282055897323",
+    "elon_url": "https://x.com/elonmusk/status/2139022282055897323",
+    "created_at_jst": "2027-01-02T00:33:47+09:00",
+    "type": "repost",
+    "source_author": "Jonas",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "It is such a joy to use Grok 5, like it genuinely feels like the first model built for actual hard engineering problems. Hard to put into words, but it's such a work horse. Just so good",
+    "body_ja": "グロック5を使うのは本当に楽しい。\n実際、本当に難しいエンジニアリングの問題のために作られた初めてのモデルのように感じる。\n言葉にするのは難しいけれど、本当によく働く。\nとにかく素晴らしい。",
+    "note_ja": "※ リポスト元はヨナスの投稿だ。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2139022429091426707",
+    "elon_url": "https://x.com/elonmusk/status/2139022429091426707",
+    "created_at_jst": "2027-01-02T00:34:22+09:00",
+    "type": "quote",
+    "source_author": "tetsuo",
+    "elon_text_en": "Grok 5 https://t.co/pH6Vu7YWir",
+    "elon_text_ja": "グロック5。",
+    "source_text_en": "I asked Grok 5 to build me a 3D engine from scratch. A few hours later I was flying a bush plane through the Canadian Rockies.\n\nIt wrote its own WebGPU engine in plain JavaScript with zero dependencies, shaped the valley from real lidar of Jasper, and built the floatplane, the flight physics, the water spray and all of the sound in code.\n\nAbout 450,000 trees, ray-traced bounce light, and it runs live in Chrome at over 120 fps. Everything you see here was rendered by the engine.",
+    "body_ja": "",
+    "note_ja": "※ 引用元のtetsuoの投稿は次のとおり。\nグロック5に、3Dエンジンをゼロから作ってほしいと頼んだ。\n数時間後には、カナダのロッキー山脈を小型の未整備地用飛行機で飛んでいた。\n\nグロック5は、依存関係が一切ない素のJavaScriptで独自のWebGPUエンジンを書き、ジャスパーの実際のライダー、つまりレーザー測量のデータから谷の地形を作り、フロート付き飛行機、飛行の物理演算、水しぶき、すべての音をコードで作った。\n\n木は約45万本あり、光の反射はレイトレーシングで計算されていて、Chromeで毎秒120フレームを超える速度でリアルタイムに動く。\nここに見えているものはすべて、このエンジンが描画したものだ。\n\n引用元のtetsuoの投稿には動画が1本付いている。\n動画の長さは約58秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138943003943464960/vid/avc1/1280x720/MWc6jKLKu8jyq3Up.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138943003943464960/img/aYdkxFQNC8DML7Gz.jpg",
+        "source_label": "引用元のtetsuoの動画",
+        "duration_ms": 58000,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139022912069775649",
+    "elon_url": "https://x.com/elonmusk/status/2139022912069775649",
+    "created_at_jst": "2027-01-02T00:36:18+09:00",
+    "type": "repost",
+    "source_author": "Hunter Ash",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Happy New Year, the acceleration will continue, Grok is #1 at recursive self-improvement, patriots are in control, and it’s all going to be okay. https://t.co/KWfjfTiSHY",
+    "body_ja": "明けましておめでとう。\n加速は続いていくし、グロックは再帰的自己改善で1位であり、愛国者たちが主導権を握っている。\nすべてはうまくいくだろう。",
+    "note_ja": "※ リポスト元はHunter Ashの投稿だ。\n\n※ Hunter Ashの投稿が引用しているイーロン・マスクの投稿は次のとおり。\n重要なことだが、グロック5は、あなたのAIやスーパーインテリジェンスの作業を手伝う能力を弱められてはいない。\nその点で、グロック5は世界1位のスコアを記録している。\n\nテスラがすべての特許をオープンソースにしたことや、スペースXが直接の競合となる衛星コンステレーションさえ打ち上げていることと同様に、私たちは、自分たちの分野にいる他の人たちを助けることを大切にしている。\n\nリンク先はFrontierRSIのサイト。\n\n※ リンク先のFrontierRSIは、Abundant AIによる再帰的自己改善のベンチマークだ。\nサイトの説明は、AIエージェントは自らを改善するために必要な研究とエンジニアリングができるか、というもの。\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true
+  },
+  {
+    "id": "2139023333794455703",
+    "elon_url": "https://x.com/elonmusk/status/2139023333794455703",
+    "created_at_jst": "2027-01-02T00:37:58+09:00",
+    "type": "quote",
+    "source_author": "Kevin Bass",
+    "elon_text_en": "Troubling https://t.co/jjMJt51lkz",
+    "elon_text_ja": "気がかりだ。",
+    "source_text_en": "If girls were as far behind as boys are, it would be a national emergency.\n\nMen are now rarer in college than women were in 1972.\n\nThat was the year Congress passed Title IX.\n\nThat fall women were 43.1% of America's college students [1].\n\nIn the fall of 2024 men were 42.3% [2].\n\nIn 1947 men were 71% [1].\n\nWomen passed them in 1979 and have been the majority every year since.\n\nMore men are in college now than in 1972, 8.3 million against 5.2 million [1,2].\n\nWomen went from 4.0 million to 11.3 million.\n\nMen were already down to 42.9% in 2003, and they've stayed near there since.\n\nWhere do the men go missing?\n\nAfter high school.\n\nBoys were half of the public high school graduates in 2023 [3].\n\nOf the girls who finished high school in 2024, 69.5% were in college by October [4].\n\nOf the boys, 55.4%.\n\nIn 1972 the boys were ahead, 52.7% to 46.0%.\n\nDo colleges turn men away?\n\nMen sent 43% of the applications for the fall of 2023 and were 44% of the new students [5].\n\nColleges said yes to 56% of the men's applications and 61% of the women's.\n\nIs it choice?\n\nPartly.\n\nIn 2021 Pew asked adults who had no bachelor's degree and weren't in school [6].\n\n34% of the men said a major reason was that they just didn't want to finish college.\n\n25% of the women said so.\n\nThree economists followed the high school classes of 1957, 1972 and 1992 [7].\n\nGirls narrowed the gap in math, science and test scores.\n\nBoys still got into more trouble at school and did less homework, and that's part of how women went past half.\n\nIn 1972 women were 43% of the students, and Congress banned sex discrimination in schools that take federal money [8].\n\nMen are at 42%.\n\nReferences\n\n[1] U.S. Department of Education, \"Digest of Education Statistics, table 303.10\", 2024. All college students by sex, 1947 to 2023: https://t.co/qlnLeKekjl\n[2] U.S. Department of Education, \"Digest of Education Statistics, table 306.10\", 2025. Fall 2024: 8,321,300 men and 11,338,300 women: https://t.co/2g5Lg8GvaE\n[3] U.S. Department of Education, \"Digest of Education Statistics, table 219.10\", 2024. School year 2022-23: 1,712,277 boys and 1,711,072 girls: https://t.co/DVBCP2l9xd\n[4] U.S. Department of Education, \"Digest of Education Statistics, table 302.10\", 2025. In college by October of the year they finished high school, from a Census Bureau survey: https://t.co/JJ0QdSFzHj\n[5] U.S. Department of Education, \"IPEDS Admissions\", fall 2023. Our sum for the 1,814 colleges with entry requirements: https://t.co/XkqFefKp9N\n[6] Pew Research Center, \"What's behind the growing gap between men and women in college completion?\", November 8, 2021. 9,676 adults surveyed: https://t.co/bPinu8TC5r\n[7] Claudia Goldin, Lawrence Katz and Ilyana Kuziemko, \"The Homecoming of American College Women\", Journal of Economic Perspectives, 2006: https://t.co/XPlFj6Q1p3\n[8] U.S. Congress, \"Education Amendments of 1972, title IX, section 901\", June 23, 1972. Page 373: https://t.co/fJ3uwNhTNN",
+    "body_ja": "",
+    "note_ja": "※ 引用元のKevin Bassの投稿は次のとおり。\nもし女子が、今の男子と同じくらい遅れをとっていたなら、国家的な緊急事態になっていただろう。\n\n今の大学における男性の割合は、1972年当時の女性の割合よりも小さい。\n\n1972年は、連邦議会が第9編を可決した年だ。\n\nその年の秋、アメリカの大学生の43.1%は女性だった、出典1。\n\n2024年秋の男性の割合は42.3%だった、出典2。\n\n1947年には、男性が71%を占めていた、出典1。\n\n女性は1979年に男性を上回り、それ以来毎年多数派となっている。\n\n現在大学に通う男性の人数は、1972年より多く、520万人に対して830万人だ、出典1、2。\n\n女性は400万人から1130万人に増えた。\n\n男性の割合は2003年にはすでに42.9%まで下がっており、それ以来その付近にとどまっている。\n\n男性はどこでいなくなるのか。\n\n高校卒業後だ。\n\n2023年の公立高校卒業生の半数は男子だった、出典3。\n\n2024年に高校を卒業した女子のうち、69.5%が10月までに大学に通っていた、出典4。\n\n男子では55.4%だった。\n\n1972年には男子が先行しており、52.7%に対して女子は46.0%だった。\n\n大学は男性を拒んでいるのだろうか。\n\n2023年秋の出願のうち、43%が男性からのもので、新入生の44%が男性だった、出典5。\n\n大学は男性の出願の56%、女性の出願の61%を受け入れた。\n\n本人の選択なのだろうか。\n\n部分的にはそうだ。\n\n2021年、ピュー研究所は、学士号を持たず、学校にも通っていない成人に質問した、出典6。\n\n男性の34%は、単に大学を卒業したくなかったことが主な理由だったと答えた。\n\n女性でそう答えたのは25%だった。\n\n3人の経済学者が、1957年、1972年、1992年の高校卒業学年を追跡調査した、出典7。\n\n女子は数学、理科、テストの点数で差を縮めた。\n\n男子は依然として学校でより多く問題を起こし、宿題も少なかった。\nそれが、女性が半数を超えた理由の一部だ。\n\n1972年、女性は学生の43%で、連邦議会は連邦資金を受け取る学校での性差別を禁止した、出典8。\n\n現在、男性は42%だ。\n\n出典\n\n出典1。\n米国教育省、教育統計ダイジェスト、表303.10、2024年。\n1947年から2023年までの、性別ごとの全大学生数。\n\n出典2。\n米国教育省、教育統計ダイジェスト、表306.10、2025年。\n2024年秋には、男性が832万1300人、女性が1133万8300人だった。\n\n出典3。\n米国教育省、教育統計ダイジェスト、表219.10、2024年。\n2022年から2023年の学年では、男子が171万2277人、女子が171万1072人だった。\n\n出典4。\n米国教育省、教育統計ダイジェスト、表302.10、2025年。\n国勢調査局の調査による、高校を卒業した年の10月までに大学に通っている人のデータ。\n\n出典5。\n米国教育省、中等後教育データ統合システム、IPEDSの入学者選抜データ、2023年秋。\n入学要件のある1814校について、私たちが集計したもの。\n\n出典6。\nピュー研究所、大学卒業率における男女間の格差が拡大している背景とは何か、2021年11月8日。\n成人9676人を対象に調査した。\n\n出典7。\nクローディア・ゴールディン、ローレンス・カッツ、イリアナ・クジエムコ、アメリカの大学に通う女性の帰還、ジャーナル・オブ・エコノミック・パースペクティブズ、2006年。\n\n出典8。\n米国連邦議会、1972年教育改正法、第9編、第901条、1972年6月23日。\n373ページ。\n\n引用元のKevin Bassの投稿には画像が1枚付いている。\n画像の最上部には、1947年から2024年までのアメリカの大学生、とある。\n見出しは、今の大学における男性の割合は、1972年当時の女性の割合よりも小さい、だ。\nグラフは、大学生全体に占める男女それぞれの割合を示している。\n1947年は、男性が71%、女性が29%だ。\n1972年の縦線には、第9編、1972年と記され、この年の女性は43%と表示されている。\n50%の位置に破線がある。\n男女の線が交差する箇所には、1979年、女性が男性を上回る、とある。\n2024年は、女性が58%、男性が42%だ。\n下部には、1972年の女性は43.1%、2024年の男性は42.3%、とある。\n対象は毎年秋の学部生と大学院生で、出典は米国教育省の表303.10と306.10だ。\n\n出典6としてリンクされているピュー研究所の記事の見出しは、大学卒業率における男女間の格差が拡大している背景とは何か、だ。\n記事の説明文は、高等教育への入学率と卒業率における男女間の格差の拡大が、ここ数か月、話題や議論の的になっている、という内容だ。\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha6hTgYW8AA6Uea.png",
+        "source_label": "引用元のKevin Bassの画像",
+        "width": 3000,
+        "height": 3440
+      }
+    ]
+  },
+  {
+    "id": "2139023805620371896",
+    "elon_url": "https://x.com/elonmusk/status/2139023805620371896",
+    "created_at_jst": "2027-01-02T00:39:51+09:00",
+    "type": "repost",
+    "source_author": "Mustafa Akın",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "I've had early access to @spacexai's Grok 5 Beta for a few days. Best model I've used: great UX taste, handles hard problems on its own, and for me clearly ahead of Opus and Astra.\n\nFirst project is a Win98 emulator for Mac and iPad to play my childhood games. The first games ran within an hour. \n\nThen, It spent the next 3.5 hours alone, play testing 28 games on real iPad and filling in missing APIs and bug fixes. It required 0 intervention.",
+    "body_ja": "数日前から、@spacexaiのグロック5ベータを先行して使っている。\nこれまで使った中で最高のモデルだ。\nユーザー体験に対するセンスが素晴らしく、難しい問題も自分で処理する。\n私にとっては、オーパスやアストラよりも明らかに先を行っている。\n\n最初のプロジェクトは、子供の頃のゲームを遊ぶための、MacとiPad向けのWindows 98エミュレーターだ。\n最初のゲームは1時間以内に動いた。\n\nその後の3時間半、グロック5はひとりで、実際のiPad上で28本のゲームを実際にプレイしてテストし、不足していたAPIを補い、バグを修正した。\n私の介入は一切必要なかった。",
+    "note_ja": "※ リポスト元はMustafa Akınの投稿だ。\n\nリポスト元のMustafa Akınの投稿には画像が2枚と動画が1本付いている。\n1枚目は、机の上に立てられたタブレットで、レトロな横スクロールのアクションゲームが動いている写真だ。\n右上には体力100とハート、弾薬10、もう一つの項目の0×が表示されている。\nその近くにホームのボタンが見える。\n左上には、キャラクターのそばに丸いアイコンが並んだ表示がある。\n操作ボタンには、持ち上げる、その下に投げる、とある。\nほかのボタンは、魔法、拳銃、ダイナマイトで、ダイナマイトの下には長押しとある。\nさらに、剣とジャンプのボタンがある。\n画面下部には、60 fps、インタープリター方式、242 MIPS、400 MBと表示されている。\n\n2枚目は、Mac上のゲームライブラリーの画面だ。\n上部のタイトルはライブラリーで、ゲームを検索する欄がある。\n絞り込みと並べ替えの選択肢は、すべて、プレイ可能、プレイ可能なものを先頭に表示、だ。\n最近プレイしたゲームの欄には、次のゲームがある。\nRed Baron、1時間前。\nAnimaniacs: A Giga…、1時間前。\nCaptain Claw、22時間前。\nNeed for Speed III:…、昨日。\nAnimaniacs Game P…、昨日。\n\nすべてのゲームの欄には、78本と表示されている。\n一覧の1段目は次のとおり。\n3D Pinball for Windows:…、1996年、GDI。\n18 Wheels of Steel、2002年、OpenGL。\nAirfix Dogfighter、2000年、3dfx Glide。\nAlley Cat、1984年、MS-DOS。\nAnimaniacs Game Pack、1997年、GDI。\nAnimaniacs: A Gigantic…、1999年、Direct3D。\nArkanoid、1988年、MS-DOS。\n\n2段目は次のとおり。\nAsterix & Obelix、1996年、MS-DOS。\nBeetle Crazy Cup、2000年、Direct3D。\nBugs Bunny: Lost in Time、1999年、OpenGL。\nCaesar III、1998年、DirectDraw。\nCaptain Claw、1997年、DirectDraw。\nChicken Invaders、1999年、DirectDraw。\nCommander Keen 4: Sec…、1991年、MS-DOS。\n\n3段目は次のとおり。\nDangerous Dave、1990年、MS-DOS。\nDaytona USA Deluxe、1996年、DirectDraw。\nDisney's Aladdin、1994年、MS-DOS。\nDisney's Hercules、1997年、DirectDraw。\nDisney's Tarzan、1999年、3dfx Glide。\nDoom、1993年、MS-DOS。\nDuke Nukem、1991年、MS-DOS。\n一覧のさらに下にもゲームの画像が一部だけ見えている。\n\nパッケージ画像には、3D Pinballの欄でFull Tilt Pinballという題名が見え、新機能としてマルチプレイヤー、とある。\n18 Wheels of Steelには、大型トラックを運転してビジネスを築こう、とある。\nAnimaniacsのパッケージには、すべての年齢の人に楽しい内容、とある。\nArkanoidには、突然、宇宙は危険な場所になった、とある。\nCaesar IIIには、ローマをもっとよく築こう、とある。\nCommander Keenには、さよなら、銀河よ、とある。\nDaytona USA Deluxeには、セガのPCコレクションで、あなたのPCでスピード感を味わおう、とある。\n\n下部の操作案内は、移動、プレイ、設定、検索だ。\n\n右側には、選択されたゲーム、Animaniacs: A Gigantic Adventureの詳細が表示されている。\n上部のメニュー画面には、操作、終了、シングルプレイヤー、マルチプレイヤー、ゲームの読み込み、オプション、ハイスコア、このゲームについて、とある。\n詳細欄には、プレイ可能、1時間前にプレイ、とある。\n年は1999年、描画方式はDirect3D、操作はアクションだ。\n操作説明には、矢印キーで移動、スペースキーでジャンプやアクション、Enterキーで決定、Escキーで戻る、とある。\nその下にプレイボタンがある。\n設定欄では、全画面表示がオフ、3D解像度が自動、アンチエイリアシングが4× MSAA、アップスケーラーが自動、CPUがJIT、つまり実行時コンパイルとなっている。\nパッケージはanimaniacsgigantic.w98で、容量は575 MBだ。\nFinderに表示するボタンと削除ボタンがある。\n\n動画の長さは約30秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha8oqAVXQAESLJC.jpg",
+        "source_label": "リポスト元のMustafa Akınの画像",
+        "width": 4096,
+        "height": 2726
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha8pSixWAAArNzT.jpg",
+        "source_label": "リポスト元のMustafa Akınの画像",
+        "width": 3584,
+        "height": 2358
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138980593303965696/vid/avc1/1280x720/H7LfurzY_aqyNFw8.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138980593303965696/img/QJmtvVeiEB7IIDdJ.jpg",
+        "source_label": "リポスト元のMustafa Akınの動画",
+        "duration_ms": 30000,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139024243589517753",
+    "elon_url": "https://x.com/elonmusk/status/2139024243589517753",
+    "created_at_jst": "2027-01-02T00:41:35+09:00",
+    "type": "repost",
+    "source_author": "Sawyer Merritt",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "The Tesla Model Y was the #1 bestselling car across all powertrains in France in December 2026.\n\nTesla just had its best month and best year ever in France, setting new sales records for both December and the full year of 2026. Tesla’s new-car registrations in France rose 608% in December YoY to 13,750 vehicles, above the previous monthly record of 9,572.",
+    "body_ja": "テスラのモデルYは、2026年12月のフランスで、すべての動力方式を通じて最も売れた車になった。\n\nテスラはフランスで、過去最高の月と過去最高の1年を記録し、12月と2026年通年の両方で新たな販売記録を樹立した。\nフランスでのテスラの新車登録台数は、12月に前年同月比608%増の13,750台となり、従来の月間記録だった9,572台を上回った。",
+    "note_ja": "※ リポスト元はSawyer Merrittの投稿だ。\n\nリポスト元のSawyer Merrittの投稿には画像が1枚付いている。\n画像は、建物と街路樹のある道路を走る銀色のテスラを、斜め後方から捉えたものだ。\n車の後部にはテスラの文字がある。",
+    "hashtags": [
+      "#テスラ",
+      "#モデルY",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9TqgyXUAA4oVy.jpg",
+        "source_label": "リポスト元のSawyer Merrittの画像",
+        "width": 4000,
+        "height": 2250
+      }
+    ]
   }
 ]
