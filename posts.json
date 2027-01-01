@@ -45439,5 +45439,23 @@
         "height": 3200
       }
     ]
+  },
+  {
+    "id": "2139038028416823437",
+    "elon_url": "https://x.com/elonmusk/status/2139038028416823437",
+    "created_at_jst": "2027-01-02T01:36:22+09:00",
+    "type": "quote",
+    "source_author": "Alex Finn",
+    "elon_text_en": "This is the way https://t.co/128ParFtvr",
+    "elon_text_ja": "これが正しいやり方だ。",
+    "source_text_en": "How to get WAY more out of Grok 5:\n\nSend it videos of things that inspire you before you build. It appears Grok 5's vision is amazing\n\nI wanted it to build a Matrix game. So I sent it a trailer of the movie and it recreated it perfectly. 0 slop\n\nI wanted it to make a Blade Runner simulator, so I sent it the link of a tweet with a similar demo in it. Recreated perfectly\n\nThe vision appears to be the best yet with an AI model. Sending it videos of UI, trailers, or really anything seems to completely take ALL slop out of the output\n\nBefore you get access make sure you bookmark all tweets you see with amazing videos in it\n\nIncredible achievement by SpaceXSI",
+    "body_ja": "",
+    "note_ja": "※ 引用元のアレックス・フィンの投稿は次のとおり。\nグロック5をもっと使いこなす方法。\n\n何かを作る前に、自分が刺激を受けたものの動画を送るといい。\nグロック5の画像や映像を理解する力は素晴らしいようだ。\n\nマトリックスのゲームを作ってほしかったので、映画の予告編を送った。\nすると完璧に再現してくれた。\n雑なところはまったくなかった。\n\nブレードランナーのシミュレーターを作ってほしかったので、似たデモが載っている投稿のリンクを送った。\n完璧に再現された。\n\nその映像を理解する力は、これまでのAIモデルの中で最も優れているようだ。\n画面の見た目の動画や予告編など、どんなものでも動画を送ると、出力から雑な部分が完全になくなるようだ。\n\n使えるようになる前に、素晴らしい動画が載っている投稿を見かけたら、すべてブックマークしておくといい。\n\nスペースXSIの素晴らしい成果だ。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
