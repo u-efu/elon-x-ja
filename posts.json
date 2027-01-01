@@ -43326,5 +43326,23 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2138780457689129350",
+    "elon_url": "https://x.com/elonmusk/status/2138780457689129350",
+    "created_at_jst": "2027-01-01T08:32:52+09:00",
+    "type": "reply",
+    "source_author": "Travis Brashears",
+    "elon_text_en": "@trbrashears 💯",
+    "elon_text_ja": "💯",
+    "source_text_en": "Pace of innovation is all that matters!",
+    "body_ja": "",
+    "note_ja": "※ 返信先のトラヴィス・ブラシアーズの投稿は次のとおり。\n重要なのはイノベーションの速さだけだ。\n\n※ トラヴィス・ブラシアーズの投稿が引用しているイーロン・マスクの投稿は次のとおり。\nグロック5は12月12日に学習を始めたばかりだ。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
