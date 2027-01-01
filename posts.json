@@ -43508,5 +43508,117 @@
         "height": 871
       }
     ]
+  },
+  {
+    "id": "2138807211526627400",
+    "elon_url": "https://x.com/elonmusk/status/2138807211526627400",
+    "created_at_jst": "2027-01-01T10:19:11+09:00",
+    "type": "repost",
+    "source_author": "Sawyer Merritt",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "SpaceX has just officially introduced Grok 5, its most powerful AI model to date.\n\nHighlights:\n• Scored 94.8% on SpaceX’s rocket guidance, navigation and control benchmark, up from 33.1% for Grok 4.7\n• Set a new record of 85.3% on TeslaBench, which tests Tesla vehicle and Optimus software engineering capabilities\n• Scored 60 on the Artificial Analysis Intelligence Index, up from 34 for Grok 4.7\n• Outperformed GPT-6.3 Astra and Claude Opus 5.6 on CodeBench 4.1’s TeslaBench counterpart, TeslaBench\n• Recreated over 45,000 Manhattan buildings in a playable 3D world, complete with functioning traffic lights and a rideable subway\n• Ran 29,000 AI agents and generated 4.5 million lines of code in a single session\n• Built a San Francisco racing game using over 350 AI agents and data from 11,000 businesses\n• Reconstructed an entire 3D office from just 82 seconds of smartphone footage\n• Wrote over 10,000 lines of Python to recreate a photo of a Starship booster in flight, simulating the exhaust from all 33 Raptor engines\n• Designed for complex engineering, chip design, flight software, vehicle simulation, coding and scientific research\n\nGrok Bot improvements with Grok 5:\n• ~25–40% faster per turn in early testing\n• ~60% faster initial responses\n• Improved writing quality and persistence when completing lengthy tasks, according to user feedback\n• Can delegate work to multiple specialized AI agents, dynamically selecting the appropriate model and reasoning effort for each task\n• User satisfaction now on par with other leading AI models, according to SpaceX\n\nYou can apply to join the Grok 5 beta now: https://t.co/EaRww7S6X3\n\nGrok 5 is priced at $2/M input, $6/M output, and $0.2/M cached tokens. During the beta, API pricing is 50% off and will have substantially higher usage limits. Long context (1M) will be available at 3x the standard price after the beta period.\n\nMore info: https://t.co/8ZKaXgcMN4",
+    "body_ja": "スペースXは、これまでで最も強力なAIモデルであるグロック5を正式に発表した。\n\n主なポイント。\n• スペースXのロケットの誘導、航法、制御のベンチマークで94.8%を記録した。\nグロック4.7の33.1%から向上した。\n• テスラの車両とオプティマスのソフトウェアエンジニアリング能力を試すTeslaBenchで、85.3%の新記録を打ち立てた。\n• Artificial Analysisの知能指数で60点を記録した。\nグロック4.7の34点から向上した。\n• CodeBench 4.1に対応するTeslaBenchであるTeslaBenchで、GPT-6.3アストラとクロード・オーパス5.6を上回った。\n• マンハッタンの4万5000棟を超える建物を、プレイ可能な3D世界として再現した。\n信号機が実際に機能し、地下鉄にも乗れる。\n• 一つのセッションで2万9000体のAIエージェントを動かし、450万行のコードを生成した。\n• 350体を超えるAIエージェントと、1万1000の事業所のデータを使って、サンフランシスコのレーシングゲームを作った。\n• わずか82秒のスマートフォン映像から、オフィス全体を3Dで再構築した。\n• 飛行中のスターシップのブースターの写真を再現するために1万行を超えるPythonを書き、33基すべてのラプターエンジンの排気をシミュレーションした。\n• 複雑なエンジニアリング、チップ設計、飛行ソフトウェア、車両シミュレーション、コーディング、科学研究のために設計されている。\n\nグロック5によるグロックボットの改善点。\n• 初期テストでは、1ターンごとの処理が約25〜40%速くなった。\n• 最初の応答が約60%速くなった。\n• ユーザーのフィードバックによると、文章の質と、長い作業を最後までやり遂げる持続力が向上した。\n• 専門分野の異なる複数のAIエージェントに作業を委任でき、作業ごとに適切なモデルと推論の強さを動的に選択する。\n• スペースXによると、ユーザー満足度は現在、ほかの主要なAIモデルと同等になった。\n\n今すぐグロック5のベータ版への参加を申請できる。\n申請はリンク先から。\n\nグロック5の料金は、100万トークンあたり入力が2ドル、出力が6ドル、キャッシュされたトークンが0.2ドルだ。\nベータ期間中はAPI料金が50%引きとなり、利用上限も大幅に引き上げられる。\nベータ期間の終了後は、100万トークンの長いコンテキストを標準価格の3倍で利用できるようになる。\n\n詳しい情報はリンク先にある。",
+    "note_ja": "※ リポスト元はSawyer Merrittの投稿だ。\n\n原文のTeslaBenchに関する一項目は、CodeBench 4.1に対応するTeslaBenchであるTeslaBench、という重複した表現になっている。\n\nリポスト元のSawyer Merrittの投稿には画像が8枚付いている。\n\n1枚目。\nグロック5のベンチマークスコアを比較した表だ。\n各行の数値は、グロック5ベータ、グロック4.7、クロード・オーパス5.6、クロード・オーパス5.5、GPT-6.3アストラ、ジェミニ4ネオンの順だ。\nグロック4.7とジェミニ4ネオンの設定はxhigh、ほかの4モデルはmaxと表示されている。\n横線は数値が示されていない箇所だ。\n総合。\nAA Intelligence Index v5.1.1は、60、34、65、55、61、59。\nGDPx 1.0は、30%、4%、34%、12%、29%、10%。\nコーディング。\nCodeBench 4.1は、67.5%、48.6%、63.9%、58.1%、67.7%、65.4%。\nTeslaBenchは、85.3%、68.9%、82.7%、79.5%、82.0%、81.0%。\nSWE-Marathon v1.2は、85.0%、数値なし、数値なし、72.5%、81.7%、58.3%。\nTerminal-Bench 4.1は、67.7%、25.3%、73.7%、59.1%、66.2%、65.2%。\nFrontierSWE V2は、71.9%、29.5%、数値なし、62.3%、数値なし、62.4%。\n知識労働。\nAPEX-Agentsは、84.0%、70.0%、数値なし、73.5%、79.9%、82.9%。\nOfficeQA Pro V2は、78.9%、51.1%、68.9%、数値なし、74.4%、78.9%。\nAA-Briefcase v1.1、Eloは、1822、1628、1756、1786、1747、1691。\n金融。\nDAYJOB、金融は、51.7%、26.5%、51.2%、42.5%、48.3%、50.5%。\nDeepFinanceは、63.1%、34.1%、77.6%、54.8%、64.7%、数値なし。\n法律。\nHarvey LAB 2.0、Eloは、2186、1590、2219、2031、1996、1719。\n科学。\nLatchBio Suiteは、45.1%、34.3%、37.7%、数値なし、41.2%、43.3%。\nBenchBench-Protocolsは、64.3%、53.5%、数値なし、60.5%、数値なし、64.8%。\nTerminal-Bench-Scienceは、78.6%、13.3%、80.0%、59.0%、82.9%、71.9%。\n推論。\nHLE-Diamondは、60.2%、23.2%、75.9%、67.9%、73.9%、71.3%。\nサイバーセキュリティ。\nDeepCVEは、58.1%、44.6%、数値なし、45.8%、数値なし、50.5%。\n\n2枚目。\nデモを紹介するページの画像だ。\n見出しは、デモ。\nその下は、ゲームと3D。\n7件中1件目が表示されており、一時停止ボタンと、前へ、次へ進むボタンがある。\n写真には、サンフランシスコの曲がりくねった下り坂の道を走る銀色の車が写っている。\n分類はゲームで、タイトルは、サンフランシスコを駆け抜けるレース。\n\nグロック5は、レーシングゲームのためにサンフランシスコ全体を構築し、ロンバート・ストリートのカーブを下ったり、ケーブルカーの横を通ったりするルートを作った。\n350体を超えるエージェントを管理し、市の設計図、アメリカ海洋大気庁の海底と潮汐のデータ、1万1000の事業所の所在地を利用した。\n\nボタンには、サンフランシスコをプレイ、とある。\n下部のサムネイルの説明は次のとおり。\n01、サンフランシスコを駆け抜けるレース。\nこの説明は原文では末尾が省略されている。\n02、プレイ可能なマンハッタン。\n03、ガラスの温室。\n04、マンタのいるサンゴ礁。\n05、レースから始まる説明で、残りは画像の外に切れている。\n右端には、途中で切れた目次がある。\n先頭の項目はOという文字だけが見える。\n続いて、デモ、グロックから始まる項目、コスト、学習、強化から始まる項目、推論、安全性、料金が並んでいる。\n\n3枚目。\n見出しは、グロック5の初期結果。\nその下の見出しは、グロックボット。\n\nグロックボットには独自の実行基盤がある。\nメインエージェントが多数の補助エージェントにまたがる作業を取りまとめており、補助エージェントの一部は、知識労働やコンピューター操作のさまざまな領域に特化している。\n\n全体を取りまとめるメインモデルは、ユーザーが最も多くの時間をかけて対話するモデルだ。\nボットが補助エージェントに作業を振り分けるときは、作業ごとに推論の強さとモデルを動的に調整できる。\nこれにより、実際の知識労働の作業でグロック5を評価できる場面がさまざまに得られる。\n\n初期結果では、ボット内のグロック5は1ターンごとに約25〜40%速くなっている。\nユーザーがメッセージを送ってから、ボットの最初の応答が届くまでの時間は約60%短縮された。\nユーザーは、このモデルの文章のスタイルと、長時間かかる作業を最後までやり遂げる持続力をより高く評価している。\n\nオフラインでの評価に加えて、オンライン上の指標を通じてボットのユーザー満足度も測定している。\nこれが、さまざまなモデルが実際の作業でどのような性能を発揮するかを理解するための、私たちの主な方法だ。\nユーザー満足度において、グロック5はほかの最先端モデルと同等になっている。\nこの改善は、グロック5がボットの実行基盤をよりよく理解し、過去にユーザーがボットの結果に不満を持った事例から学習するように訓練したことで実現した。\n\n4枚目。\n見出しは、コスト効率。\n\nグロック5は、コストと性能のバランスが最も優れたモデルの一つで、パレート境界上にある。\n一部のベンチマークでは、ほかの最先端モデルの半分未満のコストで済む。\n分析や財務報告書などの専門的な知識労働を測定するAA Briefcaseでは、グロック5はGPT-6.3アストラをリードしており、コストは55%低い。\n企業文書に基づく質問への回答を試すDatabricksのOfficeQA Pro V2では、グロック5の1作業あたりのコストは、ジェミニ4ネオンより約40%、クロード Fable 5.2より60%低い。\n\nグラフは、1作業あたりのコストを示している。\nエージェントによるコーディング、CodeBench 4.1。\nオーパス5.6は15.62ドル。\nグロック5ベータは4.27ドル。\n知識労働、Artificial Analysis Briefcase。\nFable 5.2は59.95ドル。\nオーパス5.6は22.29ドル。\nGPT-6.3アストラは17.58ドル。\nグロック5ベータは7.93ドル。\n企業文書、Databricks OfficeQA Pro V2。\nFable 5.2は約8ドル。\nジェミニ4ネオンは約5ドル。\nグロック5ベータは3.13ドル。\n\n5枚目。\n見出しは、学習。\n\nグロック5は、1.8兆パラメータのループ型トランスフォーマーモデルで、100兆トークンで学習させた。\n\nベースモデルの能力を測る中心的な指標はパープレキシティで、モデルが未知のデータをどれだけうまく予測し、圧縮できるかを反映する。\nグロック5は、学習に使う計算量の増加に加え、データとアルゴリズムの革新を組み合わせることで、パープレキシティを大幅に改善した。\n\nグラフは、ベースモデルの1バイトあたりのビット数を示しており、低いほどよい。\n縦軸は0.150から0.185まで、0.005刻みだ。\n横軸は学習完了日で、2026年4月から2027年1月までの各月が表示されている。\n折れ線には順に、2250億、グロック4.5の1.5兆、グロック4.7の2.1兆、1.6兆、1.7兆のラベルが付き、最後に大きく下がった青く強調された点に、グロック5の1.8兆というラベルが付いている。\n各点に正確な縦軸の数値は記載されていない。\n最初の点は0.180付近、最後のグロック5の点は0.150と0.155の間だ。\n注記には、ベースモデルは社内のコードベースで評価している、これらの数値は企業間で比較できるものではなく、強化学習による能力向上も反映していない、とある。\n右端の目次はほぼ画像の外に切れている。\n\n6枚目。\n前の画像に続く学習についての説明だ。\n\nグロック5は、私たちの新しいC++の技術基盤を使った最初のモデルで、22万基のNVIDIA製GPUを使い、11日間で学習させた。\n並列化の戦略や、独自の計算カーネルと通信カーネルを含む、処理時間を左右するすべての重要な構成要素を自社で開発しているため、自分たちのハードウェアに合わせて直接最適化できる。\nモデルのアーキテクチャはNVIDIA GB300 NVL72向けに設計しており、72基のGPUを搭載した各ラック全体で演算とバッチを慎重にスケジューリングし、C2C、NVLink、RoCEで利用できるメモリーと帯域幅をフルに活用している。\n\n実現した柔軟性と耐障害性により、すべての学習を最小限の監視で実行できる。\n\nグラフのタイトルは、時間の経過に伴う学習速度。\n凡例は、旧インフラ、新インフラだ。\n旧インフラは左側、新インフラは右側を指している。\n縦軸は1日あたりの浮動小数点演算回数で、対数目盛りになっており、1倍、2倍、5倍、10倍、25倍が示されている。\n横軸には、2026年4月、2026年7月、2026年10月、2027年1月が表示されている。\nグラフは2026年4月のグロック4.5の1倍から始まり、2026年7月ごろのグロック4.7、その後のラベルのない2点を経て右肩上がりになる。\n2027年1月ごろのグロック5は10倍と25倍の間にあり、そこからさらに右上へ向かう矢印が描かれている。\n7月と10月の間には、新旧インフラの境界を示す点線がある。\n\n学習中のハードウェア使用率も大幅に改善した。\n各GB300 NVL72ラックの定格電力は136キロワットだ。\n私たちの目標は、ハードウェアを定格の最大値にできるだけ近い状態で稼働させることだ。\nグロック5の学習中、ラックの消費電力の中央値は定格電力の86%で稼働し、次のモデルはすでに91%で稼働している。\n\n右端の目次はほぼ画像の外に切れている。\n\n7枚目。\n見出しは、推論。\n\nグロック5は、新しい自社製の推論エンジンで提供している。\nアテンションや低精度のMoEの一般行列乗算から、複数ノードにまたがるNVLinkの集合通信まで、頻繁に実行されるすべての処理を、純粋なCUDAとインラインPTXで記述しており、外部のカーネルライブラリや通信ライブラリは使っていない。\n\nループ型モデルはトークン1つあたりにより多くの層を実行するため、マイクロ秒単位のオーバーヘッドもすぐに積み重なる。\n私たちは、正規化、ルーティング、量子化を隣接するアテンション、MoE、集合通信のカーネルに統合し、前のカーネルが終わる前に次のカーネルのプリフェッチを開始することで、計算と通信を重ねて実行している。\n\n入力形状ごとにCUDAグラフを複製するのではなく、基本原理から独自に作ったグラフ実行環境が、動的な状態をその場で1マイクロ秒未満に更新し、HBMへのアクセスと起動のオーバーヘッドを最小限に抑えて、ループ型のデコード処理全体を再実行する。\nCPUが次のバッチを準備している間に、投機的な検証、サンプリング、下書き生成が、ホストとの往復なしでGPU上で連続して実行される。\n\nプリフィルとデコードは、RDMAで接続された分離型のGPUプール上で実行される。\nこれを、NVLink経由のほかのGPU、ホストのDRAM、NVMeにまたがるプレフィックスキャッシュが支えており、長時間のエージェントのセッションでもコンテキストを再利用できる。\nこれらを組み合わせることで、運用環境全体では、GPU1基あたりに提供するトークン数がグロック4.7の5倍になっている。\n\n同じエンジンが、学習ループ内の強化学習のロールアウト、採点モデル、教師ありファインチューニングの教師モデル、評価も動かしており、学習時と本番提供時の数値的な整合性を保っている。\n\n8枚目。\n見出しは、料金と利用について。\n\nグロック5のベータ版への参加を申請し、モデルの改善に役立つフィードバックを寄せてほしい。\n法人のお客様は、ベータ版へのアクセスについて担当アカウントチームに問い合わせてほしい。\n\nグロック5の料金は、100万トークンあたり入力が2ドル、出力が6ドル、キャッシュされたトークンが0.2ドルだ。\nベータ期間中はAPI料金が50%引きとなり、利用上限も大幅に引き上げている。\nベータ期間の終了後は、100万トークンの長いコンテキストを標準価格の3倍で利用できるようになる。\n\nその下には、APIキーを作成する、という項目とコンソールへの案内があり、隣に、ドキュメントを読む、という項目とグロックのドキュメントサイトへの案内がある。\n\n最下部の見出しは、グロックビルドで試してみよう。\n今日からグロックのサイトで始めよう、とある。\nmacOS版をダウンロード、というボタンと、すべてのダウンロードへの案内がある。\nその下に、またはコマンドラインツールをインストール、とあり、x.aiのサーバーから統合インストール用スクリプトをダウンロードしてbashで実行するコマンドが、コピー用のアイコンとともに表示されている。\n右端には、料金から始まる目次の項目が途中で切れて表示されている。\n\nリンク先のグロック5のベータ版ページのタイトルは、グロック5の非公開ベータ。\n説明は、グロック5の非公開ベータへのアクセスを申請する、というもの。\n\nリンク先のスペースXSIの記事の見出しは、グロック5のご紹介。\n記事の説明は、コーディングと知識労働のための私たちの新しい最先端モデル、というもの。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#スペースX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5TEa7WcAEBRLB.jpg",
+        "source_label": "リポスト元のSawyer Merrittの投稿の画像1",
+        "width": 1390,
+        "height": 1514
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5TKNiWcAA2txu.jpg",
+        "source_label": "リポスト元のSawyer Merrittの投稿の画像2",
+        "width": 1470,
+        "height": 1614
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5TMBaWMAAALPh.png",
+        "source_label": "リポスト元のSawyer Merrittの投稿の画像3",
+        "width": 1270,
+        "height": 986
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5TOCZW4AEkwkp.jpg",
+        "source_label": "リポスト元のSawyer Merrittの投稿の画像4",
+        "width": 1384,
+        "height": 1066
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5TPTFWEAAtQ9-.jpg",
+        "source_label": "リポスト元のSawyer Merrittの投稿の画像5",
+        "width": 1450,
+        "height": 1522
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5TROIW4AAOLl1.jpg",
+        "source_label": "リポスト元のSawyer Merrittの投稿の画像6",
+        "width": 1418,
+        "height": 1500
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5TTQkWoAAcUw2.png",
+        "source_label": "リポスト元のSawyer Merrittの投稿の画像7",
+        "width": 1332,
+        "height": 1154
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5TVEZW4AAMMb6.jpg",
+        "source_label": "リポスト元のSawyer Merrittの投稿の画像8",
+        "width": 1440,
+        "height": 1074
+      }
+    ]
+  },
+  {
+    "id": "2138808604765684157",
+    "elon_url": "https://x.com/elonmusk/status/2138808604765684157",
+    "created_at_jst": "2027-01-01T10:24:43+09:00",
+    "type": "repost",
+    "source_author": "Chetaslua",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 beta rebuilt Manhattan and you can ride the subway in it.\n\n45,000 buildings from photos, lidar and city data, traffic that stops at lights, one session: 29,000 agents, 4.5M lines of code.\n\nit also wrote its own 3D engine for a glass conservatory, no libraries. https://t.co/oV5KSBmT2j https://t.co/fYCKXsobzh",
+    "body_ja": "グロック5ベータがマンハッタンを再構築し、その中で地下鉄に乗れる。\n\n写真、ライダー、都市データから作られた4万5000棟の建物があり、信号で車が止まる。\n一つのセッションで、2万9000体のエージェントと450万行のコード。\n\nさらに、ガラスの温室のために、ライブラリを使わず独自の3Dエンジンも書いた。",
+    "note_ja": "※ リポスト元はChetasluaの投稿だ。\n\nリポスト元のChetasluaの投稿には動画が1本付いている。\n動画の長さは30秒だが、内容は確認していない。\n\n※ Chetasluaの投稿が引用しているスペースXSIの投稿は次のとおり。\nグロック5は、スペースXとテスラの実際の業務に基づくエンジニアリング用ベンチマークで、ほかのすべての最先端モデルを上回っている。\nまた、Artificial Analysisでも60点を獲得し、最も強力なモデルの一つとなっている。\n\nこれにより、スペースXはスーパーインテリジェンス企業のトップ3入りを果たした。\n\n引用元のスペースXSIの投稿には画像が1枚付いている。\n画像は、グロック5のベンチマークスコアを比較した表だ。\n各行の数値は、グロック5ベータ、グロック4.7、クロード・オーパス5.6、クロード・オーパス5.5、GPT-6.3アストラ、ジェミニ4ネオンの順だ。\nグロック4.7とジェミニ4ネオンの設定はxhigh、ほかの4モデルはmaxと表示されている。\n横線は数値が示されていない箇所だ。\n総合。\nAA Intelligence Index v5.1.1は、60、34、65、55、61、59。\nGDPx 1.0は、30%、4%、34%、12%、29%、10%。\nコーディング。\nCodeBench 4.1は、67.5%、48.6%、63.9%、58.1%、67.7%、65.4%。\nTeslaBenchは、85.3%、68.9%、82.7%、79.5%、82.0%、81.0%。\nSWE-Marathon v1.2は、85.0%、数値なし、数値なし、72.5%、81.7%、58.3%。\nTerminal-Bench 4.1は、67.7%、25.3%、73.7%、59.1%、66.2%、65.2%。\nFrontierSWE V2は、71.9%、29.5%、数値なし、62.3%、数値なし、62.4%。\n知識労働。\nAPEX-Agentsは、84.0%、70.0%、数値なし、73.5%、79.9%、82.9%。\nOfficeQA Pro V2は、78.9%、51.1%、68.9%、数値なし、74.4%、78.9%。\nAA-Briefcase v1.1、Eloは、1822、1628、1756、1786、1747、1691。\n金融。\nDAYJOB、金融は、51.7%、26.5%、51.2%、42.5%、48.3%、50.5%。\nDeepFinanceは、63.1%、34.1%、77.6%、54.8%、64.7%、数値なし。\n法律。\nHarvey LAB 2.0、Eloは、2186、1590、2219、2031、1996、1719。\n科学。\nLatchBio Suiteは、45.1%、34.3%、37.7%、数値なし、41.2%、43.3%。\nBenchBench-Protocolsは、64.3%、53.5%、数値なし、60.5%、数値なし、64.8%。\nTerminal-Bench-Scienceは、78.6%、13.3%、80.0%、59.0%、82.9%、71.9%。\n推論。\nHLE-Diamondは、60.2%、23.2%、75.9%、67.9%、73.9%、71.3%。\nサイバーセキュリティ。\nDeepCVEは、58.1%、44.6%、数値なし、45.8%、数値なし、50.5%。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138747933596205056/vid/avc1/1280x720/OczvjHZT5NJ4mxRW.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138747933596205056/img/CzOg9mOaxbcBNSoW.jpg",
+        "source_label": "リポスト元のChetasluaの投稿の動画",
+        "duration_ms": 30000,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg",
+        "source_label": "引用元のスペースXSIの投稿の画像",
+        "width": 3200,
+        "height": 3200
+      }
+    ]
   }
 ]
