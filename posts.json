@@ -45457,5 +45457,124 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2139054172116840614",
+    "elon_url": "https://x.com/elonmusk/status/2139054172116840614",
+    "created_at_jst": "2027-01-02T02:40:30+09:00",
+    "type": "reply",
+    "source_author": "Yann LeCun",
+    "elon_text_en": "@ylecun @brivael Indeed, credit where it’s due. \n\nConvolutional blocks are extremely efficient for the initial semantic video compression steps. Thereafter, a series of small transformers with extremely high intelligence density are needed.\n\nThe vast majority of the intelligence is on the encoder side, with a shockingly small autoregressive transformer for decode. Very different from the large models. \n\nBtw, “LLM” should be retired as an acronym, as all large models are multimodal these days. It’s just a large model.",
+    "elon_text_ja": "そのとおりだ。\n評価すべきものには、正当な評価を与えるべきだ。\n\n畳み込みブロックは、動画を意味的に圧縮する初期の段階で非常に効率的だ。\nその後は、知能の密度が極めて高い小型のトランスフォーマーを連ねて使う必要がある。\n\n知能の大部分はエンコーダー側にあり、デコードには驚くほど小さな自己回帰型トランスフォーマーを使っている。\n大規模モデルとは大きく異なる。\n\nところで、最近は大規模モデルがすべてマルチモーダルなので、LLMという略語は廃止すべきだ。\nただの大規模モデルなのだ。",
+    "source_text_en": "@elonmusk @brivael Precisely. \nI suspect you might be using a combination of convolutional blocks for the low levels (or at least conv-like spatio-temporally local attention) and transformer blocks for the higher levels to maximize efficiency.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のヤン・ルカンの投稿は次のとおり。\nまさにそのとおりだ。\n効率化を最大限にするため、下位の層には畳み込みブロック、または少なくとも畳み込みに似た、時間と空間について局所的な注意機構を使い、上位の層にはトランスフォーマーブロックを使うという組み合わせを採用しているのではないかと思う。\n\n※ ヤン・ルカンの投稿の返信先であるイーロン・マスクの投稿は次のとおり。\nあなたの言うことは一部正しい。\nつまり、どんな大規模モデルも、ロボットをリアルタイムで制御できるほど低い消費電力と遅延では動かせない、という点だ。\n\n本当に難しい問題は、膨大な量の動画の文脈を意味的に圧縮し、それを約50ミリ秒ごとに処理して、人型の汎用ロボットの高い自由度に対処できるほど十分に複雑な出力ビットストリームを生成することだ。\n\n想定の範囲外の問題だ。\n\n※ イーロン・マスクの投稿の返信先であるヤン・ルカンの投稿は次のとおり。\nいいね。\n- 2030年のそれらのロボットの頭脳が、離散トークンを使う大規模言語モデルを中心に作られていたら、私は自分が間違っていたと言うだろう。\n- ワールドモデルに基づいていたら、私は自分が正しかったと言うだろう。\n- JEPAとプランニングに基づいていたら、自分は本当に正しかったと言うだろう。🤣\n- AMI Labsの技術に基づいていたら、どういたしましてと言うだろう。🙏🍾🥂\n\n純粋に気になるのだが、このオプティマスのデモは、どんな種類のAIアーキテクチャで動いているか知っているか。\n\n※ ヤン・ルカンの投稿の返信先であるBrivael Le Pogamの投稿は次のとおり。\n誰か、私たちの愛するAMIの@ylecunから連絡はあったか。🇫🇷\n\nフランス人として言えるが、ヤン・ルカンはフランスの学界の傲慢さを体現するラスボスだ。\n\n2030年までには、オプティマスのロボットの大軍が、石灰岩の採掘からガーゴイルの彫刻、ステンドグラスの製作まで、自律的に二つ目のパリのノートルダム大聖堂を設計し、建設し終えているだろう。\n\nそしてヤンは、その大聖堂の真ん中に立って、なぜ自分は最初から正しかったのか、なぜこれらの機械は今でも飼い猫より物理世界への理解が劣るのかを説明する、2時間の講義をしているだろう。\n\nその間、猫は鐘楼に閉じ込められている。\n\nオプティマスが1体、猫を救いに行く。\n\n私は心から信じている。\nフランスの学者に、私が間違っていたという短い一言を言わせることができる前に、私たちは人工超知能を実現し、老化を逆転させ、火星に移住するだろう。\n\n※ Brivael Le Pogamの投稿が引用しているテスラの投稿は次のとおり。\nオプティマス第3世代。\n\nここで見ているものはすべて自律動作で、遠隔操作はない。\nロボット自身のカメラと、ロボット自身に搭載されたAIの計算機能だけに完全に基づいて動いている。\n\n私たちに加わろう、@Tesla_Optimus。\n\n引用元のテスラの投稿には約2分39秒の動画が付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#オプティマス",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138675508095152128/vid/avc1/1280x720/AqYx1RqaBKMc_JcW.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138675508095152128/img/iGItSQDo5zX4ulAl.jpg",
+        "source_label": "引用元のテスラの投稿の動画",
+        "duration_ms": 158869,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139056156383318182",
+    "elon_url": "https://x.com/elonmusk/status/2139056156383318182",
+    "created_at_jst": "2027-01-02T02:48:24+09:00",
+    "type": "repost",
+    "source_author": "Daily Roman Updates",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "I asked @bot to make a rise of Rome video. https://t.co/Zs4hwAlaO6",
+    "body_ja": "グロックボットに、ローマの興隆を描いた動画を作るよう頼んだ。",
+    "note_ja": "※ リポスト元はDaily Roman Updatesの投稿だ。\n\nリポスト元のDaily Roman Updatesの投稿には動画が1本付いている。\n動画の長さは約47秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ローマ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139043385134448640/vid/avc1/720x1280/MCc_Xokj26L36NoM.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139043385134448640/img/TyH3wmwtOGaRwjf9.jpg",
+        "source_label": "リポスト元のDaily Roman Updatesの動画",
+        "duration_ms": 47000,
+        "width": 720,
+        "height": 1280
+      }
+    ]
+  },
+  {
+    "id": "2139058246241669218",
+    "elon_url": "https://x.com/elonmusk/status/2139058246241669218",
+    "created_at_jst": "2027-01-02T02:56:42+09:00",
+    "type": "reply",
+    "source_author": "Tyler Storm",
+    "elon_text_en": "@tstorm @xQc The sound produced by Grok will soon be excellent",
+    "elon_text_ja": "グロックが作り出す音は、まもなく素晴らしいものになるだろう。",
+    "source_text_en": "@xQc We are cooking on sounds and making some harness changes to enable the model to actually hear",
+    "body_ja": "",
+    "note_ja": "※ 返信先のタイラー・ストームの投稿は次のとおり。\n今、音声の開発を進めていて、モデルが実際に音を聞けるようにするため、ハーネスにもいくつか変更を加えている。\n\n※ タイラー・ストームの投稿の返信先であるxQcの投稿は次のとおり。\nグロック5の公平なレビュー、Opus 5.6とアストラ6.3との比較。\n✅\n- ほかの複数のモデルに一度にアクセスできるのがいい。\n- 計算リソースと仮想マシンへのアクセスが素晴らしく、とんでもないレベルで、しかも速い。\n- 音楽を合わせるのが上手で、アートでもテーマを一貫して保つ。\n- プロンプトで書かれていない部分をうまく補ってくれる。\n❌\n- いまだにAIっぽい音を出す。\n- ゲームの機能を作り込みすぎる。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2139058310565310804",
+    "elon_url": "https://x.com/elonmusk/status/2139058310565310804",
+    "created_at_jst": "2027-01-02T02:56:57+09:00",
+    "type": "reply",
+    "source_author": "Yun-Ta Tsai",
+    "elon_text_en": "@yunta_tsai ❤️",
+    "elon_text_ja": "❤️",
+    "source_text_en": "Happy New Year! Big thanks to everyone who kept shipping. It’s been a real honor working with such epic teams, and the last few weeks were especially wild.\n\nFinally, thank you to Elon’s cohort companies. You make the future worth looking forward to.\n\nMade by Grok 5. https://t.co/i19mdVj742",
+    "body_ja": "",
+    "note_ja": "※ 返信先のユンタ・ツァイの投稿は次のとおり。\n新年おめでとう。\n開発したものをリリースし続けてくれたすべての人に、心から感謝する。\nこれほど素晴らしいチームと一緒に働けたことは、本当に光栄だった。\nそして、ここ数週間は特にとんでもない日々だった。\n\n最後に、イーロンと共に歩む企業の皆さんに感謝する。\n皆さんのおかげで、未来を楽しみに待つ価値があると思える。\n\nグロック5が制作。\n\n返信先のユンタ・ツァイの投稿には動画が1本付いている。\n動画の長さは約1分20秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138869769478541312/vid/avc1/1280x720/lqDXH5DHFPPDCJej.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138869769478541312/img/M0WFrz7ztfOahP67.jpg",
+        "source_label": "返信先のユンタ・ツァイの動画",
+        "duration_ms": 80000,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139058626098823560",
+    "elon_url": "https://x.com/elonmusk/status/2139058626098823560",
+    "created_at_jst": "2027-01-02T02:58:12+09:00",
+    "type": "repost",
+    "source_author": "Alice Smith",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "A slave is merely a person whose taxation rate has risen to 100% and whose private property has dropped to 0%.",
+    "body_ja": "奴隷とは、税率が100%まで上がり、私有財産が0%まで減った人にすぎない。",
+    "note_ja": "※ リポスト元はアリス・スミスの投稿だ。\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true
   }
 ]
