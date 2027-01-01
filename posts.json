@@ -46365,5 +46365,50 @@
         "height": 1010
       }
     ]
+  },
+  {
+    "id": "2139134836539294141",
+    "elon_url": "https://x.com/elonmusk/status/2139134836539294141",
+    "created_at_jst": "2027-01-02T08:01:02+09:00",
+    "type": "repost",
+    "source_author": "Tesla Charging",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "https://t.co/S9n0CHjKKl",
+    "body_ja": "本文はなく、画像のみの投稿だ。",
+    "note_ja": "※ リポスト元はTesla Chargingの投稿だ。\n\nリポスト元のTesla Chargingの投稿には画像が1枚付いている。\n画像は、2019年から2026年までのスーパーチャージャーの推移を示す折れ線グラフだ。\n赤い線は利用率で、充電設備1基あたりの1日の充電回数を示す左の縦軸は0から10までだ。\n灰色の線は順番を待つ人の割合で、右の縦軸は0%から4%までだ。\n利用率は2020年の約2回から年々上がり、2026年には一時10回を超えている。\n順番を待つ人の割合は2019年の約2.5%から下がり、2026年は0.5%前後になっている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#スーパーチャージャー",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha-TcnzX0AA0n_f.jpg",
+        "source_label": "リポスト元のTesla Chargingの投稿の画像",
+        "width": 2048,
+        "height": 1145
+      }
+    ]
+  },
+  {
+    "id": "2139135009378230724",
+    "elon_url": "https://x.com/elonmusk/status/2139135009378230724",
+    "created_at_jst": "2027-01-02T08:01:44+09:00",
+    "type": "quote",
+    "source_author": "Fatih Arslan",
+    "elon_text_en": "Good advice re Grok 5 https://t.co/cDY7vewwhS",
+    "elon_text_ja": "グロック5についての良いアドバイスだ。",
+    "source_text_en": "A few tips for new Grok 5 users to get the most out of it:\n\n* Use Medium for everyday coding.\n* Use High for complex, hard problems.\n* Use Max for game development.\n* It works best with @Build Projects. They work very well together.\n* Set the coordinator’s effort to Low/ Medium and the workers’ effort to High.",
+    "body_ja": "",
+    "note_ja": "※ 引用元のFatih Arslanの投稿は次のとおり。\nグロック5を使い始めた人が、最大限に活用するためのいくつかのヒント。\n\n普段のコーディングにはMediumを使う。\n複雑で難しい問題にはHighを使う。\nゲーム開発にはMaxを使う。\n@Buildのプロジェクトと組み合わせると最もよく動く。\n両者の相性はとても良い。\nまとめ役の労力設定はLowかMediumにし、作業役の労力設定はHighにする。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
