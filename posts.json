@@ -43784,5 +43784,99 @@
         "height": 2000
       }
     ]
+  },
+  {
+    "id": "2138880263190888498",
+    "elon_url": "https://x.com/elonmusk/status/2138880263190888498",
+    "created_at_jst": "2027-01-01T15:09:27+09:00",
+    "type": "repost",
+    "source_author": "lauren",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "One Prompt Man https://t.co/60BlNGJu08",
+    "body_ja": "ワンプロンプトマン。",
+    "note_ja": "※ リポスト元はローレンの投稿だ。\nワンプロンプトマンという言葉は、ワンパンマンをもじった表現のようだ。\n\n※ ローレンの投稿が引用しているテイト・アントニアの投稿は次のとおり。\n@xQcと@potetoのゲーム開発配信は、こんな感じで進んでいる。\nこれはグロック5に1回プロンプトを与えて作られたものだ。\n\n引用元のテイト・アントニアの投稿には動画が2本付いている。\nどちらの動画も長さは1分だが、内容は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138806653944217600/vid/avc1/720x1280/UbMrGyHPSzr2pL8z.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138806653944217600/img/XE_k_70M_53FpKBJ.jpg",
+        "source_label": "引用元のテイト・アントニアの投稿の動画1",
+        "duration_ms": 60000,
+        "width": 720,
+        "height": 1280
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138806664912355328/vid/avc1/1280x720/NUaajLSHqPx0wu4H.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138806664912355328/img/dSkuctu2KnuG5apK.jpg",
+        "source_label": "引用元のテイト・アントニアの投稿の動画2",
+        "duration_ms": 60000,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2138880863404163108",
+    "elon_url": "https://x.com/elonmusk/status/2138880863404163108",
+    "created_at_jst": "2027-01-01T15:11:50+09:00",
+    "type": "repost",
+    "source_author": "SemiAnalysis",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Congrats to the Grok team on launching Grok 5! It ranks third overall on GDPx at 29.9%, behind only Claude Opus 5.6 (33.7%) and GPT-Ada (33.6%).\n\nIt scores slightly above GPT-6.3 Astra (29.3%) at less than half the cost: $51.28 per task on average at list price, vs. $117.89. Opus 5.6 costs $48.36.\n\nGrok 4.7 scored 3.9%. (1/6)🧵",
+    "body_ja": "グロック5の公開、グロックのチーム、おめでとう。\nGDPxの総合では29.9%で3位となり、上にいるのはClaude Opus 5.6の33.7%とGPT-Adaの33.6%だけだ。\n\nGPT-6.3 Astraの29.3%をわずかに上回り、費用は半分未満だ。\n定価での平均は、1タスクあたり51.28ドルで、GPT-6.3 Astraは117.89ドルだ。\nOpus 5.6は48.36ドルだ。\n\nグロック4.7のスコアは3.9%だった。\n全6件中の1件目。🧵",
+    "note_ja": "※ リポスト元はSemiAnalysisの投稿だ。\n\nリポスト元のSemiAnalysisの投稿には画像が1枚付いている。\n画像は、グロック5がGDPxで3位になったことを示す表だ。\n各行は、順位、モデル、開発企業、スコア、タスクあたり費用の順だ。\n1位、Claude Opus 5.6、アンソロピック、33.7%、48.36ドル。\n2位、GPT-Ada、オープンAI、33.6%、費用は該当データなし。\n3位、グロック5、xAI、29.9%、51.28ドル。\n4位、GPT-6.3 Astra、オープンAI、29.3%、117.89ドル。\n5位、Claude Sonnet 5.6、アンソロピック、22.1%、28.27ドル。\n6位、GPT-6.2 Astra、オープンAI、19.3%、46.76ドル。\n7位、Claude Fable 5.2、アンソロピック、16.4%、88.15ドル。\n8位、Claude Opus 5.5、アンソロピック、11.9%、51.87ドル。\n9位、GPT-6.2 Sol、オープンAI、11.5%、9.22ドル。\n10位、Gemini 4 Carbon、グーグル、10.9%、16.29ドル。\n右下には、SemiAnalysisによるGDPxとある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5XkdXXAAA51B_.jpg",
+        "source_label": "リポスト元のSemiAnalysisの投稿の画像",
+        "width": 1024,
+        "height": 1280
+      }
+    ]
+  },
+  {
+    "id": "2138886033399767275",
+    "elon_url": "https://x.com/elonmusk/status/2138886033399767275",
+    "created_at_jst": "2027-01-01T15:32:23+09:00",
+    "type": "repost",
+    "source_author": "X Freeze",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 literally made this entire 67-second video of a futuristic city on Mars, with Cybertrucks driving through the streets and Optimus robots watching Starship come in for a landing\n\nGrok 5 is absolutely insane 🤯 https://t.co/yakOo24xj9",
+    "body_ja": "グロック5は、火星の未来都市を描いたこの67秒の動画を、文字どおり丸ごと作った。\n通りではサイバートラックが走り、オプティマスのロボットたちが着陸してくるスターシップを見ている。\n\nグロック5は本当にとんでもない。🤯",
+    "note_ja": "※ リポスト元はX Freezeの投稿だ。\n\nリポスト元のX Freezeの投稿には動画が1本付いている。\n動画の長さは約1分7秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#スペースX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138853391015292928/vid/avc1/1280x720/YRBykl2cihHQ0Hor.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138853391015292928/img/2VTNviE1WPB6Vh-I.jpg",
+        "source_label": "リポスト元のX Freezeの投稿の動画",
+        "duration_ms": 67413,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
