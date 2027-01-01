@@ -45327,5 +45327,61 @@
     "note_ja": "※ リポスト元はPeterSwedenの投稿だ。",
     "hashtags": [],
     "sensitive": true
+  },
+  {
+    "id": "2139037345634472127",
+    "elon_url": "https://x.com/elonmusk/status/2139037345634472127",
+    "created_at_jst": "2027-01-02T01:33:39+09:00",
+    "type": "quote",
+    "source_author": "Stan",
+    "elon_text_en": "Far more beautiful and complex audio coming soon https://t.co/gQll8NhUDf",
+    "elon_text_ja": "はるかに美しく複雑な音声が、もうすぐ登場する。",
+    "source_text_en": "Grok 5 built these worlds in code that I can explore live in the browser at 4k 60fps.\n\nSound on. https://t.co/UXqASQAj04",
+    "body_ja": "",
+    "note_ja": "※ 引用元のStanの投稿は次のとおり。\nグロック5は、私がブラウザでリアルタイムに探索できるこれらの世界を、コードで作った。\n4K、60fpsで動く。\n\n音を出して見てほしい。\n\n引用元のStanの投稿には動画が4本付いている。\n長さは順に17秒、16秒、18秒、17秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138941321540943872/vid/avc1/720x900/CGzfUyFLZ-nZ4iU5.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138941321540943872/img/F7uBxUlOdoFCSNNn.jpg",
+        "source_label": "引用元のStanの投稿の動画1",
+        "duration_ms": 17000,
+        "width": 720,
+        "height": 900
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138819227364831232/vid/avc1/720x900/fw5WnGYMB46ca2Xt.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138819227364831232/img/y2CCVGYbjVpAvvM8.jpg",
+        "source_label": "引用元のStanの投稿の動画2",
+        "duration_ms": 16000,
+        "width": 720,
+        "height": 900
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138941633098047488/vid/avc1/720x900/YMtwZH0vLZxxEn-I.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138941633098047488/img/N6q5ptfd7WoZWCbL.jpg",
+        "source_label": "引用元のStanの投稿の動画3",
+        "duration_ms": 18000,
+        "width": 720,
+        "height": 900
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138941707563765760/vid/avc1/720x900/jdJn1TYGbOALPHbI.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138941707563765760/img/xXQ3t9JHap0EwLqy.jpg",
+        "source_label": "引用元のStanの投稿の動画4",
+        "duration_ms": 17000,
+        "width": 720,
+        "height": 900
+      }
+    ]
   }
 ]
