@@ -43878,5 +43878,59 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2138886923020054718",
+    "elon_url": "https://x.com/elonmusk/status/2138886923020054718",
+    "created_at_jst": "2027-01-01T15:35:55+09:00",
+    "type": "reply",
+    "source_author": "X Freeze",
+    "elon_text_en": "@XFreeze The NLL is not yet better than the 1.8T, but it’s absolutely trending there and will end up significantly better",
+    "elon_text_ja": "NLLはまだ1.8Tより良くなっていないが、間違いなくその方向に向かっていて、最終的には大幅に良くなるだろう。",
+    "source_text_en": "Elon Musk just revealed the 3.6 trillion-parameter model is already outperforming Grok 5’s foundation model, with only 35% of its training completed https://t.co/0hMaXWgwwl",
+    "body_ja": "",
+    "note_ja": "※ 返信先のX Freezeの投稿は次のとおり。\nイーロン・マスクが、3.6兆パラメータのモデルは学習がまだ35%しか終わっていないのに、すでにグロック5の基盤モデルを上回っていることを明らかにした。\n\n返信先のX Freezeの投稿には画像が1枚付いている。\n画像は、データセンターに並ぶサーバーラックの写真の下に文字を載せたもので、左上にグロックのロゴがある。\n35%学習済み、すでにグロック5のベースモデルを上回っている、と大きく書かれている。\nその下には、35%ほどまで埋まった進捗バーがある。\n左側は3.6T、次のモデル、パラメータ数。\n右側は1.8T、グロック5、パラメータ数。\n\n※ NLLは負の対数尤度のことで、言語モデルの予測の良さを示す指標だ。\n値が小さいほど良いとされる。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha6znB1bQAAhA8q.jpg",
+        "source_label": "返信先のX Freezeの投稿の画像",
+        "width": 2160,
+        "height": 2700
+      }
+    ]
+  },
+  {
+    "id": "2138887352307048471",
+    "elon_url": "https://x.com/elonmusk/status/2138887352307048471",
+    "created_at_jst": "2027-01-01T15:37:38+09:00",
+    "type": "repost",
+    "source_author": "Proximal",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "On FrontierSWE v2, Grok 5 ranks #1 beating Fable 5.2.\n\nOn Performance Optimization tasks, Grok 5 scored 30% higher than any other model evaluated.\n\nCongrats to the @spacexai team on a great model! https://t.co/6rADwI6ymN",
+    "body_ja": "FrontierSWE v2では、グロック5がFable 5.2を上回り、1位になった。\n\n性能最適化のタスクでは、グロック5は評価したほかのどのモデルよりも30%高いスコアを出した。\n\n素晴らしいモデルを作ったスペースXAIのチーム、おめでとう。",
+    "note_ja": "※ リポスト元はProximalの投稿だ。\n\n※ Proximalの投稿が引用しているスペースXSIの投稿は次のとおり。\nグロック5は、スペースXとテスラの実際の業務に基づくエンジニアリング用ベンチマークで、ほかのすべての最先端モデルを上回っている。\nまた、Artificial Analysisでも60点を獲得し、最も強力なモデルの一つとなっている。\n\nこれにより、スペースXはスーパーインテリジェンス企業のトップ3入りを果たした。\n\n引用元のスペースXSIの投稿には画像が1枚付いている。\n画像は、グロック5のベンチマークスコアを比較した表だ。\n各行の数値は、グロック5ベータ、グロック4.7、クロード・オーパス5.6、クロード・オーパス5.5、GPT-6.3アストラ、ジェミニ4ネオンの順だ。\nグロック4.7とジェミニ4ネオンの設定はxhigh、ほかの4モデルはmaxと表示されている。\n横線は数値が示されていない箇所だ。\n総合。\nAA Intelligence Index v5.1.1は、60、34、65、55、61、59。\nGDPx 1.0は、30%、4%、34%、12%、29%、10%。\nコーディング。\nCodeBench 4.1は、67.5%、48.6%、63.9%、58.1%、67.7%、65.4%。\nTeslaBenchは、85.3%、68.9%、82.7%、79.5%、82.0%、81.0%。\nSWE-Marathon v1.2は、85.0%、数値なし、数値なし、72.5%、81.7%、58.3%。\nTerminal-Bench 4.1は、67.7%、25.3%、73.7%、59.1%、66.2%、65.2%。\nFrontierSWE V2は、71.9%、29.5%、数値なし、62.3%、数値なし、62.4%。\n知識労働。\nAPEX-Agentsは、84.0%、70.0%、数値なし、73.5%、79.9%、82.9%。\nOfficeQA Pro V2は、78.9%、51.1%、68.9%、数値なし、74.4%、78.9%。\nAA-Briefcase v1.1、Eloは、1822、1628、1756、1786、1747、1691。\n金融。\nDAYJOB、金融は、51.7%、26.5%、51.2%、42.5%、48.3%、50.5%。\nDeepFinanceは、63.1%、34.1%、77.6%、54.8%、64.7%、数値なし。\n法律。\nHarvey LAB 2.0、Eloは、2186、1590、2219、2031、1996、1719。\n科学。\nLatchBio Suiteは、45.1%、34.3%、37.7%、数値なし、41.2%、43.3%。\nBenchBench-Protocolsは、64.3%、53.5%、数値なし、60.5%、数値なし、64.8%。\nTerminal-Bench-Scienceは、78.6%、13.3%、80.0%、59.0%、82.9%、71.9%。\n推論。\nHLE-Diamondは、60.2%、23.2%、75.9%、67.9%、73.9%、71.3%。\nサイバーセキュリティ。\nDeepCVEは、58.1%、44.6%、数値なし、45.8%、数値なし、50.5%。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg",
+        "source_label": "引用元のスペースXSIの投稿の画像",
+        "width": 3200,
+        "height": 3200
+      }
+    ]
   }
 ]
