@@ -46462,5 +46462,23 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2139135934444585201",
+    "elon_url": "https://x.com/elonmusk/status/2139135934444585201",
+    "created_at_jst": "2027-01-02T08:05:24+09:00",
+    "type": "repost",
+    "source_author": "Peter H. Diamandis",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Everyone admires SpaceX at scale today. Fewer people remember that Falcon 1 failed three straight launches from 2006 to 2008 before Flight 4 finally reached orbit on September 28, 2008. Moral of the story: never give up, even if you're being laughed at.",
+    "body_ja": "今では誰もが、大規模になったスペースXを称賛している。\nだが、ファルコン1が2006年から2008年にかけて3回続けて打ち上げに失敗し、2008年9月28日の4回目でようやく軌道に到達したことを覚えている人は少ない。\nこの話の教訓は、たとえ笑われても決してあきらめるな、ということだ。",
+    "note_ja": "※ リポスト元はピーター・ディアマンディスの投稿だ。",
+    "hashtags": [
+      "#スペースX",
+      "#ファルコン1",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
