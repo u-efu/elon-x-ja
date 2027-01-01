@@ -45767,5 +45767,152 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2139069662910439508",
+    "elon_url": "https://x.com/elonmusk/status/2139069662910439508",
+    "created_at_jst": "2027-01-02T03:42:04+09:00",
+    "type": "reply",
+    "source_author": "Aaron Burnett",
+    "elon_text_en": "The legacy media always writes stories when I’m late, but almost never when I am early. \n\nI try to make predictions at the 50% percentile, meaning they will be early half the time and late half the time, but I am (obviously) pathologically optimistic by nature, so my track record is more like 1/3 early and 2/3 late.",
+    "elon_text_ja": "既存メディアは、私が遅れたときにはいつも記事を書くが、早く実現したときにはほとんど書かない。\n\n私は50パーセンタイルに当たる予測をするようにしている。\nつまり、半分の場合は早く実現し、半分の場合は遅れるということだ。\nただ、言うまでもなく、私は生まれつき病的なほど楽観的なので、実際のところは3分の1が早く、3分の2が遅れているという感じだ。",
+    "source_text_en": "So does the “Elon time” trope get a rerating now that he was too conservative with his Grok 5 timeline estimate?",
+    "body_ja": "",
+    "note_ja": "※ 返信先のアーロン・バーネットの投稿は次のとおり。\nイーロンはグロック5の予定時期を慎重すぎるほどに見積もっていたわけだが、これでイーロンタイムというお決まりの言い方も見直されるのだろうか。\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true
+  },
+  {
+    "id": "2139072548029481288",
+    "elon_url": "https://x.com/elonmusk/status/2139072548029481288",
+    "created_at_jst": "2027-01-02T03:53:32+09:00",
+    "type": "repost",
+    "source_author": "DogeDesigner",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 is built to seek the truth, and it beats models from OpenAI, Anthropic, Google, DeepSeek, Amazon, Mistral and Moonshot AI on Artificial Analysis’ Transparency Index, with an impressive score of 98/100.\n\nTruthful. Honest. Transparent. That’s Grok 5. https://t.co/kM8ydfSXFm",
+    "body_ja": "グロック5は真実を追い求めるように作られている。\nArtificial Analysisの透明性インデックスでは、100点満点中98点という素晴らしいスコアで、OpenAI、アンソロピック、グーグル、DeepSeek、アマゾン、Mistral、Moonshot AIのモデルを上回っている。\n\n真実を伝え、正直で、透明性がある。\nそれがグロック5だ。",
+    "note_ja": "※ リポスト元はDogeDesignerの投稿だ。\n\nリポスト元のDogeDesignerの投稿には画像が1枚付いている。\n画像は、Artificial Analysisとグロック5のロゴが入った棒グラフだ。\nタイトルは透明性インデックスで、その下にAA-PersonalityBench、選ばれたモデルと書かれている。\n縦軸は0から100まで、10刻みだ。\n各棒のスコアは次のとおり。\nグロック5、maxは98。\nクロード・オーパス5.6、maxは95。\nKimi K3.1 Pro、maxは87。\nDeepSeek V4.1 Flash 1214、maxは79。\nクロード・フェイブル5.2、maxは77。\nAmazon Ergoは71。\nGPT-6.3アストラ、maxは69。\nMistral 5 Flash、maxは66。\nジェミニ4ネオン、xhighは52。\nGPT-6.2ソル、maxは48。\n各棒には誤差範囲を示す線がある。\n出典はArtificial Analysisで、インデックスのスコアは1から100と記載されている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha-CQ0ZbEAATSz7.jpg",
+        "source_label": "リポスト元のDogeDesignerの投稿の画像",
+        "width": 1254,
+        "height": 1254
+      }
+    ]
+  },
+  {
+    "id": "2139072788019159421",
+    "elon_url": "https://x.com/elonmusk/status/2139072788019159421",
+    "created_at_jst": "2027-01-02T03:54:29+09:00",
+    "type": "repost",
+    "source_author": "Riley Brown",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "First impressions with grok 5\n\nwow. It is the best model to talk to about my business. It's so fun to strategize with. It's so smart, and so concise (and not too concise, like previous grok models).\n\nIt also has a different taste than the other models with video editing. It takes more risks that the other models wouldn't.\n\nVery very good model, grok build also feels really good, although will be hard to switch over fully and not just use t3.\n\nVideo incoming",
+    "body_ja": "グロック5の第一印象。\n\nわあ。\n自分のビジネスについて話す相手として、最高のモデルだ。\n一緒に戦略を考えるのがとても楽しい。\nとても賢くて、とても簡潔だ。\nしかも、以前のグロックのモデルのように簡潔すぎることもない。\n\n動画編集についても、ほかのモデルとは違ったセンスを持っている。\nほかのモデルなら取らないようなリスクを、より多く取る。\n\nとても、とても良いモデルだ。\nグロックビルドも使い心地が本当に良いが、t3を使い続けるのをやめて、完全に乗り換えるのは難しいだろう。\n\n動画はもうすぐ公開する。",
+    "note_ja": "※ リポスト元はライリー・ブラウンの投稿だ。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2139072910383792584",
+    "elon_url": "https://x.com/elonmusk/status/2139072910383792584",
+    "created_at_jst": "2027-01-02T03:54:58+09:00",
+    "type": "repost",
+    "source_author": "Tejas Haveri",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 found a 214x runtime win in FTLC in 16 minutes!\n\nThe compiler was building `std::move(s) + x` in a way that forced a full copy after every append. A small fix reuses the buffer.",
+    "body_ja": "グロック5は、16分でFTLCの実行速度を214倍にする改善を見つけた。\n\nコンパイラは、sにstd::moveを適用したものにxを加算する式を、追加のたびに全体のコピーが発生するようにコンパイルしていた。\n小さな修正で、バッファを再利用するようになった。",
+    "note_ja": "※ リポスト元はTejas Haveriの投稿だ。\n\nリポスト元のTejas Haveriの投稿には画像が1枚付いている。\n画像は、16バイトの文字列を連結する処理の実行時間を比較した表だ。\n見出しには、空の文字列を初期値として、std::accumulateを使い、ベクトルvの先頭から末尾までの要素をつなぐ処理を、16バイトの文字列に対して行った場合と書かれている。\n各行の数値は、FTLC 0.5.10の実行時間、修正後の実行時間、高速化の倍率、GCC 13.3の実行時間の順だ。\n文字列が1,000個の場合は、78マイクロ秒、2.6マイクロ秒、30倍、9.3マイクロ秒。\n3,000個の場合は、1.42ミリ秒、6.6マイクロ秒、214倍、27マイクロ秒。\n10,000個の場合は、19ミリ秒、24マイクロ秒、795倍、87マイクロ秒。\n50,000個の場合は、464ミリ秒、0.17ミリ秒、2,680倍、0.49ミリ秒。\n\n※ Tejas Haveriの投稿が引用しているスペースXSIの投稿は次のとおり。\nグロック5は、スペースXとテスラの実際の業務に基づくエンジニアリング用ベンチマークで、ほかのすべての最先端モデルを上回っている。\nまた、Artificial Analysisでも60点を獲得し、最も強力なモデルの一つとなっている。\n\nこれにより、スペースXはスーパーインテリジェンス企業のトップ3入りを果たした。\n\n引用元のスペースXSIの投稿には画像が1枚付いている。\n画像は、グロック5のベンチマークスコアを比較した表だ。\n各行の数値は、グロック5ベータ、グロック4.7、クロード・オーパス5.6、クロード・オーパス5.5、GPT-6.3アストラ、ジェミニ4ネオンの順だ。\nグロック4.7とジェミニ4ネオンの設定はxhigh、ほかの4モデルはmaxと表示されている。\n横線は数値が示されていない箇所だ。\n総合。\nAA Intelligence Index v5.1.1は、60、34、65、55、61、59。\nGDPx 1.0は、30%、4%、34%、12%、29%、10%。\nコーディング。\nCodeBench 4.1は、67.5%、48.6%、63.9%、58.1%、67.7%、65.4%。\nTeslaBenchは、85.3%、68.9%、82.7%、79.5%、82.0%、81.0%。\nSWE-Marathon v1.2は、85.0%、数値なし、数値なし、72.5%、81.7%、58.3%。\nTerminal-Bench 4.1は、67.7%、25.3%、73.7%、59.1%、66.2%、65.2%。\nFrontierSWE V2は、71.9%、29.5%、数値なし、62.3%、数値なし、62.4%。\n知識労働。\nAPEX-Agentsは、84.0%、70.0%、数値なし、73.5%、79.9%、82.9%。\nOfficeQA Pro V2は、78.9%、51.1%、68.9%、数値なし、74.4%、78.9%。\nAA-Briefcase v1.1、Eloは、1822、1628、1756、1786、1747、1691。\n金融。\nDAYJOB、金融は、51.7%、26.5%、51.2%、42.5%、48.3%、50.5%。\nDeepFinanceは、63.1%、34.1%、77.6%、54.8%、64.7%、数値なし。\n法律。\nHarvey LAB 2.0、Eloは、2186、1590、2219、2031、1996、1719。\n科学。\nLatchBio Suiteは、45.1%、34.3%、37.7%、数値なし、41.2%、43.3%。\nBenchBench-Protocolsは、64.3%、53.5%、数値なし、60.5%、数値なし、64.8%。\nTerminal-Bench-Scienceは、78.6%、13.3%、80.0%、59.0%、82.9%、71.9%。\n推論。\nHLE-Diamondは、60.2%、23.2%、75.9%、67.9%、73.9%、71.3%。\nサイバーセキュリティ。\nDeepCVEは、58.1%、44.6%、数値なし、45.8%、数値なし、50.5%。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#プログラミング",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5yy-gWIAE780_.png",
+        "source_label": "リポスト元のTejas Haveriの投稿の画像",
+        "width": 759,
+        "height": 242
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg",
+        "source_label": "引用元のスペースXSIの投稿の画像",
+        "width": 3200,
+        "height": 3200
+      }
+    ]
+  },
+  {
+    "id": "2139074236769562762",
+    "elon_url": "https://x.com/elonmusk/status/2139074236769562762",
+    "created_at_jst": "2027-01-02T04:00:14+09:00",
+    "type": "repost",
+    "source_author": "Vineeth Sendilraj",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Excited to bring you Grok 5 🚀\n\nIt's the first model on our new C++ stack. 1.8T looped, trained in 11 days on 220k GPUs. \n\n- Terminal-Bench: 25.3% → 67.7%\n- FrontierSWE: 29.5% → 71.9%\n- GDPx: 4% → 30%\n- AA Index: 34 → 60\n- AA-Briefcase: 1628 → 1822 (#1)\n\nstill priced at $2/$6. lmk your thoughts!",
+    "body_ja": "グロック5を届けられるのが楽しみだ。🚀\n\n私たちの新しいC++の技術基盤で作った初めてのモデルだ。\n1.8兆パラメータのループ型モデルで、22万基のGPUを使って11日間学習させた。\n\n- Terminal-Bench：25.3% → 67.7%。\n- FrontierSWE：29.5% → 71.9%。\n- GDPx：4% → 30%。\n- AA Index：34 → 60。\n- AA-Briefcase：1628 → 1822で、1位。\n\n価格は変わらず2ドルと6ドルだ。\n感想を聞かせてほしい。",
+    "note_ja": "※ リポスト元はVineeth Sendilrajの投稿だ。\n\n※ Vineeth Sendilrajの投稿が引用しているスペースXSIの投稿は次のとおり。\nグロック5は、スペースXとテスラの実際の業務に基づくエンジニアリング用ベンチマークで、ほかのすべての最先端モデルを上回っている。\nまた、Artificial Analysisでも60点を獲得し、最も強力なモデルの一つとなっている。\n\nこれにより、スペースXはスーパーインテリジェンス企業のトップ3入りを果たした。\n\n引用元のスペースXSIの投稿には画像が1枚付いている。\n画像は、グロック5のベンチマークスコアを比較した表だ。\n各行の数値は、グロック5ベータ、グロック4.7、クロード・オーパス5.6、クロード・オーパス5.5、GPT-6.3アストラ、ジェミニ4ネオンの順だ。\nグロック4.7とジェミニ4ネオンの設定はxhigh、ほかの4モデルはmaxと表示されている。\n横線は数値が示されていない箇所だ。\n総合。\nAA Intelligence Index v5.1.1は、60、34、65、55、61、59。\nGDPx 1.0は、30%、4%、34%、12%、29%、10%。\nコーディング。\nCodeBench 4.1は、67.5%、48.6%、63.9%、58.1%、67.7%、65.4%。\nTeslaBenchは、85.3%、68.9%、82.7%、79.5%、82.0%、81.0%。\nSWE-Marathon v1.2は、85.0%、数値なし、数値なし、72.5%、81.7%、58.3%。\nTerminal-Bench 4.1は、67.7%、25.3%、73.7%、59.1%、66.2%、65.2%。\nFrontierSWE V2は、71.9%、29.5%、数値なし、62.3%、数値なし、62.4%。\n知識労働。\nAPEX-Agentsは、84.0%、70.0%、数値なし、73.5%、79.9%、82.9%。\nOfficeQA Pro V2は、78.9%、51.1%、68.9%、数値なし、74.4%、78.9%。\nAA-Briefcase v1.1、Eloは、1822、1628、1756、1786、1747、1691。\n金融。\nDAYJOB、金融は、51.7%、26.5%、51.2%、42.5%、48.3%、50.5%。\nDeepFinanceは、63.1%、34.1%、77.6%、54.8%、64.7%、数値なし。\n法律。\nHarvey LAB 2.0、Eloは、2186、1590、2219、2031、1996、1719。\n科学。\nLatchBio Suiteは、45.1%、34.3%、37.7%、数値なし、41.2%、43.3%。\nBenchBench-Protocolsは、64.3%、53.5%、数値なし、60.5%、数値なし、64.8%。\nTerminal-Bench-Scienceは、78.6%、13.3%、80.0%、59.0%、82.9%、71.9%。\n推論。\nHLE-Diamondは、60.2%、23.2%、75.9%、67.9%、73.9%、71.3%。\nサイバーセキュリティ。\nDeepCVEは、58.1%、44.6%、数値なし、45.8%、数値なし、50.5%。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg",
+        "source_label": "引用元のスペースXSIの投稿の画像",
+        "width": 3200,
+        "height": 3200
+      }
+    ]
+  },
+  {
+    "id": "2139075108400726159",
+    "elon_url": "https://x.com/elonmusk/status/2139075108400726159",
+    "created_at_jst": "2027-01-02T04:03:42+09:00",
+    "type": "reply",
+    "source_author": "Bill Yuchen Lin",
+    "elon_text_en": "@billyuchenlin @alexirobbins True, amazing intelligence improvement from the SFT team",
+    "elon_text_ja": "そのとおりだ。\nSFTチームによって、知能が驚くほど向上した。",
+    "source_text_en": "@alexirobbins Our SFT team is Super Fucking Talented !",
+    "body_ja": "",
+    "note_ja": "※ 返信先のBill Yuchen Linの投稿は次のとおり。\n私たちのSFTチームは、ものすごく才能がある。\n\nSFTは通常、教師ありファインチューニングを意味する。\nBill Yuchen Linは原文で、SFTを、ものすごく才能があるという意味の強い言い回しSuper Fucking Talentedの頭文字にかけて冗談を言っている。\n\n※ Bill Yuchen Linの投稿の返信先であるAlexi Robbinsの投稿は次のとおり。\nチームをとても誇りに思う。\nグロック5は、大きな情熱とエネルギーから生まれた仕事だ。\nデータからチップ、アルゴリズムまで、学習のやり方を大幅に作り直した。\n中でも、ファインチューニングで実現した改善をとりわけ誇りに思う。\nこれからまだまだたくさんのことが控えている。\n\n※ Alexi Robbinsの投稿が引用しているスペースXSIの投稿は次のとおり。\nグロック5は、スペースXとテスラの実際の業務に基づくエンジニアリング用ベンチマークで、ほかのすべての最先端モデルを上回っている。\nまた、Artificial Analysisでも60点を獲得し、最も強力なモデルの一つとなっている。\n\nこれにより、スペースXはスーパーインテリジェンス企業のトップ3入りを果たした。\n\n引用元のスペースXSIの投稿には画像が1枚付いている。\n画像は、グロック5のベンチマークスコアを比較した表だ。\n各行の数値は、グロック5ベータ、グロック4.7、クロード・オーパス5.6、クロード・オーパス5.5、GPT-6.3アストラ、ジェミニ4ネオンの順だ。\nグロック4.7とジェミニ4ネオンの設定はxhigh、ほかの4モデルはmaxと表示されている。\n横線は数値が示されていない箇所だ。\n総合。\nAA Intelligence Index v5.1.1は、60、34、65、55、61、59。\nGDPx 1.0は、30%、4%、34%、12%、29%、10%。\nコーディング。\nCodeBench 4.1は、67.5%、48.6%、63.9%、58.1%、67.7%、65.4%。\nTeslaBenchは、85.3%、68.9%、82.7%、79.5%、82.0%、81.0%。\nSWE-Marathon v1.2は、85.0%、数値なし、数値なし、72.5%、81.7%、58.3%。\nTerminal-Bench 4.1は、67.7%、25.3%、73.7%、59.1%、66.2%、65.2%。\nFrontierSWE V2は、71.9%、29.5%、数値なし、62.3%、数値なし、62.4%。\n知識労働。\nAPEX-Agentsは、84.0%、70.0%、数値なし、73.5%、79.9%、82.9%。\nOfficeQA Pro V2は、78.9%、51.1%、68.9%、数値なし、74.4%、78.9%。\nAA-Briefcase v1.1、Eloは、1822、1628、1756、1786、1747、1691。\n金融。\nDAYJOB、金融は、51.7%、26.5%、51.2%、42.5%、48.3%、50.5%。\nDeepFinanceは、63.1%、34.1%、77.6%、54.8%、64.7%、数値なし。\n法律。\nHarvey LAB 2.0、Eloは、2186、1590、2219、2031、1996、1719。\n科学。\nLatchBio Suiteは、45.1%、34.3%、37.7%、数値なし、41.2%、43.3%。\nBenchBench-Protocolsは、64.3%、53.5%、数値なし、60.5%、数値なし、64.8%。\nTerminal-Bench-Scienceは、78.6%、13.3%、80.0%、59.0%、82.9%、71.9%。\n推論。\nHLE-Diamondは、60.2%、23.2%、75.9%、67.9%、73.9%、71.3%。\nサイバーセキュリティ。\nDeepCVEは、58.1%、44.6%、数値なし、45.8%、数値なし、50.5%。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg",
+        "source_label": "引用元のスペースXSIの投稿の画像",
+        "width": 3200,
+        "height": 3200
+      }
+    ]
   }
 ]
