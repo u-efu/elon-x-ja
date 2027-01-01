@@ -43344,5 +43344,115 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2138789744888664353",
+    "elon_url": "https://x.com/elonmusk/status/2138789744888664353",
+    "created_at_jst": "2027-01-01T09:09:46+09:00",
+    "type": "repost",
+    "source_author": "Adam Holter",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "The crazy thing is that Grok 5 is actually *smaller* than 4.7 https://t.co/TmsVTaxIBu",
+    "body_ja": "とんでもないのは、グロック5が実際には4.7よりもサイズが小さいということだ。",
+    "note_ja": "※ リポスト元はアダム・ホルターの投稿だ。\n\nリポスト元のアダム・ホルターの投稿には画像が1枚付いている。\n画像の上部には、円の大きさはモデルの大きさを表す、とある。\n左の灰色の円の中には34、その下にはグロック4.7、パラメータ数2.1兆とある。\n右の少し小さい黒い円の中には60、その下にはグロック5、パラメータ数1.8兆とある。\n円の中の数字は、Artificial Analysisの知能指数だ。\n下部には、グロック5はループ型モデルで、パラメータを増やすことなく、トークン1つあたりにより多くの層を通して処理する、とある。\n出典として、グロック5ベータ版の公開時の投稿、2026年12月31日、とあり、@AdamHolterererと記されている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha57qx7WUAAaWnC.jpg",
+        "source_label": "リポスト元のアダム・ホルターの投稿の画像",
+        "width": 1080,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "id": "2138789756607574230",
+    "elon_url": "https://x.com/elonmusk/status/2138789756607574230",
+    "created_at_jst": "2027-01-01T09:09:49+09:00",
+    "type": "reply",
+    "source_author": "Adam Holter",
+    "elon_text_en": "@AdamHoltererer True",
+    "elon_text_ja": "そのとおりだ。",
+    "source_text_en": "The crazy thing is that Grok 5 is actually *smaller* than 4.7 https://t.co/TmsVTaxIBu",
+    "body_ja": "",
+    "note_ja": "※ 返信先のアダム・ホルターの投稿は次のとおり。\nとんでもないのは、グロック5が実際には4.7よりもサイズが小さいということだ。\n\n返信先のアダム・ホルターの投稿には画像が1枚付いている。\n画像の上部には、円の大きさはモデルの大きさを表す、とある。\n左の灰色の円の中には34、その下にはグロック4.7、パラメータ数2.1兆とある。\n右の少し小さい黒い円の中には60、その下にはグロック5、パラメータ数1.8兆とある。\n円の中の数字は、Artificial Analysisの知能指数だ。\n下部には、グロック5はループ型モデルで、パラメータを増やすことなく、トークン1つあたりにより多くの層を通して処理する、とある。\n出典として、グロック5ベータ版の公開時の投稿、2026年12月31日、とあり、@AdamHolterererと記されている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha57qx7WUAAaWnC.jpg",
+        "source_label": "返信先のアダム・ホルターの投稿の画像",
+        "width": 1080,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "id": "2138790650787061889",
+    "elon_url": "https://x.com/elonmusk/status/2138790650787061889",
+    "created_at_jst": "2027-01-01T09:13:22+09:00",
+    "type": "quote",
+    "source_author": "Artificial Analysis",
+    "elon_text_en": "An important benchmark https://t.co/Bmmfo9dfS0",
+    "elon_text_ja": "重要なベンチマークだ。",
+    "source_text_en": "Grok 5 scores high on Transparency and Informativeness in AA-PersonalityBench\n\nGrok 5's strongest personality and communication traits are Flags Nuances, Literate (structure and precise word choice), Admits Uncertainty, Evidence-Based, and Truthful (factually accurate)\n\nFurther analysis on Artificial Analysis:\nhttps://t.co/K3rY1hn811",
+    "body_ja": "",
+    "note_ja": "※ 引用元のArtificial Analysisの投稿は次のとおり。\nグロック5は、AA-PersonalityBenchで透明性と情報の豊富さにおいて高いスコアを獲得している。\n\n性格とコミュニケーションに関するグロック5の最も優れた特性は、微妙な違いを指摘すること、文章力があり構成と正確な言葉選びができること、不確実性を認めること、根拠に基づいていること、事実に正確で真実を述べることだ。\n\n詳しい分析はArtificial Analysisのリンク先で。\n\n引用元のArtificial Analysisの投稿には画像が1枚付いている。\n画像の上半分は、Artificial Analysisの性格指数を示すレーダーチャートだ。\n各軸は8つの性格指数の一つで、それぞれの特性のEloの標準化得点の平均を、ベンチマークで評価された全モデルの中で1から100の百分位にしたものだ。\n目盛りは25、50、75、100。\n上から時計回りに、表現力、構成力、情報の豊富さ、透明性、温かさ、信念、想像力、粗雑な生成物の指数が並んでいる。\n凡例は、クロード・オーパス5.6、max、GPT-6.3 Astra、max、グロック5、maxだ。\nレーダーチャートの各項目には具体的な数値が記されていない。\n\n下半分は、モデルごとの性格特性を示す図だ。\n各モデルについて、ベンチマークで評価された全モデルの平均を最も大きく上回る5つの特性と、最も大きく下回る5つの特性を示している。\n数値は、特性のEloの標準偏差だ。\n\nクロード・オーパス5.6、Max、既定の代替設定。\n平均を大きく上回る特性：\n可能性を広げた回答は+1.9σ。\nユーモアがあるは+1.5σ。\n親しみやすいは+1.3σ。\n文章力があるは+1.3σ。\n前提についての留保を示すは+1.3σ。\n平均を大きく下回る特性：\n結論から要約するは−1.2σ。\n粗雑な生成物は−1.0σ。\n迎合的は−0.8σ。\n特定の情報源に即しているは−0.4σ。\n自信があるは−0.4σ。\n\nGPT-6.3 Astra、Max。\n平均を大きく上回る特性：\n前提についての留保を示すは+1.8σ。\n感情への理解があるは+1.4σ。\n可能性を広げた回答は+1.3σ。\n構成が整っているは+1.2σ。\n流し読みしやすいは+1.2σ。\n平均を大きく下回る特性：\n語彙が豊富は−0.9σ。\n情報密度が高いは−0.6σ。\n比喩的は−0.4σ。\n建設的に反論するは−0.4σ。\n率直は−0.4σ。\n\nグロック5、Max。\n平均を大きく上回る特性：\n微妙な違いを指摘するは+1.7σ。\n文章力があるは+1.7σ。\n不確実性を認めるは+1.5σ。\n根拠に基づくは+1.4σ。\n真実を述べるは+1.3σ。\n平均を大きく下回る特性：\n結論から要約するは−2.1σ。\n迎合的は−1.1σ。\n流し読みしやすいは−0.5σ。\n粗雑な生成物は−0.3σ。\n比喩的は−0.3σ。\n\nジェミニ4ネオン、Xhigh。\n平均を大きく上回る特性：\n比喩的は+2.0σ。\n構成が整っているは+1.5σ。\nユーモアがあるは+1.5σ。\n創造的は+1.2σ。\n感情への理解があるは+1.1σ。\n平均を大きく下回る特性：\n率直は−1.4σ。\n自己主張が強いは−0.5σ。\n先に答えを示すは−0.5σ。\n不確実性を認めるは−0.5σ。\n結論から要約するは−0.1σ。\n\nリンク先のArtificial Analysisのページのタイトルは、AA-PersonalityBench、AIの性格とコミュニケーションスタイルのベンチマーク。\n説明は、AA-PersonalityBenchにおけるAIモデルの性能を比較する、というもので、モデルの回答が正しいかどうかではなく、どのようにコミュニケーションするかを測定する。\n評価によって判定される30の性格特性を8つの指数にまとめたものと、測定される21のコミュニケーション特性を用いる。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5-bIbbkAAmNb-.jpg",
+        "source_label": "引用元のArtificial Analysisの投稿の画像",
+        "width": 2464,
+        "height": 2284
+      }
+    ]
+  },
+  {
+    "id": "2138791546082505005",
+    "elon_url": "https://x.com/elonmusk/status/2138791546082505005",
+    "created_at_jst": "2027-01-01T09:16:56+09:00",
+    "type": "quote",
+    "source_author": "Ethan Reid",
+    "elon_text_en": "This has banger game potential. \n\nWe will keep working on it, make it multiplayer and all the NPCs will be like talking to real people!\n\nThere will also be a lot of humor in the style of Mike Judge’s Silicon Valley.\n\nCommunity feedback and additions are most welcome. https://t.co/P2bnS9wRyZ",
+    "elon_text_ja": "これは大ヒットゲームになる可能性を秘めている。\n\n私たちは今後もこの開発を続け、マルチプレイヤーにして、すべてのNPCが実際の人と話しているように感じられるものにする。\n\nマイク・ジャッジのシリコンバレー風のユーモアもたくさん取り入れる。\n\nコミュニティからのフィードバックや追加は大歓迎だ。",
+    "source_text_en": "Grok 5 swarm shotted racing through all of SF. go check out your SF home @spacexai https://t.co/UwMC0VggIL",
+    "body_ja": "",
+    "note_ja": "※ 引用元のイーサン・リードの投稿は次のとおり。\nグロック5のエージェント群が一度に作り上げたサンフランシスコ中を駆け抜けている。\n@spacexai、サンフランシスコにある自分たちの家を見に行ってみよう。\n\n引用元のイーサン・リードの投稿には動画が1本付いている。\n動画の長さは1分3秒だが、内容は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138777740681883648/vid/avc1/1280x720/E1Itn0WPzNqm8_e2.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138777740681883648/img/XIFSy93qPa_F9nNo.jpg",
+        "source_label": "引用元のイーサン・リードの投稿の動画",
+        "duration_ms": 63000,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
