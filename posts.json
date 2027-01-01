@@ -44359,5 +44359,157 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2139005518161047758",
+    "elon_url": "https://x.com/elonmusk/status/2139005518161047758",
+    "created_at_jst": "2027-01-01T23:27:10+09:00",
+    "type": "repost",
+    "source_author": "tetsuo",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "I gave Grok 5 a few sentences and it built me a full 3D game. About 30 minutes later I had a playable game.\n\nYou don't need any experience to do this now. Games, apps, tools, whatever you've been wanting to make. Describe it in Grok Build, then publish it and share the link with anyone.\n\nThe whole thing is about 23 MB and runs in your browser.\n\nIt works on your phone too. It has full touch controls, aim assist and a lighter 10 MB mobile version.\n\nLink to play in my comments.",
+    "body_ja": "グロック5に数文を渡したところ、本格的な3Dゲームをまるごと作ってくれた。\n約30分後には、プレイできるゲームができていた。\n\n今では、これをやるのに経験は一切必要ない。\nゲームでも、アプリでも、ツールでも、ずっと作りたかったものは何でも作れる。\nグロックビルドで作りたいものを説明し、それを公開して、誰とでもリンクを共有すればいい。\n\n全体のサイズは約23 MBで、ブラウザで動く。\n\nスマートフォンでも動く。\nタッチ操作に完全に対応し、エイムアシストもあり、10 MBの軽量なモバイル版もある。\n\nプレイするためのリンクは、私のコメント欄にある。",
+    "note_ja": "※ リポスト元はtetsuoの投稿だ。\n\nリポスト元のtetsuoの投稿には画像が1枚付いている。\n画像は、赤い目を持つ巨大な球体が空に浮かぶ草原を、マントを着た人物が走っているゲーム画面だ。\n中央にはゲーム名として、空を殺せ、とあり、その下に、あなたが殺したものに、あなたはなる、と書かれている。\n左上には、目標として、錆びた猟犬を倒せ、と表示されている。\nその下には、放浪者、1.8 mと表示され、青いゲージがある。\n中央の道にいる獣のような怪物の上には、28 mと表示されている。\n右上には、高度、0 mと、支配者、53 kmと表示され、一時停止ボタンがある。\n左下には半透明の仮想スティックがある。\n右側のボタンは、ロックオン、回避、ジャンプ、貫通突進、攻撃だ。\n下には操作説明があり、左の親指で移動、右側をドラッグして視点を動かす、攻撃は長押しで繰り出す、と書かれている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha8iMnabsAAycLs.jpg",
+        "source_label": "リポスト元のtetsuoの投稿の画像",
+        "width": 1688,
+        "height": 780
+      }
+    ]
+  },
+  {
+    "id": "2139005586222338213",
+    "elon_url": "https://x.com/elonmusk/status/2139005586222338213",
+    "created_at_jst": "2027-01-01T23:27:27+09:00",
+    "type": "repost",
+    "source_author": "tetsuo",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 made this video in just over an hour.\n\nI gave it a song, a few skills I wrote and almost no instructions.\n\nThis would’ve taken me two days with any other model.\n\nI’m genuinely at a loss for words. Nothing I could say would do this model justice. https://t.co/YJlRKWYUx9",
+    "body_ja": "グロック5は、1時間ちょっとでこの動画を作った。\n\n私は曲と、自分で書いたいくつかのスキルを渡し、指示はほとんど与えなかった。\n\nほかのどのモデルを使っても、これには2日かかっていただろう。\n\n本当に言葉が出てこない。\nどんな言葉を使っても、このモデルのすごさを十分に伝えられないだろう。",
+    "note_ja": "※ リポスト元はtetsuoの投稿だ。\n\nリポスト元のtetsuoの投稿には動画が1本付いている。\n動画の長さは約3分9秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#動画生成",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138926923657158656/vid/avc1/1280x720/89YCvAmaaBPVoFqQ.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138926923657158656/img/kejIDIh3-P9Z7jn6.jpg",
+        "source_label": "リポスト元のtetsuoの投稿の動画",
+        "duration_ms": 188625,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139006916059910450",
+    "elon_url": "https://x.com/elonmusk/status/2139006916059910450",
+    "created_at_jst": "2027-01-01T23:32:44+09:00",
+    "type": "repost",
+    "source_author": "Mike P",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 takes a crack at the Grid explainer video test. \n\nFor this test, Grok 5 had access to my explainer pipeline with rendering tools, but handled the job completely solo. Writing, animating, etc. https://t.co/c1fj7578cF",
+    "body_ja": "グロック5が、電力網の解説動画を作るテストに挑戦した。\n\nこのテストでは、グロック5はレンダリングツールを含む私の解説動画制作の仕組みを利用できたが、文章の執筆やアニメーション制作などの作業を、すべて単独でこなした。",
+    "note_ja": "※ リポスト元はMike Pの投稿だ。\n\nリポスト元のMike Pの投稿には動画が1本付いている。\n動画の長さは約4分36秒だが、内容は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#動画生成",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138993004996153345/vid/avc1/1280x720/rwJ_5YlgtPKlL5AP.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138993004996153345/img/Lv8gk_INJvWSpoZh.jpg",
+        "source_label": "リポスト元のMike Pの投稿の動画",
+        "duration_ms": 276339,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139007383611527241",
+    "elon_url": "https://x.com/elonmusk/status/2139007383611527241",
+    "created_at_jst": "2027-01-01T23:34:35+09:00",
+    "type": "repost",
+    "source_author": "X Freeze",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 is crazy. After the Mars video, I asked it to show me what a Starship landing on the Moon would look like, and it literally made this entire video with code. I still can’t believe how good it is 🤯 https://t.co/Jkkd7aBiX2 https://t.co/LupKy0T09m",
+    "body_ja": "グロック5はとんでもない。\n火星の動画のあと、スターシップが月に着陸したらどんな様子になるのか見せてほしいと頼んだところ、文字どおりコードを使ってこの動画を丸ごと作った。\nこれほどすごいなんて、今でも信じられない。🤯",
+    "note_ja": "※ リポスト元はX Freezeの投稿だ。\n\nリポスト元のX Freezeの投稿には動画が1本付いている。\n動画の長さは約1分25秒だが、内容は確認していない。\n\n※ X Freezeの投稿が引用している、同じくX Freezeの投稿は次のとおり。\nグロック5は、火星の未来都市を描いたこの67秒の動画を、文字どおり丸ごと作った。\n通りではサイバートラックが走り、オプティマスのロボットたちが着陸してくるスターシップを見ている。\n\nグロック5は本当にとんでもない。🤯\n\n引用元のX Freezeの投稿には動画が1本付いている。\n動画の長さは約1分7秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#スペースX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138899495048167424/vid/avc1/1280x720/t5I8L2OTWYFQR6Yb.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138899495048167424/img/0IBjbQ-KDMDWrsEt.jpg",
+        "source_label": "リポスト元のX Freezeの投稿の動画",
+        "duration_ms": 85013,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138853391015292928/vid/avc1/1280x720/YRBykl2cihHQ0Hor.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138853391015292928/img/2VTNviE1WPB6Vh-I.jpg",
+        "source_label": "引用元のX Freezeの投稿の動画",
+        "duration_ms": 67413,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139008186221052258",
+    "elon_url": "https://x.com/elonmusk/status/2139008186221052258",
+    "created_at_jst": "2027-01-01T23:37:47+09:00",
+    "type": "reply",
+    "source_author": "Arthur MacWaters",
+    "elon_text_en": "@ArthurMacwaters Propellant needs to be pumped from the donor to receiver ship",
+    "elon_text_ja": "推進剤は、供給側の宇宙船から受け取り側の宇宙船へポンプで送る必要がある。",
+    "source_text_en": "Grok 5 one-shotted this. https://t.co/9XqALliZb0",
+    "body_ja": "",
+    "note_ja": "※ 返信先のArthur MacWatersの投稿は次のとおり。\nこれはグロック5が1回の指示で作ったものだ。\n\n返信先のArthur MacWatersの投稿には動画が1本付いている。\n動画の長さは約5分18秒だが、内容は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#スペースX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138933958285168640/vid/avc1/1280x720/JSGnWkyaDux-DIBU.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138933958285168640/img/kI5QDGoVBCy8AMR3.jpg",
+        "source_label": "返信先のArthur MacWatersの投稿の動画",
+        "duration_ms": 318200,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
