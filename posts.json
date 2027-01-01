@@ -43757,5 +43757,32 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2138848634955239790",
+    "elon_url": "https://x.com/elonmusk/status/2138848634955239790",
+    "created_at_jst": "2027-01-01T13:03:47+09:00",
+    "type": "repost",
+    "source_author": "Aaron Burnett",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Best I can tell the “distilled from Claude” implication was very peculiarly timed. Makes far more sense that someone wanted or assumed that narrative made sense and ran with that story in light of increasingly clear rumors that grok would rock instead of accept the fact that SpaceX team can execute at the level investors have seen for more than a decade.",
+    "body_ja": "私が見る限り、クロードから蒸留されたというほのめかしは、出てきたタイミングがとても奇妙だった。\nグロックは素晴らしいものになるという噂がますますはっきりしてくるなか、その話が広まることを望んだ、あるいはその説明が妥当だと思い込んだ誰かが、その話をそのまま広めたと考えるほうが、ずっと筋が通っている。\nスペースXのチームが、投資家たちが10年以上にわたって見てきた水準で物事を成し遂げられるという事実を、その誰かは受け入れなかったのだ。",
+    "note_ja": "※ リポスト元はアーロン・バーネットの投稿だ。\n\n※ アーロン・バーネットの投稿が引用しているディラン・パテルの投稿は次のとおり。\nグロック5はアンソロピックのモデルから蒸留されたものだと、いまだに言う人がいる。\n明らかにそうではない。\nGDPxでは、分野によってスコアが大きく異なる。\n使ってみた感覚も違う。\n私たちが行った失敗パターンの分析では、異なる知能がまったく異なる形で失敗することが示されている。\n\n引用元のディラン・パテルの投稿には画像が1枚付いている。\n画像はSemiAnalysisのレーダーチャートで、タイトルは、グロック5はクロードのような特徴を持っていない、というものだ。\n数値はGDPxのスコアで、単位はパーセント。\n順に、グロック5、クロード・オーパス5.6を示している。\nサイバーセキュリティは59.3、11.1。\nチップ設計は20.9、61.0。\nソフトウェアエンジニアリングは31.1、60.0。\nハードウェア設計は30.3、44.4。\n生物学は17.9、30.8。\n材料科学は41.4、49.6。\nアライメントは29.2、32.1。\n法律は36.5、38.7。\nクオンツ取引は48.9、45.6。\n再帰的自己改善は39.0、30.6。\n金融は64.3、54.2。\n金融と法律には、アスタリスクが付いている。\n注記には、これらは部分的なスコアであり、安全分類器によってサイバーセキュリティをはじめとする分野でクロードのスコアが下がる場合がある、と書かれている。\n出典はSemiAnalysis GDPx。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha6I-9DXEAAcx7J.jpg",
+        "source_label": "引用元のディラン・パテルの投稿の画像",
+        "width": 1600,
+        "height": 2000
+      }
+    ]
   }
 ]
