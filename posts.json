@@ -45127,5 +45127,108 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2139026508559831089",
+    "elon_url": "https://x.com/elonmusk/status/2139026508559831089",
+    "created_at_jst": "2027-01-02T00:50:35+09:00",
+    "type": "repost",
+    "source_author": "Alex Finn",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "It's over. Grok 5 is the greatest AI model I've ever used\n\nThis is the best one shot demo I've ever made\n\nI handed Grok 5 a video I saw of a Blade Runner simulation, and it watched the video and made it 10x better\n\nI'm seriously in awe of the results I'm getting\n\nBravo SpaceX",
+    "body_ja": "もう決着だ。\nグロック5は、私がこれまでに使った中で最高のAIモデルだ。\n\nこれは、一度の指示だけで作ったデモの中で、私がこれまでに作った最高のものだ。\n\n私が見たブレードランナーのシミュレーション動画をグロック5に渡したところ、その動画を見て、10倍良いものを作った。\n\n本当に、得られている結果に感嘆している。\n\nスペースX、素晴らしい。",
+    "note_ja": "※ リポスト元はアレックス・フィンの投稿だ。\n\nリポスト元のアレックス・フィンの投稿には動画が1本付いている。\n動画の長さは約1分12秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138803936853372928/vid/avc1/1280x720/989ugBcMRzAXwaOK.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138803936853372928/img/sgSiOnvTYSShfQWf.jpg",
+        "source_label": "リポスト元のアレックス・フィンの動画",
+        "duration_ms": 71900,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139026660196573493",
+    "elon_url": "https://x.com/elonmusk/status/2139026660196573493",
+    "created_at_jst": "2027-01-02T00:51:11+09:00",
+    "type": "repost",
+    "source_author": "Matt Van Horn",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Okay, Grok 5 might be as goat as the hype. I'd been rewriting a 200,000 line Rust project into Blood and my other agents had been working for four days and said it was going to take 1 to 2 weeks to finish. And I asked Grok to do it overnight, and it succeeded. Omg. 😮",
+    "body_ja": "なるほど、グロック5は話題になっているとおり、歴代最高のモデルなのかもしれない。\n私は20万行あるRustのプロジェクトをBloodに書き換えていたところで、ほかのエージェントたちは4日間作業を続けた末、完成までには1〜2週間かかると言っていた。\nそして、グロックに一晩でやるように頼んだら、成功した。\nまさか。😮",
+    "note_ja": "※ リポスト元はマット・ヴァン・ホーンの投稿だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#プログラミング",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2139026816895692960",
+    "elon_url": "https://x.com/elonmusk/status/2139026816895692960",
+    "created_at_jst": "2027-01-02T00:51:49+09:00",
+    "type": "repost",
+    "source_author": "Brian Roemmele",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "GROK 5 IS THE MOST UNIVERSALLY POWERFUL AI I HAVE EVER SEEN AND USED!\n\nI don’t need a standard test, I have my own. I ran 1,871 metric benchmarks and it beats overall every AI model.\n\nI’ll be running more testing into 2027 tonight.\n\nThis changes everything!",
+    "body_ja": "グロック5は、私がこれまでに見たり使ったりした中で、あらゆる分野において最も強力なAIだ。\n\n私には標準的なテストは必要ない。\n自分独自のテストがあるからだ。\n1,871種類の指標でベンチマークを実行したところ、総合的にすべてのAIモデルを上回った。\n\n今夜、2027年にかけてさらにテストを行うつもりだ。\n\nこれですべてが変わる。",
+    "note_ja": "※ リポスト元はブライアン・ロメルの投稿だ。\n\nリポスト元のブライアン・ロメルの投稿には画像が1枚付いている。\n画像は黒い背景にグロック5のロゴが表示された画面だ。\n右上にはBrian Roemmeleとあり、その下に、アカウントを切り替える、というリンクがある。\n\n本文には、次のように書かれている。\nこれは、コーディングと知識労働のための私たちの新しい主力モデルだ。\n現在、クローズドベータのユーザーとUltraのユーザーが利用できる。\n\nその下には、ベータ版への参加を申請する、と、グロック5について読む、という2つのボタンがある。\n画面の最下部には、左端の一部分だけが赤い細い横線がある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha7rsV_a0AAuz4_.jpg",
+        "source_label": "リポスト元のブライアン・ロメルの画像",
+        "width": 1121,
+        "height": 1271
+      }
+    ]
+  },
+  {
+    "id": "2139026951977181423",
+    "elon_url": "https://x.com/elonmusk/status/2139026951977181423",
+    "created_at_jst": "2027-01-02T00:52:21+09:00",
+    "type": "repost",
+    "source_author": "Robin Ebers",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 remastered Quake 3 in the browser\n\n- it massively upgraded the graphics\n- it made it super fast (120fps on my M5 Max)\n- it's still surprisingly fun so long after release\n- it even added serverless multiplayer\n\nwon't lie, i spent 30 minutes playing this just now 🤣\n\nhttps://t.co/JkJ93Vt8y6",
+    "body_ja": "グロック5がQuake 3をブラウザ上でリマスターした。\n\n- グラフィックを大幅に向上させた。\n- ものすごく高速にした。\n私のM5 Maxでは120fpsで動く。\n- 発売からこんなに時間がたっているのに、驚くほどまだ楽しい。\n- サーバー不要のマルチプレイヤー機能まで追加した。\n\n正直に言うと、今さっき30分間これをプレイしていた。🤣",
+    "note_ja": "※ リポスト元はロビン・エバースの投稿だ。\n\nリポスト元のロビン・エバースの投稿には動画が1本付いている。\n動画の長さは約15秒だが、内容は確認していない。\n\n※ リンク先のサイトのタイトルは、Quake III Arena リマスター版だ。\nサイトの説明には、オリジナルのゲームコードを使い、現代的なライティングを加えてブラウザ向けに作り直したQuake III Arenaだ、ボットと戦うか、最大7人の友達をThe Campgroundsに招待しよう、とある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138896784982425600/vid/avc1/1280x720/wKHsqIXbo_Sbnxth.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138896784982425600/img/FMzxFZ-0kvp24xrW.jpg",
+        "source_label": "リポスト元のロビン・エバースの動画",
+        "duration_ms": 15000,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
