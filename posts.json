@@ -46115,5 +46115,255 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2139127433043341772",
+    "elon_url": "https://x.com/elonmusk/status/2139127433043341772",
+    "created_at_jst": "2027-01-02T07:31:37+09:00",
+    "type": "post",
+    "source_author": "",
+    "elon_text_en": "Grok 5 Beta now expanding from 1k to 10k users. We appreciate all the critical feedback! Bug fixes are landing many times per day. \n\nImprovements are in work across the board. Better game graphics and sound landing later this week.",
+    "elon_text_ja": "",
+    "source_text_en": "",
+    "body_ja": "グロック5ベータの提供対象を、現在1,000人から10,000人に拡大している。\n寄せてくれたすべての批判的なフィードバックに感謝する。\nバグ修正は1日に何度も反映されている。\n\nあらゆる面で改善を進めている。\n今週後半には、より良いゲームのグラフィックと音声を導入する。",
+    "note_ja": "※ イーロン・マスク本人の投稿だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2139129442018439588",
+    "elon_url": "https://x.com/elonmusk/status/2139129442018439588",
+    "created_at_jst": "2027-01-02T07:39:36+09:00",
+    "type": "reply",
+    "source_author": "Jürgen Schmidhuber",
+    "elon_text_en": "@SchmidhuberAI @ylecun @brivael 😂\n\nPeople shouldn’t get too worked up about who invented what. \n\nImproving our understanding of the Universe and doing useful things for our fellow humans is what matters.",
+    "elon_text_ja": "😂\n\n誰が何を発明したのかについて、それほど熱くならなくてもいい。\n\n大切なのは、宇宙についての理解を深め、仲間である人類のために役立つことをすることだ。",
+    "source_text_en": "@elonmusk @ylecun @brivael Who invented convolutional neural networks? Hint: it wasn't LeCun. CNN basics: Fukushima (1979-86). Backpropagation for CNNs: Zhang et al. (1988-), others. Zhang also scaled it. See https://t.co/eickYlgubd and https://t.co/MPxP6zy1Wd and https://t.co/HbG9gbjQU0",
+    "body_ja": "",
+    "note_ja": "※ 返信先のユルゲン・シュミットフーバーの投稿は次のとおり。\n畳み込みニューラルネットワークを発明したのは誰か。\nヒント：ルカンではない。\nCNNの基礎は、1979年から1986年にかけての福島によるものだ。\nCNNの誤差逆伝播法については、1988年以降のZhangらや、ほかの研究者によるものだ。\nZhangは規模の拡大も行った。\n詳細は、リンク先の3つの投稿を参照してほしい。\n\nリンク先の最初の投稿は、畳み込みニューラルネットワークを発明したのは誰かという問いを掲げ、CNNの歴史を年表で説明したシュミットフーバーの投稿だ。\n2つ目の投稿は、ヤン・ルカンについての自身の経験と、ルカンに対する批判を述べたシュミットフーバーの投稿だ。\n3つ目は、以下の引用元の投稿だ。\n\n※ ユルゲン・シュミットフーバーの投稿が引用している、同じくユルゲン・シュミットフーバーの投稿は次のとおり。\n福島の1986年の動画には、手書き数字を認識するCNNが映っている。\n出典は下の参考文献3だ。\nこれは、1989年のルカンの動画より3年早い。\n\nCNNの年表は、参考文献5から引用したものだ。\n\n★ 1969年：福島邦彦が、現在CNNで広く使われている正規化線形ユニット、すなわちReLUを発表した。\n出典は下の参考文献1だ。\n\n★ 1979年：福島が、畳み込み層とダウンサンプリング層を持つCNNの基本構造を発表した。\n出典は下の参考文献2だ。\n彼はこれをネオコグニトロンと呼んだ。\n学習には教師なし学習の規則が使われた。\n計算にかかる費用は1989年の100倍で、現在の10億倍だった。\n\n★ 1986年：手書き数字の認識についての福島の動画。\n出典は下の参考文献3だ。\n\n★ 1988年：ウェイ・ジャンらが、誤差逆伝播法で学習させる初めての現代的な2次元CNNを実現し、文字認識にも適用した。\n出典は下の参考文献4だ。\n計算にかかる費用は現在の約1,000万倍だった。\n\n★ 1989年以降：ほかの研究者によるその後の研究。\n出典は下の参考文献5だ。\n\n参考文献。\nさらに詳しくは参考文献5を参照。\n\n参考文献1：福島邦彦、1969年。\n論文名は、アナログしきい値素子の多層ネットワークによる視覚特徴の抽出。\nIEEE Transactions on Systems Science and Cybernetics、第5巻第4号、322〜333ページ。\nこの研究は、現在CNNやほかのニューラルネットワークで広く使われている正規化線形ユニット、すなわちReLUを導入した。\n\n参考文献2：福島邦彦、1979年。\n論文名は、位置ずれに影響されないパターン認識機構の神経回路モデル、ネオコグニトロン。\n電子通信学会論文誌、第J62-A巻第10号、658〜665ページ、1979年。\n畳み込み層とダウンサンプリング層を交互に重ねた、最初の深層畳み込みニューラルネットワークの構造だ。\n日本語で発表され、英語版は1980年に発表された。\n\n参考文献3：1986年にNHK放送技術研究所の福島、三宅、伊藤が制作した映像で、YouTubeへのリンクが付いている。\n\n参考文献4：W. Zhang、J. Tanida、K. Itoh、Y. Ichioka、1988年。\n論文名は、位置ずれに不変なパターン認識ニューラルネットワークとその光学的構成。\n応用物理学会学術講演会予稿集、1988年。\n初めての現代的な誤差逆伝播法で学習する2次元CNNで、文字認識に適用された。\n\n参考文献5：J・シュミットフーバー、AIブログ、2025年。\n畳み込みニューラルネットワークを発明したのは誰か。\nブログへのリンクが付いている。\n\n引用元のユルゲン・シュミットフーバーの投稿には動画が1本付いている。\n動画の長さは約4分22秒だが、内容は確認していない。\n\n※ この引用元の投稿がさらに引用しているChubbyの投稿は次のとおり。\nヤン・ルカンによる1989年の畳み込みニューラルネットワークのデモで、現在も使われているCNNの基盤だ。\n\nあれから驚くほど進歩したものだ。\n\nChubbyの投稿には動画が1本付いている。\n動画の長さは約1分1秒だが、内容は確認していない。\n\n※ ユルゲン・シュミットフーバーの投稿の返信先であるイーロン・マスクの投稿は次のとおり。\nそのとおりだ。\n評価すべきものには、正当な評価を与えるべきだ。\n\n畳み込みブロックは、動画を意味的に圧縮する初期の段階で非常に効率的だ。\nその後は、知能の密度が極めて高い小型のトランスフォーマーを連ねて使う必要がある。\n\n知能の大部分はエンコーダー側にあり、デコードには驚くほど小さな自己回帰型トランスフォーマーを使っている。\n大規模モデルとは大きく異なる。\n\nところで、最近は大規模モデルがすべてマルチモーダルなので、LLMという略語は廃止すべきだ。\nただの大規模モデルなのだ。\n\n※ イーロン・マスクの投稿の返信先であるヤン・ルカンの投稿は次のとおり。\nまさにそのとおりだ。\n効率化を最大限にするため、下位の層には畳み込みブロック、または少なくとも畳み込みに似た、時間と空間について局所的な注意機構を使い、上位の層にはトランスフォーマーブロックを使うという組み合わせを採用しているのではないかと思う。\n\n※ ヤン・ルカンの投稿の返信先であるイーロン・マスクの投稿は次のとおり。\nあなたの言うことは一部正しい。\nつまり、どんな大規模モデルも、ロボットをリアルタイムで制御できるほど低い消費電力と遅延では動かせない、という点だ。\n\n本当に難しい問題は、膨大な量の動画の文脈を意味的に圧縮し、それを約50ミリ秒ごとに処理して、人型の汎用ロボットの高い自由度に対処できるほど十分に複雑な出力ビットストリームを生成することだ。\n\n想定の範囲外の問題だ。\n\n※ イーロン・マスクの投稿の返信先であるヤン・ルカンの投稿は次のとおり。\nいいね。\n- 2030年のそれらのロボットの頭脳が、離散トークンを使う大規模言語モデルを中心に作られていたら、私は自分が間違っていたと言うだろう。\n- ワールドモデルに基づいていたら、私は自分が正しかったと言うだろう。\n- JEPAとプランニングに基づいていたら、自分は本当に正しかったと言うだろう。🤣\n- AMI Labsの技術に基づいていたら、どういたしましてと言うだろう。🙏🍾🥂\n\n純粋に気になるのだが、このオプティマスのデモは、どんな種類のAIアーキテクチャで動いているか知っているか。\n\n※ ヤン・ルカンの投稿の返信先であるBrivael Le Pogamの投稿は次のとおり。\n誰か、私たちの愛するAMIの@ylecunから連絡はあったか。🇫🇷\n\nフランス人として言えるが、ヤン・ルカンはフランスの学界の傲慢さを体現するラスボスだ。\n\n2030年までには、オプティマスのロボットの大軍が、石灰岩の採掘からガーゴイルの彫刻、ステンドグラスの製作まで、自律的に二つ目のパリのノートルダム大聖堂を設計し、建設し終えているだろう。\n\nそしてヤンは、その大聖堂の真ん中に立って、なぜ自分は最初から正しかったのか、なぜこれらの機械は今でも飼い猫より物理世界への理解が劣るのかを説明する、2時間の講義をしているだろう。\n\nその間、猫は鐘楼に閉じ込められている。\n\nオプティマスが1体、猫を救いに行く。\n\n私は心から信じている。\nフランスの学者に、私が間違っていたという短い一言を言わせることができる前に、私たちは人工超知能を実現し、老化を逆転させ、火星に移住するだろう。\n\n※ Brivael Le Pogamの投稿が引用しているテスラの投稿は次のとおり。\nオプティマス第3世代。\n\nここで見ているものはすべて自律動作で、遠隔操作はない。\nロボット自身のカメラと、ロボット自身に搭載されたAIの計算機能だけに完全に基づいて動いている。\n\n私たちに加わろう、@Tesla_Optimus。\n\n引用元のテスラの投稿には約2分39秒の動画が付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#AI",
+      "#ニューラルネットワーク",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/1995874290957246464/vid/avc1/352x240/VSCZqLw2Q8FfeDGB.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/1995874290957246464/img/eSqWV92Ig7PvvIiH.jpg",
+        "source_label": "引用元のユルゲン・シュミットフーバーの投稿の動画",
+        "duration_ms": 262269,
+        "width": 352,
+        "height": 240
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/1994408701109911552/vid/avc1/488x360/M9tPeySDxjI8tuBn.mp4?tag=14",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/1994408701109911552/img/E58_Fxh9PTeZl4IF.jpg",
+        "source_label": "引用元のChubbyの投稿の動画",
+        "duration_ms": 60906,
+        "width": 488,
+        "height": 360
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138675508095152128/vid/avc1/1280x720/AqYx1RqaBKMc_JcW.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138675508095152128/img/iGItSQDo5zX4ulAl.jpg",
+        "source_label": "引用元のテスラの投稿の動画",
+        "duration_ms": 158869,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139129906655346968",
+    "elon_url": "https://x.com/elonmusk/status/2139129906655346968",
+    "created_at_jst": "2027-01-02T07:41:27+09:00",
+    "type": "repost",
+    "source_author": "Michael Malice",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "I am frankly giddy to start 2027 off with @anabology discussing how he created Claudia; what it was like when @elonmusk shared his slopcore; and why slopcore is the soundtrack to both the future and the present\n\none hour away!!\nhttps://t.co/2THW3ACI0w https://t.co/gMyBWPQMTQ",
+    "body_ja": "2027年の始まりに@anabologyを迎えられると思うと、正直、うれしくてたまらない。\nクラウディアをどう作ったのか、@elonmuskが彼のスロップコアを共有したときはどんな気持ちだったのか、そして、なぜスロップコアが未来と現在の両方のサウンドトラックなのかについて話してもらう。\n\nあと1時間だ。",
+    "note_ja": "※ リポスト元はマイケル・マリスの投稿だ。\n\nリポスト元のマイケル・マリスの投稿には画像が1枚付いている。\n画像には、左側にヘッドセットのマイクを着け、指で小さな白いものをつまんでいる女性のキャラクターが、右側に男性が写っている。\n画像内の文字は、Anabology：私がクラウディアを作った方法。\n\nリンク先はYouTubeの動画だ。\n動画のタイトルは、AIが私たちをどう解放するかについて語るAnabology、そして彼が行ったはちみつダイエットの話で、YOUR WELCOMEの第448回だ。\n説明は、AIはアーティストに取って代わろうとしているのか、それともアーティストを解放しようとしているのか、というもので、原文の説明は途中で省略されている。\nリンク先の動画の内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#AI",
+      "#AI音楽",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha0NFRdXwAAWZGM.jpg",
+        "source_label": "リポスト元のマイケル・マリスの投稿の画像",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139130383979642951",
+    "elon_url": "https://x.com/elonmusk/status/2139130383979642951",
+    "created_at_jst": "2027-01-02T07:43:21+09:00",
+    "type": "reply",
+    "source_author": "Sawyer Merritt",
+    "elon_text_en": "@SawyerMerritt 😂",
+    "elon_text_ja": "😂",
+    "source_text_en": "@elonmusk 😂 https://t.co/nmeQi53En3",
+    "body_ja": "",
+    "note_ja": "※ 返信先のソーヤー・メリットの投稿は次のとおり。\n😂\n\n返信先のソーヤー・メリットの投稿には画像が1枚付いている。\n画像は、ある記事のスクリーンショットだ。\n上部にはTwitterとプラスボタンが表示されている。\n見出しは、Xは正式に死んだ、そしてイーロン・マスクが今それを証明した、というものだ。\n著者はOzで、フォローボタンがあり、読了時間は5分、日付は2026年7月5日となっている。\n拍手のマークは59、コメントは1、リポストは2だ。\n下の挿絵にも同じ見出しとOzの名前があり、緑色の背景に青い鳥が2羽描かれている。\n\n※ ソーヤー・メリットの投稿の返信先であるイーロン・マスクの投稿は次のとおり。\nXは2026年の終わりに、ユーザーが1日にアクティブだった時間の合計が過去最高の5630億秒となり、2025年から55%増えた。\n\n返信先のイーロン・マスクの投稿には画像が1枚付いている。\n画像は、2023年から2026年までの各年の1月から12月までの推移を示す折れ線グラフだ。\nグラフ右端に表示されている最終値は、2026年が5627億秒、2025年が3633億秒、2024年が3539億秒、2023年が3376億秒だ。\n2026年の線は、9月以降大きく上昇している。\n\n数値は確認していない。",
+    "hashtags": [
+      "#X",
+      "#SNS",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha-RLZyWUAE6X0W.jpg",
+        "source_label": "返信先のソーヤー・メリットの投稿の画像",
+        "width": 1514,
+        "height": 1438
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha-Q3BNXcAAwyFP.jpg",
+        "source_label": "返信先のイーロン・マスクの投稿の画像",
+        "width": 2048,
+        "height": 757
+      }
+    ]
+  },
+  {
+    "id": "2139130600976216155",
+    "elon_url": "https://x.com/elonmusk/status/2139130600976216155",
+    "created_at_jst": "2027-01-02T07:44:13+09:00",
+    "type": "repost",
+    "source_author": "Matt Shumer",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 is shockingly good.\n\nAstra 6.3 has been struggling to break through to the next-level physics I want in Aftershock II.\n\nGrok 5 has been running for ~12hrs and it’s made more progress than Astra 6.3 did in weeks!\n\nI’m floored. https://t.co/odifUSPgbq",
+    "body_ja": "グロック5は衝撃的なほど優秀だ。\n\nアストラ6.3は、Aftershock IIで私が実現したい次のレベルの物理表現に向けて、なかなか突破できずに苦戦している。\n\nグロック5を動かして約12時間になるが、アストラ6.3が数週間かけて達成した以上の進展を見せている。\n\n本当に驚いた。",
+    "note_ja": "※ リポスト元はマット・シューマーの投稿だ。\n\n※ マット・シューマーの投稿が引用している、同じくマット・シューマーの投稿は次のとおり。\nなんてことだ、グロック5は、@spawnでゲームを作るのに私が使った中で、断トツに最高のモデルだ。\n\nとんでもなくすごい。\n\nみんなに試してもらうのが待ちきれない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2139130809181254001",
+    "elon_url": "https://x.com/elonmusk/status/2139130809181254001",
+    "created_at_jst": "2027-01-02T07:45:02+09:00",
+    "type": "quote",
+    "source_author": "Tesla Charging",
+    "elon_text_en": "Great work by the Tesla Supercharger team! https://t.co/rcTHGdZQN2",
+    "elon_text_ja": "テスラのスーパーチャージャーチーム、素晴らしい仕事だ。",
+    "source_text_en": "https://t.co/AZaMi47dC2",
+    "body_ja": "",
+    "note_ja": "※ 引用元のTesla Chargingの投稿には本文がなく、画像が1枚付いている。\n画像は、スーパーチャージャーが世界全体で供給した電力量を示す積み上げ棒グラフだ。\n縦方向に2012年から2026年までの各年が並び、横軸は0から9までのテラワット時だ。\n凡例は濃い緑から薄い緑の順に、第1四半期、第2四半期、第3四半期、第4四半期となっている。\n各棒に数値は記載されていない。\n供給量は年々増えており、2017年まではごく小さい。\nその後、2021年は約1.7テラワット時、2022年は約2.6テラワット時、2023年は約4テラワット時、2024年は約5.3テラワット時、2025年は約6.8テラワット時となり、2026年は約8.5テラワット時に達している。\n\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#スーパーチャージャー",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha-UG0JWEAAPq2e.jpg",
+        "source_label": "引用元のTesla Chargingの投稿の画像",
+        "width": 2370,
+        "height": 2370
+      }
+    ]
+  },
+  {
+    "id": "2139131183598354843",
+    "elon_url": "https://x.com/elonmusk/status/2139131183598354843",
+    "created_at_jst": "2027-01-02T07:46:31+09:00",
+    "type": "reply",
+    "source_author": "C3",
+    "elon_text_en": "@C_3C_3 😂",
+    "elon_text_ja": "😂",
+    "source_text_en": "Whoops!\n\nI guess that question is answered.\n\nThe New York Times is constantly wrong. https://t.co/hkE652Zq8H",
+    "body_ja": "",
+    "note_ja": "※ 返信先のC3の投稿は次のとおり。\nおっと。\n\nこれで、その疑問への答えが出たようだ。\n\nニューヨーク・タイムズはいつも間違っている。\n\n返信先のC3の投稿には画像が1枚付いている。\n画像の上半分は、ニューヨーク・タイムズの記事のスクリーンショットだ。\n上部にニューヨーク・タイムズのロゴと、週1ドルで購読するという案内がある。\nオピニオン欄で、執筆者はポール・クルーグマンだ。\n見出しは、ツイッター、いや、Xは、イーロン・マスクのもとで生き残れるのか、というものだ。\n日付は2023年10月19日だ。\n\n下半分は、Xは2026年に過去最高を記録した、というタイトルの折れ線グラフで、@C_3C_3と表示されている。\n副題は、ユーザーが1日にアクティブだった時間の合計秒数だ。\n1月から12月までの推移を示し、縦軸には3000億、4000億、5000億と表示されている。\n2026年の紫色の線は過去の各年を上回り、終盤に大きく上昇している。\n最終値は、2026年が5627億秒、2025年が3633億秒、2024年が3539億秒、2023年が3376億秒だ。\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha-lCwfW4AAb4kT.jpg",
+        "source_label": "返信先のC3の投稿の画像",
+        "width": 1080,
+        "height": 1350
+      }
+    ]
+  },
+  {
+    "id": "2139133188232327186",
+    "elon_url": "https://x.com/elonmusk/status/2139133188232327186",
+    "created_at_jst": "2027-01-02T07:54:29+09:00",
+    "type": "repost",
+    "source_author": "Tim Haldorsson",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "elon musk just launched grok 5\n\nhere's why marketers and builders love it:\n> it ranked number one on agentic work, according to Artificial Analysis\n> it's 80% less expensive than the previous grok model\n> builders all across X are already going viral creating cool stuff with it\n\none guy built a flying plane 3d model that looked very real\nanother guy built a whole game overnight with grok 5\n\nthis is just the beginning for grok\n\nelon musk says grok 5 has a clear path to becoming the number one model\n\ni'm placing my bet on grok to become my coding agent for next year\n\nbuilds: @tetsuoai @ashen_one\ncharts: @ArtificialAnlys\n\nwhich one blew your mind more?",
+    "body_ja": "イーロン・マスクが今、グロック5を公開した。\n\nマーケターや開発者がこれを気に入っている理由は次のとおりだ。\n・Artificial Analysisによると、エージェントとしての作業で1位になった。\n・前のグロックのモデルより80%安い。\n・X中の開発者が、これを使ってかっこいいものを作り、すでに話題になっている。\n\nある人は、とてもリアルに見える飛行機の3Dモデルを作った。\n別の人は、グロック5で一晩のうちにゲームを丸ごと作った。\n\nグロックはまだ始まったばかりだ。\n\nイーロン・マスクは、グロック5には1位のモデルになるまでの明確な道筋があると語っている。\n\n私は、来年はグロックを自分のコーディングエージェントにすることに賭けている。\n\n制作物：@tetsuoai、@ashen_one。\nグラフ：@ArtificialAnlys。\n\nどちらのほうが驚いたか。",
+    "note_ja": "※ リポスト元はTim Haldorssonの投稿だ。\n\nリポスト元のTim Haldorssonの投稿には動画が1本付いている。\n動画の長さは約1分15秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/ext_tw_video/2139092860108484608/pu/vid/avc1/720x1280/XDZg46YEbx_Jy0zs.mp4?tag=14",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2139092860108484608/pu/img/NKV89Dk4_4vrerTr.jpg",
+        "source_label": "リポスト元のTim Haldorssonの投稿の動画",
+        "duration_ms": 74944,
+        "width": 720,
+        "height": 1280
+      }
+    ]
+  },
+  {
+    "id": "2139133466847412296",
+    "elon_url": "https://x.com/elonmusk/status/2139133466847412296",
+    "created_at_jst": "2027-01-02T07:55:36+09:00",
+    "type": "repost",
+    "source_author": "Tesla Charging",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Christmas travel: busier stalls with fewer waiters https://t.co/GQvORtERsD",
+    "body_ja": "クリスマスの移動シーズン：充電設備の利用が増える一方で、順番を待つ人は減った。",
+    "note_ja": "※ リポスト元はTesla Chargingの投稿だ。\n\nリポスト元のTesla Chargingの投稿には画像が1枚付いている。\n画像は、月曜日から日曜日までの推移を示す2つの折れ線グラフだ。\n\n左のグラフは、充電設備1基あたりの1日の充電回数で、縦軸は0から12まで、2刻みだ。\n赤い線の2026年は、月曜日から日曜日まで順に、8.8、8.9、9.8、9.4、10.5、11.6、10.5となっている。\n土曜日が最も多く、すべての曜日で2025年の灰色の線と、それ以前の年の線を上回っている。\n右端には、上から順に2026年、ほぼ重なった2025年と2024年、2023年、2022年、2021年のラベルがある。\n\n右のグラフは、順番を待つ人の割合で、縦軸は0.0%から2.0%まで、0.5%刻みだ。\n赤い線の2026年は、月曜日から日曜日まで順に、0.55%、0.51%、0.56%、0.56%、0.61%、0.91%、0.68%となっている。\n右端のラベルは、上から順に2024年、2021年、2022年、ほぼ重なった2025年と2023年、そして最も下の2026年だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#スーパーチャージャー",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha-TmvPXYAAAWjz.jpg",
+        "source_label": "リポスト元のTesla Chargingの投稿の画像",
+        "width": 2156,
+        "height": 1010
+      }
+    ]
   }
 ]
