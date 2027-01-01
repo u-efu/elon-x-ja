@@ -46480,5 +46480,23 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2139136013767250074",
+    "elon_url": "https://x.com/elonmusk/status/2139136013767250074",
+    "created_at_jst": "2027-01-02T08:05:43+09:00",
+    "type": "reply",
+    "source_author": "Peter H. Diamandis",
+    "elon_text_en": "@PeterDiamandis 2008 was the toughest year of my life",
+    "elon_text_ja": "2008年は、人生で最もつらい年だった。",
+    "source_text_en": "Everyone admires SpaceX at scale today. Fewer people remember that Falcon 1 failed three straight launches from 2006 to 2008 before Flight 4 finally reached orbit on September 28, 2008. Moral of the story: never give up, even if you're being laughed at.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のピーター・ディアマンディスの投稿は次のとおり。\n今では誰もが、大規模になったスペースXを称賛している。\nだが、ファルコン1が2006年から2008年にかけて3回続けて打ち上げに失敗し、2008年9月28日の4回目でようやく軌道に到達したことを覚えている人は少ない。\nこの話の教訓は、たとえ笑われても決してあきらめるな、ということだ。",
+    "hashtags": [
+      "#スペースX",
+      "#ファルコン1",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
