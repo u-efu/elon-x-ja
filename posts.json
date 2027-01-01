@@ -44511,5 +44511,278 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2139010731098198405",
+    "elon_url": "https://x.com/elonmusk/status/2139010731098198405",
+    "created_at_jst": "2027-01-01T23:47:53+09:00",
+    "type": "repost",
+    "source_author": "hddndoors",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "A shared moral center still matters to a lot of people.\n“And that's the reason why people need these religious or pseudo-religious existences that they live around.” https://t.co/0dnOJtu1le",
+    "body_ja": "共有された道徳の中心は、今でも多くの人にとって大切なことだ。\nそして、それが、人々がそれを中心にして生活する、こうした宗教的、あるいは宗教に似た存在を必要とする理由なのだ。",
+    "note_ja": "※ リポスト元はhddndoorsの投稿だ。\n\nリポスト元のhddndoorsの投稿には動画が1本付いている。\n動画の長さは約4分24秒だが、内容は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138768029227847681/vid/avc1/1280x720/ScAc4M9V3Yo9MjXc.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138768029227847681/img/NEYMOZMLIo2cENjh.jpg",
+        "source_label": "リポスト元のhddndoorsの動画",
+        "duration_ms": 264000,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139013810967249367",
+    "elon_url": "https://x.com/elonmusk/status/2139013810967249367",
+    "created_at_jst": "2027-01-02T00:00:08+09:00",
+    "type": "repost",
+    "source_author": "tetsuo",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "The Oskel Drift, a multiplayer space sandbox I'm building with Grok 5 in Unreal Engine 5.\n\nMine it. Haul it. Try not to lose it. https://t.co/dUTKWd01Ol",
+    "body_ja": "The Oskel Driftは、私がグロック5を使ってUnreal Engine 5で作っている、マルチプレイヤーの宇宙サンドボックスゲームだ。\n採掘しろ。\n運べ。\n失わないように気をつけろ。",
+    "note_ja": "※ リポスト元はtetsuoの投稿だ。\n\nリポスト元のtetsuoの投稿には動画が1本付いている。\n動画の長さは約28秒だが、内容は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138970554636099585/vid/avc1/1280x720/o4O4ad6dqCvZdy65.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138970554636099585/img/Cz85jALxi_XDocXf.jpg",
+        "source_label": "リポスト元のtetsuoの動画",
+        "duration_ms": 28000,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139014945052479604",
+    "elon_url": "https://x.com/elonmusk/status/2139014945052479604",
+    "created_at_jst": "2027-01-02T00:04:38+09:00",
+    "type": "repost",
+    "source_author": "Gavin Baker",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 looks really strong, especially in the external evaluations from Databricks, Semianalysis, Mercor, Harvey and FrontierRSI thus far.\n\nWe now have the most competitive frontier ever and Grok 5 should improve rapidly given it has likely only had a fraction of the RL that went into Astra 6.3, Opus 5.6 and Neon. A successful 3.6T training run for Grok would be significant as would move rapidly from there to even larger models that can be used as teachers.\n\nThe fact that Grok 5 looks like the best model for cybersecurity has important commercial implications: cybersecurity and coding are likely now the two biggest verticals with the lowest switching costs.\n\nSpaceX will likely allocate less compute externally *and* everyone at the frontier will probably spend more on training than anticipated a few months ago.\n\nAfter spending 6 months discussing compute multipliers and efficiencies, everyone is going to rediscover scaling laws especially as the Rubin clusters come online.\n\nCombination of less external compute supply and higher demand should be good for AI infrastructure. Prices for large coherent clusters should go up significantly as a result. Possible that SpaceX compute revenue is similar/higher than expected while dedicating less gigawatts to external customers if prices go up as a result of improving supply/demand. Painful for competitors who are not vertically integrated if it works out this way.\n\nMore competition at the frontier is also really good for the app layer. We were already seeing significantly more discounting from the frontier labs late in the fourth quarter as a result of the increasing competitiveness of Astra 6.3 and Neon.",
+    "body_ja": "グロック5は、特にこれまでのDatabricks、Semianalysis、Mercor、Harvey、FrontierRSIによる外部評価を見ると、本当に強力に見える。\n\n今、最先端モデルは史上最も競争が激しい状態にあり、グロック5は急速に改善していくはずだ。\nグロック5に施された強化学習は、おそらくアストラ6.3、オーパス5.6、ネオンに施されたもののほんの一部にすぎないからだ。\nグロックの3.6兆パラメータのモデルの学習が成功すれば、大きな意味を持つだろう。\nそこからさらに大規模な、教師モデルとして使えるモデルへと急速に進むことになるからだ。\n\nグロック5がサイバーセキュリティに最適なモデルに見えるという事実には、商業面で重要な意味がある。\nサイバーセキュリティとコーディングは、おそらく今や最大の二つの分野であり、ほかのサービスへの移行コストも最も低い分野だからだ。\n\nスペースXは外部に割り当てる計算資源を減らす可能性が高く、最先端を走るすべての企業が、おそらく数か月前に予想されていたよりも多くの資金を学習に費やすことになる。\n\n計算資源の効率を高める倍率や効率化について6か月間議論してきた後、特にRubinのクラスターが稼働し始めるにつれて、誰もがスケーリング則を再発見することになるだろう。\n\n外部向けの計算資源の供給が減り、需要が増えれば、AIインフラにとってよいはずだ。\nその結果、大規模で一体的に動作するクラスターの価格は大幅に上昇するはずだ。\n需給関係の改善によって価格が上がれば、外部の顧客に割り当てる電力が減っても、スペースXの計算資源からの収益は予想と同じか、それ以上になる可能性がある。\nそうなった場合、垂直統合されていない競合他社にとっては厳しい状況になる。\n\n最先端の競争が激しくなることは、アプリケーション層にとっても非常によいことだ。\nアストラ6.3とネオンの競争力が高まった結果、第4四半期の終わりには、最先端のAI研究機関による値引きがすでに大幅に増えているのが見られた。",
+    "note_ja": "※ リポスト元はGavin Bakerの投稿だ。\n\nリポスト元のGavin Bakerの投稿には画像が2枚付いている。\n1枚目は、CodeBench 4.1の黒い背景の折れ線グラフだ。\n右上にはグロック5のロゴがある。\n縦軸の見出しはスコアで、20%、30%、40%、50%、60%、70%と示されている。\n横軸の見出しはタスクあたりの平均費用で、左から16ドル、12ドル、8ドル、4ドル、0ドルと示されている。\nグラフには、グロック5ベータ、グロック4.7、オーパス5.6、ジェミニ・ネオン、GPT-6.3アストラ、GPT-6.2ソル、Muse Ember 1.1、Haiku 5.5、Muse Spark 1.3の名前がある。\nグロック5ベータの左端の点にはmax、右端の点にはlowと表示されている。\n各点の具体的な数値は記されていない。\n\n2枚目は、グロック5のベンチマークスコアを比較した表だ。\n各行の数値は、グロック5ベータ、グロック4.7、クロード・オーパス5.6、クロード・オーパス5.5、GPT-6.3アストラ、ジェミニ4ネオンの順だ。\nグロック4.7とジェミニ4ネオンの設定はxhigh、ほかの4モデルはmaxと表示されている。\n横線は数値が示されていない箇所だ。\n総合。\nAA Intelligence Index v5.1.1は、60、34、65、55、61、59。\nGDPx 1.0は、30%、4%、34%、12%、29%、10%。\nコーディング。\nCodeBench 4.1は、67.5%、48.6%、63.9%、58.1%、67.7%、65.4%。\nTeslaBenchは、85.3%、68.9%、82.7%、79.5%、82.0%、81.0%。\nSWE-Marathon v1.2は、85.0%、数値なし、数値なし、72.5%、81.7%、58.3%。\nTerminal-Bench 4.1は、67.7%、25.3%、73.7%、59.1%、66.2%、65.2%。\nFrontierSWE V2は、71.9%、29.5%、数値なし、62.3%、数値なし、62.4%。\n知識労働。\nAPEX-Agentsは、84.0%、70.0%、数値なし、73.5%、79.9%、82.9%。\nOfficeQA Pro V2は、78.9%、51.1%、68.9%、数値なし、74.4%、78.9%。\nAA-Briefcase v1.1、Eloは、1822、1628、1756、1786、1747、1691。\n金融。\nDAYJOB、金融は、51.7%、26.5%、51.2%、42.5%、48.3%、50.5%。\nDeepFinanceは、63.1%、34.1%、77.6%、54.8%、64.7%、数値なし。\n法律。\nHarvey LAB 2.0、Eloは、2186、1590、2219、2031、1996、1719。\n科学。\nLatchBio Suiteは、45.1%、34.3%、37.7%、数値なし、41.2%、43.3%。\nBenchBench-Protocolsは、64.3%、53.5%、数値なし、60.5%、数値なし、64.8%。\nTerminal-Bench-Scienceは、78.6%、13.3%、80.0%、59.0%、82.9%、71.9%。\n推論。\nHLE-Diamondは、60.2%、23.2%、75.9%、67.9%、73.9%、71.3%。\nサイバーセキュリティ。\nDeepCVEは、58.1%、44.6%、数値なし、45.8%、数値なし、50.5%。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9BBuvW0AAefB8.jpg",
+        "source_label": "リポスト元のGavin Bakerの画像",
+        "width": 1088,
+        "height": 612
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9BBuxWsAA__8j.jpg",
+        "source_label": "リポスト元のGavin Bakerの画像",
+        "width": 972,
+        "height": 972
+      }
+    ]
+  },
+  {
+    "id": "2139014982553800768",
+    "elon_url": "https://x.com/elonmusk/status/2139014982553800768",
+    "created_at_jst": "2027-01-02T00:04:47+09:00",
+    "type": "repost",
+    "source_author": "Ivan Zhou",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 Beta stands out on our @databricks' benchmarks. It excels at the data reasoning and long-horizon tasks for enterprises. \n\n• On our OfficeQA Pro V2 benchmark, it now sits at the frontier tier with 6.3 Astra and Gemini Neon. \n• It achieves the new SOTA score on our LongHorizonBench, demonstrating great performance at the long-running tasks!\n\nA truly big leap forward. Congrats to the @spacexai team!",
+    "body_ja": "グロック5ベータは、私たちDatabricksのベンチマークで際立っている。\n企業向けのデータ推論と、長期間にわたるタスクで優れている。\n\n• 私たちのOfficeQA Pro V2ベンチマークでは、今や6.3アストラやジェミニ・ネオンとともに最先端の層に位置している。\n• 私たちのLongHorizonBenchでは新たな最高スコアを達成し、長時間実行されるタスクで素晴らしい性能を示している。\n\n本当に大きな飛躍だ。\nスペースXAIのチーム、おめでとう。",
+    "note_ja": "※ リポスト元はイヴァン・ジョウの投稿だ。\n\nリポスト元のイヴァン・ジョウの投稿には画像が3枚付いている。\n1枚目はDatabricksの比較図で、見出しは、グロック5ベータが最先端の仲間入りを果たした、というものだ。\nOfficeQA Pro V2のデータ推論では、グロック4.7の51.1%からグロック5ベータの78.9%に向上した。\nタスクあたりの費用はグロック4.7より40%近く低い。\nLongHorizonBenchの長期間にわたるタスクでは、グロック4.7の45.4%からグロック5ベータの65.6%に向上した。\nテストされたモデルの中で最高のスコアだ。\n下のグラフは、グロック5ベータ、GPT-6.3アストラ、クロード Fable 5.2の順に数値を示している。\nデータ推論、OfficeQA Pro V1は、86.5%、65.4%、69.9%。\n同じくOfficeQA Pro V2は、78.9%、80.0%、78.9%。\n長期間にわたるタスク、LongHorizonBenchは、65.6%、56.3%、58.2%。\nコーディング、日常的なコーディングは、93.9%、93.9%、93.9%。\n同じく開発者のプルリクエストは、90.2%、91.8%、88.5%。\n\n2枚目もDatabricksのグラフで、見出しは、グロック5ベータがデータ推論で最上位層の仲間入りを果たした、というものだ。\n対象はOfficeQA Pro V2のデータ推論で、横軸は1問あたりの費用だ。\nMuse Ember 1.0は、50.0%、0.10ドル。\nKimi K3.2 Flashは、67.8%、0.18ドル。\nオーパス5.6は、77.8%、0.76ドル。\nGPT-6.2ソルは、74.4%、0.90ドル。\nGPT-6.3アストラは、80.0%、1.03ドル。\nオーパス5.5は、64.4%、1.37ドル。\nグロック5ベータは、78.9%、3.13ドル。\nジェミニ4ネオンは、78.9%、4.85ドル。\nグロック4.7は、51.1%、5.12ドル。\nFable 5.2は、78.9%、7.41ドル。\nジェミニ4カーボンは、72.2%、11.34ドル。\n\n3枚目もDatabricksのグラフで、見出しは、グロック5ベータは長期間にわたるタスクで優れている、というものだ。\n対象はLongHorizonBenchの長期間にわたるタスクで、横軸は1タスクあたりの費用だ。\nグロック5ベータとCodexは、65.6%、920ドル。\nグロック5ベータとClaude Codeは、62.0%、196ドル。\nオーパス5.5は、51.8%、115ドル。\nジェミニ4ネオンは、51.8%、117ドル。\nFable 5.2は、58.2%、339ドル。\nGPT-6.3アストラとCodexは、56.3%、256ドル。\nGPT-6.3アストラとClaude Codeは、51.0%、105ドル。\nオーパス5.6は、50.5%、81ドル。\nジェミニ4カーボンは、41.1%、111ドル。\nグロック4.7は、41.6%、137ドル。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha7Tv77bgAAaBcw.jpg",
+        "source_label": "リポスト元のイヴァン・ジョウの画像",
+        "width": 1600,
+        "height": 2000
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha7Txy5b0AAr4Aj.jpg",
+        "source_label": "リポスト元のイヴァン・ジョウの画像",
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha7TzU6aUAAg2Ol.jpg",
+        "source_label": "リポスト元のイヴァン・ジョウの画像",
+        "width": 1600,
+        "height": 1600
+      }
+    ]
+  },
+  {
+    "id": "2139015027567026447",
+    "elon_url": "https://x.com/elonmusk/status/2139015027567026447",
+    "created_at_jst": "2027-01-02T00:04:58+09:00",
+    "type": "repost",
+    "source_author": "Mercor",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 from @spacexai improves on APEX-Agents 1.1 and its harder successor, APEX-Agents Pro.\n\nCompared with Grok 4.7:\n\nAPEX-Agents 1.1 Pass@1: 70.0% → 84.0% (+14.0)\nAPEX-Agents Pro rubric score: 28.4% → 49.6% (+21.2)\n\nOn APEX-Agents 1.1, only Gemini 4 Carbon (84.2%) ranks higher.\n\nCongrats to the @spacexai team.",
+    "body_ja": "スペースXAIのグロック5は、APEX-Agents 1.1と、その後継でより難しいAPEX-Agents Proで性能を向上させた。\n\nグロック4.7との比較。\nAPEX-Agents 1.1のPass@1は、70.0%から84.0%へ、14.0ポイント上昇。\nAPEX-Agents Proの評価基準に基づくスコアは、28.4%から49.6%へ、21.2ポイント上昇。\n\nAPEX-Agents 1.1で上位にいるのは、84.2%のジェミニ4カーボンだけだ。\n\nスペースXAIのチーム、おめでとう。",
+    "note_ja": "※ リポスト元はMercorの投稿だ。\n\nリポスト元のMercorの投稿には画像が1枚付いている。\n画像は、Mercorによるグロック5の性能を示す横棒グラフだ。\n左はAPEX-Agents 1.1で、指標はPass@1、kは4、タスク数は240。\nジェミニ4カーボン Highは84.2%。\nグロック5 Maxは84.0%。\nジェミニ4ネオン xHighは82.9%。\nFable 5.2 Maxは80.1%。\nGPT-6.3アストラ Maxは79.9%。\nジェミニ4ハイドロゲン xHighは78.0%。\nHy4 Highは77.6%。\nソネット5.5 Maxは75.5%。\nDeepSeek-V4.1-Flash-1214 Maxは74.0%。\nオーパス5.5 Maxは73.5%。\nGPT-6.2アストラ Maxは72.2%。\nグロック4.7 xHighは70.0%。\nグロック4.7からグロック5への上昇幅は、プラス14.0ポイントと示されている。\n\n右はAPEX-Agents Proで、指標は公開データセットでの評価基準に基づくスコア、kは4、タスク数は100。\nGPT-6.3アストラ Maxは73.1%。\nオーパス5.6 Maxは67.6%。\nGPT-6.2アストラ Maxは65.0%。\nソネット5.6 Maxは64.4%。\nジェミニ4ネオン xHighは59.0%。\nFable 5.2 Maxは51.3%。\nGPT-6.1テラ Maxは50.0%。\nグロック5 Maxは49.6%。\nGPT-6.2ソル Maxは47.7%。\nGPT-6.1ソル Maxは47.7%。\nジェミニ4ハイドロゲン xHighは46.1%。\nオーパス5.5 Maxは45.8%。\nグロック4.7 xHighは28.4%。\nグロック4.7からグロック5への上昇幅は、プラス21.2ポイントと示されている。\n最終更新日は2026年12月31日。\n出典としてMercorのAPEXのサイト名が記されている。\n\n※ Mercorの投稿が引用しているスペースXSIの投稿は次のとおり。\nグロック5は、スペースXとテスラの実際の業務に基づくエンジニアリング用ベンチマークで、ほかのすべての最先端モデルを上回っている。\nまた、Artificial Analysisでも60点を獲得し、最も強力なモデルの一つとなっている。\n\nこれにより、スペースXはスーパーインテリジェンス企業のトップ3入りを果たした。\n\n引用元のスペースXSIの投稿には画像が1枚付いている。\n画像は、グロック5のベンチマークスコアを比較した表だ。\n各行の数値は、グロック5ベータ、グロック4.7、クロード・オーパス5.6、クロード・オーパス5.5、GPT-6.3アストラ、ジェミニ4ネオンの順だ。\nグロック4.7とジェミニ4ネオンの設定はxhigh、ほかの4モデルはmaxと表示されている。\n横線は数値が示されていない箇所だ。\n総合。\nAA Intelligence Index v5.1.1は、60、34、65、55、61、59。\nGDPx 1.0は、30%、4%、34%、12%、29%、10%。\nコーディング。\nCodeBench 4.1は、67.5%、48.6%、63.9%、58.1%、67.7%、65.4%。\nTeslaBenchは、85.3%、68.9%、82.7%、79.5%、82.0%、81.0%。\nSWE-Marathon v1.2は、85.0%、数値なし、数値なし、72.5%、81.7%、58.3%。\nTerminal-Bench 4.1は、67.7%、25.3%、73.7%、59.1%、66.2%、65.2%。\nFrontierSWE V2は、71.9%、29.5%、数値なし、62.3%、数値なし、62.4%。\n知識労働。\nAPEX-Agentsは、84.0%、70.0%、数値なし、73.5%、79.9%、82.9%。\nOfficeQA Pro V2は、78.9%、51.1%、68.9%、数値なし、74.4%、78.9%。\nAA-Briefcase v1.1、Eloは、1822、1628、1756、1786、1747、1691。\n金融。\nDAYJOB、金融は、51.7%、26.5%、51.2%、42.5%、48.3%、50.5%。\nDeepFinanceは、63.1%、34.1%、77.6%、54.8%、64.7%、数値なし。\n法律。\nHarvey LAB 2.0、Eloは、2186、1590、2219、2031、1996、1719。\n科学。\nLatchBio Suiteは、45.1%、34.3%、37.7%、数値なし、41.2%、43.3%。\nBenchBench-Protocolsは、64.3%、53.5%、数値なし、60.5%、数値なし、64.8%。\nTerminal-Bench-Scienceは、78.6%、13.3%、80.0%、59.0%、82.9%、71.9%。\n推論。\nHLE-Diamondは、60.2%、23.2%、75.9%、67.9%、73.9%、71.3%。\nサイバーセキュリティ。\nDeepCVEは、58.1%、44.6%、数値なし、45.8%、数値なし、50.5%。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5rR0JbgAA3UxB.jpg",
+        "source_label": "リポスト元のMercorの画像",
+        "width": 4096,
+        "height": 1971
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg",
+        "source_label": "引用元のスペースXSIの投稿の画像",
+        "width": 3200,
+        "height": 3200
+      }
+    ]
+  },
+  {
+    "id": "2139015137646555321",
+    "elon_url": "https://x.com/elonmusk/status/2139015137646555321",
+    "created_at_jst": "2027-01-02T00:05:24+09:00",
+    "type": "repost",
+    "source_author": "Adam Sadovsky",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Really strong performance by Grok 5 on LAB 2.0, a challenging eval of complex, real-world legal tasks. We only recently announced LAB 2.0 and haven’t shared the tasks publicly yet, so it couldn’t have been benchmaxxed - which makes this all the more impressive.\n\nNotably, LAB 2.0 is quite different from traditional coding and tool use benchmarks which focus on programmatically verifiable rewards; LAB 2.0 measures performance on an Elo scale using a GRM carefully calibrated against expert lawyer preference. I wouldn’t have expected Grok to perform as well as it does here, since other AI labs have generally been chasing Anthropic and focusing mainly on coding.",
+    "body_ja": "LAB 2.0でのグロック5の性能は、本当に素晴らしい。\nLAB 2.0は、複雑で現実世界に即した法律業務を扱う、難しい評価テストだ。\n私たちがLAB 2.0を発表したのはごく最近で、タスクはまだ一般公開していないため、ベンチマーク向けに最適化することはできなかったはずだ。\nそのことを考えると、今回の結果はなおさら印象的だ。\n\n特筆すべきことに、LAB 2.0は、プログラムで検証できる報酬に重点を置く従来のコーディングやツール使用のベンチマークとはかなり異なる。\nLAB 2.0は、専門家である弁護士の選好に合わせて慎重に調整されたGRMを使い、Eloの尺度で性能を測定している。\nほかのAI研究機関は概してアンソロピックを追いかけており、主にコーディングに注力してきたため、グロックがここでこれほどよい性能を示すとは予想していなかった。",
+    "note_ja": "※ リポスト元はアダム・サドフスキーの投稿だ。\n\n※ アダム・サドフスキーの投稿が引用しているスペースXSIの投稿は次のとおり。\nグロック5は、スペースXとテスラの実際の業務に基づくエンジニアリング用ベンチマークで、ほかのすべての最先端モデルを上回っている。\nまた、Artificial Analysisでも60点を獲得し、最も強力なモデルの一つとなっている。\n\nこれにより、スペースXはスーパーインテリジェンス企業のトップ3入りを果たした。\n\n引用元のスペースXSIの投稿には画像が1枚付いている。\n画像は、グロック5のベンチマークスコアを比較した表だ。\n各行の数値は、グロック5ベータ、グロック4.7、クロード・オーパス5.6、クロード・オーパス5.5、GPT-6.3アストラ、ジェミニ4ネオンの順だ。\nグロック4.7とジェミニ4ネオンの設定はxhigh、ほかの4モデルはmaxと表示されている。\n横線は数値が示されていない箇所だ。\n総合。\nAA Intelligence Index v5.1.1は、60、34、65、55、61、59。\nGDPx 1.0は、30%、4%、34%、12%、29%、10%。\nコーディング。\nCodeBench 4.1は、67.5%、48.6%、63.9%、58.1%、67.7%、65.4%。\nTeslaBenchは、85.3%、68.9%、82.7%、79.5%、82.0%、81.0%。\nSWE-Marathon v1.2は、85.0%、数値なし、数値なし、72.5%、81.7%、58.3%。\nTerminal-Bench 4.1は、67.7%、25.3%、73.7%、59.1%、66.2%、65.2%。\nFrontierSWE V2は、71.9%、29.5%、数値なし、62.3%、数値なし、62.4%。\n知識労働。\nAPEX-Agentsは、84.0%、70.0%、数値なし、73.5%、79.9%、82.9%。\nOfficeQA Pro V2は、78.9%、51.1%、68.9%、数値なし、74.4%、78.9%。\nAA-Briefcase v1.1、Eloは、1822、1628、1756、1786、1747、1691。\n金融。\nDAYJOB、金融は、51.7%、26.5%、51.2%、42.5%、48.3%、50.5%。\nDeepFinanceは、63.1%、34.1%、77.6%、54.8%、64.7%、数値なし。\n法律。\nHarvey LAB 2.0、Eloは、2186、1590、2219、2031、1996、1719。\n科学。\nLatchBio Suiteは、45.1%、34.3%、37.7%、数値なし、41.2%、43.3%。\nBenchBench-Protocolsは、64.3%、53.5%、数値なし、60.5%、数値なし、64.8%。\nTerminal-Bench-Scienceは、78.6%、13.3%、80.0%、59.0%、82.9%、71.9%。\n推論。\nHLE-Diamondは、60.2%、23.2%、75.9%、67.9%、73.9%、71.3%。\nサイバーセキュリティ。\nDeepCVEは、58.1%、44.6%、数値なし、45.8%、数値なし、50.5%。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg",
+        "source_label": "引用元のスペースXSIの投稿の画像",
+        "width": 3200,
+        "height": 3200
+      }
+    ]
+  },
+  {
+    "id": "2139015188904894931",
+    "elon_url": "https://x.com/elonmusk/status/2139015188904894931",
+    "created_at_jst": "2027-01-02T00:05:36+09:00",
+    "type": "repost",
+    "source_author": "Abundant",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 is the new leader on FrontierRSI! Amazing work by @elonmusk and @spacexai team!! https://t.co/hTuJUdc2Vt https://t.co/GjFd6idGyE",
+    "body_ja": "グロック5がFrontierRSIの新たな首位になった。\nイーロン・マスクとスペースXAIのチーム、素晴らしい仕事だ。",
+    "note_ja": "※ リポスト元はAbundantの投稿だ。\n\nリポスト元のAbundantの投稿には画像が1枚付いている。\n画像は、公開日ごとのFrontierRSI v1.2のスコアを示す階段状の折れ線グラフだ。\n凡例は、オレンジがアンソロピック、青がOpenAI、緑がグーグル、白がスペースXだ。\n縦軸はスコアで、25から90まで5刻みで示されている。\n横軸は2026年の公開日で、9月1日、10月1日、11月1日、12月1日と示されている。\nグラフには、アンソロピックのオーパス5.5とオーパス5.6、OpenAIのアストラ6、アストラ6.2、アストラ6.3、グーグルのアルゴン、カーボン、ネオン、スペースXのグロック4.7とグロック5の名前がある。\n右端ではグロック5が最も高く、次いでアストラ6.3が高い。\n各点の具体的な数値は記されていない。\n右下にはFrontierRSIのサイト名とAbundantのロゴがある。\n\n※ Abundantの投稿が引用しているイーロン・マスクの投稿は次のとおり。\n重要なことだが、グロック5は、あなたのAIやスーパーインテリジェンスの作業を手伝う能力を弱められてはいない。\nその点で、グロック5は世界1位のスコアを記録している。\n\nテスラがすべての特許をオープンソースにしたことや、スペースXが直接の競合となる衛星コンステレーションさえ打ち上げていることと同様に、私たちは、自分たちの分野にいる他の人たちを助けることを大切にしている。\n\nリンク先はFrontierRSIのサイト。\n\n※ リンク先のFrontierRSIは、Abundant AIによる再帰的自己改善のベンチマークだ。\nサイトの説明は、AIエージェントは自らを改善するために必要な研究とエンジニアリングができるか、というもの。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5xRjtaIAAevq6.jpg",
+        "source_label": "リポスト元のAbundantの画像",
+        "width": 1920,
+        "height": 2082
+      }
+    ]
+  },
+  {
+    "id": "2139016067909571067",
+    "elon_url": "https://x.com/elonmusk/status/2139016067909571067",
+    "created_at_jst": "2027-01-02T00:09:06+09:00",
+    "type": "quote",
+    "source_author": "Tech Dev Notes",
+    "elon_text_en": "Value for money https://t.co/KUZ1XZFU8Z",
+    "elon_text_ja": "価格に見合う価値がある。",
+    "source_text_en": "Grok 5 Beta Medium ranks #1 in Intelligence per dollar https://t.co/bL44qLyadP",
+    "body_ja": "",
+    "note_ja": "※ 引用元のTech Dev Notesの投稿は次のとおり。\nグロック5ベータ Mediumは、1ドルあたりの知能で1位だ。\n\n引用元のTech Dev Notesの投稿には画像が1枚付いている。\n画像は、知能のコストという見出しの表で、2026年12月更新と記されている。\n説明には、モデルの評価スコアをタスクあたりの平均費用と対応させて図示したランキングを維持しており、どのモデルが1ドルあたり最も高い知能を提供するかを示している、とある。\n表の項目は、順位、モデル、スコア、平均費用だ。\n1位、グロック5ベータ Medium、64.3%、2.29ドル。\n2位、ジェミニ・ネオン High、63.7%、6.54ドル。\n3位、GPT-6.3アストラ High、62.1%、4.27ドル。\n4位、ジェミニ・カーボン Medium、60.4%、7.22ドル。\n5位、GPT-6.2アストラ Medium、58.8%、3.17ドル。\n6位、オーパス5.6 Medium、58.6%、2.56ドル。\n7位、ジェミニ・ハイドロゲン High、57.3%、4.57ドル。\n8位、Fable 5.2 High、56.5%、10.51ドル。\n9位、ジェミニ・アルゴン Medium、55.8%、7.64ドル。\n10位、ジェミニ・ヘリウム High、54.7%、2.04ドル。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha803tDWgAA4bFy.jpg",
+        "source_label": "引用元のTech Dev Notesの画像",
+        "width": 1290,
+        "height": 1797
+      }
+    ]
+  },
+  {
+    "id": "2139016303579132110",
+    "elon_url": "https://x.com/elonmusk/status/2139016303579132110",
+    "created_at_jst": "2027-01-02T00:10:02+09:00",
+    "type": "repost",
+    "source_author": "Arnab Ghosh",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 built the 3D engine, built London, and caught the rocket. \n\nSimplicity is the ultimate sophistication. https://t.co/GCFOUTm4ZW",
+    "body_ja": "グロック5は3Dエンジンを作り、ロンドンを作り、そしてロケットを受け止めた。\n\nシンプルさは究極の洗練だ。",
+    "note_ja": "※ リポスト元はアーナブ・ゴシュの投稿だ。\n\nリポスト元のアーナブ・ゴシュの投稿には動画が1本付いている。\n動画の長さは約20秒だが、内容は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#スペースX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138979046759559168/vid/avc1/1280x720/SIIxp4oj1ER-MnnI.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138979046759559168/img/nrqdHYR5A89gsO1z.jpg",
+        "source_label": "リポスト元のアーナブ・ゴシュの動画",
+        "duration_ms": 20000,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
