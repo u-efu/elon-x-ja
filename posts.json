@@ -43481,5 +43481,32 @@
         "height": 2000
       }
     ]
+  },
+  {
+    "id": "2138801947625001243",
+    "elon_url": "https://x.com/elonmusk/status/2138801947625001243",
+    "created_at_jst": "2027-01-01T09:58:15+09:00",
+    "type": "repost",
+    "source_author": "Chris",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "How did SpaceX achieve the lowest hallucination rate on AA-Omniscience. https://t.co/gaQNXYyj1W",
+    "body_ja": "スペースXはどうやってAA-Omniscienceで最低のハルシネーション率を達成したのだろう。",
+    "note_ja": "※ リポスト元はクリスの投稿だ。\n\nリポスト元のクリスの投稿には画像が1枚付いている。\n画像はArtificial Analysisの棒グラフで、タイトルはAA-Omniscienceのハルシネーション率だ。\nAA-Omniscience v1.1のハルシネーション率は低いほどよく、回答を拒否するか、答えを知らないと認めるべき場面で、モデルがどのくらいの頻度で誤った回答をするかを測るものだ。\n不正解の回答数を、完全な正解ではない回答の総数で割った割合として定義されている。\nつまり、不正解を、不正解、部分的な正解、未回答の合計で割った値だ。\n斜線の模様は、一般公開されているAPIがないモデルを示す。\n各モデルの値は次のとおり。\nグロック5、maxは6%。\nジェミニ4 Carbon、highは11%。\nGLM-5.4、maxは12%。\nジェミニ4 Neon、xhighは14%。\nMuse Wonder Full、maxは18%。\nグロック4.7、xhighは20%。\nQwen4 35B A3B、xhighは20%。\nMuse Wonder、maxは21%。\nアマゾンは23%。\nInkling 2 Smallは27%。\nQwen4は28%。\nクロード・オーパス5.6、maxは31%。\nGLM-Muse 1.5、xhighは34%。\nクロード・ソネット5.6、maxは35%。\nKimi K3.1 Pro、maxは37%。\nMiniMax M4、maxは42%。\nMistral 5 Flash、maxは45%。\nGPT-6.2 Sol、maxは55%。\nクロード Fable 5.2、maxは59%。\nGPT-6.3 Astra、maxは64%。\nDeepSeek V4.2 Flash 1214、maxは64%。\nグロック4.7からグロック5へ向かう矢印が描かれている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#スペースX",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5qI6HWQAA7Zh1.jpg",
+        "source_label": "リポスト元のクリスの投稿の画像",
+        "width": 1750,
+        "height": 871
+      }
+    ]
   }
 ]
