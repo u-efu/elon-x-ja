@@ -43620,5 +43620,34 @@
         "height": 3200
       }
     ]
+  },
+  {
+    "id": "2138826707423695221",
+    "elon_url": "https://x.com/elonmusk/status/2138826707423695221",
+    "created_at_jst": "2027-01-01T11:36:39+09:00",
+    "type": "repost",
+    "source_author": "Danny Limanseta",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok is back in the game.\n\nI got to play around with Grok 5 for the past 2 days and it's probably the best all-round model I have used so far and it's still improving rapidly.\n\nMade this Max Payne inspired shooter in Grok 5 in ThreeJS. \n\nMy early thoughts on Grok 5:\n- Grok 5 has GOOD visual and design taste now!\n- It's so good at creating 3D models with code, probably on par with Opus 5.6 or better\n- It's a beast with Visual effects and shaders, and it used them with taste, when applying it to games\n- It's actually pretty good at level design too, it designed this entire 20-30min gameplay with great set pieces like chandeliers dropping, crashing through the glass panels to meet the final boss etc\n\nI have a few more Grok 5 games cooking and will be sharing more as I build with the model.",
+    "body_ja": "グロックが復活した。\n\nこの2日間、グロック5を試してみたが、おそらくこれまでに使った中で最高の万能モデルだ。\nしかも、今も急速に進化している。\n\nグロック5を使って、マックス・ペインから着想を得たこのシューティングゲームをThreeJSで作った。\n\nグロック5を使ってみた初期の感想。\n• グロック5は、今ではビジュアルとデザインのセンスが本当にいい。\n• コードで3Dモデルを作るのがとても得意で、おそらくオーパス5.6と同等か、それ以上だ。\n• 視覚効果とシェーダーも圧倒的に優れていて、ゲームに使う際にもセンスよく使っていた。\n• 実際、レベルデザインもかなり得意だ。\n20〜30分のプレイ時間があるこのゲーム全体を設計し、シャンデリアが落下する場面や、ガラスパネルを突き破って最終ボスのところへ行く場面など、素晴らしい見せ場を作った。\n\nグロック5でほかにもいくつかゲームを作っている最中で、このモデルを使って作っていくにつれて、さらに紹介していくつもりだ。",
+    "note_ja": "※ リポスト元はダニー・リマンセタの投稿だ。\n\nリポスト元のダニー・リマンセタの投稿には動画が1本付いている。\n動画の長さは約1分49秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138809574635491328/vid/avc1/1280x720/8CRM6kI4fkG8CmtP.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138809574635491328/img/i0WkLTXqakVxdUIf.jpg",
+        "source_label": "リポスト元のダニー・リマンセタの投稿の動画",
+        "duration_ms": 108528,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
