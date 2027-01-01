@@ -43649,5 +43649,113 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2138844766989177114",
+    "elon_url": "https://x.com/elonmusk/status/2138844766989177114",
+    "created_at_jst": "2027-01-01T12:48:24+09:00",
+    "type": "repost",
+    "source_author": "Yun-Ta Tsai",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Play the game made by Grok 5 here: https://t.co/ytZ6xHS8Lr https://t.co/wGSyAd12tf",
+    "body_ja": "グロック5が作ったゲームはここでプレイできる。",
+    "note_ja": "※ リポスト元はユンタ・ツァイの投稿だ。\n\n※ ユンタ・ツァイの投稿のリンク先は、ディアブロIVを非公式に再現したファン作品のゲームだ。\n説明には、ブラウザで遊べる無料のアクションRPGで、5つのクラス、フラクチャー・ピークス、ダンジョン、リリスが登場する、と書かれている。\n\n※ ユンタ・ツァイの投稿が引用している、同じくユンタ・ツァイの投稿は次のとおり。\n私はグロック5に、公開されているゲームプレイ動画を見るだけで、ディアブロ風のゲームを丸ごと再構築させた。\nそれと同時に、FSD v15のリリースや、ほかの多くの作業も進めていた。\n\nゲーム開発で最も手間のかかる作業の一つが、キャラクターのアニメーションだ。\nグロック5は汎用的な骨格の関節とブレンドシェイプを生成して自らを改善し、その後、低レベルのテクスチャキャッシュに至るまで性能を最適化した。\n\nまた、豊富な会話の分岐と賢いNPCも独自に作った。\n結局、私は数え切れないほどの時間を、そのディアブロ風のゲームで遊んで過ごした。\n\n引用元のユンタ・ツァイの投稿には動画が3本と画像が1枚付いている。\n1番目、3番目、4番目が動画で、長さは順に1分12秒、1分25秒、52秒だが、内容は確認していない。\n2番目は、キャラクターの骨格アニメーションを12行に並べた画像だ。\n各骨格の下には、順に増えていくフレーム番号が表示されている。\nroar3_0からroar3_3までの4行は、人が頭を後ろにのけぞらせ、両腕を大きく広げて空に向かって咆哮する、という内容だ。\nroar2_0からroar2_3までの4行は、激怒した人が前かがみになり、握りしめた両拳を後ろ下へ引いて、激しく叫ぶ、という内容だ。\ncl__roar__0とcl__roar__1の2行は、大柄な怪物が足を大きく開いてしっかり立ち、両腕を広げて咆哮する、という内容だ。\ncry__0は、人がしゃがみ、両拳を握りしめて、力を高めながら咆哮する、という内容だ。\ngs__cry__0は、戦士が右手で大剣を頭上高く掲げ、雄たけびを上げる、という内容だ。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138753000617156608/vid/avc1/1280x720/nfAarNICksRO7KwF.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138753000617156608/img/PZBsoQ3myovvKZLP.jpg",
+        "source_label": "引用元のユンタ・ツァイの投稿の動画1",
+        "duration_ms": 72000,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5g3jcXYAA3HjD.jpg",
+        "source_label": "引用元のユンタ・ツァイの投稿の画像",
+        "width": 1500,
+        "height": 1800
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138754462415978496/vid/avc1/1280x720/7BcEYnFhaxQc-BOD.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138754462415978496/img/qTqo77o1kLy-t68K.jpg",
+        "source_label": "引用元のユンタ・ツァイの投稿の動画2",
+        "duration_ms": 85000,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138755962953424896/vid/avc1/1280x720/eTJSxrc8GPx1M4h0.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138755962953424896/img/FjqDRl-C9RGO_5_7.jpg",
+        "source_label": "引用元のユンタ・ツァイの投稿の動画3",
+        "duration_ms": 52000,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2138844825914843610",
+    "elon_url": "https://x.com/elonmusk/status/2138844825914843610",
+    "created_at_jst": "2027-01-01T12:48:38+09:00",
+    "type": "reply",
+    "source_author": "Yun-Ta Tsai",
+    "elon_text_en": "@yunta_tsai 🔥🔥",
+    "elon_text_ja": "🔥🔥",
+    "source_text_en": "Play the game made by Grok 5 here: https://t.co/ytZ6xHS8Lr https://t.co/wGSyAd12tf",
+    "body_ja": "",
+    "note_ja": "※ 返信先のユンタ・ツァイの投稿は次のとおり。\nグロック5が作ったゲームはここでプレイできる。\n\n※ ユンタ・ツァイの投稿のリンク先は、ディアブロIVを非公式に再現したファン作品のゲームだ。\n説明には、ブラウザで遊べる無料のアクションRPGで、5つのクラス、フラクチャー・ピークス、ダンジョン、リリスが登場する、と書かれている。\n\n※ ユンタ・ツァイの投稿が引用している、同じくユンタ・ツァイの投稿は次のとおり。\n私はグロック5に、公開されているゲームプレイ動画を見るだけで、ディアブロ風のゲームを丸ごと再構築させた。\nそれと同時に、FSD v15のリリースや、ほかの多くの作業も進めていた。\n\nゲーム開発で最も手間のかかる作業の一つが、キャラクターのアニメーションだ。\nグロック5は汎用的な骨格の関節とブレンドシェイプを生成して自らを改善し、その後、低レベルのテクスチャキャッシュに至るまで性能を最適化した。\n\nまた、豊富な会話の分岐と賢いNPCも独自に作った。\n結局、私は数え切れないほどの時間を、そのディアブロ風のゲームで遊んで過ごした。\n\n引用元のユンタ・ツァイの投稿には動画が3本と画像が1枚付いている。\n1番目、3番目、4番目が動画で、長さは順に1分12秒、1分25秒、52秒だが、内容は確認していない。\n2番目は、キャラクターの骨格アニメーションを12行に並べた画像だ。\n各骨格の下には、順に増えていくフレーム番号が表示されている。\nroar3_0からroar3_3までの4行は、人が頭を後ろにのけぞらせ、両腕を大きく広げて空に向かって咆哮する、という内容だ。\nroar2_0からroar2_3までの4行は、激怒した人が前かがみになり、握りしめた両拳を後ろ下へ引いて、激しく叫ぶ、という内容だ。\ncl__roar__0とcl__roar__1の2行は、大柄な怪物が足を大きく開いてしっかり立ち、両腕を広げて咆哮する、という内容だ。\ncry__0は、人がしゃがみ、両拳を握りしめて、力を高めながら咆哮する、という内容だ。\ngs__cry__0は、戦士が右手で大剣を頭上高く掲げ、雄たけびを上げる、という内容だ。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138753000617156608/vid/avc1/1280x720/nfAarNICksRO7KwF.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138753000617156608/img/PZBsoQ3myovvKZLP.jpg",
+        "source_label": "引用元のユンタ・ツァイの投稿の動画1",
+        "duration_ms": 72000,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5g3jcXYAA3HjD.jpg",
+        "source_label": "引用元のユンタ・ツァイの投稿の画像",
+        "width": 1500,
+        "height": 1800
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138754462415978496/vid/avc1/1280x720/7BcEYnFhaxQc-BOD.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138754462415978496/img/qTqo77o1kLy-t68K.jpg",
+        "source_label": "引用元のユンタ・ツァイの投稿の動画2",
+        "duration_ms": 85000,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138755962953424896/vid/avc1/1280x720/eTJSxrc8GPx1M4h0.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138755962953424896/img/FjqDRl-C9RGO_5_7.jpg",
+        "source_label": "引用元のユンタ・ツァイの投稿の動画3",
+        "duration_ms": 52000,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
