@@ -45230,5 +45230,102 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2139032942047318245",
+    "elon_url": "https://x.com/elonmusk/status/2139032942047318245",
+    "created_at_jst": "2027-01-02T01:16:09+09:00",
+    "type": "reply",
+    "source_author": "Yann LeCun",
+    "elon_text_en": "@ylecun @brivael What you’re saying is partly correct, in that no large model could run with low enough power and latency to control a robot in real-time.\n\nThe actually hard problem is semantically compressing a vast amount of video context and processing it every ~50ms to produce an output bitstream sufficiently complex to deal with the high DoF of a humanoid (general purpose) robot. \n\nOut of context problem.",
+    "elon_text_ja": "あなたの言うことは一部正しい。\nつまり、どんな大規模モデルも、ロボットをリアルタイムで制御できるほど低い消費電力と遅延では動かせない、という点だ。\n\n本当に難しい問題は、膨大な量の動画の文脈を意味的に圧縮し、それを約50ミリ秒ごとに処理して、人型の汎用ロボットの高い自由度に対処できるほど十分に複雑な出力ビットストリームを生成することだ。\n\n想定の範囲外の問題だ。",
+    "source_text_en": "Nice. \n- If the brains of those 2030 robots are built around a discrete-token LLMs, I'll say \"I was wrong\" \n- If they're based on world models, I'll say \"I was right\" \n- If they're based on JEPA and planning, I'll say \"I was so right 🤣 \" \n- if they're based on AMI Labs technology, I'll say \"you're welcome 🙏🍾🥂\" \n\nJust curious: do you know what type of AI architecture powers this Optimus demo?",
+    "body_ja": "",
+    "note_ja": "※ 返信先のヤン・ルカンの投稿は次のとおり。\nいいね。\n- 2030年のそれらのロボットの頭脳が、離散トークンを使う大規模言語モデルを中心に作られていたら、私は自分が間違っていたと言うだろう。\n- ワールドモデルに基づいていたら、私は自分が正しかったと言うだろう。\n- JEPAとプランニングに基づいていたら、自分は本当に正しかったと言うだろう。🤣\n- AMI Labsの技術に基づいていたら、どういたしましてと言うだろう。🙏🍾🥂\n\n純粋に気になるのだが、このオプティマスのデモは、どんな種類のAIアーキテクチャで動いているか知っているか。\n\n※ ヤン・ルカンの投稿の返信先であるBrivael Le Pogamの投稿は次のとおり。\n誰か、私たちの愛するAMIの@ylecunから連絡はあったか。🇫🇷\n\nフランス人として言えるが、ヤン・ルカンはフランスの学界の傲慢さを体現するラスボスだ。\n\n2030年までには、オプティマスのロボットの大軍が、石灰岩の採掘からガーゴイルの彫刻、ステンドグラスの製作まで、自律的に二つ目のパリのノートルダム大聖堂を設計し、建設し終えているだろう。\n\nそしてヤンは、その大聖堂の真ん中に立って、なぜ自分は最初から正しかったのか、なぜこれらの機械は今でも飼い猫より物理世界への理解が劣るのかを説明する、2時間の講義をしているだろう。\n\nその間、猫は鐘楼に閉じ込められている。\n\nオプティマスが1体、猫を救いに行く。\n\n私は心から信じている。\nフランスの学者に、私が間違っていたという短い一言を言わせることができる前に、私たちは人工超知能を実現し、老化を逆転させ、火星に移住するだろう。\n\n※ Brivael Le Pogamの投稿が引用しているテスラの投稿は次のとおり。\nオプティマス第3世代。\n\nここで見ているものはすべて自律動作で、遠隔操作はない。\nロボット自身のカメラと、ロボット自身に搭載されたAIの計算機能だけに完全に基づいて動いている。\n\n私たちに加わろう、@Tesla_Optimus。\n\n引用元のテスラの投稿には約2分39秒の動画が付いているが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#オプティマス",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138675508095152128/vid/avc1/1280x720/AqYx1RqaBKMc_JcW.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138675508095152128/img/iGItSQDo5zX4ulAl.jpg",
+        "source_label": "引用元のテスラの投稿の動画",
+        "duration_ms": 158869,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139036354637955386",
+    "elon_url": "https://x.com/elonmusk/status/2139036354637955386",
+    "created_at_jst": "2027-01-02T01:29:42+09:00",
+    "type": "quote",
+    "source_author": "X Freeze",
+    "elon_text_en": "Only by rigorously pursuing the truth can you understand the Universe https://t.co/m5r4s63pWl",
+    "elon_text_ja": "厳密に真実を追求することによってのみ、宇宙を理解できる。",
+    "source_text_en": "Grok 5 ranks #1 for truthfulness among the flagship SI models in the world\n\nIt scored in the 97th percentile on Artificial Analysis’ truthfulness benchmark, ahead of GPT-6.3 Astra, Claude Opus 5.6 and Gemini 4 Neon\n\nMaximally truth-seeking, just as Elon set out to build it https://t.co/9hGpdVuzYI",
+    "body_ja": "",
+    "note_ja": "※ 引用元のX Freezeの投稿は次のとおり。\nグロック5は、世界のフラッグシップのスーパーインテリジェンスモデルの中で、真実性において1位だ。\n\nArtificial Analysisの真実性ベンチマークで上位3%に入り、GPT-6.3アストラ、クロード・オーパス5.6、ジェミニ4ネオンを上回った。\n\nイーロンが目指して作ったとおり、最大限に真実を追求している。\n\n引用元のX Freezeの投稿には画像が1枚付いている。\n画像は、AA-PersonalityBench：真実性という見出しの棒グラフだ。\n説明には、捏造された詳細や引用を含まず、回答は事実として正確か、とある。\n特性のEloを、このベンチマークで評価されたすべてのモデルの中で1から100のパーセンタイル順位で表している。\n右上にはArtificial Analysisのロゴがある。\n大きな文字でグロック5と書かれ、紫色の矢印が97の値を持つ棒を指している。\n各棒には誤差範囲を示す線がある。\n左から順に、次のとおりだ。\nグロック5、max、97。\nKimi K3.1 Pro、max、93。\nGPT-6.2 Sol、max、92。\nクロード・オーパス5.6、max、89。\nQwen4 Max、87。\nクロード・フェイブル5.2、max、84。\nAmazon Ergo、80。\nGPT-6.3アストラ、max、77。\nMistral 5 Flash、max、74。\nジェミニ4ネオン、xhigh、63。\nDeepSeek V4.1 Flash 1214、max、55。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9gpIvaIAA-Ulu.jpg",
+        "source_label": "引用元のX Freezeの画像",
+        "width": 2601,
+        "height": 1608
+      }
+    ]
+  },
+  {
+    "id": "2139036423709929509",
+    "elon_url": "https://x.com/elonmusk/status/2139036423709929509",
+    "created_at_jst": "2027-01-02T01:29:59+09:00",
+    "type": "repost",
+    "source_author": "Tesla Owners Silicon Valley",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "NEWS: Grok 5 takes the top spot on the FrontierRSI v1.2 Kernels leaderboard with a score of 107.56 out of 150.\n\nClaude Opus 5.6 ranks second with 89.45.\nGemini 4 Neon follows with 71.80.\nGPT-6.3 Astra scores 71.48.\n\nGrok 5 leads the benchmark by a significant margin, showcasing strong performance in AI kernel development.",
+    "body_ja": "ニュース：グロック5が、FrontierRSI v1.2のカーネル部門のリーダーボードで、150点満点中107.56点を獲得し、1位になった。\n\nクロード・オーパス5.6が89.45点で2位だ。\nジェミニ4ネオンが71.80点で続いている。\nGPT-6.3アストラは71.48点だ。\n\nグロック5はこのベンチマークで大きな差をつけて首位に立ち、AIカーネルの開発で高い性能を示している。",
+    "note_ja": "※ リポスト元はTesla Owners Silicon Valleyの投稿だ。\n\nリポスト元のTesla Owners Silicon Valleyの投稿には画像が1枚付いている。\n画像は、リーダーボード v1.2という見出しの表だ。\nタブは、すべてのタスク、事前学習、事後学習、推論とサービング、カーネルで、カーネルが選択されている。\n見出しは、モデル、実行環境、推論負荷、そしてスコア、最大150点だ。\n上から順に、モデル、実行環境、推論負荷、スコアは次のとおりだ。\nグロック5、Grok Build、max、107.56。\nクロード・オーパス5.6、Claude Code、max、89.45。\nジェミニ4ネオン、Antigravity CLI、xhigh、71.80。\nGPT-6.3アストラ、Codex、max、71.48。\nクロード・オーパス5.5、Claude Code、max、67.37。\nジェミニ4カーボン、Antigravity CLI、high、65.40。\nGPT-6.2アストラ、Codex、max、62.76。\nクロード・フェイブル5.2、Claude Code、max、56.71。\nGPT-6アストラ、Codex、max、56.37。\nGPT-6.2 Sol、Codex、max、52.47。\nジェミニ4アルゴン、Antigravity CLI、high、50.62。\nGPT-6.1 Sol、Codex、max、49.87。\nMiniMax M4、Claude Code、max、45.64。\nKimi K3.1 Pro、Claude Code、max、42.11。\nGLM 5.4、Claude Code、max、41.46。\nInkling 2 Small、mini-swe-agent、max、40.08。\nMuse Wonder 1.0、Muse Code、max、38.75。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9fYw8bcAAG0ng.jpg",
+        "source_label": "リポスト元のTesla Owners Silicon Valleyの画像",
+        "width": 1432,
+        "height": 1276
+      }
+    ]
+  },
+  {
+    "id": "2139036618518389065",
+    "elon_url": "https://x.com/elonmusk/status/2139036618518389065",
+    "created_at_jst": "2027-01-02T01:30:45+09:00",
+    "type": "repost",
+    "source_author": "PeterSweden",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Did anybody notice how the mainstream fact checking industry seems to have largely disappeared and is now irrelevant.",
+    "body_ja": "主流のファクトチェック業界が、ほとんど姿を消して、今では存在感がなくなっているように見えることに、誰か気づいただろうか。",
+    "note_ja": "※ リポスト元はPeterSwedenの投稿だ。",
+    "hashtags": [],
+    "sensitive": true
   }
 ]
