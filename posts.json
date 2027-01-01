@@ -46079,5 +46079,41 @@
         "height": 757
       }
     ]
+  },
+  {
+    "id": "2139122288016675106",
+    "elon_url": "https://x.com/elonmusk/status/2139122288016675106",
+    "created_at_jst": "2027-01-02T07:11:11+09:00",
+    "type": "repost",
+    "source_author": "Matt Shumer",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Jfc Grok 5 is BY FAR the best model I’ve ever used to build games on @spawn.\n\nIt’s fucking ridiculously good.\n\nI can’t wait for you all to try it!!",
+    "body_ja": "なんてことだ、グロック5は、@spawnでゲームを作るのに私が使った中で、断トツに最高のモデルだ。\n\nとんでもなくすごい。\n\nみんなに試してもらうのが待ちきれない。",
+    "note_ja": "※ リポスト元はマット・シューマーの投稿だ。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2139122347562934689",
+    "elon_url": "https://x.com/elonmusk/status/2139122347562934689",
+    "created_at_jst": "2027-01-02T07:11:25+09:00",
+    "type": "reply",
+    "source_author": "Matt Shumer",
+    "elon_text_en": "@mattshumer_ @spawn Cool. It will get better fast.",
+    "elon_text_ja": "いいね。\nすぐに良くなるよ。",
+    "source_text_en": "Jfc Grok 5 is BY FAR the best model I’ve ever used to build games on @spawn.\n\nIt’s fucking ridiculously good.\n\nI can’t wait for you all to try it!!",
+    "body_ja": "",
+    "note_ja": "※ 返信先のマット・シューマーの投稿は次のとおり。\nなんてことだ、グロック5は、@spawnでゲームを作るのに私が使った中で、断トツに最高のモデルだ。\n\nとんでもなくすごい。\n\nみんなに試してもらうのが待ちきれない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
