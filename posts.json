@@ -49662,5 +49662,52 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2139348006834999339",
+    "elon_url": "https://x.com/elonmusk/status/2139348006834999339",
+    "created_at_jst": "2027-01-02T22:08:06+09:00",
+    "type": "quote",
+    "source_author": "Ryan Florence",
+    "elon_text_en": "Cool",
+    "elon_text_ja": "いいね。",
+    "source_text_en": "I've heard and seen enough! Grok 5 is my new musician.\n\nGave Grok 5, Opus 5.6, and Astra (all top effort) the same prompt to compose an \"original, boundary-pushing song\" using the physics-modeling instrument library I've been creating.\n\n1 Grok\n2 Opus\n3 Astra\n\nPrompt in next post",
+    "body_ja": "",
+    "note_ja": "※ ライアン・フローレンスの投稿の引用だ。\nライアン・フローレンスの投稿は次のとおり。\nもう十分に聞いたし、見た。\nグロック5が私の新しいミュージシャンだ。\n\nグロック5、オーパス5.6、アストラに、すべて最高の推論設定で同じプロンプトを与えた。\n私が作っている物理モデリングの楽器ライブラリを使って、独創的で限界に挑む曲を作曲してもらった。\n\n1本目がグロック。\n2本目がオーパス。\n3本目がアストラ。\n\nプロンプトは次の投稿に載せる。\n\n引用元の投稿には動画が3本付いている。\n動画の長さは約4分3秒、約4分23秒、約4分12秒だが、内容は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI作曲",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139058352772775936/vid/avc1/1280x720/cbFk3KqWQKQ5s6--.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139058352772775936/img/XCLMtRb8bsDUiOX2.jpg",
+        "source_label": "引用元のライアン・フローレンスの投稿の動画1本目",
+        "duration_ms": 243000,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139058606654066689/vid/avc1/1280x720/bsL2B1sXgS6174DZ.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139058606654066689/img/3I4asSn9Ycid6kjV.jpg",
+        "source_label": "引用元のライアン・フローレンスの投稿の動画2本目",
+        "duration_ms": 262600,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139058650841047040/vid/avc1/1280x720/fk-mn8hkqLsueDIC.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139058650841047040/img/LVA5H3qN0KsVFl9J.jpg",
+        "source_label": "引用元のライアン・フローレンスの投稿の動画3本目",
+        "duration_ms": 252238,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
   }
 ]
