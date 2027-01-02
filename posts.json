@@ -46839,5 +46839,73 @@
         "height": 1080
       }
     ]
+  },
+  {
+    "id": "2139169136450117721",
+    "elon_url": "https://x.com/elonmusk/status/2139169136450117721",
+    "created_at_jst": "2027-01-02T10:17:00+09:00",
+    "type": "repost",
+    "source_author": "SpaceX Super Intelligence",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 is built to help with your SI/AI work. Our terms should say that clearly, so we’re clarifying them.\n\nYou’ll be able to use Grok models in the Grok app, Grok Build, and the API to build your own AI models and products. Two limits will stay:\n\n- No distilling or extracting our models.\n- The restriction to not use our service to develop competing products still applies to Grok Bot and to third-party models in Grok Build. Those can involve other providers’ models, and we have to honor those companies' terms.\n\nWe’ll share when the updated terms are live.",
+    "body_ja": "グロック5は、あなたのSIやAIの仕事を手助けするために作られている。\n利用規約にもそのことをはっきり書くべきなので、内容を明確にする。\n\nグロックのアプリ、グロックビルド、APIでグロックのモデルを使い、自分のAIモデルや製品を作れるようになる。\nただし、2つの制限は残る。\n\n1つ目は、私たちのモデルを蒸留したり抽出したりしないこと。\n2つ目は、競合製品の開発に私たちのサービスを使わないという制限が、グロックボットとグロックビルド内のサードパーティのモデルには引き続き適用されること。\nこれらには他社のモデルが関わる場合があり、私たちはそれらの企業の規約を守らなければならない。\n\n更新した規約が適用されたらお知らせする。",
+    "note_ja": "※ リポスト元はスペースXSIの投稿だ。",
+    "hashtags": [
+      "#グロック5",
+      "#スペースXSI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2139170865715585052",
+    "elon_url": "https://x.com/elonmusk/status/2139170865715585052",
+    "created_at_jst": "2027-01-02T10:24:00+09:00",
+    "type": "repost",
+    "source_author": "hddndoors",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Cuban Americans celebrating got called cattle for not putting their ethnicity ahead of their country.\n“The only thing and the main issue that all other issues in leftism serve at a core is racial identity politics.”",
+    "body_ja": "祝っていたキューバ系アメリカ人たちは、国より自分の民族を優先しなかったことで家畜呼ばわりされた。\n左派のほかのあらゆる問題が根本で仕えている唯一の、そして最大の問題は、人種アイデンティティ政治だ。",
+    "note_ja": "※ リポスト元はhddndoorsの投稿だ。\n\nリポスト元のhddndoorsの投稿には動画が1本付いている。\n動画の長さは約4分11秒だが、内容は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137700716579782656/vid/avc1/1280x720/7eHLDofcW81HXKHb.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2137700716579782656/img/kLDfqrbhNX4ELSJz.jpg",
+        "source_label": "リポスト元のhddndoorsの動画",
+        "duration_ms": 251066,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139171073308737567",
+    "elon_url": "https://x.com/elonmusk/status/2139171073308737567",
+    "created_at_jst": "2027-01-02T10:25:00+09:00",
+    "type": "reply",
+    "source_author": "hddndoors",
+    "elon_text_en": "@hddndoors True",
+    "elon_text_ja": "そのとおりだ。",
+    "source_text_en": "Cuban Americans celebrating got called cattle for not putting their ethnicity ahead of their country.\n“The only thing and the main issue that all other issues in leftism serve at a core is racial identity politics.”",
+    "body_ja": "",
+    "note_ja": "※ 返信先のhddndoorsの投稿は次のとおり。\n祝っていたキューバ系アメリカ人たちは、国より自分の民族を優先しなかったことで家畜呼ばわりされた。\n左派のほかのあらゆる問題が根本で仕えている唯一の、そして最大の問題は、人種アイデンティティ政治だ。\n\n返信先のhddndoorsの投稿には動画が1本付いている。\n動画の長さは約4分11秒だが、内容は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137700716579782656/vid/avc1/1280x720/7eHLDofcW81HXKHb.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2137700716579782656/img/kLDfqrbhNX4ELSJz.jpg",
+        "source_label": "返信先のhddndoorsの投稿の動画",
+        "duration_ms": 251066,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
