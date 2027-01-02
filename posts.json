@@ -48653,5 +48653,461 @@
       "#イーロンマスク"
     ],
     "sensitive": false
+  },
+  {
+    "id": "2139333995527860708",
+    "elon_url": "https://x.com/elonmusk/status/2139333995527860708",
+    "created_at_jst": "2027-01-02T21:12:26+09:00",
+    "type": "reply",
+    "source_author": "Elliot Arledge",
+    "elon_text_en": "@elliotarledge Grok 5 will improve if you push it further",
+    "elon_text_ja": "グロック5は、さらに先まで使い込めば改善する。",
+    "source_text_en": "Grok 5 Max hit 39x on KernelBench-Mega in 76 minutes! (2nd place behind Opus 5.6)\n\nGoal is to replace an entire 4-layer Kimi-Linear decode step with a CUDA megakernel for RTX PRO 6000 \n\nGrok spent the first 16 minutes on microbenchmarking, catching its own mistakes along the way:\n\n\"I keep making arithmetic errors: 188*2048*16 bytes = 6MB\"\n\nThe first three layers of the megakernel then worked the first time they ran:\n\n\"Works on the first try. 120us for 3 layers\"\n\nand all four were running at about 30x by minute 21.\n\nThis shows me they seriously considered what I call \"flywheel optimization\" where a model is aware of the time spent on each part of a task, and knows the exact best time efficient thing to do every second to deliver the best return in the least amount of time. This mostly means creating a fast loop and knowing what to look for and the boilerplate optimizations from the start. I wonder how hard this is to bake into RL\n\nGrok employed a trick where it removed a whole routing step from every layer. The scores that pick which experts run depend linearly on the attention output, so it multiplied the router and the attention output weights together once up front, and the scores now come out alongside the attention output. It had the idea about a minute in (\"Precomposing router weights is a legitimate algebraic fusion, not cheating.\"), the same trick GLM-5.3 used in August.\n\nThis is the \"physics and first-principles training\" reasoning coming in, directly on a hard megakernel task.\n\nThere are many more optimizations it found, but these are the highlights. Traces are out when Grok 5 comes out of beta!\n\nOn the trajectory chart, Grok 5 (beta) reaches about 36x in 40 minutes and finishes at 38.82x (#2 overall), next to Claude Sonnet 5.6 (37.64x in 15.7 hours), Gemini 4 Neon (36.66x in 9.5 hours), and Claude Opus 5.5 (35.34x in 3.3 hours). It stopped early, judging that \"The remaining headroom is only 5–10%, and it requires invasive restructuring.\" Claude Opus 5.6 did that kind of restructuring over 20.5 hours and still leads at 64.22x. The time comparison flatters Grok somewhat, because it had a GPU to itself while the others shared theirs with other runs for at least part of the session.\n\nGrok 5 intent understanding is really good and it goes to the next level so you dont have to say \"yeah do that\" or \"yeah search for that\". I haven't used it too much to give a full breakdown of the model feel in just a day of running it on my workloads, but on my unsolved problems in local voice typing continued-pretraining, it jumps straight to the root cause before asking for your feedback (mainly when it needs resources or compute to do it). I'm gonna extract so much value from this model by moving around my tooling I give to the models and how much context I give them about projects. I would need to babysit models before, but Grok won't need as much. Not sure where it falls massively short compared to Neon though. Maybe learning? Speed matters more for learning imo though.\n\nHope this helps you understand how much of a jump this is. Congrats to the @spacexai team!",
+    "body_ja": "",
+    "note_ja": "※ 返信先のエリオット・アーレッジの投稿は次のとおり。\nグロック5 Maxが、KernelBench-Megaで76分間に39倍の高速化を達成した。\nオーパス5.6に次ぐ2位だ。\n\n目標は、4層からなるKimi-Linearのデコード処理の1ステップ全体を、RTX PRO 6000向けの単一のCUDAメガカーネルに置き換えることだ。\n\nグロックは最初の16分間をマイクロベンチマークに費やし、その途中で自分の間違いに気づいていた。\n\n何度も計算を間違える。\n188×2048×16バイトを6MBとしてしまった。\n\nその後、メガカーネルの最初の3層は初回の実行で動作した。\n\n初回で動作した。\n3層で120マイクロ秒だ。\n\nそして21分の時点で、4層すべてが約30倍の速度で動作していた。\n\nこれを見て、彼らは私がフライホイール最適化と呼んでいるものを真剣に検討していたのだとわかった。\nそれは、モデルがタスクの各部分に費やした時間を把握し、最短時間で最大の成果を出すために、毎秒最も時間効率のよい行動を正確に理解しているというものだ。\n具体的には主に、高速な繰り返し処理の仕組みを作り、最初から何を探すべきか、どんな定番の最適化があるかを把握することだ。\nこれを強化学習に組み込むのはどれほど難しいのだろうか。\n\nグロックは、すべての層からルーティングの処理を一つ丸ごと取り除くという工夫を使った。\nどのエキスパートを実行するかを選ぶスコアは、アテンションの出力に線形に依存する。\nそこで、ルーターの重みとアテンションの出力の重みを事前に一度だけ掛け合わせ、今ではスコアがアテンションの出力と同時に出てくるようになった。\nグロックはこのアイデアを開始から約1分で思いつき、ルーターの重みを事前に合成するのは正当な代数的融合であって、不正ではない、と述べていた。\nこれはGLM-5.3が8月に使ったのと同じ手法だ。\n\nこれは、難しいメガカーネルの課題に直接適用された、物理学と第一原理に基づく学習による推論だ。\n\nグロックが見つけた最適化はほかにもたくさんあるが、以上が主なものだ。\n作業記録は、グロック5がベータ版を終了したら公開される。\n\n推移のグラフでは、グロック5ベータは40分で約36倍に達し、最終的に38.82倍で総合2位となっている。\n比較対象は、15.7時間で37.64倍のClaude Sonnet 5.6、9.5時間で36.66倍のジェミニ4ネオン、3.3時間で35.34倍のクロード・オーパス5.5だ。\nグロックは、残りの改善余地はわずか5〜10%で、それには大規模な構造変更が必要だと判断し、早めに終了した。\nクロード・オーパス5.6は20.5時間かけてそのような構造変更を行い、依然として64.22倍で首位だ。\n時間の比較は多少グロックに有利だ。\nグロックはGPUを専用に使えたが、ほかのモデルは少なくとも作業時間の一部で、ほかの実行とGPUを共有していたからだ。\n\nグロック5の意図を理解する力は本当に優れていて、次のレベルに達しているので、うん、それをやって、とか、うん、それを検索して、と言う必要がない。\n自分の作業で1日動かしただけなので、モデルの使用感を全面的に解説できるほど使ってはいないが、ローカル音声入力の継続事前学習で私が解決できていなかった問題では、すぐに根本原因にたどり着き、その後にフィードバックを求める。\nフィードバックを求めるのは、主に実行に必要なリソースや計算資源がいる場合だ。\nモデルに与えるツールや、プロジェクトについて与える文脈の量を調整しながら、このモデルからものすごく多くの価値を引き出すつもりだ。\n以前はモデルをずっと見守る必要があったが、グロックではそれほど必要ないだろう。\nただ、ネオンと比べてどこが大きく劣るのかはわからない。\n学習だろうか。\nとはいえ、私の考えでは、学習では速度のほうが重要だ。\n\nこれがどれほどの飛躍なのかを理解する助けになれば幸いだ。\n@spacexaiのチーム、おめでとう。\n\n返信先のエリオット・アーレッジの投稿には画像が1枚付いている。\n画像は、KernelBench-Megaにおけるグロック5ベータの性能推移を示す折れ線グラフだ。\n副題には、RTX PRO 6000上のKimi-Linearデコード用メガカーネルであり、グロックの初期の点は自身の計測時間に基づく推定値だとある。\n縦軸はPyTorchに対する高速化率で、上ほど速い。\n横軸は対数スケールの経過時間で、グロックはGPUを専用に使い、ほかのモデルの時間にはGPUの共有と一時停止が含まれるとある。\nグロック5ベータは76分で38.82倍に到達した。\n途中、1時間を少し過ぎたところで約37倍から約27倍に下がり、その後回復している。\nほかのモデルの最終値は、クロード・オーパス5.6が20時間余りで64.22倍、Claude Sonnet 5.6が約17時間で37.64倍、ジェミニ4ネオンが約9.5時間で36.66倍、クロード・オーパス5.5が3時間余りで35.34倍だ。\n下部にはPyTorchの基準値である1倍が破線で示されている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbAsBfjakAA3tyX.jpg",
+        "source_label": "返信先のエリオット・アーレッジの投稿の画像",
+        "width": 2124,
+        "height": 1044
+      }
+    ]
+  },
+  {
+    "id": "2139334109147107831",
+    "elon_url": "https://x.com/elonmusk/status/2139334109147107831",
+    "created_at_jst": "2027-01-02T21:12:53+09:00",
+    "type": "repost",
+    "source_author": "stevenmarkryan",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 Is NUTS (watch these insane demos)\n\nTIMESTAMPS:\n\n0:00 Grok 5 Is Insane &amp; Super Intelligence Is Going To Eat Everything\n3:46 Grok 5 Demo Compilation\n18:40 Support https://t.co/VKsUVQ44gE",
+    "body_ja": "グロック5はとんでもない、これらの驚くべきデモを見てほしい。\n\nタイムスタンプ。\n\n0:00 グロック5はとんでもないし、スーパーインテリジェンスはすべてを飲み込む。\n3:46 グロック5のデモ集。\n18:40 支援のお願い。",
+    "note_ja": "※ リポスト元はstevenmarkryanの投稿だ。\n\nリポスト元のstevenmarkryanの投稿には動画が1本付いている。\n動画の長さは約19分39秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139196837622108160/vid/avc1/1280x720/vRYd3Cx_dvFpSCF0.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139196837622108160/img/m35dpFUKrt_v0eNN.jpg",
+        "source_label": "リポスト元のstevenmarkryanの投稿の動画",
+        "duration_ms": 1178766,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139334162373054928",
+    "elon_url": "https://x.com/elonmusk/status/2139334162373054928",
+    "created_at_jst": "2027-01-02T21:13:05+09:00",
+    "type": "repost",
+    "source_author": "Dan",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "The wait is over, I started testing Grok 5\n\nWithin the first 10m I can tell this thing is at another level, simply wow! 🤯 https://t.co/jw1UmJDGfO",
+    "body_ja": "待ち時間は終わった、グロック5のテストを始めた。\n\n最初の10分で、これは別次元だとわかる、とにかくすごい。🤯",
+    "note_ja": "※ リポスト元はDanの投稿だ。\n\n※ Danの投稿が引用している、同じくDanの投稿は次のとおり。\nまだベータ版へのアクセスを待っている。\n\n引用元のDanの投稿には画像が1枚付いている。\n画像はモデル選択画面で、右側の説明は途中で切れている。\n上から順に、自動選択、グロック4.7で現在使用中、グロック4.6、Composer 2.5、クロード・オーパス5.6が並んでいる。\n読める説明では、自動選択は品質と速度のバランスを取るもの、グロック4.7はスペースXの最も強力なモデル、グロック4.6はグロック4.7の前のモデル、Composer 2.5はCursorの高速で効率的なモデル、クロード・オーパス5.6はアンソロピックの大規模モデルと示されている。\n下部にはモデルを切り替えるコマンドの入力欄と、Ctrlキーとピリオドのキーを使うショートカットの表示がある。\n\n※ この引用元のDanの投稿がさらに引用している、同じくDanの投稿は次のとおり。\nベータ版へのアクセスの準備がほぼ整った。\n\nさらに引用されたDanの投稿には画像が1枚付いている。\n画像はグロック5の紹介画面だ。\nこれは、コーディングと知識労働のための私たちの新しい主力モデルだ。\n現在、クローズドベータのユーザーとUltraのユーザーが利用できる。\nその下には、ベータ版への参加を申請する、と、グロック5について読む、という2つのボタンがある。\n右下の通知には、グロック5へのアクセス権がまもなく届く、Ultraの購読者なので間もなくアクセスできるようになる、と表示されている。\n\n※ その投稿がさらに引用しているスペースXSIの投稿は次のとおり。\nグロック5のベータ版が本日利用できるようになった。\nフィードバックを共有して、モデルの改善に協力してくれる人は、ベータ版への参加を申請してほしい。\n\nリンク先のスペースXSIの記事の見出しは、グロック5のご紹介。\n記事の説明は、コーディングと知識労働のための私たちの新しい最先端モデル、というもの。\n\n※ このスペースXSIの投稿の返信先であるスペースXSIの投稿は次のとおり。\nグロック5は、チップ設計や車両のシミュレーションから未解決の研究課題まで、エンジニアリング、数学、科学における難しい問題のために作られている。\nサイバーセキュリティや生物医学研究における正当な作業を拒否することなく、深刻な危害は確実に防ぐよう設計されている。\n\n※ スペースXSIの投稿の返信先であるスペースXSIの投稿は次のとおり。\nグロック5は、ゲーム、3D環境、写真のようにリアルな場面の作成にも非常に優れており、ほかの難しい課題を解決する能力も非常に高い。\n\n返信先のスペースXSIの投稿には約25秒の動画が付いているが、内容は確認していない。\n\n※ スペースXSIの投稿の返信先であるスペースXSIの投稿は次のとおり。\nグロック5は、CodeBench 4.1で、すべての推論負荷の設定において、コストと性能の新たな最前線を切り開いている。\n\n返信先のスペースXSIの投稿には画像が1枚付いている。\n画像は、CodeBench 4.1の黒い背景の折れ線グラフだ。\n右上にはグロック5のロゴがある。\n縦軸の見出しはスコアで、20%、30%、40%、50%、60%、70%と示されている。\n横軸の見出しはタスクあたりの平均費用で、左から16ドル、12ドル、8ドル、4ドル、0ドルと示されている。\nグラフには、グロック5ベータ、グロック4.7、オーパス5.6、ジェミニ・ネオン、GPT-6.3アストラ、GPT-6.2ソル、Muse Ember 1.1、Haiku 5.5、Muse Spark 1.3の名前がある。\nグロック5ベータの左端の点にはmax、右端の点にはlowと表示されている。\n各点の具体的な数値は記されていない。\n\n※ スペースXSIの投稿の返信先であるスペースXSIの投稿は次のとおり。\nグロック5は、スペースXとテスラの実際の業務に基づくエンジニアリング用ベンチマークで、ほかのすべての最先端モデルを上回っている。\nまた、Artificial Analysisでも60点を獲得し、最も強力なモデルの一つとなっている。\n\nこれにより、スペースXはスーパーインテリジェンス企業のトップ3入りを果たした。\n\n返信先のスペースXSIの投稿には画像が1枚付いている。\n画像は、グロック5のベンチマークスコアを比較した表だ。\n各行の数値は、グロック5ベータ、グロック4.7、クロード・オーパス5.6、クロード・オーパス5.5、GPT-6.3アストラ、ジェミニ4ネオンの順だ。\nグロック4.7とジェミニ4ネオンの設定はxhigh、ほかの4モデルはmaxと表示されている。\n横線は数値が示されていない箇所だ。\n総合。\nAA Intelligence Index v5.1.1は、60、34、65、55、61、59。\nGDPx 1.0は、30%、4%、34%、12%、29%、10%。\nコーディング。\nCodeBench 4.1は、67.5%、48.6%、63.9%、58.1%、67.7%、65.4%。\nTeslaBenchは、85.3%、68.9%、82.7%、79.5%、82.0%、81.0%。\nSWE-Marathon v1.2は、85.0%、数値なし、数値なし、72.5%、81.7%、58.3%。\nTerminal-Bench 4.1は、67.7%、25.3%、73.7%、59.1%、66.2%、65.2%。\nFrontierSWE V2は、71.9%、29.5%、数値なし、62.3%、数値なし、62.4%。\n知識労働。\nAPEX-Agentsは、84.0%、70.0%、数値なし、73.5%、79.9%、82.9%。\nOfficeQA Pro V2は、78.9%、51.1%、68.9%、数値なし、74.4%、78.9%。\nAA-Briefcase v1.1、Eloは、1822、1628、1756、1786、1747、1691。\n金融。\nDAYJOB、金融は、51.7%、26.5%、51.2%、42.5%、48.3%、50.5%。\nDeepFinanceは、63.1%、34.1%、77.6%、54.8%、64.7%、数値なし。\n法律。\nHarvey LAB 2.0、Eloは、2186、1590、2219、2031、1996、1719。\n科学。\nLatchBio Suiteは、45.1%、34.3%、37.7%、数値なし、41.2%、43.3%。\nBenchBench-Protocolsは、64.3%、53.5%、数値なし、60.5%、数値なし、64.8%。\nTerminal-Bench-Scienceは、78.6%、13.3%、80.0%、59.0%、82.9%、71.9%。\n推論。\nHLE-Diamondは、60.2%、23.2%、75.9%、67.9%、73.9%、71.3%。\nサイバーセキュリティ。\nDeepCVEは、58.1%、44.6%、数値なし、45.8%、数値なし、50.5%。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha73BQsasAAuqpo.jpg",
+        "source_label": "引用元のDanの投稿の画像",
+        "width": 912,
+        "height": 566
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha7UfMaagAA_LzO.jpg",
+        "source_label": "さらに引用されたDanの投稿の画像",
+        "width": 2088,
+        "height": 1060
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138733852075884544/vid/avc1/1280x720/pQdlJdEs-aODhgsC.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138733852075884544/img/W6Y2akFziHN4Par9.jpg",
+        "source_label": "スペースXSIのスレッドの返信先2の動画",
+        "duration_ms": 25000,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5Pw8WWgAEjI0u.jpg",
+        "source_label": "スペースXSIのスレッドの返信先3の画像、CodeBench 4.1のグラフ",
+        "width": 3200,
+        "height": 1800
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg",
+        "source_label": "スペースXSIのスレッドの返信先4の画像、ベンチマーク比較表",
+        "width": 3200,
+        "height": 3200
+      }
+    ]
+  },
+  {
+    "id": "2139334244245848290",
+    "elon_url": "https://x.com/elonmusk/status/2139334244245848290",
+    "created_at_jst": "2027-01-02T21:13:25+09:00",
+    "type": "repost",
+    "source_author": "X Freeze",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "I just boarded another flight that Grok Bot booked for me and you have no idea how much easier it’s made traveling. I honestly can’t imagine going back to booking flights myself\n\nI just tell it where I want to go and it picks the best flight for me. I say “Okay, book it” and it handles everything else on its own very well \n\nI’ve been using Grok Bot so much and it’s insane how much mental space it’s freed up for me. I never realized how many little things I had to keep track of until I didn’t have to anymore",
+    "body_ja": "さっき、グロックボットが予約してくれたまた別の飛行機に乗ったところだが、旅行がどれほど楽になったか、想像もつかないだろう。\n正直、もう自分で航空券を予約していた頃に戻るなんて考えられない。\n\n行きたい場所を伝えるだけで、最適なフライトを選んでくれる。\n私が、わかった、予約して、と言えば、残りはすべて自分でとてもうまく処理してくれる。\n\nグロックボットを本当にたくさん使っているが、頭の中にどれほど余裕ができたか、驚くほどだ。\n考える必要がなくなるまで、自分がどれほど多くの小さなことを覚えておかなければならなかったのか、気づいていなかった。",
+    "note_ja": "※ リポスト元はX Freezeの投稿だ。\n\nリポスト元のX Freezeの投稿には画像が1枚付いている。\n画像は、空港の窓から見た、搭乗橋につながれた白い旅客機と駐機場の写真だ。",
+    "hashtags": [
+      "#グロックボット",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbAjvBiagAAC9Ij.jpg",
+        "source_label": "リポスト元のX Freezeの投稿の画像",
+        "width": 1536,
+        "height": 2048
+      }
+    ]
+  },
+  {
+    "id": "2139334413955764672",
+    "elon_url": "https://x.com/elonmusk/status/2139334413955764672",
+    "created_at_jst": "2027-01-02T21:14:05+09:00",
+    "type": "repost",
+    "source_author": "Ekta",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "holy shit grok 5 one shotted this AAA level John Wick style shooting game\n\n11 hours of work\n\nCasino heist https://t.co/6v8geC05FL",
+    "body_ja": "なんてこった、グロック5が一回の依頼で、このAAA級のジョン・ウィック風シューティングゲームを作った。\n\n11時間の作業だ。\n\nカジノ強盗。",
+    "note_ja": "※ リポスト元はEktaの投稿だ。\n\nリポスト元のEktaの投稿には動画が1本付いている。\n動画の長さは約46秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139187107675717632/vid/avc1/1280x720/Rxjc7yQyqKpKgStP.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139187107675717632/img/eVDFv3DOLsBJmKC3.jpg",
+        "source_label": "リポスト元のEktaの投稿の動画",
+        "duration_ms": 46000,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139334493068836881",
+    "elon_url": "https://x.com/elonmusk/status/2139334493068836881",
+    "created_at_jst": "2027-01-02T21:14:24+09:00",
+    "type": "repost",
+    "source_author": "AshutoshShrivastava",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Holy mother of God. You guys are not ready for Grok 5.\nI can tell you right now, this model is something else. Just 40-50 minutes of testing, and I'm already completely blown away.\nBy far the best model for 3D stuff.\n\nElon and team wasn't joking.. https://t.co/Uca2q7CMn2",
+    "body_ja": "なんてことだ。\nみんな、グロック5を受け入れる準備ができていない。\n今はっきり言えるのは、このモデルは別格だということだ。\nたった40〜50分テストしただけで、もう完全に圧倒されている。\n3Dに関しては、断然最高のモデルだ。\n\nイーロンとチームは冗談を言っていなかった。",
+    "note_ja": "※ リポスト元はAshutoshShrivastavaの投稿だ。\n\n※ AshutoshShrivastavaの投稿が引用している、同じくAshutoshShrivastavaの投稿は次のとおり。\nグロック5のベータ版へのアクセス権を手に入れた。🔥\n\n引用元のAshutoshShrivastavaの投稿には画像が1枚付いている。\n画像は、このMac上のgrok-5-testという作業画面で、モデル選択メニューが開いている。\n入力欄には、計画、構築、スキルにはスラッシュ、コンテキストにはアットマーク、と表示され、グロック5ベータのMediumが選ばれている。\n下には、新しいアイデアを計画する、と、マルチタスク、のボタンがある。\nモデルの一覧には、オフになっている自動選択のほか、グロック5ベータのMedium、グロック4.7のHigh Fast、グロック4.6のHigh Fast、Composer 2.5 Fast、クロード・オーパス5.6のHigh、ジェミニ・ネオンのHigh、GPT-6.2 SolのHigh、クロード・フェイブル5.2のHigh、その他のモデルがある。\nグロック5ベータには新着の印が付いている。\n右側の設定では、コンテキストは256Kと576Kのうち256K、努力量はLow、Medium、High、MaxのうちMediumが選ばれている。\n画面下部には、Claude Codeの会話をインポートし、チャットを同期してGrok Buildで続けられるという案内がある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbBTo34aAAA6aWu.jpg",
+        "source_label": "引用元のAshutoshShrivastavaの投稿の画像",
+        "width": 2128,
+        "height": 1752
+      }
+    ]
+  },
+  {
+    "id": "2139334736074137967",
+    "elon_url": "https://x.com/elonmusk/status/2139334736074137967",
+    "created_at_jst": "2027-01-02T21:15:22+09:00",
+    "type": "repost",
+    "source_author": "Krista Letz",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 is the most fun I've had with a model in a while. It's also a great coordinator, and feels just like talking to a colleague: clear, concise, writes like I would. Very excited for everyone to work with Grok 5 in @bot. https://t.co/fzfOjDjw6t",
+    "body_ja": "グロック5は、ここしばらく使ったモデルの中で最も楽しい。\n調整役としても素晴らしく、同僚と話しているのとまったく同じ感覚だ。\n明快で簡潔だし、私自身が書くような文章を書く。\nみんなが@botでグロック5と一緒に仕事をするのがとても楽しみだ。",
+    "note_ja": "※ リポスト元はクリスタ・レッツの投稿だ。\n\nリポスト元のクリスタ・レッツの投稿には動画が1本付いている。\n動画の長さは約17秒だが、内容は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#グロックボット",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139057190186909696/vid/avc1/1280x720/Gtmmu_RXO2XY0juk.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139057190186909696/img/MoIk_Tzc997u9YXW.jpg",
+        "source_label": "リポスト元のクリスタ・レッツの投稿の動画",
+        "duration_ms": 16600,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139335166283944207",
+    "elon_url": "https://x.com/elonmusk/status/2139335166283944207",
+    "created_at_jst": "2027-01-02T21:17:05+09:00",
+    "type": "quote",
+    "source_author": "Suraj R. Singh",
+    "elon_text_en": "Grok 5 achieves #1 position on long, complex coding tasks https://t.co/f2khbX70aC",
+    "elon_text_ja": "グロック5が、長く複雑なコーディング課題で1位を獲得した。",
+    "source_text_en": "SpaceXSI's Grok 5 Beta takes the #1 spot on Abundant's SWE-Marathon v1.2 leaderboard.\n\nAs of January 2, 2027, the benchmark's top five models (Pass@1):\n\n🥇 Grok 5 Beta — 85.0%\n\n🥈 GPT-6.3 Astra — 81.7%\n\n🥉 GPT-6.2 Astra — 80.8%\n\nClaude Fable 5.2 — 73.3%\n\nClaude Opus 5.5 — 72.5%\n\nGrok 5 Beta leads GPT-6.3 Astra by 3.3 percentage points.\n\nThe benchmark focuses on ultra-long software engineering tasks, testing how well models sustain complex coding work over extended runs.",
+    "body_ja": "",
+    "note_ja": "※ 引用元のスラジ・R・シンの投稿は次のとおり。\nスペースXSIのグロック5ベータが、AbundantのSWE-Marathon v1.2のランキングで1位になった。\n\n2027年1月2日時点の、このベンチマークの上位5モデル、Pass@1。\n\n🥇 グロック5ベータ、85.0%。\n\n🥈 GPT-6.3アストラ、81.7%。\n\n🥉 GPT-6.2アストラ、80.8%。\n\nクロード・フェイブル5.2、73.3%。\n\nクロード・オーパス5.5、72.5%。\n\nグロック5ベータはGPT-6.3アストラを3.3パーセントポイント上回っている。\n\nこのベンチマークは超長時間のソフトウェアエンジニアリング課題に焦点を当て、モデルが長時間の実行にわたって複雑なコーディング作業をどれだけ継続できるかを評価する。\n\n引用元のスラジ・R・シンの投稿には画像が2枚付いている。\n1枚目の画像は、現行版v1.2のランキングだ。\nモデルとエージェントごとに、解決率のPass@1が0%から100%の横棒グラフで示されている。\n上から順に、モデル、推論の努力量、エージェント、解決率は次のとおりだ。\n・グロック5ベータ、max、Grok Build、85.0%。\n・GPT-6.3アストラ、max、Codex、81.7%。\n・GPT-6.2アストラ、max、Codex、80.8%。\n・クロード・フェイブル5.2、max、Claude Code、73.3%。\n・クロード・オーパス5.5、max、Claude Code、72.5%。\n・GPT-6.2 Sol、max、Codex、69.2%。\n・Claude Sonnet 5.5、max、Claude Code、62.5%。\n・ジェミニ4ネオン、xhigh、Antigravity CLI、58.3%。\n・GPT-6アストラ、max、Codex、57.5%。\n・GPT-6.1 Sol、max、Codex、56.7%。\n・ジェミニ4カーボン、high、Antigravity CLI、55.8%。\n・ジェミニ4アルゴン、high、Antigravity CLI、48.3%。\n・ジェミニ4ハイドロゲン、xhigh、Antigravity CLI、46.7%。\n・MiniMax M4、max、Claude Code、44.0%。\n・クロード・ハイク5.5、max、Claude Code、43.3%。\n・Kimi K3.1 Pro、max、Claude Code、39.2%。\n・Muse Wonder、max、Muse Code、30.0%。\n・DeepSeek V4.1 Flash、max、Claude Code、29.2%。\n・Baidu Ernie 5.5 Flash Preview、high、Claude Code、25.0%。\n\n下部の説明によると、スコアは20課題を対象としており、すべての課題が下に表示されている。\n各課題につき6回試行し、各モデルの合格率は課題ごとの合格率の平均なので、すべての課題が同じ重みになる。\n試行は、その課題の完全な検証を通過した場合にのみ合格となる。\n課題ごとのランキングでは、完全な合格に向けた進捗を測る、校正済みの部分点も表示される。\nこの部分点は、一般に完全な合格率よりもかなり高い。\nmaxは推論の努力量を表す。\nすべての評価はAbundantが実施した。\n\n2枚目の画像は、黒い背景に白い文字でGrok 5と書かれ、その下に白いグロックのロゴが大きく描かれている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbAFuz6a8AAVbR9.jpg",
+        "source_label": "引用元のスラジ・R・シンの投稿の画像1",
+        "width": 1080,
+        "height": 1376
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbAFvbEbkAEfAJ2.jpg",
+        "source_label": "引用元のスラジ・R・シンの投稿の画像2",
+        "width": 1732,
+        "height": 1773
+      }
+    ]
+  },
+  {
+    "id": "2139335237004124235",
+    "elon_url": "https://x.com/elonmusk/status/2139335237004124235",
+    "created_at_jst": "2027-01-02T21:17:22+09:00",
+    "type": "reply",
+    "source_author": "Daniel",
+    "elon_text_en": "@growing_daniel 😂",
+    "elon_text_ja": "😂",
+    "source_text_en": "The widespread disbelief that those were real Optimus robots made me buy more Tesla stock",
+    "body_ja": "",
+    "note_ja": "※ 返信先のダニエルの投稿は次のとおり。\nあれが本物のオプティマスのロボットだとは多くの人が信じなかったので、私はテスラの株をさらに買った。",
+    "hashtags": [
+      "#テスラ",
+      "#オプティマス",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2139336578526814455",
+    "elon_url": "https://x.com/elonmusk/status/2139336578526814455",
+    "created_at_jst": "2027-01-02T21:22:41+09:00",
+    "type": "repost",
+    "source_author": "BreezeOg",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 3 mini to Grok 5\n\nPelican on a bicycle to pelican on a bike\n\nThe jump from Grok 4.7 to Grok 5 is insane in everything. https://t.co/kQmrkjm7PG",
+    "body_ja": "グロック3ミニからグロック5へ。\n\n自転車に乗ったペリカンから、バイクに乗ったペリカンへ。\n\nグロック4.7からグロック5への飛躍は、あらゆる面でとんでもない。",
+    "note_ja": "※ リポスト元はBreezeOgの投稿だ。\n\nリポスト元のBreezeOgの投稿には動画が1本付いている。\n動画の長さは約40秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139078578344009729/vid/avc1/1280x720/W7RDiqt_gV1o_gOl.mp4",
+        "preview_image_url": "https://pbs.twimg.com/media/Ha-I8FZWcAA-seR.jpg",
+        "source_label": "リポスト元のBreezeOgの投稿の動画",
+        "duration_ms": 39853,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139336625964626025",
+    "elon_url": "https://x.com/elonmusk/status/2139336625964626025",
+    "created_at_jst": "2027-01-02T21:22:53+09:00",
+    "type": "repost",
+    "source_author": "Teslaconomics",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Shout out to the @spacexai team behind Grok 5.\n\nThey worked all week through Christmas, and they're still landing bug fixes many times a day while the beta grows from 1,000 to 10,000 people.\n\nFix the known bugs, then please take a day off. \n\nYou've earned it.\n\nGrok 5 is the best AI model in the world now thanks to all of you! \n\n👏",
+    "body_ja": "グロック5を手がけた@spacexaiのチームに感謝を伝えたい。\n\n彼らはクリスマスを挟んだ週もずっと働き、ベータ版の利用者が1,000人から10,000人に増える中でも、今なお1日に何度も不具合の修正を反映している。\n\n既知の不具合を直したら、どうか一日休んでほしい。\n\n休む資格は十分にある。\n\n皆さん全員のおかげで、グロック5は今、世界最高のAIモデルになっている。👏",
+    "note_ja": "※ リポスト元はTeslaconomicsの投稿だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2139336961403871522",
+    "elon_url": "https://x.com/elonmusk/status/2139336961403871522",
+    "created_at_jst": "2027-01-02T21:24:13+09:00",
+    "type": "repost",
+    "source_author": "Texas Twins Dad",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 Beta is incredibly good at realism.\n\nThe crazy part? No 3D software. Just code written by Grok 5.\n\nI'm pretty sure I'll be making drone shots without ever owning a drone 🤯 https://t.co/qCECAvcXAA",
+    "body_ja": "グロック5ベータは、リアルな表現が信じられないほど得意だ。\n\n驚くべきなのは、3Dソフトを使っていないことだ。\nグロック5が書いたコードだけなのだ。\n\nきっと私は、ドローンを一度も所有することなく、ドローンのような映像を作るようになるだろう。🤯",
+    "note_ja": "※ リポスト元はTexas Twins Dadの投稿だ。\n\nリポスト元のTexas Twins Dadの投稿には動画が1本付いている。\n動画の長さは約15秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139085574174593024/vid/avc1/720x810/4PMiNnBHm_HuGtc0.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139085574174593024/img/iOJju9ulRHPLqyMV.jpg",
+        "source_label": "リポスト元のTexas Twins Dadの投稿の動画",
+        "duration_ms": 15000,
+        "width": 720,
+        "height": 810
+      }
+    ]
+  },
+  {
+    "id": "2139338342093205698",
+    "elon_url": "https://x.com/elonmusk/status/2139338342093205698",
+    "created_at_jst": "2027-01-02T21:29:42+09:00",
+    "type": "post",
+    "source_author": "",
+    "elon_text_en": "This Grok-made game works even in the browser of your phone!\n\nhttps://t.co/UjkrrmTmVk",
+    "elon_text_ja": "",
+    "source_text_en": "",
+    "body_ja": "グロックが作ったこのゲームは、スマートフォンのブラウザでも動く。",
+    "note_ja": "※ イーロン・マスク本人の投稿だ。\n\n※ リンク先は、ダークファンタジーのアクションRPG、Cinderwakeだ。\n説明によると、ブラウザで遊べる無料のアクションRPGで、5つのクラス、フラクチャー・ピークス、ダンジョン、リリスがある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2139338385554862242",
+    "elon_url": "https://x.com/elonmusk/status/2139338385554862242",
+    "created_at_jst": "2027-01-02T21:29:52+09:00",
+    "type": "repost",
+    "source_author": "X Freeze",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 created this entire animation with code 🤯\n\nIt explains chip design from first principles, starting with a single transistor and building all the way up to a working simulation of a chip with 117,000 logic transistors that recognizes handwritten digits\n\nJust wait till you see the entire chip come to life at the end",
+    "body_ja": "グロック5が、このアニメーション全体をコードで作った。🤯\n\n一つのトランジスタから始め、手書き数字を認識する11万7000個の論理トランジスタを備えたチップの実際に動作するシミュレーションまで、第一原理からチップ設計を説明している。\n\n最後にチップ全体が動き出すところを見るまで待ってほしい。",
+    "note_ja": "※ リポスト元はX Freezeの投稿だ。\n\nリポスト元のX Freezeの投稿には動画が1本付いている。\n動画の長さは約4分35秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139336708714041344/vid/avc1/1280x720/OvOxpuQu2jy0uTih.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139336708714041344/img/XRJz2pdyyMUImy1f.jpg",
+        "source_label": "リポスト元のX Freezeの投稿の動画",
+        "duration_ms": 274709,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139338439925301555",
+    "elon_url": "https://x.com/elonmusk/status/2139338439925301555",
+    "created_at_jst": "2027-01-02T21:30:05+09:00",
+    "type": "repost",
+    "source_author": "X Freeze",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Tesla’s six-seat Model Y L has earned China’s 2026 FIVE-STAR Healthy Vehicle award 🇨🇳\n\nThe Model Y L earned five stars across all three categories of the China Automobile Health Index (C-AHI), covering clean air, health protection and green mobility\n\nThe evaluation includes\n\n• Cabin air quality\n• Harmful chemical emissions\n• Airborne particle filtration\n• Electromagnetic exposure\n• Potential allergens\n• Antibacterial and mold resistance\n\nWith six seats across three rows, Tesla’s Model Y L gives families more space while making passenger health a priority",
+    "body_ja": "テスラの6人乗りモデルY Lが、中国の2026年五つ星健康車両賞を受賞した。🇨🇳\n\nモデルY Lは、中国自動車健康指数、C-AHIの、清浄な空気、健康保護、環境に配慮した移動という3つの分野すべてで五つ星を獲得した。\n\n評価項目には次のものが含まれる。\n\n・車内の空気の質。\n・有害な化学物質の放出。\n・空気中の粒子のろ過。\n・電磁波への曝露。\n・アレルゲンとなる可能性のある物質。\n・抗菌性と防カビ性。\n\n3列シートに6人が乗れるテスラのモデルY Lは、家族により広い空間を提供しながら、乗員の健康を優先している。",
+    "note_ja": "※ リポスト元はX Freezeの投稿だ。\n\nリポスト元のX Freezeの投稿には画像が1枚付いている。\n上部は、斜め後方から見た白いテスラのモデルY Lの画像だ。\n左下には名誉賞の証書があり、上部に自動車健康連合研究センターと、中国社会福利・養老サービス協会傘下の、室内・車内環境と健康科学技術の分科会の名称がある。\n証書はテスラ上海有限公司に宛てたもので、同社のテスラ・モデルY L標準バージョンが2026年度の五つ星健康車両の称号を獲得したことを証明している。\n右側にはテスラのロゴと中国国旗があり、モデルY L、五つ星の健康車両、中国、2026年と書かれている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#テスラ",
+      "#モデルY",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbBuTzyaQAAiH9C.jpg",
+        "source_label": "リポスト元のX Freezeの投稿の画像",
+        "width": 2160,
+        "height": 2700
+      }
+    ]
+  },
+  {
+    "id": "2139338596171817410",
+    "elon_url": "https://x.com/elonmusk/status/2139338596171817410",
+    "created_at_jst": "2027-01-02T21:30:42+09:00",
+    "type": "repost",
+    "source_author": "Ray Fernando",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 is the best model in the world. It one shot a full blown clipper app. It uses Grok 5 model with the Grok Build SDK to take your long form content and clip it. This model has God tier understanding for video and audio. \n\nDeploys to Vercel, Convex backend with v2 Auth, Vercel blob and you can enroll home machines for render farms to save compute. \n\nSpaceXSI team coooooooooooked HOLY!!! Shoutout to .@poteto for the GPU’s :) the game portion will I’ll be dropping shortly.",
+    "body_ja": "グロック5は世界最高のモデルだ。\n一度の依頼で、本格的な切り抜き動画作成アプリを作った。\nこれはGrok Build SDKとグロック5を使い、長いコンテンツを受け取って切り抜き動画にする。\nこのモデルの動画と音声に対する理解は、神レベルだ。\n\nVercelにデプロイでき、バックエンドはConvexで、認証はv2、ストレージはVercel Blobを使い、計算資源を節約するために自宅のマシンをレンダリングファームとして登録することもできる。\n\nスペースXSIのチームは最高の仕事をした、すごい。\nGPUを提供してくれた@potetoに感謝する。\nゲームの部分はまもなく公開する。",
+    "note_ja": "※ リポスト元はレイ・フェルナンドの投稿だ。\n\nリポスト元のレイ・フェルナンドの投稿には動画が1本付いている。\n動画の長さは約47秒だが、内容は確認していない。\n\n※ レイ・フェルナンドの投稿が引用している、同じくレイ・フェルナンドの投稿は次のとおり。\nグロック5を早期に入手した、何を作ろうか。\n\n引用元の投稿がリンクしているXのライブ配信は、レイ・フェルナンドによるもので、タイトルは、グロック5を早期に入手した、何を作ろうか、だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139245988208574464/vid/avc1/1280x720/vVUN3twhgznp3u9R.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139245988208574464/img/RHUNeQUNqpwbMO79.jpg",
+        "source_label": "リポスト元のレイ・フェルナンドの投稿の動画",
+        "duration_ms": 47366,
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 ]
