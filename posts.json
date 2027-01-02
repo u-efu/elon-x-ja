@@ -48391,5 +48391,128 @@
         "height": 2048
       }
     ]
+  },
+  {
+    "id": "2139331627939516816",
+    "elon_url": "https://x.com/elonmusk/status/2139331627939516816",
+    "created_at_jst": "2027-01-02T21:03:01+09:00",
+    "type": "quote",
+    "source_author": "anabology",
+    "elon_text_en": "Grok 5 https://t.co/gX9FEG1s0p",
+    "elon_text_ja": "グロック5。",
+    "source_text_en": "Gameplay from the bullet hell FPV drone simulator I've been building with Grok 5 Beta\n\nThread gaps to repair, shoot enemies to win\n\nThe game runs fully in the browser https://t.co/ygQjBB3G8k",
+    "body_ja": "",
+    "note_ja": "※ 引用元のanabologyの投稿は次のとおり。\nグロック5ベータを使って作っている、弾幕型のFPVドローンシミュレーターのプレイ映像だ。\n隙間を縫って飛んで修理し、敵を撃って勝利を目指す。\nこのゲームはすべてブラウザ内で動作する。\n\n引用元のanabologyの投稿には動画が1本付いている。\n動画の長さは約58秒だが、内容は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139209333669781504/vid/avc1/1148x720/LH9CbD7qwNYdR1Cj.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139209333669781504/img/M8okKx_EbIOnojMq.jpg",
+        "source_label": "引用元のanabologyの投稿の動画",
+        "duration_ms": 57795,
+        "width": 1148,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139331858739638337",
+    "elon_url": "https://x.com/elonmusk/status/2139331858739638337",
+    "created_at_jst": "2027-01-02T21:03:56+09:00",
+    "type": "repost",
+    "source_author": "martin_casado",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 is a beast. Been using it all day. Exceptional model all around. Huge congrats to everyone involved. Just ungodly execution.",
+    "body_ja": "グロック5はとんでもなくすごい。\n一日中使っている。\nあらゆる面で卓越したモデルだ。\n関わったすべての人に心からおめでとうと言いたい。\n本当にとんでもない完成度だ。",
+    "note_ja": "※ リポスト元はmartin_casadoの投稿だ。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2139332033231175962",
+    "elon_url": "https://x.com/elonmusk/status/2139332033231175962",
+    "created_at_jst": "2027-01-02T21:04:38+09:00",
+    "type": "repost",
+    "source_author": "fatih kadir akın",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "After a sleepless night, Grok 5 demo is here! 🚐\n\nMeet Dolmuşçu, a real life multitasking game. Drive the hyper-real Beşiktaş–Taksim route, collect fares, give change, take calls and keep your passengers happy!\n\nRain, sunlight, real shop signs, real voices. All in browser.\n\nSoon. https://t.co/7RlA0u4PKS",
+    "body_ja": "一睡もできない夜を経て、グロック5のデモができた。🚐\n\n現実を再現したマルチタスクゲーム、Dolmuşçuの登場だ。\n超リアルなベシクタシュからタクシムまでのルートを運転し、運賃を受け取り、お釣りを渡し、電話に出て、乗客を満足させよう。\n\n雨、日差し、実在する店の看板、本物の人の声。\nすべてブラウザ内で楽しめる。\n\n近日公開。",
+    "note_ja": "※ リポスト元はfatih kadir akınの投稿だ。\n\nリポスト元のfatih kadir akınの投稿には動画が1本付いている。\n動画の長さは約2分11秒だが、内容は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139282802721906688/vid/avc1/1280x720/Y4QT1sWNU1so8nKa.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139282802721906688/img/I8npTkk4EppWCUQG.jpg",
+        "source_label": "リポスト元のfatih kadir akınの投稿の動画",
+        "duration_ms": 130600,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139332268782981170",
+    "elon_url": "https://x.com/elonmusk/status/2139332268782981170",
+    "created_at_jst": "2027-01-02T21:05:34+09:00",
+    "type": "repost",
+    "source_author": "James Malsawm",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "I know it sounds too good to be true,\n\nbut everything you read about Grok 5 is true.\n\nIt is really that good, from coding, 3D game etc. \n\nThe greatest model ever, Grok 5, took 18 days to train\n\nDo you understand how crazy that is?\n\nWelcome to the singularity.",
+    "body_ja": "うますぎる話に聞こえるのはわかっているが、\n\nグロック5について読んだことはすべて本当だ。\n\nコーディングや3Dゲームなど、本当にそれほど優秀なのだ。\n\n史上最高のモデルであるグロック5は、学習に18日かかった。\n\nこれがどれほど常軌を逸しているかわかるだろうか。\n\nシンギュラリティへようこそ。",
+    "note_ja": "※ リポスト元はJames Malsawmの投稿だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2139332671519989864",
+    "elon_url": "https://x.com/elonmusk/status/2139332671519989864",
+    "created_at_jst": "2027-01-02T21:07:10+09:00",
+    "type": "repost",
+    "source_author": "Sawyer Merritt",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "I just made a quick Cybercab game from scratch with Grok 5 where you can drive around downtown Austin.\n\nGrok 5 is the best model I've ever used for game creation. This was made with a single prompt. It has dynamic weather, pedestrians walking, destinations, self-driving, different camera views, etc. Very impressed so far.",
+    "body_ja": "グロック5を使って、オースティンのダウンタウンを運転して回れる簡単なサイバーキャブのゲームを、今さっき一から作った。\n\nグロック5は、ゲーム制作で今まで使った中で最高のモデルだ。\nこれは一つのプロンプトで作った。\n変化する天候、歩く歩行者、目的地、自動運転、さまざまなカメラ視点などが備わっている。\n今のところ、とても感心している。",
+    "note_ja": "※ リポスト元はソーヤー・メリットの投稿だ。\n\nリポスト元のソーヤー・メリットの投稿には動画が1本付いている。\n動画の長さは約1分59秒だが、内容は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#テスラ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139245303861506048/vid/avc1/1306x720/ZsKLCDqyPM36w4G9.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139245303861506048/img/nEAgBYTe0xKewxH4.jpg",
+        "source_label": "リポスト元のソーヤー・メリットの投稿の動画",
+        "duration_ms": 118865,
+        "width": 1306,
+        "height": 720
+      }
+    ]
   }
 ]
