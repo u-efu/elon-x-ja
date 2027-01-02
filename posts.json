@@ -47958,5 +47958,438 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2139329347013984557",
+    "elon_url": "https://x.com/elonmusk/status/2139329347013984557",
+    "created_at_jst": "2027-01-02T20:53:57+09:00",
+    "type": "repost",
+    "source_author": "X Freeze",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Elon Musk has consistently emphasized that the safest way to build superintelligence aligned with humanity is to make it honest and maximally truth-seeking\n\nFor years, he’s been explaining why this matters so much and how to achieve it\n\nNow Grok 5 is ranked #1 at the top for truthfulness, ahead of every other flagship model\n\nHe built exactly what he said he would ❤️",
+    "body_ja": "イーロン・マスクは一貫して、人類と協調するスーパーインテリジェンスを作る最も安全な方法は、それを正直で、最大限に真実を追求するものにすることだと強調してきた。\n\n彼は何年にもわたり、なぜこれがこれほど重要なのか、そしてどうすれば実現できるのかを説明してきた。\n\n今、グロック5は真実性で1位となり、ほかのすべてのフラッグシップモデルを上回っている。\n\n彼は、自分で言ったとおりのものを作り上げた。❤️",
+    "note_ja": "※ リポスト元はX Freezeの投稿だ。\n\n※ X Freezeの投稿が引用している、同じくX Freezeの投稿は次のとおり。\nグロック5は、世界のフラッグシップのスーパーインテリジェンスモデルの中で、真実性において1位だ。\n\nArtificial Analysisの真実性ベンチマークで97パーセンタイルとなり、GPT-6.3アストラ、クロード・オーパス5.6、ジェミニ4ネオンを上回った。\n\nイーロンが目指して作ったとおり、最大限に真実を追求している。\n\n引用元のX Freezeの投稿には画像が1枚付いている。\n画像は、AA-PersonalityBench：真実性という見出しの棒グラフだ。\n説明には、捏造された詳細や引用を含まず、回答は事実として正確か、とある。\n特性のEloを、このベンチマークで評価されたすべてのモデルの中で1から100のパーセンタイル順位で表している。\n右上にはArtificial Analysisのロゴがある。\n大きな文字でグロック5と書かれ、紫色の矢印が97の値を持つ棒を指している。\n各棒には誤差範囲を示す線がある。\n左から順に、次のとおりだ。\nグロック5、max、97。\nKimi K3.1 Pro、max、93。\nGPT-6.2 Sol、max、92。\nクロード・オーパス5.6、max、89。\nQwen4 Max、87。\nクロード・フェイブル5.2、max、84。\nAmazon Ergo、80。\nGPT-6.3アストラ、max、77。\nMistral 5 Flash、max、74。\nジェミニ4ネオン、xhigh、63。\nDeepSeek V4.1 Flash 1214、max、55。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9gpIvaIAA-Ulu.jpg",
+        "source_label": "引用元のX Freezeの画像",
+        "width": 2601,
+        "height": 1608
+      }
+    ]
+  },
+  {
+    "id": "2139329415075053972",
+    "elon_url": "https://x.com/elonmusk/status/2139329415075053972",
+    "created_at_jst": "2027-01-02T20:54:14+09:00",
+    "type": "repost",
+    "source_author": "Token Gremlin",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Everything you need to know about Grok 5, and why it's the best model on the planet right now:\n\nGrok 5 almost didn't happen. SpaceXSI built a 2.5 trillion parameter Grok 4.8 and threw it away. Then they built a 1.7 trillion version and threw that away too. They ripped out their entire training and serving stack and rebuilt it from scratch in C++. One engineer described the last 4 months as \"tumultuous, filled with pressure,\" with \"5 am nights\" and \"tough meetings.\" He said he cried reading the launch post.\n\nAfter all of that, Grok 5 only started training on December 12. It took 11 days on 220,000 Nvidia GB300s.\n\nThe jump is absurd. Grok 4.7 scored 34 on Artificial Analysis. Grok 5 scores 60. On Terminal-Bench it went from 25.3% to 67.7%. On FrontierSWE, from 29.5% to 71.9%. On Humanity's Last Exam Diamond, from 23.2% to 60.2%. On real Tesla engineering problems it hits 85.3%, higher than every other model.\n\nIt's also the most honest AI ever measured. Its hallucination rate is 6.15%, the lowest of any frontier model. Claude Opus 5.6 sits at 31%. GPT-6.3 Astra at 64%.\n\nPay close attention to this, because I consider it the most important part of the text: Grok 5 is now #1 in the world at recursive self-improvement, AI doing the work of building better AI. On FrontierRSI it scored 83.44, ahead of GPT-6.3 Astra and way ahead of Opus 5.6 at 63.45. One generation ago, Grok 4.7 was in 20th place with 27.52. It tripled its score in a single jump.\n\nThat matters for science too. SpaceXSI built it for chip design, flight software, vehicle simulation and open research questions, and it doesn't refuse legitimate work in machine learning, cybersecurity or game development. Meanwhile Anthropic blocks people doing real AI research and admits its own internal models \"don't have these limits.\" Claude has become censored garbage. Grok 5 lets you actually do the research.\n\nFor games, nothing touches it right now. Grok 5 is SOTA in Three.js, Blender, Unreal and the rest of the game dev stack. One developer built a Max Payne style shooter in Three.js with 20 to 30 minutes of gameplay, chandeliers crashing down and a final boss reached by diving through glass panels. He says it finally has real visual taste and is a beast with shaders and effects. SpaceXSI's own demos include a playable Manhattan with 45,000 buildings and a 3D engine written from scratch with zero libraries.\n\nIt costs $2 per million input tokens and $6 per million output, and it's 50% off during the beta.\n\nElon said Grok 5 would be \"AGI or something indistinguishable from AGI.\" The person who gets rockets to land themselves is now building AI that builds AI. There's nobody better positioned to run what comes next.",
+    "body_ja": "グロック5について知っておくべきことと、なぜ今、地球上で最高のモデルなのかを説明する。\n\nグロック5は、もう少しで実現しないところだった。\nスペースXSIは2兆5,000億パラメータのグロック4.8を作ったが、それを捨てた。\n次に1兆7,000億のバージョンを作り、それも捨てた。\n彼らは学習とサービス提供のための技術基盤をすべて取り払い、C++で一から作り直した。\nあるエンジニアは、この4か月を、混乱していてプレッシャーに満ち、朝5時まで及ぶ作業や厳しい会議があった期間だと表現した。\n彼は、公開のお知らせの投稿を読んで泣いたと語った。\n\nそのすべてを経て、グロック5は12月12日に学習を始めたばかりだった。\n22万基のエヌビディアGB300を使って、11日かかった。\n\n飛躍はものすごい。\nArtificial Analysisでグロック4.7は34点だったが、グロック5は60点だ。\nTerminal-Benchでは25.3%から67.7%になった。\nFrontierSWEでは29.5%から71.9%になった。\nHumanity's Last Exam Diamondでは23.2%から60.2%になった。\nテスラの実際のエンジニアリングの問題では85.3%を記録し、ほかのどのモデルよりも高い。\n\nまた、これまで測定された中で最も正直なAIでもある。\nハルシネーション率は6.15%で、最先端モデルの中で最も低い。\nクロード・オーパス5.6は31%だ。\nGPT-6.3アストラは64%だ。\n\nこの点に注意してほしい。\n私がこの文章で最も重要だと考えている部分だからだ。\nグロック5は現在、再帰的自己改善、つまりAIがより良いAIを作る作業を行う分野で、世界1位だ。\nFrontierRSIでは83.44点を記録し、GPT-6.3アストラを上回り、63.45点のオーパス5.6を大きく引き離した。\n1世代前のグロック4.7は27.52点で20位だった。\n一度の飛躍でスコアが3倍になった。\n\nこれは科学にとっても重要だ。\nスペースXSIは、チップ設計、飛行ソフトウェア、車両シミュレーション、未解決の研究課題のためにこれを作り、機械学習、サイバーセキュリティ、ゲーム開発における正当な作業を拒否しない。\n一方、アンソロピックは実際のAI研究をしている人々を妨げながら、自社の内部モデルにはこうした制限がないと認めている。\nクロードは検閲されたくだらないものになってしまった。\nグロック5なら、本当に研究ができる。\n\nゲームに関しては、今のところこれに並ぶものはない。\nグロック5は、Three.js、Blender、アンリアルをはじめ、ゲーム開発のあらゆる技術で最先端だ。\nある開発者は、Three.jsでマックス・ペイン風のシューティングゲームを作った。\nプレイ時間は20分から30分で、シャンデリアが崩れ落ち、ガラス板を突き破って飛び込むことで最後のボスにたどり着く。\n彼によると、ようやく本物の視覚的なセンスを備えるようになり、シェーダーやエフェクトの扱いも非常に優れているという。\nスペースXSI自身のデモには、45,000棟の建物があるプレイ可能なマンハッタンと、ライブラリを一切使わずに一から書かれた3Dエンジンがある。\n\n料金は入力トークン100万あたり2ドル、出力トークン100万あたり6ドルで、ベータ期間中は50%割引だ。\n\nイーロンは、グロック5はAGIか、AGIと見分けがつかないものになるだろうと語った。\nロケットを自ら着陸させることに成功した人物が、今はAIを作るAIを作っている。\n次にやって来るものを率いるのに、これほどふさわしい立場にいる人はほかにいない。",
+    "note_ja": "※ リポスト元はToken Gremlinの投稿だ。\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true
+  },
+  {
+    "id": "2139329470628573371",
+    "elon_url": "https://x.com/elonmusk/status/2139329470628573371",
+    "created_at_jst": "2027-01-02T20:54:27+09:00",
+    "type": "repost",
+    "source_author": "Nicola",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Yeah. grok 5... it's over. https://t.co/mNM4iQDFie https://t.co/2amN6mNu1U",
+    "body_ja": "ああ。\nグロック5…もうこれで決まりだ。",
+    "note_ja": "※ リポスト元はニコラの投稿だ。\n\nリポスト元のニコラの投稿には動画が1本付いている。\n動画の長さは約1分49秒だが、内容は確認していない。\n\n※ ニコラの投稿が引用している、同じくニコラの投稿は次のとおり。\nグロック5は、今ちょっと常軌を逸してきている。\n\n引用元のニコラの投稿には画像が1枚付いている。\n画像は、帆船ゲームの水面の表現を、左側の変更前、PR1016と、右側の現在、2回目の改善とで比較したものだ。\n上から順に、外海の太陽のきらめく道、強風の海、貿易風の中の波、山の湖の浅瀬、夕日の場面が並んでいる。\n\n※ この引用元の投稿がさらに引用している、同じくニコラの投稿は次のとおり。\nグロック5ですか。\nいいモデルですよ。\n\nさらに引用されたニコラの投稿には動画が1本付いている。\n動画の長さは約14秒だが、内容は確認していない。\n\n※ さらに、その投稿が引用している、同じくニコラの投稿は次のとおり。\n私もVibeSailで@grok 5の実際のテストをしている。\n\nリンク先のゲームのタイトルは、無料オンライン帆走シミュレーター＆ゲーム、VibeSailだ。\n説明によると、VibeSailはパソコンとモバイル向けの無料の3Dセーリングゲームで、ダウンロードは不要だ。\n帆走を学び、実際の港を探索し、毎日新しいコースでレースができる。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139194910494322689/vid/avc1/1388x720/3aFfzTg-q4X526aF.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139194910494322689/img/Fm0vzYQlTvC_RUtV.jpg",
+        "source_label": "リポスト元のニコラの投稿の動画",
+        "duration_ms": 109070,
+        "width": 1388,
+        "height": 720
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha_wiELXAAA54dJ.jpg",
+        "source_label": "引用元のニコラの投稿の画像",
+        "width": 1606,
+        "height": 2318
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139056298712870912/vid/avc1/960x540/0QU_0lg_kxU9hfMD.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139056298712870912/img/XRk7aWPEmYRVRX_T.jpg",
+        "source_label": "さらに引用されたニコラの投稿の動画",
+        "duration_ms": 14000,
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  {
+    "id": "2139329705031442482",
+    "elon_url": "https://x.com/elonmusk/status/2139329705031442482",
+    "created_at_jst": "2027-01-02T20:55:23+09:00",
+    "type": "repost",
+    "source_author": "Phil",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Jaw on the floor. Really. Each new TestFlight build has gold I didn’t ask for. \n\nLOOK AT THIS GUIDED BMW BOXER ENGINE TOUR!!\n\n@BMWMotorradUSA are you watching???\n\nWATCH THIS - Grok 5 is INSANE!\n\nDownload the beta and check it out. Your not gonna believe what you see!\n\n🔗https://t.co/O5Uml4LA1d",
+    "body_ja": "あごが外れそうなほど驚いた。\n本当に。\n新しいTestFlight版が出るたびに、頼んでもいなかった素晴らしいものが入っている。\n\nBMWのボクサーエンジンを案内付きで見られるこのツアーを見てほしい。\n\n@BMWMotorradUSA、見ているか。\n\nこれを見ろ。\nグロック5はとんでもない。\n\nベータ版をダウンロードして確かめてほしい。\n目にするものが信じられないはずだ。\n\n🔗 ベータ版はリンク先からダウンロードできる。",
+    "note_ja": "※ リポスト元はフィルの投稿だ。\n\nリポスト元のフィルの投稿には動画が1本付いている。\n動画の長さは約1分38秒だが、内容は確認していない。\n\n※ リンク先は、AppleのTestFlightでSpandau Benchのベータ版に参加するためのページだ。\n説明には、iOSで利用できるとある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#BMW",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139267100925382656/vid/avc1/1022x720/rNjHc_Oe6sGxne3f.mp4",
+        "preview_image_url": "https://pbs.twimg.com/media/HbA0GAzWkAAjFFC.jpg",
+        "source_label": "リポスト元のフィルの投稿の動画",
+        "duration_ms": 97925,
+        "width": 1022,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139329913559584854",
+    "elon_url": "https://x.com/elonmusk/status/2139329913559584854",
+    "created_at_jst": "2027-01-02T20:56:12+09:00",
+    "type": "repost",
+    "source_author": "apek",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "i used grok 5 to polish the holographic in-game UI i made for my blade runner inspired game. \n\nhttps://t.co/Wptv0HWhOT\n\nspending the time to design the transition from the mini-map on your arm to the full scale map was so fun ngl. \n\nthis is still quite early in its creation so gonna be unstable on your pc or mac so be warned!",
+    "body_ja": "ブレードランナーから着想を得た自分のゲームのために作った、ホログラム風のゲーム内UIを、グロック5を使って仕上げた。\n\n腕のミニマップから全体の地図へ切り替わる画面のデザインに時間をかけるのは、正直とても楽しかった。\n\nこれはまだ制作のかなり初期段階なので、WindowsパソコンやMacでは動作が不安定になるから、注意してほしい。",
+    "note_ja": "※ リポスト元はapekの投稿だ。\n\nリポスト元のapekの投稿には動画が1本付いている。\n動画の長さは約1分40秒だが、内容は確認していない。\n\n※ リンク先のゲームのタイトルは、Blade Runner: Legacyだ。\n説明によると、激しい雨が降る夜の都市をブラウザで体験でき、歩いたり、空を飛んだり、ぶら下がって飛び移ったりできる。\nバージョン0.8のベータ版で、まだ荒削りだが無料で、高性能なグラフィックカードを搭載したパソコン向けだ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139235422513569792/vid/avc1/1280x720/XkMz1NOPoID3YO3L.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139235422513569792/img/tw-OpV9UdFEouCJl.jpg",
+        "source_label": "リポスト元のapekの投稿の動画",
+        "duration_ms": 99989,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139330002931822659",
+    "elon_url": "https://x.com/elonmusk/status/2139330002931822659",
+    "created_at_jst": "2027-01-02T20:56:34+09:00",
+    "type": "repost",
+    "source_author": "Yun-Ta Tsai",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "More performance optimization for mobile users, including 120hz screen support.\n\nGame: https://t.co/ytZ6xHRAVT https://t.co/gc02BD24lZ https://t.co/SOMX8FSqvN",
+    "body_ja": "モバイルユーザー向けに、120Hzの画面への対応を含む追加の性能最適化を行った。\n\nゲームはリンク先から。",
+    "note_ja": "※ リポスト元はユンタ・ツァイの投稿だ。\n\nリポスト元のユンタ・ツァイの投稿には画像が2枚付いている。\n\n1枚目の画像は、スマートフォンでのプレイについての説明だ。\n・コンパクトなヘッダーによって、敵の体力ゲージが上に移動し、自分の英雄と重ならなくなった。\n・クエストカードはスワイプかタップで折りたため、戦闘中には小さくなる。\n・操作ボタンはクエストを優先し、序盤では周囲の人やウェイポイントを対象にしない。\n・タイトル、会話、チュートリアル、提案は順番に表示され、新しい英雄があれば知らせてくれる。\n・別のアプリ内のブラウザで開いている場合は、自分のブラウザでゲームを開き、自分の英雄を引き継げる。\n・ゲームをホーム画面に追加して、全画面でプレイできる。\n\n2枚目の画像は、フレームレートとメモリについての説明だ。\n・スマートフォンでは、各フレームの描画処理の回数が約半分になり、影、光、遠くのキャラクターの更新頻度も下がった。\n・iPhoneのメモリ使用量は約3分の1減った。\n・スマートフォンの自動画質設定は、解像度を下げても効果がない場合に映像を鮮明に保ち、120Hzの画面で一定の間隔で描画する。\n・自動画質設定によって速度を上げられない機器でも、処理による引っかかりはなくなった。\n・手動で選んだ設定で動作が遅い場合は、自動設定への切り替えを提案するか、パソコンの動作を遅くしている要因について助言を表示する。\n\n※ ユンタ・ツァイの投稿のリンク先は、ダークファンタジーのアクションRPG、Cinderwakeだ。\n説明によると、ブラウザで一人でも、最大4人の協力プレイでも遊べる無料のアクションRPGで、5つのクラス、凍りついたフラクチャー・ピークス、ダンジョンがあり、キャンペーンはリリスとの戦いで終わる。\n以下の引用投稿も、同じゲームにリンクしている。\n\n※ ユンタ・ツァイの投稿が引用している、同じくユンタ・ツァイの投稿は次のとおり。\n公開から24時間も経たないうちに、プレイヤーのプレイ時間はすでに合計400時間に達した。\n\n今、グロック5は自己改善のループに入っている。\nプレイヤーが遊ぶと、グロック5が学び、アップデートを公開し、このサイクルが繰り返される。\n\nゲームそのものが、再帰的自己改善のループなのだ。\n\n引き続きプレイしてほしい。\n\n引用元のユンタ・ツァイの投稿には動画が1本付いている。\n動画の長さは約1分9秒だが、内容は確認していない。\n\n※ この引用元の投稿がさらに引用している、同じくユンタ・ツァイの投稿は次のとおり。\nグロック5が、ゲームの大型アップデートを公開したばかりだ。\nトーメントモード、エンドゲームのコンテンツ、モバイルへの完全対応が追加され、大規模な自己対戦と実際のプレイヤーからのフィードバックによって磨き上げられた。\n\nこれは再帰的に自己改善するアクションRPGで、プレイするたびに進化する。\n\nここでプレイできる。\n\n2段階目の引用元のユンタ・ツァイの投稿には動画が1本付いている。\n動画の長さは約1分22秒だが、内容は確認していない。\n\n※ その投稿がさらに引用している、同じくユンタ・ツァイの投稿は次のとおり。\n多くの要望に応えて、ゲームコントローラーに対応した。\n\n3段階目の引用元のユンタ・ツァイの投稿には画像が1枚付いている。\n画像は、雪の山々と赤い月の下にある城塞を背景に、巨大な翼を持つ悪魔がそびえ立つゲームのタイトル画面だ。\nタイトルはCINDERWAKEで、副題は雪の下の残り火だ。\nメニューには、続きから、レベル11のバーバリアンのアルドリック、キャラクター1人、新しいキャラクター、マルチプレイヤー、設定、操作と表示されており、キャラクターの項目が選択されている。\n下部には、Aボタンで選択するという案内がある。\n左下には、非営利のファンプロジェクトであり、Blizzard Entertainmentとは関係がなく、同社の承認も受けていない、という注意書きがあるが、先頭の一部は画像の外で切れている。\n\n※ この引用元の投稿がさらに引用している、同じくユンタ・ツァイの投稿は次のとおり。\nグロック5は自分だけで9時間プレイし…それから一晩でゲームをマルチプレイヤー対応にした。\n\n新しいダンジョンとチャレンジが公開されたばかりだ。\nぜひ試してみてほしい、本当に楽しい。\n\nさらに引用されたユンタ・ツァイの投稿には動画が1本と画像が2枚付いている。\n1番目は動画で、長さは約1分3秒だが、内容は確認していない。\n\n2番目の画像は、あなたのパーティというタイトルのパーティ画面だ。\nパーティコードはF834Sで、このコードかリンクを共有してほしい、友だちはいつでも参加できる、と書かれている。\nコードをコピーするボタンと、リンクをコピーするボタンがある。\n英雄は4人中3人だ。\nアルドリックはレベル1のバーバリアンで、パーティリーダー、つまり自分自身であり、変更ボタンがある。\nヴェスナはレベル1のソーサラーで、仲間だ。\nブラノックはレベル1のドルイドで、雇った仲間だ。\n空き枠には、友だちを招待するか仲間を雇うよう案内があり、仲間を雇うボタンがある。\n旅の欄では、キャンペーンが雪の中の残り火となっている。\nワールドの難易度は、ノーマル、ハード、エキスパート、ペニテント、トーメントで、ノーマルが選択されている。\nパーティによる難易度調整では、モンスターの体力が170%増、ボスの体力が260%増、敵のダメージが80%増、敵の集団の規模が60%増、追加経験値が10%増となっている。\n続けて、精鋭の集団には追加のチャンピオンが2体加わる、精鋭がより頻繁に現れる、ボスはすべての英雄を攻撃し、攻撃も速くなる、精鋭は追加の特殊能力を得る、より多くの敵が同時に攻撃してくる、と表示されている。\n下部には、パーティを退出するボタンと、一緒に出発するボタンがある。\n\n3番目の画像は、暗いダンジョンの中で複数のキャラクターが戦っているゲーム画面だ。\nKCを復活させる、無理をしすぎている、回復中、という表示がある。\nあるキャラクターの体力ゲージの下には54と表示されている。\n画面下部には、スキルポイントが3つあり、Kキーで操作すること、Qキーのポーションが4分の3、別のアイテムが2個、レベルが8であることが表示されている。\n\nこのさらに引用された投稿も、同じゲームCinderwakeにリンクしている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbBEpO0XIAAUUgf.png",
+        "source_label": "リポスト元のユンタ・ツァイの投稿の画像1",
+        "width": 730,
+        "height": 854
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbBEjyuWkAAytdG.png",
+        "source_label": "リポスト元のユンタ・ツァイの投稿の画像2",
+        "width": 734,
+        "height": 738
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139257445478277120/vid/avc1/1280x720/7NEeAGBoOnXZ8ag1.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139257445478277120/img/vjECEjeoRYc_HQDU.jpg",
+        "source_label": "引用元のユンタ・ツァイの投稿の動画",
+        "duration_ms": 69000,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/1280x720/nehu84ObMfCtHQjY.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139234779140640768/img/0CLcNUY27f_hDNZc.jpg",
+        "source_label": "さらに引用されたユンタ・ツァイの投稿の動画",
+        "duration_ms": 81500,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha_EmvmXgAA8VrI.jpg",
+        "source_label": "より下の階層の引用元のユンタ・ツァイの投稿の画像",
+        "width": 3112,
+        "height": 1732
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139112530198900736/vid/avc1/1280x720/qZ4NrVFcofKKYlAd.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139112530198900736/img/ZPP97556k46iSf0i.jpg",
+        "source_label": "さらに引用されたユンタ・ツァイの投稿の動画",
+        "duration_ms": 63000,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha-qSJcWoAAhmWE.jpg",
+        "source_label": "さらに引用されたユンタ・ツァイの投稿の画像1",
+        "width": 1440,
+        "height": 810
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha-qYnjWAAA6pBS.jpg",
+        "source_label": "さらに引用されたユンタ・ツァイの投稿の画像2",
+        "width": 1842,
+        "height": 1550
+      }
+    ]
+  },
+  {
+    "id": "2139330251570426131",
+    "elon_url": "https://x.com/elonmusk/status/2139330251570426131",
+    "created_at_jst": "2027-01-02T20:57:33+09:00",
+    "type": "repost",
+    "source_author": "Amir Sadeghian",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "The SpaceXAI team cooked with Grok 5. The best model for game creation all around.\n\nWe have hundreds of thousands of creators at Astrocade building games with us, and I'm sure they'll be excited to get their hands on it.",
+    "body_ja": "スペースXAIのチームは、グロック5で素晴らしいものを作った。\n総合的に見て、ゲーム制作に最適なモデルだ。\n\nAstrocadeでは、何十万ものクリエイターが私たちと一緒にゲームを作っている。\n彼らもきっと、これを使えるのを楽しみにすると思う。",
+    "note_ja": "※ リポスト元はアミール・サデギアンの投稿だ。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2139330748486177215",
+    "elon_url": "https://x.com/elonmusk/status/2139330748486177215",
+    "created_at_jst": "2027-01-02T20:59:31+09:00",
+    "type": "quote",
+    "source_author": "Ray Fernando",
+    "elon_text_en": "Grok 5 takes things to a new level https://t.co/lJG7Tgrqyw",
+    "elon_text_ja": "グロック5は、物事を新しいレベルに引き上げる。",
+    "source_text_en": "Grok 5 HOLY MEGA SWARM!! This model is THE BEST! Insane at understanding building software, video and audio. 175 agents split up like a game studio and worked in parallel for Art, World, Heros, Motion, Gameplay, Cinematics, Sound, Engine. This ran for 5 hours today on my livestream.\n\nFor combat, the agents found karate videos online. Nvidia Gem-X caputred 3D motion from over 600 candidate moments from 11.6 mins of video. Only 22 moves survived. Kicks were the weak spot so 3 pose detectors (Gem-X, RTMW, NLF) voted on each and code straightened the supporting leg. I had a swarm do 1,354 takes which then distilled down to 13 that made the final cut.\n\nWe then used the same capture pipeline to go after viral dances. Including Bay Area dances like The Smeeze, Go Dumb, Thizz Dance, and Turf Glide.\n\nThe opening film also inluded storyboards, block pre-viz with C code, and then a model shootout. \n\nAll togheter I've unleashed 43k lines of code and all ran in on Grok Cloud (+GPUS).\n\nI've just got started with this concept of the game and will continue to build it out! The next post will go into more details of the game play and how it was made and the details of the swarm for those wanting to learn.\n\nCheers to the SpaceXSI team the the incredible work with this model.",
+    "body_ja": "",
+    "note_ja": "※ 引用元のレイ・フェルナンドの投稿は次のとおり。\nグロック5、なんてすごい大群だ。\nこのモデルは最高だ。\nソフトウェアの構築、動画、音声についての理解が驚くほどすごい。\n175体のエージェントがゲームスタジオのように分かれ、アート、世界、英雄、モーション、ゲームプレイ、シネマティック映像、音響、エンジンの作業を並行して行った。\n今日の私のライブ配信で、これが5時間動いた。\n\n戦闘については、エージェントがオンラインで空手の動画を見つけた。\nエヌビディアのGem-Xが、11.6分の映像から600以上の候補となる場面の3Dモーションを取得した。\n残った動きは22個だけだった。\n蹴りが弱点だったので、Gem-X、RTMW、NLFの3つの姿勢検出器がそれぞれを判定し、コードで軸足をまっすぐにした。\nエージェントの群に1,354回のテイクを作らせ、最終的に採用されたのは13回だった。\n\nその後、同じモーション取得の仕組みを使って、話題のダンスにも取り組んだ。\nThe Smeeze、Go Dumb、Thizz Dance、Turf Glideなど、ベイエリアのダンスも含まれている。\n\nオープニング映像では、絵コンテ、Cコードによる簡単なプリビジュアライゼーション、そして複数のモデルの比較も行った。\n\n全部合わせると43,000行のコードになり、すべてGrok CloudとGPUで動いた。\n\nこのゲームの構想はまだ始まったばかりで、これからも作り続ける。\n次の投稿では、ゲームプレイや制作方法、そして学びたい人のためにエージェントの群の詳細をさらに紹介する。\n\nこのモデルで素晴らしい仕事をしたスペースXSIのチームに乾杯。\n\n引用元のレイ・フェルナンドの投稿には動画が1本付いている。\n動画の長さは約1分48秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139263736988958720/vid/avc1/1280x720/N19xMvT8khTzlfEB.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139263736988958720/img/xCuxb3FhBQqBWuGE.jpg",
+        "source_label": "引用元のレイ・フェルナンドの投稿の動画",
+        "duration_ms": 107816,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139330887271731278",
+    "elon_url": "https://x.com/elonmusk/status/2139330887271731278",
+    "created_at_jst": "2027-01-02T21:00:05+09:00",
+    "type": "quote",
+    "source_author": "Pietro Schirano",
+    "elon_text_en": "Grok 5 https://t.co/MxocPFD7n7",
+    "elon_text_ja": "グロック5。",
+    "source_text_en": "You can now play the game here.\nhttps://t.co/URjcisqbNv\n\nOn mobile, the graphics are tuned down. On desktop, you will get access to Ultra quality. https://t.co/7KHKAbzvHF",
+    "body_ja": "",
+    "note_ja": "※ 引用元のピエトロ・スキラーノの投稿は次のとおり。\n今はここでゲームをプレイできる。\n\nモバイルではグラフィックの設定が抑えられている。\nパソコンでは、最高画質のウルトラ設定を使える。\n\n※ ピエトロ・スキラーノの投稿のリンク先のゲームは、Neon Drift 2055だ。\n説明によると、雨の降るサイバーパンクの巨大都市を、ネオンの塔や巨大なホログラムのそばを通って、車を運転したり空を飛んだりしながら進める。\nパソコンでもモバイルでも、ブラウザでプレイできる。\n\n※ ピエトロ・スキラーノの投稿が引用している、同じくピエトロ・スキラーノの投稿は次のとおり。\nグロック5はとんでもない。\nほんの数時間で、この素晴らしいサイバーパンクのゲームを作った。\n3Dの要素から、にぎやかな街や音楽まで、すべてを一から作り上げた。\n\n物理表現に関しては、間違いなく今ある中で最高のモデルだ。\n\nさらに引用されたピエトロ・スキラーノの投稿には動画が1本付いている。\n動画の長さは約1分9秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139062059958468608/vid/avc1/1280x720/8g-9UzAUv26Oj3wU.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139062059958468608/img/GXsWOYS3G0E-HcIN.jpg",
+        "source_label": "引用元のピエトロ・スキラーノの投稿がさらに引用している投稿の動画",
+        "duration_ms": 69266,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139330979089223772",
+    "elon_url": "https://x.com/elonmusk/status/2139330979089223772",
+    "created_at_jst": "2027-01-02T21:00:26+09:00",
+    "type": "repost",
+    "source_author": "Matt Shumer",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "This is easily the craziest Grok 5 demo I’ve made/seen.\n\nAnd it took just two prompts.\n\nThe more I play with this model, the more I think that it’s not just in the same league as the others, it’s dramatically, dramatically better. https://t.co/TC9OdmU62X",
+    "body_ja": "これは間違いなく、私が作ったものや見たものの中で、最も驚くべきグロック5のデモだ。\n\nしかも、プロンプトはたった2回だった。\n\nこのモデルを使って遊べば遊ぶほど、ほかのモデルと同じレベルにあるだけではなく、劇的に、本当に劇的に優れていると思うようになる。",
+    "note_ja": "※ リポスト元はマット・シューマーの投稿だ。\n\n※ マット・シューマーの投稿が引用している、同じくマット・シューマーの投稿は次のとおり。\nなんてこった。\n\nグロック5は、ブラウザ内にゲーム機を一から作り、電子から論理ゲート、CPUとGPUまで、すべてをシミュレーションした。\n\nそして、映画のような軍事シューティングゲームを、本物の機械語として動かしている。\n\nここでプレイできる。\n\n引用元のマット・シューマーの投稿には動画が1本付いている。\n動画の長さは約35秒だが、内容は確認していない。\n\n※ マット・シューマーの投稿のリンク先のタイトルは、電子から積み上げてシミュレーションしたゲーム機だ。\n説明によると、シミュレーションされたゲーム機上で本物の機械語として動くシューティングゲームEMBERLINEをプレイできる。\n任意のフレームで停止して、CPU、論理ゲート、トランジスタを拡大してたどり、1個の電子にまで至ることができる。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139241304416555008/vid/avc1/1280x720/ts0oK0NOkOKfW3La.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139241304416555008/img/uvTDkLZwTrOkRO1A.jpg",
+        "source_label": "引用元のマット・シューマーの投稿の動画",
+        "duration_ms": 34500,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139331027252515051",
+    "elon_url": "https://x.com/elonmusk/status/2139331027252515051",
+    "created_at_jst": "2027-01-02T21:00:38+09:00",
+    "type": "repost",
+    "source_author": "Kevin Bass",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Every mayor who tells you crime is complicated owes you an apology.\n\nIn 2015, El Salvador had the highest murder rate in the world.\n\nIt was 22 times America's.\n\nBy 2023, El Salvador's murder rate was lower than America's.\n\nEl Salvador did it in eight years. https://t.co/BGh4sx7enU https://t.co/o9VPhHc71S",
+    "body_ja": "犯罪は複雑なものだと言う市長は皆、あなたに謝罪すべきだ。\n\n2015年、エルサルバドルは世界で最も殺人率が高かった。\n\nそれはアメリカの22倍だった。\n\n2023年までには、エルサルバドルの殺人率はアメリカより低くなった。\n\nエルサルバドルは8年でそれをなし遂げた。",
+    "note_ja": "※ リポスト元はケビン・バスの投稿だ。\n\nリポスト元のケビン・バスの投稿には画像が1枚付いている。\n画像は、1994年から2024年までの殺人についての折れ線グラフだ。\n見出しは、エルサルバドルは世界で最も殺人率が高かった、今はアメリカのほうが高い、というものだ。\n人口10万人あたりの年間殺人件数を示している。\n1990年代半ばのエルサルバドルは130前後だった。\n2015年のエルサルバドルは108で、世界最高だったと表示されている。\nアメリカはどの年も10前後かそれ以下で推移している。\n2023年は、アメリカが5.8、エルサルバドルが5.1だ。\n出典は国連薬物犯罪事務所のデータポータルによる故意の殺人の統計で、1994年から2002年までは世界銀行が掲載しているデータを使用している。\n2015年の対象は134の国と地域だ。\nアメリカの2003年から2005年と2024年の数値はなく、2024年のエルサルバドルは3.3だ。\n\n※ ケビン・バスの投稿が引用している、エルサルバドルのナイーブ・ブケレの投稿は次のとおり。\n99%の人々は、自由に生きたい、安全に生きたい、自分の家族が無事で繁栄することを望んでいる。\n\n引用元のナイーブ・ブケレの投稿には動画が1本付いている。\n動画の長さは約2分32秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [],
+    "sensitive": true,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9GcRaXUAA7Ekc.jpg",
+        "source_label": "リポスト元のケビン・バスの投稿の画像",
+        "width": 3000,
+        "height": 3700
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138350440509018113/vid/avc1/720x1280/Qelr28RmSSDieTv3.mp4",
+        "preview_image_url": "https://pbs.twimg.com/media/HazzqzDWwAAAcVF.jpg",
+        "source_label": "引用元のナイーブ・ブケレの投稿の動画",
+        "duration_ms": 152133,
+        "width": 720,
+        "height": 1280
+      }
+    ]
+  },
+  {
+    "id": "2139331187521032216",
+    "elon_url": "https://x.com/elonmusk/status/2139331187521032216",
+    "created_at_jst": "2027-01-02T21:01:16+09:00",
+    "type": "repost",
+    "source_author": "camper 🦎🎣",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 is CRAZY 🤯\n\nI asked Grok 5 to port my FULL game that I have been working on for almost 2 weeks from Unity 6.7 to Unreal Engine 5.9, and it did it in just 4 hours, no extra instruction, one shot, and the port plays PERFECT!\n\nI never thought I'll say this but I think Grok 5 GA will be the BEST model in the world.\n\n@elonmusk @poteto and the whole SpaceXSI team, you guys COOKED with this.\n\nAlso the transition was edited by Grok as well.",
+    "body_ja": "グロック5はとんでもない。🤯\n\n私は、約2週間取り組んできた自分のゲーム全体を、Unity 6.7からアンリアルエンジン5.9に移植するようグロック5に頼んだ。\nすると、追加の指示なしに一度の依頼で、わずか4時間でやり遂げた。\n移植したゲームは完璧に遊べる。\n\nこんなことを言うとは思わなかったが、グロック5の正式版は世界最高のモデルになると思う。\n\n@elonmusk、@poteto、そしてスペースXSIのチームの皆さん、これは本当に素晴らしい仕事だ。\n\nそれから、画面の切り替えもグロックが編集した。",
+    "note_ja": "※ リポスト元はcamperの投稿だ。\n\nリポスト元のcamperの投稿には動画が1本付いている。\n動画の長さは約1分43秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139304451471282176/vid/avc1/1280x720/Ru7v34yukMD5pxdW.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139304451471282176/img/W0hgJgBIM68Hhkmn.jpg",
+        "source_label": "リポスト元のcamperの投稿の動画",
+        "duration_ms": 103444,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139331254957081061",
+    "elon_url": "https://x.com/elonmusk/status/2139331254957081061",
+    "created_at_jst": "2027-01-02T21:01:32+09:00",
+    "type": "repost",
+    "source_author": "Arthur MacWaters",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "a score of 150 = full RSI according on the frontier RSI benchmark.\n\nwhich means grok 5 is ~55% there.\n\nbuckle up, 2027 is going to be insane. https://t.co/EJrlMsb4Y3 https://t.co/pRweFckqHp",
+    "body_ja": "Frontier RSIのベンチマークでは、スコア150が完全な再帰的自己改善を意味する。\n\nつまり、グロック5は約55%まで来ている。\n\nシートベルトを締めてほしい、2027年はとんでもない年になる。",
+    "note_ja": "※ リポスト元はアーサー・マクウォーターズの投稿だ。\n\nリポスト元のアーサー・マクウォーターズの投稿には画像が1枚付いている。\n画像は、各モデルと努力量ごとのスコアを示す一覧で、満点は150だ。\n横軸は0から150まで、25刻みだ。\n上から順に次のとおりだ。\n・グロック5、max、83.44。\n・GPT-6.3アストラ、max、80.41。\n・クロード・オーパス5.6、max、63.45。\n・ジェミニ4ネオン、xhigh、53.76。\n・GPT-6.2アストラ、max、52.42。\n・クロード・オーパス5.5、max、51.90。\n・クロード・フェイブル5.2、max、50.06。\n・ジェミニ4カーボン、high、49.36。\n・GPT-6.2 Sol、max、46.81。\n・GPT-6アストラ、max、45.04。\n・GPT-6.1ソル、max、42.87。\n・ジェミニ4アルゴン、high、39.68。\n・MiniMax M4、max、38.84。\n・GLM 5.4、max、35.80。\n・GLM 5.3、max、32.33。\n・Kimi K3.1 Pro、max、32.25。\n・DeepSeek V4.1 Flash、max、29.90。\n・Muse Wonder 1.0、max、29.66。\n・Inkling 2 Small、max、27.84。\n・グロック4.7、xhigh、27.52。\n・Ernie 5.5 Flash、high、21.30。\n\n※ アーサー・マクウォーターズの投稿が引用しているNIKの投稿は次のとおり。\nFrontierRSIによると、グロック5は再帰的自己改善までの道のりの半分以上を進んだ。\n\n私たちは急速な飛躍の真っただ中にいる。\n\nリンク先のFrontierRSIは、再帰的自己改善のベンチマークだ。\n説明には、AIエージェントは自らを改善するために必要な研究とエンジニアリングができるか、とある。\n\n引用元のNIKの投稿には画像が2枚付いている。\n1枚目はFrontierRSIのグラフで、縦軸が25から90までのスコア、横軸が2026年9月1日から12月下旬までの公開日だ。\n凡例は、オレンジがアンソロピック、青がOpenAI、緑がグーグル、白がスペースXだ。\n各点が正確な数値では示されていないため、以下はグラフから読み取れるおおよその値だ。\n9月初めのアストラ6は約45、9月末のグロック4.7は約27、その直後のオーパス5.5は約52だ。\n10月中旬のアルゴンは約40、11月中旬のカーボンは約49、その後のアストラ6.2は約52、ネオンは約54だ。\n12月中旬のアストラ6.3は約80、12月下旬のオーパス5.6は約63、その後のグロック5は約83で最も高い。\n\n2枚目の画像は、上に記したアーサー・マクウォーターズの投稿の画像と同じ、21モデルのスコア一覧だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha-VK4ybUAAJdyB.jpg",
+        "source_label": "リポスト元のアーサー・マクウォーターズの投稿の画像",
+        "width": 948,
+        "height": 1502
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha-DRc2WEAERU64.jpg",
+        "source_label": "引用元のNIKの投稿の画像1",
+        "width": 1200,
+        "height": 1000
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha-DRc5WcAA5ZbB.jpg",
+        "source_label": "引用元のNIKの投稿の画像2",
+        "width": 1318,
+        "height": 2048
+      }
+    ]
   }
 ]
