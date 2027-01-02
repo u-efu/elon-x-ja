@@ -47171,5 +47171,337 @@
         "height": 1080
       }
     ]
+  },
+  {
+    "id": "2139233177432392147",
+    "elon_url": "https://x.com/elonmusk/status/2139233177432392147",
+    "created_at_jst": "2027-01-02T14:31:49+09:00",
+    "type": "reply",
+    "source_author": "Min Choi",
+    "elon_text_en": "@minchoi It’s a chunky boy. Not for everyday use.",
+    "elon_text_ja": "かなり大きくて重いモデルだ。\n毎日使うためのものではない。",
+    "source_text_en": "Grok 5 is only 1.8T looped. Trained in 11 days on 220k GPUs.\n\nOn the old stack, a 3.6T model would've taken 6+ months.\n\nSpaceXAI made training 50X faster since June.\n\nNow imagine Grok on the 3.6T looped. https://t.co/vE2hbYy103 https://t.co/u8kndKhB6A",
+    "body_ja": "",
+    "note_ja": "※ 返信先のミン・チョイの投稿は次のとおり。\nグロック5は、わずか1.8Tのループ型モデルだ。\n22万基のGPUで11日間学習させた。\n\n古い技術基盤では、3.6Tのモデルには6か月以上かかっていただろう。\n\nスペースXAIは、6月以降、学習を50倍高速にした。\n\nここで、3.6Tのループ型モデルで動くグロックを想像してほしい。\n\n返信先のミン・チョイの投稿には画像が8枚付いている。\nすべて、グロックの今後について解説したスライドで、下部に@minchoiとある。\n\n1枚目：グロック5、次に来るもの、全8枚のスライド。\nグロック5が登場した。\nでは、3.6Tのループ型モデルで動く次のグロックを想像してほしい。\nループ型とは実際にどういう意味なのか。\n内容は、1、モデルの学習方法、2、ループ型と通常のモデルの比較、3、グロック5と3.6Tの比較。\n\n2枚目：ステップ1、モデルの作り方。\n事前学習と事後学習の比較。\n1、事前学習では、何兆ものトークンの文章を読み、次に何が来るかを予測することを学び、ベースモデルを作る。\n2、SFTは教師ありファインチューニングで、回答例から指示への従い方と会話の仕方を学ぶ。\n3、RLは強化学習で、回答を試し、採点を受け、うまくいったものを残す。\n前の2つを合わせた段階は学習と呼ばれ、ベース学習、追加学習、SFTからなる。\n最後の段階は強化学習と呼ばれている。\nこれらは12月25日にイーロンが2つの段階に付けた呼び方だ。\n要するに、事前学習は知識を築き、事後学習は振る舞いを形作る。\n\n3枚目：ステップ2、学習がどれほど速くなったか。\n学習はずっと速くなった。\n同じ作業として、k=2の3.6Tループ型モデルを学習させる場合を比較している。\n古いJAXの技術基盤は約4万5,000基を超えるGPUには拡張できず、6か月以上かかった。\n新しいC/C++の技術基盤では、22万基のGB300を使って、わずか約20日だ。\n6月以降、学習は約50倍速くなった。\n12月25日のイーロンの言葉として、弱かった時点からの比較ではあるが、と添えられている。\n数値は12月25日時点のイーロンの見積もりで、12月31日には、現在の3.6Tの学習には18日必要だと述べた。\n\n4枚目：ステップ3、ループ型モデルとは何か。\n通常のモデルとループ型モデルの比較。\n通常のモデルは各層を1回ずつ使い、入力から第1層、第2層、第3層、第4層、第5層、第6層を経て出力に至る。\nループ型モデルでは、典型的な設計として中間部分を再利用する。\n入力、前段の層、k回繰り返す中間ブロック、後段の層、出力の順だ。\n重要なのは、同じ重みのまま深さを増せることだ。\n中間ブロックはk回実行される。\n\n5枚目：ステップ4、ループが重要な理由。\n同じサイズのまま、より多く考える。\nパラメータを増やさずに深くできる。\n小さなブロックをループさせることで、はるかに深い層の積み重ねのように動作する。\nトークンあたりの計算量が増える。\nループが1回増えるたびに、答えを出す前にもう一度考えることになる。\nkは努力量を調整するつまみだ。\nk=1は高速、k=2は3.6Tの設定、kが2より大きい場合はより多くの努力量を使う。\nイーロンによると、努力量のレベルを決めるために、kを1、2、あるいは好きな回数のループに設定できる。\n\n6枚目：ステップ5、数値。\n現在のグロック5と、現在学習中の次のモデルの比較。\nサイズは、グロック5が1.8Tのループ型、次のモデルがk=2の3.6Tのループ型。\n状況は、グロック5がベータ版として公開中、次のモデルが12月31日時点で学習35%完了。\n事前学習は、グロック5が22万基のGPUで11日、次のモデルが22万基のGB300で18日。\nコンテキストは、グロック5がArtificial Analysisによると50万トークン、次のモデルが12月17日のイーロンの発言によると1.8Tの2倍。\nイーロンの評価は、グロック5については1位になるための明確な道筋がある、次のモデルについてはあらゆる点で1.8Tを上回る、というものだ。\n12月22日、イーロンは、3.6Tは大きすぎて効率的にサービス提供できないが、優れた教師モデルや強化学習の評価役になるだろうと述べた。\n\n7枚目：ステップ6、今後の予定。\nまもなく、100万トークンのコンテキストに対応したグロック5が登場する。\nイーロンは12月31日、100万トークンのコンテキストに対応したグロック5は順調に進んでおり、数日中に公開される、と述べた。\nコンテキストとは、モデルが一度に取り込める情報量のことだ。\n現在公開されているのは、1.8Tの基盤モデルを使ったグロック5ベータだ。\n3.6Tのモデルは公開日が未定で、12月31日時点で学習の35%が完了している。\n\n8枚目：ステップ7、それが意味しうること。\n次のグロックを想像してほしい。\n1、より賢い教師。\n3.6Tが小さなモデルを学習させたり評価したりすれば、利用者が使うグロックも良くなる。\n2、より長い記憶。\nイーロンは、3.6Tは1.8Tの2倍のコンテキスト長で学習すると述べた。\n3、努力量の調整。\n難しい問題ではループを増やし、素早い回答ではループを減らす。\n注記：これらは推測であり、発表されたものではない。\n3.6Tには、まだ名称も公開日もない。\n\n※ ミン・チョイの投稿が引用しているイーロン・マスクの投稿は次のとおり。\nこれらはすべて1.8Tのループ型基盤モデルに基づいており、その基盤モデルは、追加学習と強化学習を続けることで大幅に改善するだろう。\n\nあらゆる点で1.8Tを上回る私たちの3.6Tのループ型モデルは、現在、学習の35%が完了している。\nこのモデルの学習、つまり事前学習にかかる時間は、合計でわずか18日になる。\n\n※ この引用元のイーロン・マスクの投稿の返信先である、同じくイーロン・マスクの投稿は次のとおり。\nグロック5は、今後もほぼ毎日急速に改善し続ける。\n\n今や、1位になるための明確な道筋がある。\n\n※ イーロン・マスクの投稿が引用しているスペースXSIの投稿は次のとおり。\nグロック5は、スペースXとテスラの実際の業務に基づくエンジニアリング用ベンチマークで、ほかのすべての最先端モデルを上回っている。\nまた、Artificial Analysisでも60点を獲得し、最も強力なモデルの一つとなっている。\n\nこれにより、スペースXはスーパーインテリジェンス企業のトップ3入りを果たした。\n\n引用元のスペースXSIの投稿には画像が1枚付いている。\n画像は、グロック5のベンチマークスコアを比較した表だ。\n各行の数値は、グロック5ベータ、グロック4.7、クロード・オーパス5.6、クロード・オーパス5.5、GPT-6.3アストラ、ジェミニ4ネオンの順だ。\nグロック4.7とジェミニ4ネオンの設定はxhigh、ほかの4モデルはmaxと表示されている。\n横線は数値が示されていない箇所だ。\n総合。\nAA Intelligence Index v5.1.1は、60、34、65、55、61、59。\nGDPx 1.0は、30%、4%、34%、12%、29%、10%。\nコーディング。\nCodeBench 4.1は、67.5%、48.6%、63.9%、58.1%、67.7%、65.4%。\nTeslaBenchは、85.3%、68.9%、82.7%、79.5%、82.0%、81.0%。\nSWE-Marathon v1.2は、85.0%、数値なし、数値なし、72.5%、81.7%、58.3%。\nTerminal-Bench 4.1は、67.7%、25.3%、73.7%、59.1%、66.2%、65.2%。\nFrontierSWE V2は、71.9%、29.5%、数値なし、62.3%、数値なし、62.4%。\n知識労働。\nAPEX-Agentsは、84.0%、70.0%、数値なし、73.5%、79.9%、82.9%。\nOfficeQA Pro V2は、78.9%、51.1%、68.9%、数値なし、74.4%、78.9%。\nAA-Briefcase v1.1、Eloは、1822、1628、1756、1786、1747、1691。\n金融。\nDAYJOB、金融は、51.7%、26.5%、51.2%、42.5%、48.3%、50.5%。\nDeepFinanceは、63.1%、34.1%、77.6%、54.8%、64.7%、数値なし。\n法律。\nHarvey LAB 2.0、Eloは、2186、1590、2219、2031、1996、1719。\n科学。\nLatchBio Suiteは、45.1%、34.3%、37.7%、数値なし、41.2%、43.3%。\nBenchBench-Protocolsは、64.3%、53.5%、数値なし、60.5%、数値なし、64.8%。\nTerminal-Bench-Scienceは、78.6%、13.3%、80.0%、59.0%、82.9%、71.9%。\n推論。\nHLE-Diamondは、60.2%、23.2%、75.9%、67.9%、73.9%、71.3%。\nサイバーセキュリティ。\nDeepCVEは、58.1%、44.6%、数値なし、45.8%、数値なし、50.5%。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbABhlLWYAAGZ9d.png",
+        "source_label": "返信先のミン・チョイの投稿の画像1",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbABiFAWoAAe0Pr.jpg",
+        "source_label": "返信先のミン・チョイの投稿の画像2",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbABi6LWQAEl_xa.jpg",
+        "source_label": "返信先のミン・チョイの投稿の画像3",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbABkasXQAEKJ8_.png",
+        "source_label": "返信先のミン・チョイの投稿の画像4",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbABk45XAAEB_vB.png",
+        "source_label": "返信先のミン・チョイの投稿の画像5",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbABlXfXsAAB3cs.png",
+        "source_label": "返信先のミン・チョイの投稿の画像6",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbABl1xWoAAfl_c.png",
+        "source_label": "返信先のミン・チョイの投稿の画像7",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbABmS1XoAIW5PN.png",
+        "source_label": "返信先のミン・チョイの投稿の画像8",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg",
+        "source_label": "引用元のスペースXSIの投稿の画像",
+        "width": 3200,
+        "height": 3200
+      }
+    ]
+  },
+  {
+    "id": "2139233361595973696",
+    "elon_url": "https://x.com/elonmusk/status/2139233361595973696",
+    "created_at_jst": "2027-01-02T14:32:33+09:00",
+    "type": "repost",
+    "source_author": "Mia",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 is the best model I've ever used\n\nBlows 6.3 Astra and Neon out of the water in gaming, and it does NOT say no to you.\n\nWill share results as soon as I have something special.",
+    "body_ja": "グロック5は、これまで使った中で最高のモデルだ。\n\nゲームでは6.3アストラとネオンを圧倒していて、ユーザーに決してノーと言わない。\n\n特別なものができたら、すぐに結果を共有する。",
+    "note_ja": "※ リポスト元はミアの投稿だ。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2139233576839258243",
+    "elon_url": "https://x.com/elonmusk/status/2139233576839258243",
+    "created_at_jst": "2027-01-02T14:33:24+09:00",
+    "type": "repost",
+    "source_author": "Christopher Stanley",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "I’m not gonna lie, grok 5 slaps",
+    "body_ja": "正直に言うと、グロック5はめちゃくちゃいい。",
+    "note_ja": "※ リポスト元はクリストファー・スタンレーの投稿だ。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
+  },
+  {
+    "id": "2139236831719760282",
+    "elon_url": "https://x.com/elonmusk/status/2139236831719760282",
+    "created_at_jst": "2027-01-02T14:46:20+09:00",
+    "type": "repost",
+    "source_author": "Matthew Berman",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 Review https://t.co/ng3Brf2RiM",
+    "body_ja": "グロック5のレビュー。",
+    "note_ja": "※ リポスト元はマシュー・バーマンの投稿だ。\n\nリポスト元のマシュー・バーマンの投稿には動画が1本付いている。\n動画の長さは約21分だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139175324596502528/vid/avc1/1280x720/bs_RP4zr--Pj04x5.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139175324596502528/img/t3i_VpW9aOr7iDzV.jpg",
+        "source_label": "リポスト元のマシュー・バーマンの投稿の動画",
+        "duration_ms": 1260158,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139236963710591482",
+    "elon_url": "https://x.com/elonmusk/status/2139236963710591482",
+    "created_at_jst": "2027-01-02T14:46:51+09:00",
+    "type": "reply",
+    "source_author": "Matthew Berman",
+    "elon_text_en": "@MatthewBerman Thanks for the feedback. Improvements are landing this week.",
+    "elon_text_ja": "フィードバックをありがとう。\n改善は今週中に反映される。",
+    "source_text_en": "Grok 5 Review https://t.co/ng3Brf2RiM",
+    "body_ja": "",
+    "note_ja": "※ 返信先のマシュー・バーマンの投稿は次のとおり。\nグロック5のレビュー。\n\n返信先のマシュー・バーマンの投稿には動画が1本付いている。\n動画の長さは約21分だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139175324596502528/vid/avc1/1280x720/bs_RP4zr--Pj04x5.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139175324596502528/img/t3i_VpW9aOr7iDzV.jpg",
+        "source_label": "返信先のマシュー・バーマンの投稿の動画",
+        "duration_ms": 1260158,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139237270137815052",
+    "elon_url": "https://x.com/elonmusk/status/2139237270137815052",
+    "created_at_jst": "2027-01-02T14:48:04+09:00",
+    "type": "repost",
+    "source_author": "Wes Bos",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "damn even the video slop from Grok 5 is good \n\nit does roast me though https://t.co/wicmHFA8AK https://t.co/6KdOYF15UJ",
+    "body_ja": "ちくしょう、グロック5が作る手軽なAI動画でさえいいじゃないか。\n\nただ、私のことはいじってくるけどね。",
+    "note_ja": "※ リポスト元はウェス・ボスの投稿だ。\n\nリポスト元のウェス・ボスの投稿には動画が1本付いている。\n動画の長さは約53秒だが、内容は確認していない。\n\n※ ウェス・ボスの投稿が引用している、同じくウェス・ボスの投稿は次のとおり。\n残念ながらお知らせしなければならないが、グロック5は本当に優秀だ。\n\n3Dプリントできるおもちゃが25個ある。\nそれぞれについて、強度、プリントのしやすさ、組み立てやすさを確かめるため、数百回のシミュレーションとテストを行った。\n\nそのあと、一晩のうちにこのすごい動画を作った。\n\nSolidcraftのCADファイルと3MFファイルはGitHubに公開してある。\n最初にどれをプリントすればいいだろうか。\n\n引用元のウェス・ボスの投稿には動画が1本付いている。\n動画の長さは約1分16秒だが、内容は確認していない。\n\n※ この引用元の投稿がさらに引用している、同じくウェス・ボスの投稿は次のとおり。\nグロック5を使えるようになった。\n\n今の自分にとって、3Dモデリングが評価の基準だ。\n少し待っていてほしい。\n\nさらにその先の引用元であるWes Bosの投稿には画像が1枚付いている。\n画像は、グロック5ベータのターミナル画面のスクリーンショットだ。\n午後4時49分のメッセージには、~/3d-printing/grok3dにフォルダーを作った、メッセージが途中で切れてしまったようだ、SolidCraftで何をモデリングしてほしいか、とある。\nその下には、16秒間作業した、とある。\n午後4時50分のユーザーの指示には、MCPを使って、25種類の異なるおもちゃをモデリングしてほしい、どれも何か動作するように、発射したり、回転したり……とあり、その先は省略されている。\n\n続いて、7個のファイルを調べ、2回検索し、5回の呼び出しを行ったという表示があるが、呼び出した対象の名称は末尾が省略されている。\nその下には、8個のサブエージェントが実行中という表示が並び、それぞれの状態は次のとおりだ。\nグロック5ベータが思考中。\n関連するモデルなどについて調査中で、この行も途中で切れている。\nウェブ上のリンクの一部を表示して実行中。\n輪ゴムを検索中。\n応答を待機中。\nMakerWorldを検索中。\nグロック5ベータが思考中。\n応答を待機中。\nこれらの表示の多くは途中で切れている。\nその下には、2個のコマンドを実行した、とある。\n\nさらに、8個のサブエージェントを待機中、55秒、136k、停止、と表示されている。\nサブエージェント一覧の見出しは、サブエージェント8個だ。\n調査対象と経過時間は、発射装置の調査が34秒、回転するものの調査が32秒、歯車のおもちゃの調査が29秒、空飛ぶものと思われるものの調査が26秒、乗り物の調査が23秒、自動で動くからくりの調査が20秒となっている。\n調査対象の名称の一部は省略されている。\nいずれもグロック5ベータMaxで、ほかに2個を表示する項目がある。\n\n入力欄の下には、グロック5ベータ、最大設定、常に承認、とある。\n最下部には、Shift+Tabでモード切り替え、Ctrl+Cでキャンセル、統合という表示がある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#3Dプリンター",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139170566619779072/vid/avc1/720x1280/vBYjGb1vVhTuEc7V.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139170566619779072/img/R2w4jSRjZ7gWlDBp.jpg",
+        "source_label": "リポスト元のウェス・ボスの投稿の動画",
+        "duration_ms": 52666,
+        "width": 720,
+        "height": 1280
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138996422963875841/vid/avc1/1280x720/8YE4Na2uyZeJ-uGQ.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138996422963875841/img/gxwoqd8qkv9CGvQq.jpg",
+        "source_label": "引用元のウェス・ボスの投稿の動画",
+        "duration_ms": 76000,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5i-bYWcAEDOjS.jpg",
+        "source_label": "さらに引用されたウェス・ボスの投稿の画像",
+        "width": 1320,
+        "height": 1936
+      }
+    ]
+  },
+  {
+    "id": "2139237597553783227",
+    "elon_url": "https://x.com/elonmusk/status/2139237597553783227",
+    "created_at_jst": "2027-01-02T14:49:23+09:00",
+    "type": "repost",
+    "source_author": "tetsuo",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "When I posted the first version of my Grok 5 game, people said \"Yes, but this lacks depth and isn't a full game.\"\n\nFair enough. That demo was one hero, two skills and one enemy type in a single room.\n\nAfter building it, I gave Grok 5 one more prompt: turn this into a full Diablo-style game with a town, dungeons, character selection, cutscenes, everything. Then I went to sleep.\n\nAbout 15 hours later, this is what it had built in Unreal Engine 5. It's called The Drowned Reliquary.\n\nCLASSES\n• 3 playable classes: Bellwarden (armored holy warrior), Tidecaller (storm and frost mage) and Brineknife (dual-blade assassin)\n• 30 skills, 60 skill modifiers, 24 passives and 9 keystones across 9 build paths\n• Character creation with different armor looks and colors, 8 character slots and a permadeath Hardcore mode\n• Free respecs and 3 saved loadouts\n\nCAMPAIGN\n• A 3-act story set in a sunken cathedral city\n• 6 zones and 9 instanced dungeons with layouts generated from 54 rooms\n• 12 main quests, 6 side quests, world events, shrines and 18 lore tablets\n• 12 in-engine cutscenes\n• A town with 8 NPCs, vendors, crafting, a shared stash, waypoints and a training dummy with a damage meter. The town changes as the story moves forward\n\nCOMBAT\n• 12 enemy types, 16 named lieutenants and 10 elite affixes like Waller, Jailer and Vampiric\n• 7 multi-phase bosses, each with a stagger bar and its own signature mechanic\n• 8 status effects, kill streaks, massacres, dismemberment and gore\n• A rare treasure crab that flees and drops a pile of loot if you catch it\n\nLOOT AND CRAFTING\n• 6 rarities, 24 legendary powers, 18 uniques and 9 gear sets that change how your skills work\n• Temper, reforge, reroll and upgrade gear, socket pearls, and save legendary powers to put on other items\n• Loot filters, comparison tooltips, drops weighted toward your class and bad luck protection\n\nENDGAME\n• 50 tiers of timed Descents with random modifiers\n• Bounties, echo bosses to farm for uniques and account-wide Renown after level 40\n• A pinnacle boss, the Leviathan Mother, who sinks whole sections of the arena\n• 30 achievements and a codex for your collections\n\nEVERYTHING ELSE\n• 310 voiced lines, 15 music tracks and 219 sound effects\n• 4 difficulty levels, autosaves with backups, rebindable controls, accessibility settings and full controller support\n\nHOW GROK 5 BUILT IT\nIt started by researching what makes ARPGs addictive and wrote its own game design document. Then it split the work across parallel agents for gameplay, the world, UI, effects, audio and cutscenes.\n\nThe game logic runs in a custom C simulation, with Unreal C++ on top for rendering. Grok simulated over 1,000 full campaigns to tune balance and drop rates, then had bots play the actual game through mouse, keyboard and controller input.\n\nWhen a test run crashed 55 minutes in, it traced the crash to a conflict between asset packs inside Unreal's renderer, fixed it and ran the full test again.\n\nGrok generated the voices, custom props and the Leviathan Mother locally on my GPU.\n\nI wrote one paragraph. Grok 5 wrote the game.",
+    "body_ja": "私がグロック5で作ったゲームの最初のバージョンを投稿したとき、人々は、確かにいいけれど、これは深みがなく、完全なゲームではない、と言った。\n\nもっともな意見だ。\nそのデモは、英雄が1人、スキルが2つ、敵が1種類だけで、1つの部屋の中で遊ぶものだった。\n\nそれを作ったあと、私はグロック5にもう1つプロンプトを与えた。\nこれを、町、ダンジョン、キャラクター選択、カットシーンなど、すべてを備えた完全なディアブロ風のゲームにしてほしい、というものだ。\nそれから私は寝た。\n\n約15時間後、それがアンリアルエンジン5で作り上げたのがこれだ。\nタイトルはThe Drowned Reliquaryだ。\n\nクラス\n・プレイできるクラスは3つ。\n鎧をまとった聖なる戦士のBellwarden、嵐と氷の魔法使いのTidecaller、二刀流の暗殺者のBrineknifeだ。\n・30のスキル、60のスキル変更要素、24のパッシブスキル、9つのビルド経路にわたる9つのキーストーンがある。\n・異なる防具の見た目や色を選べるキャラクター作成機能、8つのキャラクター枠、一度死ぬと復活できないハードコアモードがある。\n・スキルの振り直しは無料で、装備やスキルの組み合わせを3つ保存できる。\n\nキャンペーン\n・水没した大聖堂の都市を舞台にした、全3幕の物語だ。\n・6つの区域と、54種類の部屋からレイアウトが生成される9つの独立したインスタンスダンジョンがある。\n・12のメインクエスト、6つのサブクエスト、ワールドイベント、聖域、18枚の伝承の石板がある。\n・ゲームエンジン内で描画されるカットシーンが12本ある。\n・町には8人のNPC、商人、クラフト機能、共有倉庫、ウェイポイント、ダメージメーター付きの訓練用人形がある。\n物語が進むにつれて町も変化する。\n\n戦闘\n・12種類の敵、名前のある16体の副官、Waller、Jailer、Vampiricなどの10種類の精鋭の特殊能力がある。\n・複数の段階を持つボスが7体いて、それぞれに体勢を崩すためのゲージと独自の特徴的な仕組みがある。\n・8種類の状態異常、連続撃破、大量撃破、身体の切断や血しぶきの表現がある。\n・逃げる希少な宝ガニがいて、捕まえると大量の戦利品を落とす。\n\n戦利品とクラフト\n・6つのレアリティと、スキルの働き方を変える24のレジェンダリー能力、18のユニーク装備、9つの装備セットがある。\n・装備の焼き入れ、再鍛造、能力の再抽選、強化ができ、真珠をはめ込んだり、レジェンダリー能力を保存して別のアイテムに付けたりできる。\n・戦利品フィルター、比較表示、自分のクラス向けの装備が出やすい仕組み、運が悪い状態が続いたときの救済機能がある。\n\nエンドゲーム\n・ランダムな変更条件が付く、制限時間付きの探索モードDescentsが50段階ある。\n・レベル40以降は、討伐依頼、ユニーク装備を集めるための反響ボス、アカウント全体で共有される知名度の仕組みがある。\n・最終的な強敵として、闘技場の一区画を丸ごと沈めるレヴィアサンの母がいる。\n・30の実績と、収集品を記録する図鑑がある。\n\nその他すべて\n・310本の音声付きセリフ、15曲の音楽、219種類の効果音がある。\n・4段階の難易度、バックアップ付きの自動セーブ、変更可能な操作設定、アクセシビリティ設定、コントローラーへの完全な対応がある。\n\nグロック5がどのように作ったか\nグロック5はまず、アクションRPGが夢中にさせる理由を調べ、独自のゲーム企画書を書いた。\nそのあと、ゲームプレイ、世界、UI、エフェクト、音声、カットシーンについて、並行して動くエージェントに作業を分担させた。\n\nゲームのロジックは独自のC言語のシミュレーションで動き、その上で描画にアンリアルのC++を使っている。\nグロックは、バランスとドロップ率を調整するために1,000回以上、キャンペーン全体をシミュレーションし、そのあとボットにマウス、キーボード、コントローラーの入力で実際のゲームをプレイさせた。\n\nあるテストプレイが55分経過した時点でクラッシュすると、グロックは、その原因がアンリアルのレンダラー内でのアセットパック同士の競合だと突き止め、修正して、テスト全体をやり直した。\n\n音声、専用の小道具、レヴィアサンの母は、グロックが私のGPUを使ってローカルで生成した。\n\n私は1段落を書いた。\nグロック5がゲームを書いた。",
+    "note_ja": "※ リポスト元はtetsuoの投稿だ。\n\nリポスト元のtetsuoの投稿には動画が1本付いている。\n動画の長さは約2分19秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ゲーム",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139168883202564096/vid/avc1/1280x720/dWm_Ohm-1-FTy1Qd.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139168883202564096/img/J2_yZW8ygEcznabR.jpg",
+        "source_label": "リポスト元のtetsuoの投稿の動画",
+        "duration_ms": 139400,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139238075805175937",
+    "elon_url": "https://x.com/elonmusk/status/2139238075805175937",
+    "created_at_jst": "2027-01-02T14:51:17+09:00",
+    "type": "quote",
+    "source_author": "DogeDesigner",
+    "elon_text_en": "❤️ https://t.co/H8aRkiesl3",
+    "elon_text_ja": "❤️",
+    "source_text_en": "This has to be the best shot taken in 2026. https://t.co/lSnTThI3lA",
+    "body_ja": "",
+    "note_ja": "※ 引用元のDogeDesignerの投稿は次のとおり。\nこれは間違いなく、2026年に撮影された最高の一枚だ。\n\n引用元のDogeDesignerの投稿には画像が1枚付いている。\n画像は、青空と雲を背景に、大量の煙と炎の中から海沿いの発射台を離れて上昇するスターシップの写真だ。\n画像内に読める文字はない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#スペースX",
+      "#スターシップ",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha_qV0waQAA_uhj.jpg",
+        "source_label": "引用元のDogeDesignerの投稿の画像",
+        "width": 2048,
+        "height": 1600
+      }
+    ]
+  },
+  {
+    "id": "2139238624369451462",
+    "elon_url": "https://x.com/elonmusk/status/2139238624369451462",
+    "created_at_jst": "2027-01-02T14:53:27+09:00",
+    "type": "reply",
+    "source_author": "Artificial Analysis",
+    "elon_text_en": "@ArtificialAnlys Grok Max now offers major intelligence gains, but they only show up in very complex tasks, like big games and simulations",
+    "elon_text_ja": "グロックのMaxは現在、知能を大幅に向上させるが、それが現れるのは、大規模なゲームやシミュレーションのような非常に複雑なタスクだけだ。",
+    "source_text_en": "Grok 5's Cost per Task spans 15x between effort levels, and Grok 5 leads GPT-6.3 Astra and Gemini 4 Neon in intelligence at low effort. Max offers limited intelligence gains over high\n\nKey takeaways\n\n➤ Low to max spans 12 points, with low to medium adding 9 points for $1.29 more per task, and medium to high adding 3 points for a further $1.22. Moving from high to max adds $3.99 per task with no jump in the Artificial Analysis Intelligence Index\n\n➤ At low effort, Grok 5 is 9 points ahead of GPT-6.3 Astra (similar Cost per Task) and Gemini 4 Neon (higher Cost per Task) while trailing Opus 5.6 (much higher Cost per Task)\n\n➤ At top effort, Grok 5 is the fastest of the four models, with a Time per Task of 10 minutes at max vs. 19 for GPT-6.3 Astra (max), 22 for Gemini 4 Neon (xhigh) and 28 for Claude Opus 5.6 (max)\n\n➤ Effort scales differently by model across Intelligence, and Cost and Time per Task\n\nCongratulations @spacexai and @elonmusk on the impressive release!",
+    "body_ja": "",
+    "note_ja": "※ 返信先のArtificial Analysisの投稿は次のとおり。\nグロック5のタスクあたりの費用は、努力量のレベルによって15倍の幅がある。\nまた、低い努力量では、グロック5は知能でGPT-6.3アストラとジェミニ4ネオンを上回っている。\nmaxがhighに対してもたらす知能の向上は限られている。\n\n要点\n\n・lowからmaxまでで12ポイントの差がある。\nlowからmediumでは、タスクあたり1.29ドルの追加で9ポイント上がり、mediumからhighでは、さらに1.22ドルで3ポイント上がる。\nhighからmaxに移ると、タスクあたり3.99ドル増えるが、Artificial Analysisの知能指数は上がらない。\n・低い努力量では、グロック5はGPT-6.3アストラとジェミニ4ネオンを9ポイント上回り、オーパス5.6を下回っている。\nタスクあたりの費用は、GPT-6.3アストラが同程度、ジェミニ4ネオンがより高く、オーパス5.6がはるかに高い。\n・最高の努力量では、グロック5は4モデルの中で最も速い。\nタスクあたりの時間は、グロック5のmaxが10分、GPT-6.3アストラのmaxが19分、ジェミニ4ネオンのxhighが22分、クロード・オーパス5.6のmaxが28分だ。\n・努力量を変えたときの、知能、タスクあたりの費用、タスクあたりの時間の変化は、モデルによって異なる。\n\n@spacexaiと@elonmusk、素晴らしいリリースおめでとう。\n\n返信先のArtificial Analysisの投稿には画像が1枚付いている。\nこの画像には、Artificial Analysisのグラフが2つある。\n\n1つ目のグラフのタイトルは、グロック5：努力量のレベル別の知能指数とタスクあたりの費用だ。\nグロック5の4つすべての努力量のレベルを示している。\n費用は、Artificial Analysisの知能指数v5.1.1のタスクあたりの加重平均費用で、単位は米ドルだ。\n知能指数のスコアは整数に丸められている。\n薄緑色の部分が最も魅力的な領域で、紫色がスペースXを表す。\n縦軸はArtificial Analysisの知能指数で44から64まで、横軸はタスクあたりの費用で0ドルから8ドルまでだ。\nグロック5のlowは0.47ドルで48、mediumは1.76ドルで57、highは2.98ドルで60、maxは6.97ドルで60となっている。\nlowからmaxへの変化として、タスクあたりの費用が15倍、スコアが12ポイント増と示されている。\n\n2つ目のグラフのタイトルは、知能指数とタスクあたりの費用：モデル別の努力量の曲線だ。\n各線は、あるモデルの努力量をlowから最高レベルまでつないだものだ。\n費用の算出方法とスコアの丸め方は1つ目と同じだ。\n凡例は、薄緑色が最も魅力的な領域、茶色がアンソロピック、黒がOpenAI、緑がグーグル、紫がスペースXだ。\n縦軸は知能指数で35から70まで、横軸はタスクあたりの費用の対数軸で、0.3ドルから30ドルまで表示されている。\n数値が明示されている点は次のとおりだ。\nクロード・オーパス5.6のlowは1.44ドルで59、maxは11.54ドルで65。\nGPT-6.3アストラのlowは0.41ドルで39、maxは9.33ドルで61。\nジェミニ4ネオンのlowは1.02ドルで39、xhighは10.79ドルで59。\nグロック5のlowは0.47ドルで48、maxは6.97ドルで60。\n中間の点には、medium、high、xhighなどのレベルの名前が表示されている。\n注記には、ジェミニ4ネオンの最高の努力量はxhighであり、GPT-6.3アストラのpersistent設定は表示されていない、とある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha___cyaoAARuUl.jpg",
+        "source_label": "返信先のArtificial Analysisの投稿の画像",
+        "width": 2400,
+        "height": 3175
+      }
+    ]
+  },
+  {
+    "id": "2139238642644402453",
+    "elon_url": "https://x.com/elonmusk/status/2139238642644402453",
+    "created_at_jst": "2027-01-02T14:53:32+09:00",
+    "type": "repost",
+    "source_author": "Artificial Analysis",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5's Cost per Task spans 15x between effort levels, and Grok 5 leads GPT-6.3 Astra and Gemini 4 Neon in intelligence at low effort. Max offers limited intelligence gains over high\n\nKey takeaways\n\n➤ Low to max spans 12 points, with low to medium adding 9 points for $1.29 more per task, and medium to high adding 3 points for a further $1.22. Moving from high to max adds $3.99 per task with no jump in the Artificial Analysis Intelligence Index\n\n➤ At low effort, Grok 5 is 9 points ahead of GPT-6.3 Astra (similar Cost per Task) and Gemini 4 Neon (higher Cost per Task) while trailing Opus 5.6 (much higher Cost per Task)\n\n➤ At top effort, Grok 5 is the fastest of the four models, with a Time per Task of 10 minutes at max vs. 19 for GPT-6.3 Astra (max), 22 for Gemini 4 Neon (xhigh) and 28 for Claude Opus 5.6 (max)\n\n➤ Effort scales differently by model across Intelligence, and Cost and Time per Task\n\nCongratulations @spacexai and @elonmusk on the impressive release!",
+    "body_ja": "グロック5のタスクあたりの費用は、努力量のレベルによって15倍の幅がある。\nまた、低い努力量では、グロック5は知能でGPT-6.3アストラとジェミニ4ネオンを上回っている。\nmaxがhighに対してもたらす知能の向上は限られている。\n\n要点\n\n・lowからmaxまでで12ポイントの差がある。\nlowからmediumでは、タスクあたり1.29ドルの追加で9ポイント上がり、mediumからhighでは、さらに1.22ドルで3ポイント上がる。\nhighからmaxに移ると、タスクあたり3.99ドル増えるが、Artificial Analysisの知能指数は上がらない。\n・低い努力量では、グロック5はGPT-6.3アストラとジェミニ4ネオンを9ポイント上回り、オーパス5.6を下回っている。\nタスクあたりの費用は、GPT-6.3アストラが同程度、ジェミニ4ネオンがより高く、オーパス5.6がはるかに高い。\n・最高の努力量では、グロック5は4モデルの中で最も速い。\nタスクあたりの時間は、グロック5のmaxが10分、GPT-6.3アストラのmaxが19分、ジェミニ4ネオンのxhighが22分、クロード・オーパス5.6のmaxが28分だ。\n・努力量を変えたときの、知能、タスクあたりの費用、タスクあたりの時間の変化は、モデルによって異なる。\n\n@spacexaiと@elonmusk、素晴らしいリリースおめでとう。",
+    "note_ja": "※ リポスト元はArtificial Analysisの投稿だ。\n\nリポスト元のArtificial Analysisの投稿には画像が1枚付いている。\nこの画像には、Artificial Analysisのグラフが2つある。\n\n1つ目のグラフのタイトルは、グロック5：努力量のレベル別の知能指数とタスクあたりの費用だ。\nグロック5の4つすべての努力量のレベルを示している。\n費用は、Artificial Analysisの知能指数v5.1.1のタスクあたりの加重平均費用で、単位は米ドルだ。\n知能指数のスコアは整数に丸められている。\n薄緑色の部分が最も魅力的な領域で、紫色がスペースXを表す。\n縦軸はArtificial Analysisの知能指数で44から64まで、横軸はタスクあたりの費用で0ドルから8ドルまでだ。\nグロック5のlowは0.47ドルで48、mediumは1.76ドルで57、highは2.98ドルで60、maxは6.97ドルで60となっている。\nlowからmaxへの変化として、タスクあたりの費用が15倍、スコアが12ポイント増と示されている。\n\n2つ目のグラフのタイトルは、知能指数とタスクあたりの費用：モデル別の努力量の曲線だ。\n各線は、あるモデルの努力量をlowから最高レベルまでつないだものだ。\n費用の算出方法とスコアの丸め方は1つ目と同じだ。\n凡例は、薄緑色が最も魅力的な領域、茶色がアンソロピック、黒がOpenAI、緑がグーグル、紫がスペースXだ。\n縦軸は知能指数で35から70まで、横軸はタスクあたりの費用の対数軸で、0.3ドルから30ドルまで表示されている。\n数値が明示されている点は次のとおりだ。\nクロード・オーパス5.6のlowは1.44ドルで59、maxは11.54ドルで65。\nGPT-6.3アストラのlowは0.41ドルで39、maxは9.33ドルで61。\nジェミニ4ネオンのlowは1.02ドルで39、xhighは10.79ドルで59。\nグロック5のlowは0.47ドルで48、maxは6.97ドルで60。\n中間の点には、medium、high、xhighなどのレベルの名前が表示されている。\n注記には、ジェミニ4ネオンの最高の努力量はxhighであり、GPT-6.3アストラのpersistent設定は表示されていない、とある。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha___cyaoAARuUl.jpg",
+        "source_label": "リポスト元のArtificial Analysisの投稿の画像",
+        "width": 2400,
+        "height": 3175
+      }
+    ]
   }
 ]
