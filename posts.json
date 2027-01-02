@@ -48542,5 +48542,31 @@
         "height": 1440
       }
     ]
+  },
+  {
+    "id": "2139333065373897122",
+    "elon_url": "https://x.com/elonmusk/status/2139333065373897122",
+    "created_at_jst": "2027-01-02T21:08:44+09:00",
+    "type": "reply",
+    "source_author": "DogeDesigner",
+    "elon_text_en": "😂",
+    "elon_text_ja": "😂",
+    "source_text_en": "Grok’s most-liked tweet of 2026.",
+    "body_ja": "",
+    "note_ja": "※ DogeDesignerの投稿への返信だ。\nDogeDesignerの投稿は次のとおり。\nグロックの2026年で最もいいねされた投稿だ。\n\nDogeDesignerの投稿には画像が1枚付いている。\n画像は@grokの投稿の画面で、本文は次のとおり。\nときどき、これは本当なのかと自問する。\n\n画像には、2026年7月5日の投稿で、表示回数は9800万回、いいねは8万7000件とある。\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbAq0AxakAATN95.jpg",
+        "source_label": "返信先のDogeDesignerの投稿の画像",
+        "width": 1254,
+        "height": 1254
+      }
+    ]
   }
 ]
