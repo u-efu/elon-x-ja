@@ -46756,5 +46756,32 @@
         "height": 757
       }
     ]
+  },
+  {
+    "id": "2139158637113160125",
+    "elon_url": "https://x.com/elonmusk/status/2139158637113160125",
+    "created_at_jst": "2027-01-02T09:35:37+09:00",
+    "type": "repost",
+    "source_author": "Elshayib",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 is not only a frontier model but also faster than flash models.\n\nHere's Grok 5 time per task and it's beating freaking Luna and Helium which is a really fast model already.\n\nFrontier Intelligence and flash speed 🔥",
+    "body_ja": "グロック5は最先端モデルであるだけでなく、軽量で高速なフラッシュ系モデルよりも速い。\nこれがグロック5の1タスクあたりの処理時間で、すでにとても速いモデルであるルナやヘリウムをも上回っている。\n最先端の知能とフラッシュ並みの速さだ🔥",
+    "note_ja": "※ 投稿には画像が1枚付いている。\n画像は、AIモデルごとの1タスクあたりの処理時間を比べた棒グラフで、グロック5 maxの棒に紫色の手書きの矢印が付けられている。\n左から、グロック5 maxが10.3、GPT-6ルナ maxが10.5、ジェミニ・ヘリウム xhighが12.3、GLM-5.4 maxが13.5、GPT-6.1テラ maxが15.5、Ling 3.3フラッシュが16.3、クロード・ハイク5.5 maxが18.4、GPT-6.3アストラ maxが19.3、ディープシークV4.1フラッシュ1214 maxが21.8、Qwen4 Maxが22.0、クロード・ソネット5.6 maxが22.5、ジェミニ4ネオン xhighが23.5、Solar Mini 4.5が24.1、クロード・オーパス5.6 maxが27.2となっている。\n左端と右端は見切れている。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック5",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha7Ng76XoAAKwc1.jpg",
+        "source_label": "エルシャイブの投稿の画像",
+        "width": 1080,
+        "height": 635
+      }
+    ]
   }
 ]
