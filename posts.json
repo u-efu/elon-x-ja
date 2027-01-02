@@ -47142,5 +47142,34 @@
         "height": 1350
       }
     ]
+  },
+  {
+    "id": "2139231027407061004",
+    "elon_url": "https://x.com/elonmusk/status/2139231027407061004",
+    "created_at_jst": "2027-01-02T14:23:16+09:00",
+    "type": "reply",
+    "source_author": "Arjen",
+    "elon_text_en": "@arjendevos True",
+    "elon_text_ja": "そのとおりだ。",
+    "source_text_en": "What most people don’t understand is that the majority building games are going through their honeymoon phase right now. The beauty of AI is that everyone has access to the tools to build something. However building a game (or product) is a ton of work, even with AI, and games require stories and creativity. \n\nMost people will abandon their game after the excitement wears off. However the ones that actually push through and put in effort, will win from the biggest game studios.",
+    "body_ja": "",
+    "note_ja": "※ 返信先のアルヤンの投稿は次のとおり。\nほとんどの人が理解していないのは、今ゲームを作っている人の大半が、始めたばかりのときめきの時期にあるということだ。\nAIのすばらしいところは、誰でも何かを作るための道具を使えることだ。\nしかし、ゲームや製品を作るのは、AIを使っても大変な作業だ。\nしかも、ゲームには物語と創造性が必要だ。\n\n多くの人は、興奮が冷めるとゲーム作りを途中でやめるだろう。\nしかし、実際にやり抜いて努力する人たちは、最大手のゲームスタジオにも勝つだろう。\n\n※ アルヤンの投稿が引用しているTopGamerElyの投稿は次のとおり。\nAIがこれだけのものを2日で作れるようになった今、ゲーム開発者はもうおしまいなのかと尋ねられた。\nアスモンゴールドの答えは、業界や組織の保護に頼ってきた従来型のゲーム開発者はおしまいだ、というものだった。😳🔥\n\n引用されたTopGamerElyの投稿には、約36秒の動画が1本付いている。\n動画の内容は確認していない。",
+    "hashtags": [
+      "#AI",
+      "#ゲーム開発",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/ext_tw_video/2138395379699744768/pu/vid/avc1/1280x720/mnpiNl1bfsIEGSf4.mp4?tag=14",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2138395379699744768/pu/img/a3v_QMx-dBrut4kz.jpg",
+        "source_label": "引用されたTopGamerElyの投稿の動画",
+        "duration_ms": 36500,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
   }
 ]
