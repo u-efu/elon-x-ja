@@ -48514,5 +48514,33 @@
         "height": 720
       }
     ]
+  },
+  {
+    "id": "2139332990526455967",
+    "elon_url": "https://x.com/elonmusk/status/2139332990526455967",
+    "created_at_jst": "2027-01-02T21:08:26+09:00",
+    "type": "repost",
+    "source_author": "Tenacious",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "The streamers are impressed with Grok 5\n\n“I’m not gonna lie I’m kind of tripping out, this is insane, a lot of this shit I didn’t expect to get made properly”\n\n- @summit1g",
+    "body_ja": "配信者たちもグロック5に感心している。\n\n正直に言うと、ちょっと頭がくらくらしている。\nこれはすごい。\nこういうものの多くが、ちゃんと作れるとは思っていなかった。\n\nサミット1Gの言葉だ。",
+    "note_ja": "※ リポスト元はTenaciousの投稿だ。\n\nリポスト元のTenaciousの投稿には動画が1本付いている。\n動画の長さは約24秒だが、内容は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139229879002337280/vid/avc1/1280x720/ns4brZsKtmNwgnFi.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139229879002337280/img/plJOQ5iSKwKTBQKW.jpg",
+        "source_label": "リポスト元のTenaciousの投稿の動画",
+        "duration_ms": 23680,
+        "width": 2560,
+        "height": 1440
+      }
+    ]
   }
 ]
