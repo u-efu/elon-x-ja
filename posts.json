@@ -48568,5 +48568,90 @@
         "height": 1254
       }
     ]
+  },
+  {
+    "id": "2139333274090852684",
+    "elon_url": "https://x.com/elonmusk/status/2139333274090852684",
+    "created_at_jst": "2027-01-02T21:09:34+09:00",
+    "type": "repost",
+    "source_author": "Chetaslua",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 is #1 on FrontierRSI , i thought it was just a hype \n\nSo i give it a try , asked it to make handwriting diffusion model 93 times faster and now it joins letters like a real hand\n\nPrompt : run and find a way that can make it 10 times efficient , faster and more correct , do not be lazy\n\nand it delivered it like wtf is this magic @spacexai  🤯\n\n> copy a style in 1.1ms < 1,252 times faster >\n> 1 line of text in 3ms < 93 times faster >\n> full page in 35ms < 100 times faster >\n> 347 pages vs 4 pages in the same 4.4 seconds\n> 14 times less math for every letter\n> 2 times closer to real handwriting\n> and still smaller , 3,736 bytes vs 3,746\n\nvideo is made by higgsfield",
+    "body_ja": "グロック5はFrontierRSIで1位だが、ただの誇大宣伝だと思っていた。\n\nそこで試してみて、手書き文字の拡散モデルを93倍速くするよう頼んだところ、今では本物の手のように文字をつなげて書くようになった。\n\nプロンプトは、実行して、これを10倍効率的で、速く、正確にできる方法を見つけてほしい、手を抜かないでほしい、というものだった。\n\nそして本当にやり遂げた。\nこれは一体どんな魔法なんだ、@spacexai。🤯\n\n・スタイルのコピーは1.1ミリ秒、1,252倍高速。\n・1行の文章は3ミリ秒、93倍高速。\n・1ページ全体は35ミリ秒、100倍高速。\n・同じ4.4秒間で、4ページに対して347ページ。\n・文字ごとの計算量が14分の1に減少。\n・本物の手書き文字に2倍近づいた。\n・しかもサイズはさらに小さく、3,746バイトに対して3,736バイト。\n\n動画はHiggsfieldで作ったものだ。",
+    "note_ja": "※ リポスト元はChetasluaの投稿だ。\n\nリポスト元のChetasluaの投稿には動画が1本付いている。\n動画の長さは約46秒だが、内容は確認していない。\n\n※ Chetasluaの投稿が引用しているShaunik Musukulaの投稿は次のとおり。\n私たちは、手書き文字の拡散モデル全体を、わずか3.7KBで作った。\n\nすべてのアルファベットと数字を書くことができ、たった一文字からあなたの筆跡に合わせられる。\n\n引用元のShaunik Musukulaの投稿には動画が1本付いている。\n動画の長さは約41秒だが、内容は確認していない。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139288905338048512/vid/avc1/1280x720/YnIPqEzejV8WWOxl.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139288905338048512/img/RUjWa8i4aT0s7127.jpg",
+        "source_label": "リポスト元のChetasluaの投稿の動画",
+        "duration_ms": 46400,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138581911002054656/vid/avc1/720x720/G3ryi-RAZYVhpPuH.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2138581911002054656/img/QRTycd0Bz9itI_wk.jpg",
+        "source_label": "引用元のShaunik Musukulaの投稿の動画",
+        "duration_ms": 41000,
+        "width": 720,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139333358102667329",
+    "elon_url": "https://x.com/elonmusk/status/2139333358102667329",
+    "created_at_jst": "2027-01-02T21:09:54+09:00",
+    "type": "repost",
+    "source_author": "Alex Sun",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Watching Grok 5 smoothly tackle RoboDojo tasks in simulation. As someone who used to work on physical AI, I'm genuinely impressed by how well it generalizes. https://t.co/SeqOjutndP",
+    "body_ja": "グロック5がシミュレーションの中でRoboDojoの課題を滑らかにこなしているのを見ている。\n以前フィジカルAIに携わっていた者として、その汎用性の高さに心から感心している。",
+    "note_ja": "※ リポスト元はアレックス・サンの投稿だ。\n\nリポスト元のアレックス・サンの投稿には動画が1本付いている。\n動画の長さは約49秒だが、内容は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#ロボット",
+      "#イーロンマスク"
+    ],
+    "sensitive": false,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2139153475585933312/vid/avc1/1280x720/q-4LU1kpkDparYOT.mp4",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2139153475585933312/img/bz-yXf8WI9PJqxQA.jpg",
+        "source_label": "リポスト元のアレックス・サンの投稿の動画",
+        "duration_ms": 49360,
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "id": "2139333444660269474",
+    "elon_url": "https://x.com/elonmusk/status/2139333444660269474",
+    "created_at_jst": "2027-01-02T21:10:14+09:00",
+    "type": "repost",
+    "source_author": "shanzid01",
+    "elon_text_en": "",
+    "elon_text_ja": "",
+    "source_text_en": "Grok 5 Beta (High, 500k):\n\n- better at 3D/Blender work than any of the other models. it’s not even close.\n\n- understands my intent better. I can describe a vague idea and it’ll produce something very close to what I had in mind\n\n- instruction-following is good when I’m specific about what I want, and it remembers them better even several compactions later\n\n- has been good at coming up with creative solutions. I was surprised how it even described alternatives that it didn’t do — it was preemptively answering follow-ups I was about to ask it!\n\n- keeps working independently for a lot longer than other models. on the flip side, that also means it sometimes gets carried away doing things I didn’t want it to do\n\n- thinking traces are concise and actually comprehensible, so following along what it’s doing isn’t too difficult\n\n- doesn’t keep perpetually flagging problems (nits) on repeated code reviews\n\n- not as happy as Neon, seems neutral mostly\n\noverall, feels like the best agent for work right now. switching over as my primary!",
+    "body_ja": "グロック5ベータ、High、500kについて。\n\n・3DやBlenderの作業は、ほかのどのモデルよりも優れている。\nまったく比較にならない。\n\n・私の意図をよりよく理解してくれる。\n漠然としたアイデアを説明しても、私が考えていたものにとても近いものを作ってくれる。\n\n・何が欲しいかを具体的に伝えれば、指示によく従ってくれるし、何度も会話を圧縮した後でも、ほかのモデルよりよく覚えている。\n\n・創造的な解決策を考えるのが得意だ。\n実行しなかった別の選択肢まで説明してくれたのには驚いた。\n私が続けて尋ねようとしていたことに、先回りして答えてくれていたのだ。\n\n・ほかのモデルよりもずっと長い間、自律的に作業を続ける。\nその一方で、私がやってほしくなかったことまで、調子に乗ってやってしまうこともある。\n\n・思考の記録は簡潔で、実際に理解しやすいので、何をしているのかを追うのはそれほど難しくない。\n\n・コードレビューを繰り返しても、いつまでも細かい問題を指摘し続けることはない。\n\n・ネオンほど陽気ではなく、ほとんどの場合は中立的に感じる。\n\n総合的に見て、今のところ仕事に使える最高のエージェントだと感じる。\nメインで使うものとして、これに乗り換える。",
+    "note_ja": "※ リポスト元はshanzid01の投稿だ。\n\n数値は確認していない。",
+    "hashtags": [
+      "#グロック",
+      "#AI",
+      "#イーロンマスク"
+    ],
+    "sensitive": false
   }
 ]
